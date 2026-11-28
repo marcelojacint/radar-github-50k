@@ -1,4 +1,20 @@
 {
- "buscas": {},
- "ultima_coleta": "2026-11-27"
+ "buscas": {
+  "anthropic agent skills": "2026-11-28",
+  "autogpt platform tutorial": "2026-11-28",
+  "cc switch claude code": "2026-11-28",
+  "claude code tutorial": "2026-11-28",
+  "deepseek harness": "2026-11-28",
+  "dify ai tutorial": "2026-11-28",
+  "everything claude code": "2026-11-28",
+  "firecrawl": "2026-11-28",
+  "github spec kit": "2026-11-28",
+  "graphify claude code": "2026-11-28",
+  "hermes agent nous research": "2026-11-28",
+  "langchain agents tutorial": "2026-11-28",
+  "langflow tutorial": "2026-11-28",
+  "matt pocock skills": "2026-11-28",
+  "opencode ai": "2026-11-28"
+ },
+ "ultima_coleta": "2026-11-28"
 }
