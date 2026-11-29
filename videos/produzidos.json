@@ -41,9 +41,18 @@
   "episodio": 3,
   "repo": "mattpocock/skills",
   "arquivo": "videos/roteiros/003-skills.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-11-29",
   "titulo": "Faça a IA te ENTREVISTAR antes de programar | Skills do Matt Pocock",
-  "abertura": "Faça a IA te entrevistar antes de programar"
+  "abertura": "Faça a IA te entrevistar antes de programar",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-003",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/5",
+  "duracao": 276.7,
+  "renderizado_em": "2026-11-29",
+  "youtube_id": "pkN8BECw4ac",
+  "youtube": "https://youtu.be/pkN8BECw4ac",
+  "agendado_para": "2026-11-29T06:00:00-03:00",
+  "postado_em": "2026-11-29",
+  "capa_ok": true
  }
 }
