@@ -1,50 +1,50 @@
 # Aprendizado e listas de recursos — repositórios com 20 mil+ estrelas
 
-Atualizado em 28/11/2026 · 276 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 29/11/2026 · 318 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
-> 117 ainda sem resumo em português; a tarefa diária traduz os que faltam.
+> 59 ainda sem resumo em português; a tarefa diária traduz os que faltam.
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 566,1 mil | Markdown | Coleção de tutoriais para recriar do zero tecnologias conhecidas (banco de dados, Git, Docker, servidor web, blockchain etc.) em várias linguagens. ⚠️ |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 544,1 mil |  | Índice das listas 'awesome': coleções curadas de ferramentas, bibliotecas e materiais sobre praticamente qualquer tema de tecnologia. ⚠️ |
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 501,9 mil | Python | Lista colaborativa de APIs públicas e gratuitas organizadas por categoria (clima, CEP, câmbio, governo, saúde, transporte etc.). ⚠️ |
+| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 566,3 mil | Markdown | Coleção de tutoriais para recriar do zero tecnologias conhecidas (banco de dados, Git, Docker, servidor web, blockchain etc.) em várias linguagens. ⚠️ |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 544,6 mil |  | Índice das listas 'awesome': coleções curadas de ferramentas, bibliotecas e materiais sobre praticamente qualquer tema de tecnologia. ⚠️ |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 502 mil | Python | Lista colaborativa de APIs públicas e gratuitas organizadas por categoria (clima, CEP, câmbio, governo, saúde, transporte etc.). ⚠️ |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459,7 mil | TypeScript | Código-fonte e currículo da plataforma freeCodeCamp: cursos gratuitos e interativos de programação, matemática e ciência da computação, com certificações. |
 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402,4 mil | Python | Lista enorme de livros, cursos e materiais de programação gratuitos, em vários idiomas (inclusive português). ⚠️ |
-| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 379,5 mil | Python | Guia de design de sistemas de grande escala: cache, filas, balanceamento, bancos distribuídos, com exercícios e flashcards para entrevistas. ⚠️ |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372,9 mil | TypeScript | Roadmaps interativos (roadmap.sh) com trilhas de estudo para frontend, backend, DevOps, banco de dados, IA e outras carreiras de tecnologia. |
-| [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 365,1 mil |  | Plano de estudos completo de ciência da computação (estruturas de dados, algoritmos, sistemas) para se preparar para vagas de engenharia de software. ⚠️ |
-| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 341,2 mil |  | Lista de serviços e aplicações web de software livre que você pode hospedar nos seus próprios servidores. |
-| [vinta/awesome-python](https://github.com/vinta/awesome-python) | 337,6 mil | Python | Lista de referência que responde "quero fazer X em Python, qual ferramenta uso?". |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290,6 mil | Python | Lista curada de tutoriais baseados em projetos práticos. |
+| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 379,7 mil | Python | Guia de design de sistemas de grande escala: cache, filas, balanceamento, bancos distribuídos, com exercícios e flashcards para entrevistas. ⚠️ |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373 mil | TypeScript | Roadmaps interativos (roadmap.sh) com trilhas de estudo para frontend, backend, DevOps, banco de dados, IA e outras carreiras de tecnologia. |
+| [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 365,2 mil |  | Plano de estudos completo de ciência da computação (estruturas de dados, algoritmos, sistemas) para se preparar para vagas de engenharia de software. ⚠️ |
+| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 341,5 mil |  | Lista de serviços e aplicações web de software livre que você pode hospedar nos seus próprios servidores. |
+| [vinta/awesome-python](https://github.com/vinta/awesome-python) | 337,8 mil | Python | Lista de referência que responde "quero fazer X em Python, qual ferramenta uso?". |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290,7 mil | Python | Lista curada de tutoriais baseados em projetos práticos. |
 | [996icu/996.ICU](https://github.com/996icu/996.ICU) | 277,3 mil |  | Repositório-protesto contra a jornada de trabalho "996" (das 9h às 21h, 6 dias por semana) na indústria de tecnologia. |
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 262 mil |  | Coleção de listas, manuais, cheatsheets, blogs, truques, comandos de uma linha e ferramentas de linha de comando e web. ⚠️ |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 262,2 mil |  | Coleção de listas, manuais, cheatsheets, blogs, truques, comandos de uma linha e ferramentas de linha de comando e web. ⚠️ |
 | [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 226,5 mil | Python | Todos os algoritmos implementados em Python. |
-| [ossu/computer-science](https://github.com/ossu/computer-science) | 211,6 mil | HTML | Trilha gratuita para estudar Ciência da Computação por conta própria. |
+| [ossu/computer-science](https://github.com/ossu/computer-science) | 211,7 mil | HTML | Trilha gratuita para estudar Ciência da Computação por conta própria. |
 | [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) | 209,5 mil | Markdown | Registro gratuito de domínios e material prático para aprender DNS. |
 | [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | 196,8 mil | JavaScript | Algoritmos e estruturas de dados implementados em JavaScript, com explicações e links para leitura. |
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 196,4 mil | Go | Lista curada de frameworks, bibliotecas e softwares em Go. |
-| [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 191,7 mil | Python | Compartilha projetos open source interessantes e de nível iniciante no GitHub. |
-| [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | 188 mil | Jupyter Notebook | Curso de Python em 100 dias, do iniciante ao avançado (em chinês). |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 196,6 mil | Go | Lista curada de frameworks, bibliotecas e softwares em Go. |
+| [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 191,9 mil | Python | Compartilha projetos open source interessantes e de nível iniciante no GitHub. |
+| [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | 188,1 mil | Jupyter Notebook | Curso de Python em 100 dias, do iniciante ao avançado (em chinês). |
 | [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes) | 186,6 mil | JavaScript | Anotações para entrevistas técnicas: LeetCode, sistemas operacionais, redes e design de sistemas (em chinês). |
 | [getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) | 184,8 mil |  | Série de livros sobre a linguagem JavaScript (duas edições publicadas). |
 | [airbnb/javascript](https://github.com/airbnb/javascript) | 148 mil | JavaScript | Guia de estilo de JavaScript do Airbnb. |
-| [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 144 mil | HTML | Lista de serviços SaaS, PaaS e IaaS com planos gratuitos úteis para DevOps e infraestrutura. |
+| [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 144,4 mil | HTML | Lista de serviços SaaS, PaaS e IaaS com planos gratuitos úteis para DevOps e infraestrutura. |
 | [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | 143,8 mil | TypeScript | Material curado de preparação para entrevistas de programação. |
 | [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) | 136,1 mil | Markdown | Resolva o LeetCode entendendo não só o como, mas o porquê (em chinês). |
 | [krahets/hello-algo](https://github.com/krahets/hello-algo) | 132,8 mil | Python | Hello Algo: tutorial animado de estruturas de dados e algoritmos, com código em várias linguagens. |
-| [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 119,7 mil | Swift | Coleção organizada por categoria de bons softwares para macOS. |
-| [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) | 111,9 mil | Shell | Artigos científicos da comunidade de ciência da computação para ler e discutir. |
+| [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 119,8 mil | Swift | Coleção organizada por categoria de bons softwares para macOS. |
+| [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) | 112 mil | Shell | Artigos científicos da comunidade de ciência da computação para ler e discutir. |
 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 108,9 mil |  | Newsletter semanal de tecnologia, publicada às sextas (em chinês). |
 | [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook) | 104,4 mil |  | Guia de programador para cozinhar em casa (em chinês). |
 | [mtdvio/every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) | 100,7 mil |  | Coleção de conhecimentos técnicos que todo desenvolvedor deveria ter. |
 | [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) | 94,9 mil | Java | Padrões de projeto implementados em Java. |
 | [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) | 91,9 mil |  | Lista de projetos open source amigáveis para iniciantes contribuírem. |
-| [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) | 91,4 mil |  | Explica sistemas complexos com visuais e linguagem simples, para entrevistas de design de sistemas. |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 88,1 mil | Python | Tutorial que ensina a construir agentes de IA do zero, com teoria e prática (em chinês). |
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 85,3 mil | JavaScript | Agente de IA open source para busca de emprego: varre vagas, pontua cada uma contra seu currículo, adapta CV e carta e ajuda a se preparar para entrevistas. |
+| [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) | 91,5 mil |  | Explica sistemas complexos com visuais e linguagem simples, para entrevistas de design de sistemas. |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 88,2 mil | Python | Tutorial que ensina a construir agentes de IA do zero, com teoria e prática (em chinês). |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 85,4 mil | JavaScript | Agente de IA open source para busca de emprego: varre vagas, pontua cada uma contra seu currículo, adapta CV e carta e ajuda a se preparar para entrevistas. |
 | [TapXWorld/ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) | 85,2 mil |  | Livros didáticos em PDF do ensino fundamental, médio e superior da China. |
-| [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | 85 mil |  | Lista de cursos de Ciência da Computação com videoaulas. |
+| [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | 85,1 mil |  | Lista de cursos de Ciência da Computação com videoaulas. |
 | [tonsky/FiraCode](https://github.com/tonsky/FiraCode) | 82,2 mil | Clojure | Fonte monoespaçada gratuita com ligaduras para programação. |
 | [awesomedata/awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) | 80,5 mil |  | Lista de datasets abertos de alta qualidade organizados por tema. |
 | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 80,2 mil | C | OBS Studio: software livre para transmissão ao vivo e gravação de tela. |
@@ -54,23 +54,23 @@ Atualizado em 28/11/2026 · 276 repositórios · [voltar ao catálogo](../CATALO
 | [CompVis/stable-diffusion](https://github.com/CompVis/stable-diffusion) | 73,6 mil | Jupyter Notebook | Stable Diffusion: modelo de difusão latente que gera imagens a partir de texto. ⚠️ |
 | [vuejs/awesome-vue](https://github.com/vuejs/awesome-vue) | 73,5 mil |  | Lista curada de recursos do ecossistema Vue.js. |
 | [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses) | 73,2 mil |  | Lista de cursos universitários para aprender Ciência da Computação. ⚠️ |
-| [byoungd/up](https://github.com/byoungd/up) | 71 mil | JavaScript | Guia de aprendizado contínuo para a era da IA: estudos, empreendedorismo, finanças e vida (chinês e inglês). |
+| [byoungd/up](https://github.com/byoungd/up) | 71,1 mil | JavaScript | Guia de aprendizado contínuo para a era da IA: estudos, empreendedorismo, finanças e vida (chinês e inglês). |
 | [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) | 67,7 mil |  | Lista de pacotes e recursos para Node.js. |
 | [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) | 67,4 mil | Java | Todos os algoritmos implementados em Java. |
 | [kdn251/interviews](https://github.com/kdn251/interviews) | 65,6 mil | Java | Tudo o que você precisa saber para conseguir a vaga (preparação para entrevistas). |
 | [lydiahallie/javascript-questions](https://github.com/lydiahallie/javascript-questions) | 65,3 mil |  | Lista longa de perguntas avançadas de JavaScript com explicações. ⚠️ |
-| [youngyangyang04/leetcode-master](https://github.com/youngyangyang04/leetcode-master) | 62,9 mil | Shell | Roteiro de estudo do LeetCode com 200 questões clássicas em ordem, explicações ilustradas e vídeos (em chinês). |
+| [youngyangyang04/leetcode-master](https://github.com/youngyangyang04/leetcode-master) | 62,8 mil | Shell | Roteiro de estudo do LeetCode com 200 questões clássicas em ordem, explicações ilustradas e vídeos (em chinês). |
 | [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 62,4 mil |  | Lista de projetos de desenvolvedores independentes chineses. |
 | [Lordog/dive-into-llms](https://github.com/Lordog/dive-into-llms) | 61,4 mil | Jupyter Notebook | Tutoriais práticos de programação com grandes modelos de linguagem (em chinês). |
 | [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) | 60,9 mil | Rust | Lista curada de código e recursos em Rust. |
 | [xingshaocheng/architect-awesome](https://github.com/xingshaocheng/architect-awesome) | 60,8 mil |  | Mapa de conhecimentos técnicos para arquiteto de backend (em chinês). ⚠️ |
 | [h5bp/Front-end-Developer-Interview-Questions](https://github.com/h5bp/Front-end-Developer-Interview-Questions) | 60,8 mil | Nunjucks | Lista de perguntas de front-end para entrevistas ou autoavaliação. |
 | [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) | 60,7 mil |  | Lista de recursos úteis do Git e do GitHub. ⚠️ |
-| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | 59,5 mil | TypeScript | Agrega dezenas de provedores gratuitos de LLM em um único endpoint, com roteamento e failover; só para experimentos pessoais. |
+| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | 59,9 mil | TypeScript | Agrega dezenas de provedores gratuitos de LLM em um único endpoint, com roteamento e failover; só para experimentos pessoais. |
 | [wasabeef/awesome-android-ui](https://github.com/wasabeef/awesome-android-ui) | 58,7 mil |  | Lista curada de bibliotecas de UI/UX para Android. |
-| [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | 57,3 mil | Python | Bot gratuito e open source de trading de criptomoedas. |
+| [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | 57,4 mil | Python | Bot gratuito e open source de trading de criptomoedas. |
 | [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | 57 mil |  | Ajuda iniciantes a fazer a primeira contribuição em projetos open source. |
-| [ngosang/trackerslist](https://github.com/ngosang/trackerslist) | 55,8 mil |  | Lista atualizada de trackers públicos de BitTorrent. |
+| [ngosang/trackerslist](https://github.com/ngosang/trackerslist) | 55,9 mil |  | Lista atualizada de trackers públicos de BitTorrent. |
 | [azl397985856/leetcode](https://github.com/azl397985856/leetcode) | 55,7 mil | JavaScript | Soluções comentadas de problemas do LeetCode (em chinês). |
 | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | 55,2 mil | Jupyter Notebook | Segment Anything (SAM): modelo da Meta para segmentar qualquer objeto em imagens, com exemplos. ⚠️ |
 | [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) | 54,1 mil | Swift | Lista curada de projetos do ecossistema iOS (Objective-C e Swift). |
@@ -89,8 +89,8 @@ Atualizado em 28/11/2026 · 276 repositórios · [voltar ao catálogo](../CATALO
 | [karan/Projects](https://github.com/karan/Projects) | 48,1 mil |  | Lista de projetos práticos para resolver em qualquer linguagem de programação. ⚠️ |
 | [dypsilon/frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) | 47,9 mil |  | Coleção curada de recursos para desenvolvedores frontend. ⚠️ |
 | [DataTalksClub/data-engineering-zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) | 47,1 mil | Jupyter Notebook | Curso gratuito de 9 semanas sobre pipelines de dados prontos para produção. |
-| [typescript-cheatsheets/react](https://github.com/typescript-cheatsheets/react) | 47,1 mil | TypeScript | Guias rápidos de TypeScript para desenvolvedores React experientes. |
 | [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design) | 47,1 mil |  | Material para aprender design de sistemas em escala e se preparar para entrevistas. |
+| [typescript-cheatsheets/react](https://github.com/typescript-cheatsheets/react) | 47,1 mil | TypeScript | Guias rápidos de TypeScript para desenvolvedores React experientes. |
 | [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | 47 mil | JavaScript | Desafio de 30 dias para aprender JavaScript passo a passo. |
 | [docker/awesome-compose](https://github.com/docker/awesome-compose) | 46,8 mil | HTML | Exemplos de aplicações com Docker Compose. |
 | [LeCoupa/awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets) | 46,7 mil | JavaScript | Guias rápidos de linguagens, frameworks e ferramentas de desenvolvimento. |
@@ -102,7 +102,7 @@ Atualizado em 28/11/2026 · 276 repositórios · [voltar ao catálogo](../CATALO
 | [yangshun/front-end-interview-handbook](https://github.com/yangshun/front-end-interview-handbook) | 44 mil | JavaScript | Material de preparação para entrevistas de frontend. |
 | [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) | 43,8 mil | Go | Livro introdutório sobre construir aplicações web com Go. ⚠️ |
 | [aymericdamien/TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) | 43,7 mil | Jupyter Notebook | Tutoriais e exemplos de TensorFlow para iniciantes. |
-| [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) | 43,6 mil | Java | Recursos gratuitos para aprender design de sistemas e se preparar para entrevistas. |
+| [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) | 43,7 mil | Java | Recursos gratuitos para aprender design de sistemas e se preparar para entrevistas. |
 | [Light-City/CPlusPlusThings](https://github.com/Light-City/CPlusPlusThings) | 43,6 mil | C++ | Guia de estudos de C++ em chinês. |
 | [alex/what-happens-when](https://github.com/alex/what-happens-when) | 43,5 mil |  | Resposta detalhada à pergunta: o que acontece quando você digita google.com no navegador e aperta Enter? ⚠️ |
 | [faif/python-patterns](https://github.com/faif/python-patterns) | 43,1 mil | Python | Coleção de padrões de projeto e idiomas em Python. |
@@ -120,8 +120,8 @@ Atualizado em 28/11/2026 · 276 repositórios · [voltar ao catálogo](../CATALO
 | [kilimchoi/engineering-blogs](https://github.com/kilimchoi/engineering-blogs) | 39,1 mil | Ruby | Lista curada de blogs de engenharia. ⚠️ |
 | [gto76/python-cheatsheet](https://github.com/gto76/python-cheatsheet) | 39 mil | Python | Guia rápido completo de Python. |
 | [huihut/interview](https://github.com/huihut/interview) | 38,3 mil | C++ | Resumo de conhecimentos básicos de C/C++ para entrevistas técnicas. |
-| [fengdu78/Coursera-ML-AndrewNg-Notes](https://github.com/fengdu78/Coursera-ML-AndrewNg-Notes) | 38,2 mil | HTML | Anotações pessoais do curso de machine learning de Andrew Ng. |
 | [microsoft/Data-Science-For-Beginners](https://github.com/microsoft/Data-Science-For-Beginners) | 38,2 mil | Jupyter Notebook | Curso de 10 semanas e 20 aulas de ciência de dados para todos. |
+| [fengdu78/Coursera-ML-AndrewNg-Notes](https://github.com/fengdu78/Coursera-ML-AndrewNg-Notes) | 38,2 mil | HTML | Anotações pessoais do curso de machine learning de Andrew Ng. |
 | [mouredev/Hello-Python](https://github.com/mouredev/Hello-Python) | 38,1 mil | Python | Curso de Python do zero para iniciantes, com 100 aulas em vídeo. |
 | [PKUanonym/REKCARC-TSC-UHT](https://github.com/PKUanonym/REKCARC-TSC-UHT) | 38,1 mil | HTML | Guia das disciplinas do Departamento de Ciência da Computação da Universidade Tsinghua. |
 | [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell) | 38 mil |  | Lista curada de frameworks, kits e guias para linha de comando. |
@@ -165,68 +165,110 @@ Atualizado em 28/11/2026 · 276 repositórios · [voltar ao catálogo](../CATALO
 | [datawhalechina/self-llm](https://github.com/datawhalechina/self-llm) | 32,9 mil | Jupyter Notebook | Guia em chinês para ajustar e implantar modelos de linguagem open source no Linux. |
 | [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) | 32,8 mil |  | Lista curada de bibliotecas e recursos para PHP. |
 | [yunjey/pytorch-tutorial](https://github.com/yunjey/pytorch-tutorial) | 32,5 mil | Python | Tutorial de PyTorch para pesquisadores de deep learning. ⚠️ |
-| [linexjlin/GPTs](https://github.com/linexjlin/GPTs) | 32 mil |  | _tradução pendente_ ⚠️ |
-| [donnemartin/interactive-coding-challenges](https://github.com/donnemartin/interactive-coding-challenges) | 32 mil | Python | _tradução pendente_ ⚠️ |
-| [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) | 31,7 mil |  | _tradução pendente_ |
-| [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,6 mil |  | _tradução pendente_ |
-| [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) | 31,4 mil |  | _tradução pendente_ |
-| [AMAI-GmbH/AI-Expert-Roadmap](https://github.com/AMAI-GmbH/AI-Expert-Roadmap) | 31,4 mil | JavaScript | _tradução pendente_ |
-| [sunface/rust-course](https://github.com/sunface/rust-course) | 31,2 mil | Rust | _tradução pendente_ |
-| [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | 31 mil | Python | _tradução pendente_ |
-| [google-research/tuning_playbook](https://github.com/google-research/tuning_playbook) | 30,5 mil |  | _tradução pendente_ ⚠️ |
-| [imDazui/Tvlist-awesome-m3u-m3u8](https://github.com/imDazui/Tvlist-awesome-m3u-m3u8) | 30,5 mil |  | _tradução pendente_ |
-| [aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) | 30,4 mil | HTML | _tradução pendente_ |
-| [ageron/handson-ml2](https://github.com/ageron/handson-ml2) | 30 mil | Jupyter Notebook | _tradução pendente_ |
-| [zhiwehu/Python-programming-exercises](https://github.com/zhiwehu/Python-programming-exercises) | 30 mil |  | _tradução pendente_ |
-| [realpython/python-guide](https://github.com/realpython/python-guide) | 29,9 mil | Batchfile | _tradução pendente_ |
-| [systemdesign42/system-design-academy](https://github.com/systemdesign42/system-design-academy) | 29,9 mil |  | _tradução pendente_ |
-| [Pierian-Data/Complete-Python-3-Bootcamp](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp) | 29,8 mil | Jupyter Notebook | _tradução pendente_ |
-| [JushBJJ/Mr.-Ranedeer-AI-Tutor](https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor) | 29,5 mil |  | _tradução pendente_ |
-| [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes) | 29,4 mil |  | _tradução pendente_ |
-| [viatsko/awesome-vscode](https://github.com/viatsko/awesome-vscode) | 29,3 mil | JavaScript | _tradução pendente_ |
-| [ChristosChristofidis/awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning) | 29,2 mil |  | _tradução pendente_ |
-| [posquit0/Awesome-CV](https://github.com/posquit0/Awesome-CV) | 29 mil | TeX | _tradução pendente_ |
-| [lukehoban/es6features](https://github.com/lukehoban/es6features) | 29 mil |  | _tradução pendente_ ⚠️ |
-| [ZuzooVn/machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers) | 28,9 mil |  | _tradução pendente_ ⚠️ |
-| [fingerprintjs/fingerprintjs](https://github.com/fingerprintjs/fingerprintjs) | 28,8 mil | TypeScript | _tradução pendente_ |
-| [viraptor/reverse-interview](https://github.com/viraptor/reverse-interview) | 28,7 mil |  | _tradução pendente_ |
-| [sdras/awesome-actions](https://github.com/sdras/awesome-actions) | 28,5 mil |  | _tradução pendente_ ⚠️ |
-| [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 28,4 mil |  | _tradução pendente_ |
-| [tmrts/go-patterns](https://github.com/tmrts/go-patterns) | 28,4 mil | Go | _tradução pendente_ ⚠️ |
-| [ashishps1/awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) | 28,3 mil | Java | _tradução pendente_ |
-| [CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers) | 28,2 mil | Jupyter Notebook | _tradução pendente_ ⚠️ |
-| [kdeldycke/awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) | 27,9 mil |  | _tradução pendente_ |
-| [enaqx/awesome-pentest](https://github.com/enaqx/awesome-pentest) | 27,9 mil |  | _tradução pendente_ |
-| [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios) | 27,9 mil | Python | _tradução pendente_ |
-| [coder2gwy/coder2gwy](https://github.com/coder2gwy/coder2gwy) | 27,7 mil |  | _tradução pendente_ ⚠️ |
-| [sindresorhus/awesome-electron](https://github.com/sindresorhus/awesome-electron) | 27,4 mil |  | _tradução pendente_ |
-| [OI-wiki/OI-wiki](https://github.com/OI-wiki/OI-wiki) | 27,2 mil | TypeScript | _tradução pendente_ |
-| [alexpate/awesome-design-systems](https://github.com/alexpate/awesome-design-systems) | 26,5 mil |  | _tradução pendente_ |
-| [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift) | 26,4 mil | Ruby | _tradução pendente_ |
-| [Guovin/iptv-api](https://github.com/Guovin/iptv-api) | 26,3 mil | Python | _tradução pendente_ |
-| [terryum/awesome-deep-learning-papers](https://github.com/terryum/awesome-deep-learning-papers) | 26,2 mil | TeX | _tradução pendente_ ⚠️ |
-| [TheAlgorithms/Rust](https://github.com/TheAlgorithms/Rust) | 26,2 mil | Rust | _tradução pendente_ |
-| [datawhalechina/pumpkin-book](https://github.com/datawhalechina/pumpkin-book) | 26,2 mil |  | _tradução pendente_ |
-| [changkun/modern-cpp-tutorial](https://github.com/changkun/modern-cpp-tutorial) | 26 mil | C++ | _tradução pendente_ |
-| [yuaotian/go-cursor-help](https://github.com/yuaotian/go-cursor-help) | 26 mil | Shell | _tradução pendente_ |
-| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 25,8 mil | JavaScript | _tradução pendente_ |
-| [gfwlist/gfwlist](https://github.com/gfwlist/gfwlist) | 25,8 mil |  | _tradução pendente_ |
-| [rwaldron/idiomatic.js](https://github.com/rwaldron/idiomatic.js) | 25,7 mil |  | _tradução pendente_ ⚠️ |
-| [tayllan/awesome-algorithms](https://github.com/tayllan/awesome-algorithms) | 25,7 mil |  | _tradução pendente_ |
-| [keon/algorithms](https://github.com/keon/algorithms) | 25,6 mil | Python | _tradução pendente_ |
-| [ageron/handson-ml](https://github.com/ageron/handson-ml) | 25,6 mil | Jupyter Notebook | _tradução pendente_ |
-| [mbeaudru/modern-js-cheatsheet](https://github.com/mbeaudru/modern-js-cheatsheet) | 25,6 mil |  | _tradução pendente_ ⚠️ |
-| [javascript-tutorial/en.javascript.info](https://github.com/javascript-tutorial/en.javascript.info) | 25,5 mil | HTML | _tradução pendente_ |
-| [fastai/fastbook](https://github.com/fastai/fastbook) | 25,5 mil | Jupyter Notebook | _tradução pendente_ |
-| [chromium/chromium](https://github.com/chromium/chromium) | 25,5 mil |  | _tradução pendente_ |
-| [HarisIqbal88/PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet) | 25,1 mil | TeX | _tradução pendente_ ⚠️ |
-| [datawhalechina/llm-cookbook](https://github.com/datawhalechina/llm-cookbook) | 25 mil | Jupyter Notebook | _tradução pendente_ |
-| [trekhleb/homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) | 24,9 mil | Jupyter Notebook | _tradução pendente_ |
-| [djsime1/awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero) | 24,8 mil |  | _tradução pendente_ ⚠️ |
-| [ssloy/tinyrenderer](https://github.com/ssloy/tinyrenderer) | 24,6 mil | C++ | _tradução pendente_ |
+| [linexjlin/GPTs](https://github.com/linexjlin/GPTs) | 32 mil |  | Coleção de prompts vazados de GPTs personalizados. ⚠️ |
+| [donnemartin/interactive-coding-challenges](https://github.com/donnemartin/interactive-coding-challenges) | 32 mil | Python | Mais de 120 desafios interativos de entrevista de programação em Python (algoritmos e estruturas de dados), com flashcards do Anki. ⚠️ |
+| [Trinea/android-open-project](https://github.com/Trinea/android-open-project) | 31,8 mil |  | Coleção categorizada de projetos open source para Android. |
+| [ascoders/weekly](https://github.com/ascoders/weekly) | 31,7 mil | JavaScript | Revista semanal de leitura aprofundada sobre frontend, para entender tecnologias atuais e práticas (em chinês). ⚠️ |
+| [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) | 31,7 mil |  | Lista curada de perfis do GitHub com READMEs criativos. |
+| [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,6 mil |  | Coleção comunitária de casos de uso do OpenClaw para facilitar o dia a dia. |
+| [karpathy/llm.c](https://github.com/karpathy/llm.c) | 31,6 mil | Cuda | Treino de LLMs em C e CUDA puros e simples, de Andrej Karpathy. |
+| [AMAI-GmbH/AI-Expert-Roadmap](https://github.com/AMAI-GmbH/AI-Expert-Roadmap) | 31,4 mil | JavaScript | Roteiro de estudos para se tornar especialista em inteligência artificial. |
+| [sunface/rust-course](https://github.com/sunface/rust-course) | 31,2 mil | Rust | Curso completo de Rust em chinês, com explicações aprofundadas e exemplos práticos. |
+| [mqyqingfeng/Blog](https://github.com/mqyqingfeng/Blog) | 31 mil |  | Blog com séries aprofundadas sobre JavaScript, ES6 e React (em chinês). |
+| [eugeneyan/applied-ml](https://github.com/eugeneyan/applied-ml) | 31 mil |  | Artigos e blogs técnicos de empresas sobre ciência de dados e machine learning em produção. ⚠️ |
+| [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) | 31 mil | Python | Exemplos de código e livro-texto em Python sobre algoritmos de robótica. |
+| [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | 31 mil | Python | Lista curada de bibliotecas e recursos para finanças quantitativas. |
+| [MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps) | 31 mil | Shell | Mapa de estudos estruturado de DevOps em 90 dias, criado pela comunidade. |
+| [cfenollosa/os-tutorial](https://github.com/cfenollosa/os-tutorial) | 30,8 mil | C | Tutorial para criar um sistema operacional do zero. |
+| [jobbole/awesome-python-cn](https://github.com/jobbole/awesome-python-cn) | 30,7 mil | Makefile | Lista em chinês de recursos de Python: frameworks web, crawlers, bancos de dados, visualização e mais. ⚠️ |
+| [imDazui/Tvlist-awesome-m3u-m3u8](https://github.com/imDazui/Tvlist-awesome-m3u-m3u8) | 30,5 mil |  | Coleção de fontes de TV ao vivo (IPTV, M3U). |
+| [google-research/tuning_playbook](https://github.com/google-research/tuning_playbook) | 30,5 mil |  | Guia sistemático do Google para maximizar o desempenho de modelos de deep learning. ⚠️ |
+| [aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) | 30,4 mil | HTML | Repositório central com novidades de pesquisa em IA generativa, material para entrevistas e notebooks. |
+| [ityouknow/spring-boot-examples](https://github.com/ityouknow/spring-boot-examples) | 30,4 mil | Java | Exemplos de código para aprender Spring Boot. ⚠️ |
+| [academic/awesome-datascience](https://github.com/academic/awesome-datascience) | 30,4 mil |  | Repositório para aprender e aplicar ciência de dados em problemas reais. |
+| [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book) | 30,3 mil | Python | Livro de Harvard sobre sistemas de machine learning: fundamentos, escala, IA agêntica e IA física. |
+| [AllThingsSmitty/css-protips](https://github.com/AllThingsSmitty/css-protips) | 30,3 mil |  | Coleção de dicas para aprimorar suas habilidades em CSS. |
+| [joshbuchea/HEAD](https://github.com/joshbuchea/HEAD) | 30,3 mil |  | Guia simples dos elementos do <head> do HTML. |
+| [tatsu-lab/stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca) | 30,2 mil | Python | Código e documentação para treinar os modelos Alpaca, de Stanford, e gerar seus dados. ⚠️ |
+| [d2l-ai/d2l-en](https://github.com/d2l-ai/d2l-en) | 30,1 mil | Python | Livro interativo de deep learning com código em vários frameworks, matemática e discussões. ⚠️ |
+| [systemdesign42/system-design-academy](https://github.com/systemdesign42/system-design-academy) | 30 mil |  | Newsletter sobre engenharia de IA e design de sistemas. |
+| [zhiwehu/Python-programming-exercises](https://github.com/zhiwehu/Python-programming-exercises) | 30 mil |  | Mais de 100 exercícios desafiadores de programação em Python. |
+| [ageron/handson-ml2](https://github.com/ageron/handson-ml2) | 29,9 mil | Jupyter Notebook | Notebooks do livro "Hands-On Machine Learning" (2ª edição), descontinuados em favor do handson-ml3. |
+| [realpython/python-guide](https://github.com/realpython/python-guide) | 29,9 mil | Batchfile | Guia de boas práticas de Python, escrito para humanos. |
+| [Pierian-Data/Complete-Python-3-Bootcamp](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp) | 29,8 mil | Jupyter Notebook | Arquivos do curso "Complete Python 3 Bootcamp", da Udemy. |
+| [youhunwl/TVAPP](https://github.com/youhunwl/TVAPP) | 29,8 mil | JavaScript | Coleção de apps para Android TV e TV boxes (filmes, TV ao vivo, karaokê, jogos), com download e atualização automática. |
+| [aosabook/500lines](https://github.com/aosabook/500lines) | 29,6 mil | JavaScript | Livro "500 Lines or Less", com programas pequenos que explicam como softwares são projetados. ⚠️ |
+| [JushBJJ/Mr.-Ranedeer-AI-Tutor](https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor) | 29,5 mil |  | Prompt de tutor de IA para GPT-4, que cria experiências de aprendizado personalizadas. |
+| [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes) | 29,4 mil |  | Notas do livro "System Design Interview – An Insider's Guide". |
+| [elsewhencode/project-guidelines](https://github.com/elsewhencode/project-guidelines) | 29,4 mil | JavaScript | Conjunto de boas práticas para projetos JavaScript. |
+| [donnemartin/data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) | 29,4 mil | Python | Notebooks Python de ciência de dados: deep learning, scikit-learn, Kaggle, big data e mais. ⚠️ |
+| [wesbos/JavaScript30](https://github.com/wesbos/JavaScript30) | 29,3 mil | HTML | Desafio de 30 dias de JavaScript puro. |
+| [viatsko/awesome-vscode](https://github.com/viatsko/awesome-vscode) | 29,3 mil | JavaScript | Lista curada de extensões e recursos para o VS Code. |
+| [ChristosChristofidis/awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning) | 29,2 mil |  | Lista curada de tutoriais, projetos e comunidades de deep learning. |
+| [kodecocodes/swift-algorithm-club](https://github.com/kodecocodes/swift-algorithm-club) | 29 mil | Swift | Algoritmos e estruturas de dados em Swift, com explicações. |
+| [tastejs/todomvc](https://github.com/tastejs/todomvc) | 29 mil | JavaScript | Apps de lista de tarefas em vários frameworks JavaScript para ajudar a escolher um. |
+| [lukehoban/es6features](https://github.com/lukehoban/es6features) | 29 mil |  | Visão geral dos recursos do ECMAScript 6. ⚠️ |
+| [wuyouzhuguli/SpringAll](https://github.com/wuyouzhuguli/SpringAll) | 28,9 mil | Java | Tutoriais progressivos de Spring Boot, Spring Cloud, Spring Security e afins. ⚠️ |
+| [Ebazhanov/linkedin-skill-assessments-quizzes](https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes) | 28,9 mil | Python | Respostas dos testes de habilidades do LinkedIn. |
+| [ZuzooVn/machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers) | 28,9 mil |  | Plano diário completo de estudos para se tornar engenheiro de machine learning. ⚠️ |
+| [walter201230/Python](https://github.com/walter201230/Python) | 28,7 mil | Python | Tutorial de Python para iniciantes (em chinês). |
+| [viraptor/reverse-interview](https://github.com/viraptor/reverse-interview) | 28,7 mil |  | Perguntas para fazer à empresa durante uma entrevista de emprego. |
+| [qianguyihao/Web](https://github.com/qianguyihao/Web) | 28,7 mil |  | Tutorial ilustrado de frontend, do básico ao avançado (em chinês). |
+| [jamiebuilds/the-super-tiny-compiler](https://github.com/jamiebuilds/the-super-tiny-compiler) | 28,6 mil | JavaScript | Talvez o menor compilador do mundo, para aprender como compiladores funcionam. ⚠️ |
+| [sdras/awesome-actions](https://github.com/sdras/awesome-actions) | 28,5 mil |  | Lista curada de GitHub Actions. ⚠️ |
+| [geekcompany/ResumeSample](https://github.com/geekcompany/ResumeSample) | 28,4 mil |  | Modelos de currículo para programadores (em chinês). ⚠️ |
+| [shengxinjing/programmer-job-blacklist](https://github.com/shengxinjing/programmer-job-blacklist) | 28,4 mil | Shell | Lista de empresas mal avaliadas por programadores na China, para quem busca emprego. |
+| [tmrts/go-patterns](https://github.com/tmrts/go-patterns) | 28,4 mil | Go | Lista curada de padrões de projeto, receitas e idiomas em Go. ⚠️ |
+| [codepath/android_guides](https://github.com/codepath/android_guides) | 28,3 mil |  | Guias open source extensos para desenvolvedores Android. |
+| [ashishps1/awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) | 28,3 mil | Java | Recursos gratuitos para aprender design de baixo nível (LLD) e se preparar para entrevistas. |
+| [CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers) | 28,2 mil | Jupyter Notebook | Introdução a métodos bayesianos e programação probabilística com foco em computação. ⚠️ |
+| [forthespada/CS-Books](https://github.com/forthespada/CS-Books) | 28,1 mil |  | Mais de 1.000 livros clássicos de computação e anotações pessoais (em chinês). |
+| [kdeldycke/awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) | 27,9 mil |  | Lista de falsas crenças que programadores têm sobre datas, nomes, moedas e outros temas. |
+| [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios) | 27,9 mil | Python | Lista de portfólios de desenvolvedores para se inspirar. |
+| [coder2gwy/coder2gwy](https://github.com/coder2gwy/coder2gwy) | 27,7 mil |  | Guia para programadores que querem prestar concursos públicos na China. ⚠️ |
+| [sudheerj/javascript-interview-questions](https://github.com/sudheerj/javascript-interview-questions) | 27,7 mil | JavaScript | Lista com 1.000 perguntas de entrevista sobre JavaScript. |
+| [Asabeneh/30-Days-Of-React](https://github.com/Asabeneh/30-Days-Of-React) | 27,5 mil | JavaScript | Desafio passo a passo para aprender React em 30 dias. |
+| [dwmkerr/hacker-laws](https://github.com/dwmkerr/hacker-laws) | 27,4 mil | HTML | Leis, teorias, princípios e padrões úteis para desenvolvedores. |
+| [sindresorhus/awesome-electron](https://github.com/sindresorhus/awesome-electron) | 27,4 mil |  | Recursos úteis para criar apps com Electron. |
+| [Advanced-Frontend/Daily-Interview-Question](https://github.com/Advanced-Frontend/Daily-Interview-Question) | 27,3 mil | JavaScript | Uma pergunta de entrevista de frontend de grandes empresas por dia (em chinês). ⚠️ |
+| [OI-wiki/OI-wiki](https://github.com/OI-wiki/OI-wiki) | 27,2 mil | TypeScript | Wiki de programação competitiva (OI/ICPC) para todos. |
+| [houshanren/hangzhou_house_knowledge](https://github.com/houshanren/hangzhou_house_knowledge) | 26,8 mil | CSS | Conhecimento sobre compra de imóveis compartilhado a partir de experiência pessoal em Hangzhou. ⚠️ |
+| [crossoverJie/JCSprout](https://github.com/crossoverJie/JCSprout) | 26,8 mil | Java | Fundamentos de Java: básico, concorrência e algoritmos. ⚠️ |
+| [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) | 26,7 mil |  | Lista pessoal de livros recomendados. |
+| [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) | 26,6 mil |  | Mais de 280 modelos gratuitos de automação para o n8n, prontos para Gmail, Slack, Notion, OpenAI e mais. |
+| [qiurunze123/miaosha](https://github.com/qiurunze123/miaosha) | 26,6 mil | Java | Projeto e implementação de um sistema de vendas relâmpago (flash sale) para estudo. |
+| [WZMIAOMIAO/deep-learning-for-image-processing](https://github.com/WZMIAOMIAO/deep-learning-for-image-processing) | 26,5 mil | Python | Deep learning para processamento de imagens, incluindo classificação e detecção de objetos. |
+| [alexpate/awesome-design-systems](https://github.com/alexpate/awesome-design-systems) | 26,5 mil |  | Coleção de design systems. |
+| [datasciencemasters/go](https://github.com/datasciencemasters/go) | 26,4 mil |  | Mestrado open source em ciência de dados. ⚠️ |
+| [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift) | 26,4 mil | Ruby | Lista colaborativa de bibliotecas e recursos de Swift. |
+| [yeasy/docker_practice](https://github.com/yeasy/docker_practice) | 26,4 mil | Go | Livro sobre Docker e containers com práticas reais de DevOps (em chinês). |
+| [haizlin/fe-interview](https://github.com/haizlin/fe-interview) | 26,2 mil | JavaScript | Perguntas diárias de entrevista de frontend, com mais de 6.000 questões (em chinês). |
+| [TheAlgorithms/Rust](https://github.com/TheAlgorithms/Rust) | 26,2 mil | Rust | Algoritmos implementados em Rust. |
+| [terryum/awesome-deep-learning-papers](https://github.com/terryum/awesome-deep-learning-papers) | 26,2 mil | TeX | Artigos de deep learning mais citados. ⚠️ |
+| [datawhalechina/pumpkin-book](https://github.com/datawhalechina/pumpkin-book) | 26,2 mil |  | "Livro da abóbora": explicação detalhada das fórmulas do livro chinês de machine learning conhecido como "livro da melancia". |
+| [changkun/modern-cpp-tutorial](https://github.com/changkun/modern-cpp-tutorial) | 26 mil | C++ | Tutorial de C++ moderno, do C++11 ao C++26. |
+| [zhaoolee/ChromeAppHeroes](https://github.com/zhaoolee/ChromeAppHeroes) | 26 mil | JavaScript | Manuais em chinês para as melhores extensões do Chrome. |
+| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 25,8 mil | JavaScript | Lista curada de plugins para o DeepSeek Harness (dsh). |
+| [rwaldron/idiomatic.js](https://github.com/rwaldron/idiomatic.js) | 25,7 mil |  | Princípios para escrever JavaScript consistente e idiomático. ⚠️ |
+| [tayllan/awesome-algorithms](https://github.com/tayllan/awesome-algorithms) | 25,7 mil |  | Lista curada de lugares para aprender e praticar algoritmos. |
+| [keon/algorithms](https://github.com/keon/algorithms) | 25,6 mil | Python | Exemplos mínimos de estruturas de dados e algoritmos em Python. |
+| [ageron/handson-ml](https://github.com/ageron/handson-ml) | 25,6 mil | Jupyter Notebook | Notebooks da 1ª edição do livro "Hands-On Machine Learning", descontinuados em favor do handson-ml3. |
+| [mbeaudru/modern-js-cheatsheet](https://github.com/mbeaudru/modern-js-cheatsheet) | 25,6 mil |  | Guia de consulta rápida do JavaScript que aparece com frequência em projetos modernos. ⚠️ |
+| [javascript-tutorial/en.javascript.info](https://github.com/javascript-tutorial/en.javascript.info) | 25,5 mil | HTML | Tutorial moderno de JavaScript. |
+| [fastai/fastbook](https://github.com/fastai/fastbook) | 25,5 mil | Jupyter Notebook | O livro do fastai, publicado como notebooks Jupyter. |
+| [bitcoinbook/bitcoinbook](https://github.com/bitcoinbook/bitcoinbook) | 25,4 mil | HTML | Livro "Mastering Bitcoin" (3ª edição), sobre programação na blockchain aberta. |
+| [liguodongiot/llm-action](https://github.com/liguodongiot/llm-action) | 25,3 mil | HTML | Princípios técnicos e experiência prática com grandes modelos de linguagem: engenharia e aplicação em produção (em chinês). |
+| [hollischuang/toBeTopJavaer](https://github.com/hollischuang/toBeTopJavaer) | 25,3 mil | Java | Roteiro para se tornar um engenheiro Java de excelência (em chinês). ⚠️ |
+| [wesm/pydata-book](https://github.com/wesm/pydata-book) | 25,1 mil | Jupyter Notebook | Materiais e notebooks do livro "Python for Data Analysis", de Wes McKinney. |
+| [HarisIqbal88/PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet) | 25,1 mil | TeX | Código LaTeX para desenhar diagramas de redes neurais. ⚠️ |
+| [karpathy/minGPT](https://github.com/karpathy/minGPT) | 25,1 mil | Python | Reimplementação mínima em PyTorch do treino do GPT da OpenAI, por Andrej Karpathy. ⚠️ |
+| [datawhalechina/llm-cookbook](https://github.com/datawhalechina/llm-cookbook) | 25 mil | Jupyter Notebook | Tutorial introdutório de LLMs para desenvolvedores, versão em chinês dos cursos de Andrew Ng. |
+| [trekhleb/homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) | 24,9 mil | Jupyter Notebook | Exemplos em Python de algoritmos populares de machine learning, com demos interativas em Jupyter e a matemática explicada. |
+| [djsime1/awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero) | 24,8 mil |  | Coleção de recursos para o dispositivo Flipper Zero. ⚠️ |
 | [AZeC4/TelegramGroup](https://github.com/AZeC4/TelegramGroup) | 24,6 mil |  | _tradução pendente_ |
-| [norvig/pytudes](https://github.com/norvig/pytudes) | 24,4 mil | Jupyter Notebook | _tradução pendente_ |
+| [ssloy/tinyrenderer](https://github.com/ssloy/tinyrenderer) | 24,6 mil | C++ | _tradução pendente_ |
 | [processing/p5.js](https://github.com/processing/p5.js) | 24,4 mil | JavaScript | _tradução pendente_ |
+| [norvig/pytudes](https://github.com/norvig/pytudes) | 24,4 mil | Jupyter Notebook | _tradução pendente_ |
 | [AccumulateMore/CV](https://github.com/AccumulateMore/CV) | 24,4 mil | Jupyter Notebook | _tradução pendente_ |
 | [kahun/awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) | 24,4 mil |  | _tradução pendente_ ⚠️ |
 | [leiurayer/downkyi](https://github.com/leiurayer/downkyi) | 24,3 mil |  | _tradução pendente_ |
@@ -236,9 +278,10 @@ Atualizado em 28/11/2026 · 276 repositórios · [voltar ao catálogo](../CATALO
 | [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) | 24,1 mil |  | _tradução pendente_ |
 | [checkcheckzz/system-design-interview](https://github.com/checkcheckzz/system-design-interview) | 23,9 mil |  | _tradução pendente_ ⚠️ |
 | [MostlyAdequate/mostly-adequate-guide](https://github.com/MostlyAdequate/mostly-adequate-guide) | 23,8 mil | JavaScript | _tradução pendente_ ⚠️ |
+| [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | 23,8 mil |  | _tradução pendente_ |
 | [jbhuang0604/awesome-computer-vision](https://github.com/jbhuang0604/awesome-computer-vision) | 23,7 mil |  | _tradução pendente_ ⚠️ |
-| [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | 23,7 mil |  | _tradução pendente_ |
 | [dracula/dracula-theme](https://github.com/dracula/dracula-theme) | 23,6 mil |  | _tradução pendente_ |
+| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 23,4 mil |  | _tradução pendente_ |
 | [hwanz/SSR-V2ray-Trojan](https://github.com/hwanz/SSR-V2ray-Trojan) | 23,3 mil |  | _tradução pendente_ |
 | [spmallick/learnopencv](https://github.com/spmallick/learnopencv) | 23,3 mil | Jupyter Notebook | _tradução pendente_ |
 | [ipfs/ipfs](https://github.com/ipfs/ipfs) | 23,1 mil |  | _tradução pendente_ |
@@ -247,10 +290,9 @@ Atualizado em 28/11/2026 · 276 repositórios · [voltar ao catálogo](../CATALO
 | [cat-milk/Anime-Girls-Holding-Programming-Books](https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books) | 22,7 mil |  | _tradução pendente_ |
 | [TheAlgorithms/C](https://github.com/TheAlgorithms/C) | 22,7 mil | C | _tradução pendente_ ⚠️ |
 | [fouber/blog](https://github.com/fouber/blog) | 22,5 mil |  | _tradução pendente_ ⚠️ |
-| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 22,5 mil |  | _tradução pendente_ |
 | [ossu/data-science](https://github.com/ossu/data-science) | 22,5 mil |  | _tradução pendente_ |
 | [joonspk-research/generative_agents](https://github.com/joonspk-research/generative_agents) | 22,4 mil |  | _tradução pendente_ ⚠️ |
-| [Free-TV/IPTV](https://github.com/Free-TV/IPTV) | 22,3 mil | Python | _tradução pendente_ |
+| [Free-TV/IPTV](https://github.com/Free-TV/IPTV) | 22,4 mil | Python | _tradução pendente_ |
 | [MLEveryday/100-Days-Of-ML-Code](https://github.com/MLEveryday/100-Days-Of-ML-Code) | 22,2 mil | Python | _tradução pendente_ |
 | [izackwu/TeachYourselfCS-CN](https://github.com/izackwu/TeachYourselfCS-CN) | 22,2 mil |  | _tradução pendente_ ⚠️ |
 | [dennybritz/reinforcement-learning](https://github.com/dennybritz/reinforcement-learning) | 22,2 mil | Jupyter Notebook | _tradução pendente_ ⚠️ |
@@ -271,13 +313,13 @@ Atualizado em 28/11/2026 · 276 repositórios · [voltar ao catálogo](../CATALO
 | [datawhalechina/easy-vibe](https://github.com/datawhalechina/easy-vibe) | 20,5 mil | JavaScript | _tradução pendente_ |
 | [programthink/books](https://github.com/programthink/books) | 20,5 mil |  | _tradução pendente_ ⚠️ |
 | [afshinea/stanford-cs-229-machine-learning](https://github.com/afshinea/stanford-cs-229-machine-learning) | 20,4 mil |  | _tradução pendente_ ⚠️ |
-| [fchollet/deep-learning-with-python-notebooks](https://github.com/fchollet/deep-learning-with-python-notebooks) | 20,4 mil | Jupyter Notebook | _tradução pendente_ |
 | [pluja/awesome-privacy](https://github.com/pluja/awesome-privacy) | 20,4 mil | TypeScript | _tradução pendente_ |
+| [fchollet/deep-learning-with-python-notebooks](https://github.com/fchollet/deep-learning-with-python-notebooks) | 20,4 mil | Jupyter Notebook | _tradução pendente_ |
 | [krishnadey30/LeetCode-Questions-CompanyWise](https://github.com/krishnadey30/LeetCode-Questions-CompanyWise) | 20,3 mil |  | _tradução pendente_ ⚠️ |
-| [facebookresearch/sam2](https://github.com/facebookresearch/sam2) | 20,2 mil | Jupyter Notebook | _tradução pendente_ |
+| [facebookresearch/sam2](https://github.com/facebookresearch/sam2) | 20,3 mil | Jupyter Notebook | _tradução pendente_ |
 | [inancgumus/learngo](https://github.com/inancgumus/learngo) | 20,2 mil | Go | _tradução pendente_ |
+| [lettier/3d-game-shaders-for-beginners](https://github.com/lettier/3d-game-shaders-for-beginners) | 20,2 mil | C++ | _tradução pendente_ ⚠️ |
 | [unicitynetwork/whitepaper](https://github.com/unicitynetwork/whitepaper) | 20,1 mil | TeX | _tradução pendente_ |
-| [lettier/3d-game-shaders-for-beginners](https://github.com/lettier/3d-game-shaders-for-beginners) | 20,1 mil | C++ | _tradução pendente_ ⚠️ |
 | [verekia/js-stack-from-scratch](https://github.com/verekia/js-stack-from-scratch) | 20,1 mil | JavaScript | _tradução pendente_ ⚠️ |
 | [Pawdroid/Free-servers](https://github.com/Pawdroid/Free-servers) | 20,1 mil |  | _tradução pendente_ |
 | [afatcoder/LeetcodeTop](https://github.com/afatcoder/LeetcodeTop) | 20,1 mil |  | _tradução pendente_ ⚠️ |
