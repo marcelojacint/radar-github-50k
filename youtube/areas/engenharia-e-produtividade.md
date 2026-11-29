@@ -1,6 +1,68 @@
 # 🎬 Engenharia e produtividade
 
-8 vídeo(s) · atualizado em 28/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+14 vídeo(s) · atualizado em 29/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [T3 Code na prática: um espaço para vários agentes de código](https://youtu.be/366n1_4WQ9s)
+**lustoykov** · 23 min · 🇺🇸 inglês · intermediário · 10 mil views
+
+O autor volta a testar o T3 Code, interface para trabalhar com Claude Code, Codex e Gemini no mesmo lugar, dois meses depois de não ter gostado da primeira versão.
+
+**Por que assistir:** Avaliação de uso real, por quem roda vários agentes no dia a dia, de uma ferramenta do radar.
+
+Repositório relacionado: [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+
+---
+
+### [Gortex com Claude Code: grafo do código para gastar menos tokens](https://youtu.be/6qQN_xW_0rc)
+**Better Stack** · 10 min · 🇺🇸 inglês · intermediário · 6 mil views
+
+Better Stack testa o Gortex, ferramenta open source e gratuita que monta um grafo de conhecimento do código para o agente achar funções e seguir relações sem ler tudo, e confere a economia de tokens prometida.
+
+**Por que assistir:** Mostra uma forma de dar contexto ao agente em repositórios grandes gastando menos tokens.
+
+---
+
+### [Testando o OpenCode V2, agente de código open source](https://youtu.be/7lx_yNe7LSQ)
+**Sam Natale** · 13 min · 🇺🇸 inglês · iniciante · 13 mil views
+
+Sam Natale experimenta a versão 2 do OpenCode, agente de código open source, e conta o que achou da nova versão.
+
+**Por que assistir:** Primeiras impressões de uma alternativa open source ao Claude Code e ao Codex que está no radar.
+
+Repositório relacionado: [anomalyco/opencode](https://github.com/anomalyco/opencode)
+
+---
+
+### [As skills de Matt Pocock numa fábrica de software](https://youtu.be/8JS4ffthdOA)
+**Alex Sprogis** · 15 min · 🇺🇸 inglês · intermediário · 10 mil views
+
+Alex Sprogis apresenta as skills de Matt Pocock para agentes de código e como elas entram na ideia de uma fábrica de software com o Claude Code.
+
+**Por que assistir:** Mais uma visão de quem usa no fluxo de trabalho as skills do repositório mattpocock/skills.
+
+Repositório relacionado: [mattpocock/skills](https://github.com/mattpocock/skills)
+
+---
+
+### [Hermes, o agente de IA que aprende seu fluxo de trabalho](https://youtu.be/ICLA157JrpM)
+**Christian Lempa** · 26 min · 🇺🇸 inglês · intermediário · 49 mil views
+
+Christian Lempa apresenta o Hermes Agent, agente de IA open source da Nous Research que aprende com o seu jeito de trabalhar.
+
+**Por que assistir:** Visão de um canal de infraestrutura e homelab sobre um agente do radar, útil para comparar com o outro vídeo do Hermes no catálogo.
+
+Repositório relacionado: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+---
+
+### [Novo app do Google Antigravity é melhor que a CLI, mas ainda tem problemas](https://youtu.be/MsIAIIO_5GU)
+**Rafael Quintanilha – QuantBrasil** · 35 min · 🇧🇷 português · intermediário · 27 mil views
+
+Rafael Quintanilha testa o novo aplicativo do Google Antigravity, compara com o uso pela linha de comando e aponta os problemas que ainda encontrou.
+
+**Por que assistir:** Avaliação em português, de quem programa no dia a dia, de mais uma ferramenta de agentes de código.
+
+---
 
 ### [Code Mode do Claude Code: menos tokens por tarefa](https://youtu.be/8Ofrox5ycgQ)
 **Matheus Battisti - Hora de Codar** · 24 min · 🇧🇷 português · intermediário · 17 mil views

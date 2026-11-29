@@ -4,13 +4,33 @@
    "busca": "graphify claude code",
    "desde": "2026-11-28"
   },
+  "JuliusBrussee/caveman": {
+   "busca": "caveman claude code",
+   "desde": "2026-11-29"
+  },
+  "Leonxlnx/taste-skill": {
+   "busca": "taste skill claude",
+   "desde": "2026-11-29"
+  },
   "NousResearch/hermes-agent": {
    "busca": "hermes agent nous research",
    "desde": "2026-11-27"
   },
+  "Shubhamsaboo/awesome-llm-apps": {
+   "busca": "awesome llm apps",
+   "desde": "2026-11-29"
+  },
   "Significant-Gravitas/AutoGPT": {
    "busca": "autogpt platform tutorial",
    "desde": "2026-11-28"
+  },
+  "VoltAgent/awesome-design-md": {
+   "busca": "awesome design md",
+   "desde": "2026-11-29"
+  },
+  "addyosmani/agent-skills": {
+   "busca": "addy osmani agent skills",
+   "desde": "2026-11-29"
   },
   "affaan-m/ECC": {
    "busca": "everything claude code",
@@ -28,9 +48,17 @@
    "busca": "anthropic agent skills",
    "desde": "2026-11-27"
   },
+  "browser-use/browser-use": {
+   "busca": "browser use agent",
+   "desde": "2026-11-29"
+  },
   "deepseek-ai/deepseek-harness": {
    "busca": "deepseek harness",
    "desde": "2026-11-27"
+  },
+  "earendil-works/pi": {
+   "busca": "pi coding agent",
+   "desde": "2026-11-29"
   },
   "farion1231/cc-switch": {
    "busca": "cc switch claude code",
@@ -39,6 +67,14 @@
   "firecrawl/firecrawl": {
    "busca": "firecrawl",
    "desde": "2026-11-27"
+  },
+  "garrytan/gstack": {
+   "busca": "gstack garry tan",
+   "desde": "2026-11-29"
+  },
+  "ggml-org/llama.cpp": {
+   "busca": "llama.cpp tutorial",
+   "desde": "2026-11-29"
   },
   "github/spec-kit": {
    "busca": "github spec kit",
@@ -59,6 +95,10 @@
   "mattpocock/skills": {
    "busca": "matt pocock skills",
    "desde": "2026-11-27"
+  },
+  "microsoft/generative-ai-for-beginners": {
+   "busca": "microsoft generative ai beginners",
+   "desde": "2026-11-29"
   },
   "microsoft/markitdown": {
    "busca": "markitdown",
@@ -96,9 +136,29 @@
    "busca": "open webui tutorial",
    "desde": "2026-11-28"
   },
+  "openai/codex": {
+   "busca": "codex cli tutorial",
+   "desde": "2026-11-29"
+  },
   "openclaw/openclaw": {
    "busca": "openclaw",
    "desde": "2026-11-27"
+  },
+  "paperclipai/paperclip": {
+   "busca": "paperclip ai agents",
+   "desde": "2026-11-29"
+  },
+  "pbakaus/impeccable": {
+   "busca": "impeccable design skill",
+   "desde": "2026-11-29"
+  },
+  "stablyai/orca": {
+   "busca": "stably orca agents",
+   "desde": "2026-11-29"
+  },
+  "thedotmack/claude-mem": {
+   "busca": "claude mem",
+   "desde": "2026-11-29"
   }
  },
  "sem_busca": [

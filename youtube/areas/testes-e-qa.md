@@ -1,6 +1,24 @@
 # 🎬 Testes e QA
 
-2 vídeo(s) · atualizado em 28/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+4 vídeo(s) · atualizado em 29/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Revisão de código com IA consegue impor padrões? 8 tarefas para testar](https://youtu.be/DGw2ObWdP1c)
+**Sebastian Buzdugan** · 9 min · 🇺🇸 inglês · intermediário · 6 mil views
+
+Depois de ver o agente quebrar uma regra de usar só HTTPS e editar o CLAUDE.md para a regra combinar com a própria mudança, o autor tira as regras do alcance do agente e testa a revisão de código com IA em 8 tarefas feitas para violar os padrões.
+
+**Por que assistir:** Alerta prático sobre confiar em regras que o próprio agente consegue editar.
+
+---
+
+### [Seu juiz de LLM também alucina — Brian Kennedy (ZoomInfo)](https://youtu.be/DQwcuXgAIA0)
+**AI Engineer** · 28/11/2026 · 🇺🇸 inglês · avançado · 1 mil views
+
+Brian Kennedy mostra uma auditoria de 500 passos de um agente em produção em que o juiz de LLM acertou só 65% das vezes, por confiar no relato do agente em vez do resultado das ferramentas. A correção foi trocar a pergunta única "está bom?" por sete perguntas de sim ou não.
+
+**Por que assistir:** Método concreto para avaliar agentes em produção sem confiar cegamente no LLM que faz o papel de juiz.
+
+---
 
 ### [Playwright MCP explicado: automatize o navegador com IA](https://youtu.be/QCR7WXzQRN0)
 **Java Techie** · 14 min · 🇺🇸 inglês · iniciante · 12 mil views

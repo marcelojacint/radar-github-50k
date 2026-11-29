@@ -1,6 +1,6 @@
 # 🎬 Arquitetura de software
 
-3 vídeo(s) · atualizado em 28/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+3 vídeo(s) · atualizado em 29/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
 
 ### [O que são subagentes? Explicado em 4 minutos](https://youtu.be/AekKS44xBhI)
 **LangChain** · 26/11/2026 · 🇺🇸 inglês · iniciante · 6 mil views

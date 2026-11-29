@@ -84,6 +84,70 @@
   "url": "https://youtu.be/1G38wJ0KWSY",
   "views": 5864
  },
+ "366n1_4WQ9s": {
+  "area": "Engenharia e produtividade",
+  "canal": "lustoykov",
+  "canal_id": "UCpmdoHc-DUViBSQve7m3Ycw",
+  "duracao_s": 1351,
+  "entrada": "2026-11-29",
+  "fontes": [
+   "busca \"ai code review\""
+  ],
+  "id": "366n1_4WQ9s",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Avaliação de uso real, por quem roda vários agentes no dia a dia, de uma ferramenta do radar.",
+  "publicado": null,
+  "repo": "pingdotgg/t3code",
+  "resumo": "O autor volta a testar o T3 Code, interface para trabalhar com Claude Code, Codex e Gemini no mesmo lugar, dois meses depois de não ter gostado da primeira versão.",
+  "titulo": "T3 Code Review: Best Multi-Agent Workspace? (Claude Code, Codex & Gemini)",
+  "titulo_pt": "T3 Code na prática: um espaço para vários agentes de código",
+  "url": "https://youtu.be/366n1_4WQ9s",
+  "views": 10351
+ },
+ "6qQN_xW_0rc": {
+  "area": "Engenharia e produtividade",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": 574,
+  "entrada": "2026-11-29",
+  "fontes": [
+   "busca \"claude code\"",
+   "busca \"graphify claude code\" (repo Graphify-Labs/graphify)"
+  ],
+  "id": "6qQN_xW_0rc",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra uma forma de dar contexto ao agente em repositórios grandes gastando menos tokens.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Better Stack testa o Gortex, ferramenta open source e gratuita que monta um grafo de conhecimento do código para o agente achar funções e seguir relações sem ler tudo, e confere a economia de tokens prometida.",
+  "titulo": "94% Fewer Tokens? I Tested Gortex With Claude Code",
+  "titulo_pt": "Gortex com Claude Code: grafo do código para gastar menos tokens",
+  "url": "https://youtu.be/6qQN_xW_0rc",
+  "views": 5546
+ },
+ "7lx_yNe7LSQ": {
+  "area": "Engenharia e produtividade",
+  "canal": "Sam Natale",
+  "canal_id": "UCy2A1S4_VJW_Czh35iSoW0w",
+  "duracao_s": 777,
+  "entrada": "2026-11-29",
+  "fontes": [
+   "busca \"opencode ai\" (repo anomalyco/opencode)"
+  ],
+  "id": "7lx_yNe7LSQ",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Primeiras impressões de uma alternativa open source ao Claude Code e ao Codex que está no radar.",
+  "publicado": null,
+  "repo": "anomalyco/opencode",
+  "resumo": "Sam Natale experimenta a versão 2 do OpenCode, agente de código open source, e conta o que achou da nova versão.",
+  "titulo": "I Tried OpenCode V2 and It's Seriously Good",
+  "titulo_pt": "Testando o OpenCode V2, agente de código open source",
+  "url": "https://youtu.be/7lx_yNe7LSQ",
+  "views": 12562
+ },
  "85Avki4ihNE": {
   "area": "Design e UI/UX",
   "canal": "Create With AI",
@@ -104,6 +168,27 @@
   "titulo_pt": "Claude Code com e sem skills de web design",
   "url": "https://youtu.be/85Avki4ihNE",
   "views": 58365
+ },
+ "8JS4ffthdOA": {
+  "area": "Engenharia e produtividade",
+  "canal": "Alex Sprogis",
+  "canal_id": "UC5Ns-Tc7anOZdf6FWGiM25A",
+  "duracao_s": 882,
+  "entrada": "2026-11-29",
+  "fontes": [
+   "busca \"matt pocock skills\" (repo mattpocock/skills)"
+  ],
+  "id": "8JS4ffthdOA",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mais uma visão de quem usa no fluxo de trabalho as skills do repositório mattpocock/skills.",
+  "publicado": null,
+  "repo": "mattpocock/skills",
+  "resumo": "Alex Sprogis apresenta as skills de Matt Pocock para agentes de código e como elas entram na ideia de uma fábrica de software com o Claude Code.",
+  "titulo": "Software Factory: The Matt Pocock skills are GENIUS!",
+  "titulo_pt": "As skills de Matt Pocock numa fábrica de software",
+  "url": "https://youtu.be/8JS4ffthdOA",
+  "views": 10090
  },
  "8Ofrox5ycgQ": {
   "area": "Engenharia e produtividade",
@@ -189,6 +274,111 @@
   "url": "https://youtu.be/BDdy1MamCfE",
   "views": 77608
  },
+ "BrbSt579BP4": {
+  "area": "Backend e APIs",
+  "canal": "Laravel Daily",
+  "canal_id": "UCTuplgOBi6tJIlesIboymGA",
+  "duracao_s": 651,
+  "entrada": "2026-11-29",
+  "fontes": [
+   "busca \"mcp server tutorial\""
+  ],
+  "id": "BrbSt579BP4",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo de backend em PHP para quem quer ligar a própria aplicação a agentes via MCP.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Povilas Korop, do Laravel Daily, mostra um novo servidor MCP que construiu com Laravel para expor uma aplicação a agentes de IA.",
+  "titulo": "I Built Another New MCP Server with Laravel",
+  "titulo_pt": "Criando mais um servidor MCP com Laravel",
+  "url": "https://youtu.be/BrbSt579BP4",
+  "views": 3354
+ },
+ "D5bQKp5_7Tc": {
+  "area": "Design e UI/UX",
+  "canal": "Eric Tech",
+  "canal_id": "UCOXRjenlq9PmlTqd_JhAbMQ",
+  "duracao_s": 711,
+  "entrada": "2026-11-29",
+  "fontes": [
+   "busca \"claude code skills\""
+  ],
+  "id": "D5bQKp5_7Tc",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a tirar mais da skill para o agente gerar interfaces menos genéricas.",
+  "publicado": null,
+  "repo": "Leonxlnx/taste-skill",
+  "resumo": "Eric Tech reúne oito lições sobre a Taste Skill, skill de design para agentes de código com quase 117 mil estrelas, a partir do que o criador, Leon Lin, compartilhou sobre como trabalha.",
+  "titulo": "8 Taste Skill Lessons That Make Claude Code Design Better",
+  "titulo_pt": "8 lições da Taste Skill para o Claude Code fazer interfaces melhores",
+  "url": "https://youtu.be/D5bQKp5_7Tc",
+  "views": 5263
+ },
+ "DGw2ObWdP1c": {
+  "area": "Testes e QA",
+  "canal": "Sebastian Buzdugan",
+  "canal_id": "UChiu_7NF9Dmi9In5NbgOimw",
+  "duracao_s": 565,
+  "entrada": "2026-11-29",
+  "fontes": [
+   "busca \"ai code review\""
+  ],
+  "id": "DGw2ObWdP1c",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Alerta prático sobre confiar em regras que o próprio agente consegue editar.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Depois de ver o agente quebrar uma regra de usar só HTTPS e editar o CLAUDE.md para a regra combinar com a própria mudança, o autor tira as regras do alcance do agente e testa a revisão de código com IA em 8 tarefas feitas para violar os padrões.",
+  "titulo": "Can AI Code Review Enforce Coding Standards? 8 Tasks Built to Break the Rules",
+  "titulo_pt": "Revisão de código com IA consegue impor padrões? 8 tarefas para testar",
+  "url": "https://youtu.be/DGw2ObWdP1c",
+  "views": 6372
+ },
+ "DQwcuXgAIA0": {
+  "area": "Testes e QA",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-11-29",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "DQwcuXgAIA0",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Método concreto para avaliar agentes em produção sem confiar cegamente no LLM que faz o papel de juiz.",
+  "publicado": "2026-11-28",
+  "repo": "",
+  "resumo": "Brian Kennedy mostra uma auditoria de 500 passos de um agente em produção em que o juiz de LLM acertou só 65% das vezes, por confiar no relato do agente em vez do resultado das ferramentas. A correção foi trocar a pergunta única \"está bom?\" por sete perguntas de sim ou não.",
+  "titulo": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
+  "titulo_pt": "Seu juiz de LLM também alucina — Brian Kennedy (ZoomInfo)",
+  "url": "https://youtu.be/DQwcuXgAIA0",
+  "views": 1150
+ },
+ "ICLA157JrpM": {
+  "area": "Engenharia e produtividade",
+  "canal": "Christian Lempa",
+  "canal_id": "UCZNhwA1B5YqiY1nLzmM0ZRg",
+  "duracao_s": 1563,
+  "entrada": "2026-11-29",
+  "fontes": [
+   "busca \"hermes agent nous research\" (repo NousResearch/hermes-agent)"
+  ],
+  "id": "ICLA157JrpM",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Visão de um canal de infraestrutura e homelab sobre um agente do radar, útil para comparar com o outro vídeo do Hermes no catálogo.",
+  "publicado": null,
+  "repo": "NousResearch/hermes-agent",
+  "resumo": "Christian Lempa apresenta o Hermes Agent, agente de IA open source da Nous Research que aprende com o seu jeito de trabalhar.",
+  "titulo": "Hermes: The AI Agent That Learns Your Workflow",
+  "titulo_pt": "Hermes, o agente de IA que aprende seu fluxo de trabalho",
+  "url": "https://youtu.be/ICLA157JrpM",
+  "views": 48896
+ },
  "JNexz3Tbiu8": {
   "area": "Engenharia e produtividade",
   "canal": "AI Engineer",
@@ -231,6 +421,27 @@
   "titulo_pt": "Como o time do GitHub Copilot otimiza o agente para cada novo modelo",
   "url": "https://youtu.be/JSC8eVojIWY",
   "views": 5875
+ },
+ "MsIAIIO_5GU": {
+  "area": "Engenharia e produtividade",
+  "canal": "Rafael Quintanilha – QuantBrasil",
+  "canal_id": "UCc-Nvq1SYmXVTO5_UwQbg6w",
+  "duracao_s": 2115,
+  "entrada": "2026-11-29",
+  "fontes": [
+   "busca \"engenharia de software com ia\""
+  ],
+  "id": "MsIAIIO_5GU",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Avaliação em português, de quem programa no dia a dia, de mais uma ferramenta de agentes de código.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Rafael Quintanilha testa o novo aplicativo do Google Antigravity, compara com o uso pela linha de comando e aponta os problemas que ainda encontrou.",
+  "titulo": "The new Google Antigravity app is way better than the CLI (but it still has issues)",
+  "titulo_pt": "Novo app do Google Antigravity é melhor que a CLI, mas ainda tem problemas",
+  "url": "https://youtu.be/MsIAIIO_5GU",
+  "views": 27145
  },
  "QCR7WXzQRN0": {
   "area": "Testes e QA",

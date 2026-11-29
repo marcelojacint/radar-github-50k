@@ -1,6 +1,6 @@
 # 🎬 DevOps e infraestrutura
 
-3 vídeo(s) · atualizado em 28/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+3 vídeo(s) · atualizado em 29/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
 
 ### [Pare de rodar o Claude Code no seu notebook](https://youtu.be/Wg9l-ObI90w)
 **Milan Jovanović** · 24/11/2026 · 🇺🇸 inglês · iniciante · 17 mil views

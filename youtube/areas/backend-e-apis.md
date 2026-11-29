@@ -1,6 +1,15 @@
 # 🎬 Backend e APIs
 
-1 vídeo(s) · atualizado em 28/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+2 vídeo(s) · atualizado em 29/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Criando mais um servidor MCP com Laravel](https://youtu.be/BrbSt579BP4)
+**Laravel Daily** · 11 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+Povilas Korop, do Laravel Daily, mostra um novo servidor MCP que construiu com Laravel para expor uma aplicação a agentes de IA.
+
+**Por que assistir:** Exemplo de backend em PHP para quem quer ligar a própria aplicação a agentes via MCP.
+
+---
 
 ### [Troquei minha classe Result por uma linha de C# 15](https://youtu.be/n_jqdTLrMFA)
 **Milan Jovanović** · 20/11/2026 · 🇺🇸 inglês · intermediário · 56 mil views
