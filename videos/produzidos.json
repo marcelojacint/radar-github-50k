@@ -36,5 +36,14 @@
   "postado_em": "2026-11-28",
   "capa_ok": true,
   "publicado_em": "2026-11-28T11:11:50-03:00"
+ },
+ "mattpocock/skills": {
+  "episodio": 3,
+  "repo": "mattpocock/skills",
+  "arquivo": "videos/roteiros/003-skills.json",
+  "status": "roteiro",
+  "data": "2026-11-29",
+  "titulo": "Faça a IA te ENTREVISTAR antes de programar | Skills do Matt Pocock",
+  "abertura": "Faça a IA te entrevistar antes de programar"
  }
 }

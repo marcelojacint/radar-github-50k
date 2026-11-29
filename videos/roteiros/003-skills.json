@@ -1,0 +1,294 @@
+{
+ "repo": "mattpocock/skills",
+ "titulo_youtube": "Faça a IA te ENTREVISTAR antes de programar | Skills do Matt Pocock",
+ "descricao_youtube": "Você pede uma coisa para a IA e ela entrega outra? O mattpocock/skills, com mais de 330 mil estrelas no GitHub, reúne as skills que um engenheiro experiente usa todo dia para o agente de código perguntar antes de agir, falar menos e testar o que escreve. Neste vídeo você entende o que é uma skill, os quatro problemas que essas skills atacam, como instalar no Claude Code, no Codex ou no Cursor e os cuidados antes de usar.",
+ "tags": [
+  "mattpocock skills",
+  "Matt Pocock",
+  "skills para agentes",
+  "Claude Code",
+  "Claude",
+  "Codex",
+  "agentes de IA",
+  "inteligência artificial",
+  "programação com IA",
+  "TDD",
+  "engenharia de software",
+  "Cursor"
+ ],
+ "capa": {
+  "linha1": "A IA pergunta antes",
+  "linha2": "Skills do Matt Pocock, nº 3 do GitHub"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Faça a IA te entrevistar antes de programar",
+   "subtitulo": "As skills que um engenheiro experiente usa todo dia com agentes de código",
+   "falas": [
+    {
+     "texto": "Você já pediu uma coisa para a IA e recebeu outra completamente diferente? Muitas vezes, o problema é que ela não entendeu o que você queria.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O projeto de hoje ataca exatamente isso. É o mattpocock skills, o número 3 entre os repositórios de IA mais estrelados do GitHub, com mais de 330 mil estrelas.",
+     "falado": "O projeto de hoje ataca exatamente isso. É o Mét Pócok skills, o número 3 entre os repositórios de IA mais estrelados do GitHub, com mais de 330 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Neste vídeo você vai entender o que é uma skill, que problemas elas resolvem, como instalar e o que observar antes de usar.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Primeiro, o básico",
+   "texto": "Skill é um arquivo de instruções que ensina o agente de IA a fazer uma tarefa do jeito certo, sempre que ele precisar.",
+   "falas": [
+    {
+     "texto": "Antes, dois termos. Um agente de código é uma IA que não só conversa: ela abre arquivos, escreve código e roda comandos no seu projeto, como um estagiário muito rápido.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Uma skill é a receita que você deixa para esse estagiário: um arquivo de texto com o passo a passo de uma tarefa.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O Matt Pocock, educador conhecido pelos cursos de TypeScript, juntou aqui as skills que usa todo dia. A proposta é engenharia de verdade, e não o vibe coding, que é aceitar qualquer coisa que a IA entregar.",
+     "falado": "O Mét Pócok, educador conhecido pelos cursos de Táipscript, juntou aqui as skills que usa todo dia. A proposta é engenharia de verdade, e não o váib côuding, que é aceitar qualquer coisa que a IA entregar.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Quatro problemas, quatro soluções",
+   "itens": [
+    "Não fez o que você queria: /grill-me",
+    "Fala demais: um glossário do projeto",
+    "Código que não funciona: /tdd",
+    "Projeto virou bagunça: revisão de arquitetura"
+   ],
+   "falas": [
+    {
+     "texto": "O autor organizou tudo em torno de quatro falhas comuns em agentes como o Claude Code e o Codex. A primeira: a IA não fez o que você queria. A resposta é a skill grill me.",
+     "falado": "O autor organizou tudo em torno de quatro falhas comuns em agentes como o Cláude Côud e o Códex. A primeira: a IA não fez o que você queria. A resposta é a skill gríl mí.",
+     "mostra": 0
+    },
+    {
+     "texto": "Com ela, o agente te faz perguntas detalhadas antes de escrever qualquer linha, como numa entrevista. É a skill mais popular do projeto.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Segundo: o agente fala demais. A saída é um glossário, um pequeno dicionário com os termos do seu projeto, para a IA falar a sua língua.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Terceiro: o código não funciona. A skill TDD faz o agente escrever primeiro um teste que falha e depois o código que passa nele. Assim ele não programa no escuro.",
+     "falado": "Terceiro: o código não funciona. A skill T D D faz o agente escrever primeiro um teste que falha e depois o código que passa nele. Assim ele não programa no escuro.",
+     "mostra": 2
+    },
+    {
+     "texto": "Quarto: o projeto virou bagunça. Uma skill de arquitetura aponta onde a estrutura pode melhorar, como um engenheiro revisando a planta da casa.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Por que skills pequenas",
+   "esquerda": {
+    "titulo": "Métodos que assumem tudo",
+    "itens": [
+     "Definem o processo inteiro por você",
+     "Quando o processo erra, é difícil consertar"
+    ]
+   },
+   "direita": {
+    "titulo": "As skills do Matt",
+    "itens": [
+     "Pequenas, fáceis de adaptar e combinar",
+     "Funcionam com qualquer modelo"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Por que skills soltas, e não um método completo? Na visão do autor, métodos que assumem o processo inteiro tiram o seu controle, e quando algo dá errado, fica difícil consertar.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Aqui a aposta é o contrário: skills pequenas, fáceis de adaptar e que se encaixam como peças de montar.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E elas funcionam com qualquer modelo: o Claude, o GPT ou o Gemini.",
+     "falado": "E elas funcionam com qualquer modelo: o Cláude, o G P T ou o Djêmini.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como instalar",
+   "linhas": [
+    "# No Claude Code:",
+    "$ claude plugin install \\",
+    "    mattpocock-skills@claude-plugins-official",
+    "# No Codex:",
+    "$ codex plugin marketplace add mattpocock/skills",
+    "$ codex plugin add mattpocock-skills@mattpocock",
+    "# Cursor, Windsurf e outros agentes:",
+    "$ npx skills@latest add mattpocock/skills",
+    "# Depois, no agente: /setup-matt-pocock-skills"
+   ],
+   "falas": [
+    {
+     "texto": "Instalar é rápido. No Claude Code, um comando instala tudo como plugin, um pacote que se atualiza sozinho.",
+     "falado": "Instalar é rápido. No Cláude Côud, um comando instala tudo como plugin, um pacote que se atualiza sozinho.",
+     "mostra": 1
+    },
+    {
+     "texto": "No Codex são dois comandos, e o GitHub Copilot e o Gemini também têm instruções no README.",
+     "falado": "No Códex são dois comandos, e o GitHub Cópailot e o Djêmini também têm instruções no ríd mí.",
+     "mostra": 4
+    },
+    {
+     "texto": "Para o Cursor, o Windsurf e outros, o npx copia as skills para dentro do seu projeto. Você pode editar à vontade, mas atualiza na mão.",
+     "falado": "Para o Cârsor, o Uíndsurf e outros, o N P X copia as skills para dentro do seu projeto. Você pode editar à vontade, mas atualiza na mão.",
+     "mostra": 7
+    },
+    {
+     "texto": "Depois, rode uma vez em cada projeto a skill de configuração. Ela pergunta qual sistema de tarefas você usa e onde salvar os documentos.",
+     "falado": "",
+     "mostra": 8
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Cuidados e limites",
+   "itens": [
+    "Escolha um jeito de instalar, não os dois",
+    "Feito principalmente para quem programa",
+    "A revisão de arquitetura não faz milagre",
+    "As skills são grátis; o agente, não",
+    "Projeto novo: leia o que for instalar"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, os cuidados. O autor avisa: use o plugin ou a cópia pelo npx, nunca os dois, senão cada skill aparece em dobro.",
+     "falado": "Agora, os cuidados. O autor avisa: use o plugin ou a cópia pelo N P X, nunca os dois, senão cada skill aparece em dobro.",
+     "mostra": 0
+    },
+    {
+     "texto": "A maior parte do conteúdo é para quem programa. Mas a grill me, por exemplo, também serve para planejar coisas que não são código.",
+     "falado": "A maior parte do conteúdo é para quem programa. Mas a gríl mí, por exemplo, também serve para planejar coisas que não são código.",
+     "mostra": 1
+    },
+    {
+     "texto": "A revisão de arquitetura aponta onde melhorar, mas não arruma a bagunça sozinha: é um diagnóstico, não um resgate.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "As skills são gratuitas, com licença MIT. Mas o agente continua cobrando, pela assinatura ou pela API, que é a cobrança por uso.",
+     "falado": "As skills são gratuitas, com licença M I T. Mas o agente continua cobrando, pela assinatura ou pela A P I, que é a cobrança por uso.",
+     "mostra": 3
+    },
+    {
+     "texto": "E um hábito de segurança: skill é instrução que o agente obedece. Leia o que vai instalar, ainda mais num projeto recente que muda com frequência.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha técnica",
+   "falas": [
+    {
+     "texto": "Em números: mais de 330 mil estrelas e 28 mil forks, que são cópias feitas para usar ou adaptar. Tudo em menos de um ano: o projeto é de fevereiro de 2026.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O GitHub marca a linguagem como Shell, mas o coração do projeto são arquivos de texto com instruções.",
+     "falado": "O GitHub marca a linguagem como Xél, mas o coração do projeto são arquivos de texto com instruções.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumo",
+   "itens": [
+    "Skills são receitas que guiam o agente de IA",
+    "/grill-me: a IA pergunta antes de agir",
+    "Glossário, testes primeiro e revisão de arquitetura",
+    "Instala em poucos comandos no Claude Code e no Codex",
+    "Leia antes e instale de um jeito só"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: skills são receitas que ensinam o seu agente de IA a trabalhar melhor.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "A estrela da coleção é a grill me, que faz a IA te entrevistar antes de sair programando.",
+     "falado": "A estrela da coleção é a gríl mí, que faz a IA te entrevistar antes de sair programando.",
+     "mostra": 1
+    },
+    {
+     "texto": "Junto vêm o glossário do projeto, os testes primeiro e a revisão de arquitetura.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Tudo instala em poucos comandos no Claude Code, no Codex e em outros agentes.",
+     "falado": "Tudo instala em poucos comandos no Cláude Côud, no Códex e em outros agentes.",
+     "mostra": 3
+    },
+    {
+     "texto": "Só não esqueça: leia antes e instale de um jeito só.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "Amanhã, às seis da manhã, vem o Superpowers, um framework, ou seja, uma estrutura completa de skills com metodologia própria. Vai ser ótimo comparar com o de hoje. Te vejo lá!",
+     "falado": "Amanhã, às seis da manhã, vem o Súper Páuers, um fréimuork, ou seja, uma estrutura completa de skills com metodologia própria. Vai ser ótimo comparar com o de hoje. Te vejo lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "episodio": 3,
+ "rank": 3,
+ "total_fila": 372,
+ "dados": {
+  "nome": "mattpocock/skills",
+  "descricao": "Skills for Real Engineers. Straight from my .agents directory.",
+  "estrelas": 334454,
+  "forks": 28144,
+  "linguagem": "Shell",
+  "licenca": "MIT",
+  "topicos": [],
+  "homepage": "https://aihero.dev/skills",
+  "criado_em": "2026-02-03",
+  "ultimo_push": "2026-11-27",
+  "url": "https://github.com/mattpocock/skills"
+ },
+ "proximo": "obra/superpowers",
+ "gerado_em": "2026-11-29",
+ "palavras": 721
+}
