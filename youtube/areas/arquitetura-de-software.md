@@ -1,6 +1,24 @@
 # 🎬 Arquitetura de software
 
-3 vídeo(s) · atualizado em 29/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+5 vídeo(s) · atualizado em 30/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [15 padrões de design para agentes de IA em produção](https://youtu.be/Tujwm2CRCd0)
+**Dr. Maryam Miradi** · 40 min · 🇺🇸 inglês · intermediário · 6 mil views
+
+Maryam Miradi apresenta 15 padrões de design para construir agentes de IA em produção, divididos em três níveis, começando pelos de agente único.
+
+**Por que assistir:** Dá um vocabulário de arquitetura para decidir como estruturar um agente antes de escrever código.
+
+---
+
+### [Ontologias como guardrails para agentes — Frank Coyle (UC Berkeley)](https://youtu.be/438fSpJ-FjE)
+**AI Engineer** · 29/11/2026 · 🇺🇸 inglês · avançado · 3 mil views
+
+Frank Coyle mostra como ontologias acrescentam restrições lógicas a agentes com LLM, com verificações antes e depois da execução de ferramentas no loop do agente. Ele liga vocabulários compartilhados e grafos de conhecimento a hooks do Claude Code e a validação com Pydantic, SHACL e SPARQL.
+
+**Por que assistir:** Ensina a impedir que um agente faça chamadas de ferramenta válidas que quebram as regras do seu domínio.
+
+---
 
 ### [O que são subagentes? Explicado em 4 minutos](https://youtu.be/AekKS44xBhI)
 **LangChain** · 26/11/2026 · 🇺🇸 inglês · iniciante · 6 mil views

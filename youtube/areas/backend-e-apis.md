@@ -1,6 +1,17 @@
 # 🎬 Backend e APIs
 
-2 vídeo(s) · atualizado em 29/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+3 vídeo(s) · atualizado em 30/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Firecrawl local como raspador web para agentes](https://youtu.be/vbQeG1-kQcM)
+**kintu** · 9 min · 🇺🇸 inglês · intermediário · 9 mil views
+
+kintu mostra o Firecrawl rodando localmente para coletar conteúdo da web para agentes de IA, com scripts e fluxos de trabalho para acompanhar.
+
+**Por que assistir:** Mostra como dar dados da web aos agentes sem depender da API paga, usando um projeto do radar.
+
+Repositório relacionado: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+
+---
 
 ### [Criando mais um servidor MCP com Laravel](https://youtu.be/BrbSt579BP4)
 **Laravel Daily** · 11 min · 🇺🇸 inglês · intermediário · 3 mil views

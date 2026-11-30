@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**30 vídeos** no catálogo · atualizado em 29/11/2026 · 21 canais seguidos
+**40 vídeos** no catálogo · atualizado em 30/11/2026 · 22 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 3 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 14 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 5 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 17 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 2 vídeo(s)
 - [Frontend](areas/frontend.md) — 0 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 2 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 1 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 3 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 2 vídeo(s)
 - [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 1 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 4 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 3 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 5 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 5 vídeo(s)
 
 ## Últimos que entraram
+
+### [llama.cpp 1.0: o que melhorou e onde ainda perde](https://youtu.be/1IxyDY94vLE)
+**Kai** · 27 min · 🇺🇸 inglês · avançado · 60 mil views
+
+Kai testa o llama.cpp 1.0 e o novo cache de experts, que deixa a geração do Qwen 3.8 Flash-Next 40% mais rápida, e mostra que a leitura do prompt ainda leva 166 segundos, comparando com o Strata.
+
+**Por que assistir:** Números de desempenho para decidir se o motor de inferência local do radar serve para o seu caso.
+
+Repositório relacionado: [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [Spec-Kit, OpenSpec ou framework próprio: qual usar para SDD?](https://youtu.be/Ln64NESfgzg)
+**Philipp Lackner** · 16 min · 🇺🇸 inglês · intermediário · 10 mil views
+
+Philipp Lackner compara o Spec-Kit, o OpenSpec e um framework próprio para desenvolvimento guiado por especificação (SDD) com agentes de código.
+
+**Por que assistir:** Ajuda a escolher entre duas ferramentas de SDD do radar ou montar o próprio processo.
+
+Repositório relacionado: [github/spec-kit](https://github.com/github/spec-kit) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [15 padrões de design para agentes de IA em produção](https://youtu.be/Tujwm2CRCd0)
+**Dr. Maryam Miradi** · 40 min · 🇺🇸 inglês · intermediário · 6 mil views
+
+Maryam Miradi apresenta 15 padrões de design para construir agentes de IA em produção, divididos em três níveis, começando pelos de agente único.
+
+**Por que assistir:** Dá um vocabulário de arquitetura para decidir como estruturar um agente antes de escrever código.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Fábrica de software com agentes: um agente entre os que mais entregam no time](https://youtu.be/XIO9luFZ_ys)
+**Waldemar Neto - Dev Lab and Tech Leads club 💎** · 18 min · 🇧🇷 português · intermediário · 6 mil views
+
+Waldemar Neto conta como o Willi, um agente que trabalha como membro da equipe, virou o segundo que mais entrega tarefas no time dele.
+
+**Por que assistir:** Relato em português de um time que pôs um agente de código no fluxo real de entrega.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Faça o agente seguir TDD em vez de vibe coding](https://youtu.be/YMGPttdQF8U)
+**Python Simplified** · 20 min · 🇺🇸 inglês · intermediário · 429 views
+
+O vídeo usa o Codex CLI para desenvolver um app Python com Flask seguindo desenvolvimento guiado por testes, com Git, pytest e Playwright, e disponibiliza o código inicial.
+
+**Por que assistir:** Mostra um fluxo concreto para obrigar o agente de código a escrever e passar testes antes de avançar.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Nod, o agente de IA open source da n8n](https://youtu.be/_rUMZwo_bY0)
+**NetworkChuck** · 17 min · 🇺🇸 inglês · iniciante · 322 mil views
+
+NetworkChuck apresenta o Nod, agente de IA open source da n8n, e mostra como colocá-lo para rodar no próprio servidor na nuvem.
+
+**Por que assistir:** Introdução prática ao agente auto-hospedado da n8n, projeto do radar.
+
+Repositório relacionado: [n8n-io/n8n](https://github.com/n8n-io/n8n) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [songe: o agente de código aprende com as suas correções](https://youtu.be/_slIAc-CU60)
+**Better Stack** · 8 min · 🇺🇸 inglês · intermediário · 16 mil views
+
+Better Stack testa o songe, ferramenta open source da Sous Labs que faz fine-tuning do seu modelo local com as correções que você faz, enquanto a máquina está ociosa.
+
+**Por que assistir:** Mostra uma forma de o agente local parar de repetir os mesmos erros no seu código.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Firecrawl local como raspador web para agentes](https://youtu.be/vbQeG1-kQcM)
+**kintu** · 9 min · 🇺🇸 inglês · intermediário · 9 mil views
+
+kintu mostra o Firecrawl rodando localmente para coletar conteúdo da web para agentes de IA, com scripts e fluxos de trabalho para acompanhar.
+
+**Por que assistir:** Mostra como dar dados da web aos agentes sem depender da API paga, usando um projeto do radar.
+
+Repositório relacionado: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Ontologias como guardrails para agentes — Frank Coyle (UC Berkeley)](https://youtu.be/438fSpJ-FjE)
+**AI Engineer** · 29/11/2026 · 🇺🇸 inglês · avançado · 3 mil views
+
+Frank Coyle mostra como ontologias acrescentam restrições lógicas a agentes com LLM, com verificações antes e depois da execução de ferramentas no loop do agente. Ele liga vocabulários compartilhados e grafos de conhecimento a hooks do Claude Code e a validação com Pydantic, SHACL e SPARQL.
+
+**Por que assistir:** Ensina a impedir que um agente faça chamadas de ferramenta válidas que quebram as regras do seu domínio.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Autocomplete de ações da interface ao banco de dados — Scott Roberts (Workday)](https://youtu.be/5hhlNHRVxB4)
+**AI Engineer** · 28/11/2026 · 🇺🇸 inglês · avançado · 32 mil views
+
+Scott Roberts, engenheiro principal da Workday, mostra como o assistente Sana usa um modelo rápido (System One) para escolher o cartão de ação certo enquanto o usuário digita, rodando dentro do DuckDB como filtro SQL.
+
+**Por que assistir:** Caso real de como evitar uma chamada completa ao LLM em pedidos simples, levando o modelo para perto dos dados.
+
+Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
 
 ### [T3 Code na prática: um espaço para vários agentes de código](https://youtu.be/366n1_4WQ9s)
 **lustoykov** · 23 min · 🇺🇸 inglês · intermediário · 10 mil views
@@ -237,116 +347,6 @@ Julia Kasper (Microsoft) mostra o harness de avaliação que o time do Copilot u
 **Por que assistir:** Modelo concreto de avaliação contínua para pegar regressões de um agente antes dos usuários.
 
 Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Vibe coding ou agentic coding: qual usar?](https://youtu.be/h4tHDFCPmQE)
-**IBM Technology** · 9 min · 🇺🇸 inglês · iniciante · 543 mil views
-
-Explicação curta da IBM sobre a diferença entre programar "no feeling" com IA (vibe coding) e trabalhar com agentes de código em fluxo estruturado, e quando cada um faz sentido.
-
-**Por que assistir:** Em 9 minutos organiza os conceitos, útil para explicar a diferença para o time ou para clientes.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [O que são subagentes? Explicado em 4 minutos](https://youtu.be/AekKS44xBhI)
-**LangChain** · 26/11/2026 · 🇺🇸 inglês · iniciante · 6 mil views
-
-A LangChain explica subagentes nos Deep Agents: o agente principal passa uma tarefa para um subagente, que faz o trabalho pesado num contexto limpo e devolve só o resultado.
-
-**Por que assistir:** Conceito central para usar subagentes no Claude Code e em outros agentes sem estourar o contexto.
-
-Repositório relacionado: [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) · Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Sua arquitetura orientada a eventos ainda está acoplada](https://youtu.be/1G38wJ0KWSY)
-**CodeOpinion** · 25/11/2026 · 🇺🇸 inglês · intermediário · 6 mil views
-
-Derek Comartin mostra que trocar chamadas de API por eventos e um broker não elimina o acoplamento entre microsserviços, só o esconde, e como identificar isso.
-
-**Por que assistir:** Evita um erro comum ao desenhar sistemas com mensageria.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Como entregar milhões de linhas escritas por agentes — Jarred Sumner (Bun/Anthropic)](https://youtu.be/TvsF67C2F54)
-**AI Engineer** · 24/11/2026 · 🇺🇸 inglês · avançado · 49 mil views
-
-O criador do Bun conta como um PR de vários milhões de linhas, escrito com agentes, adicionou um compilador antecipado (AOT) ao Bun, passando por cinco reescritas em cerca de um mês.
-
-**Por que assistir:** Caso real de código gerado por agentes em escala num projeto sério: como revisar, testar e confiar no resultado.
-
-Repositório relacionado: [oven-sh/bun](https://github.com/oven-sh/bun) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Pare de rodar o Claude Code no seu notebook](https://youtu.be/Wg9l-ObI90w)
-**Milan Jovanović** · 24/11/2026 · 🇺🇸 inglês · iniciante · 17 mil views
-
-Milan Jovanović mostra como colocar o Claude Code numa VPS isolada, para o agente trabalhar sem acesso direto à sua máquina e aos seus arquivos.
-
-**Por que assistir:** Isolar o agente reduz o risco de ele apagar ou vazar algo. O vídeo é patrocinado por uma hospedagem, mas a ideia vale para qualquer VPS ou container.
-
-Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [12 regras para uma fábrica de software que não entrega lixo — Dex Horthy](https://youtu.be/-NFMsM2y0Vk)
-**AI Engineer** · 23/11/2026 · 🇺🇸 inglês · intermediário · 258 mil views
-
-A partir de um benchmark que mede como agentes evoluem uma base de código ao longo do tempo (o melhor modelo acerta cerca de 16%), Dex Horthy defende que "fábricas de software" com IA são boa engenharia com outro nome e lista 12 regras práticas.
-
-**Por que assistir:** Dá critérios concretos para usar agentes em código que vai durar, não só em protótipos.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Hackers estão mirando seu agente de código: como proteger](https://youtu.be/0q0UbO4oqgQ)
-**Cole Medin** · 23/11/2026 · 🇺🇸 inglês · iniciante · 21 mil views
-
-Cole Medin passa por ataques reais das últimas semanas que entram pelos agentes de código e mostra o básico para travar o ambiente do agente.
-
-**Por que assistir:** Quem usa Claude Code, Codex ou Cursor com acesso a terminal e credenciais precisa conhecer esses vetores de ataque.
-
-Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [Monte a oficina antes da fábrica de software — Armin Ronacher (Earendil)](https://youtu.be/JNexz3Tbiu8)
-**AI Engineer** · 22/11/2026 · 🇺🇸 inglês · intermediário · 268 mil views
-
-Armin Ronacher mostra dados das próprias sessões com o agente de código Pi: as ferramentas continuam as mesmas de um ano atrás, mas o agente faz muito mais porque os modelos melhoraram, com menos correções e tarefas mais longas rodando sozinhas.
-
-**Por que assistir:** Ajuda a decidir onde investir: em vez de montar uma "fábrica" de agentes complexa, deixar o ambiente de trabalho do agente simples e bem preparado.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Trate seus agentes de código como qualquer outro sistema — Zach Lloyd (Warp)](https://youtu.be/0LeT996Hz3E)
-**AI Engineer** · 20/11/2026 · 🇺🇸 inglês · intermediário · 68 mil views
-
-O CEO da Warp mostra por que rodar agentes só no notebook, um prompt por vez, limita a vazão e dificulta controlar custo, segurança e governança, e como tirar os agentes para uma infraestrutura própria.
-
-**Por que assistir:** Bom ponto de partida para levar agentes de código para um time ou empresa, com controle de custo e acesso.
-
-Repositório relacionado: [warpdotdev/warp](https://github.com/warpdotdev/warp) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Troquei minha classe Result por uma linha de C# 15](https://youtu.be/n_jqdTLrMFA)
-**Milan Jovanović** · 20/11/2026 · 🇺🇸 inglês · intermediário · 56 mil views
-
-Com os union types nativos do C# 15, Milan Jovanović substitui a classe Result que usava há anos para representar sucesso ou erro por uma única linha.
-
-**Por que assistir:** Afeta direto o padrão Result/Notification usado em APIs .NET com Clean Architecture.
-
-Área: [Backend e APIs](areas/backend-e-apis.md)
 
 ---
 

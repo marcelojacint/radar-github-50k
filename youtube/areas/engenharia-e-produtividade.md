@@ -1,6 +1,35 @@
 # 🎬 Engenharia e produtividade
 
-14 vídeo(s) · atualizado em 29/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+17 vídeo(s) · atualizado em 30/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Spec-Kit, OpenSpec ou framework próprio: qual usar para SDD?](https://youtu.be/Ln64NESfgzg)
+**Philipp Lackner** · 16 min · 🇺🇸 inglês · intermediário · 10 mil views
+
+Philipp Lackner compara o Spec-Kit, o OpenSpec e um framework próprio para desenvolvimento guiado por especificação (SDD) com agentes de código.
+
+**Por que assistir:** Ajuda a escolher entre duas ferramentas de SDD do radar ou montar o próprio processo.
+
+Repositório relacionado: [github/spec-kit](https://github.com/github/spec-kit)
+
+---
+
+### [Fábrica de software com agentes: um agente entre os que mais entregam no time](https://youtu.be/XIO9luFZ_ys)
+**Waldemar Neto - Dev Lab and Tech Leads club 💎** · 18 min · 🇧🇷 português · intermediário · 6 mil views
+
+Waldemar Neto conta como o Willi, um agente que trabalha como membro da equipe, virou o segundo que mais entrega tarefas no time dele.
+
+**Por que assistir:** Relato em português de um time que pôs um agente de código no fluxo real de entrega.
+
+---
+
+### [songe: o agente de código aprende com as suas correções](https://youtu.be/_slIAc-CU60)
+**Better Stack** · 8 min · 🇺🇸 inglês · intermediário · 16 mil views
+
+Better Stack testa o songe, ferramenta open source da Sous Labs que faz fine-tuning do seu modelo local com as correções que você faz, enquanto a máquina está ociosa.
+
+**Por que assistir:** Mostra uma forma de o agente local parar de repetir os mesmos erros no seu código.
+
+---
 
 ### [T3 Code na prática: um espaço para vários agentes de código](https://youtu.be/366n1_4WQ9s)
 **lustoykov** · 23 min · 🇺🇸 inglês · intermediário · 10 mil views

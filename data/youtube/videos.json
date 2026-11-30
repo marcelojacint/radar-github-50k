@@ -84,6 +84,27 @@
   "url": "https://youtu.be/1G38wJ0KWSY",
   "views": 5864
  },
+ "1IxyDY94vLE": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Kai",
+  "canal_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+  "duracao_s": 1611,
+  "entrada": "2026-11-30",
+  "fontes": [
+   "busca \"llama.cpp tutorial\" (repo ggml-org/llama.cpp)"
+  ],
+  "id": "1IxyDY94vLE",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Números de desempenho para decidir se o motor de inferência local do radar serve para o seu caso.",
+  "publicado": null,
+  "repo": "ggml-org/llama.cpp",
+  "resumo": "Kai testa o llama.cpp 1.0 e o novo cache de experts, que deixa a geração do Qwen 3.8 Flash-Next 40% mais rápida, e mostra que a leitura do prompt ainda leva 166 segundos, comparando com o Strata.",
+  "titulo": "llama.cpp 1.0 Is Out Can It Finally Catch Strata?",
+  "titulo_pt": "llama.cpp 1.0: o que melhorou e onde ainda perde",
+  "url": "https://youtu.be/1IxyDY94vLE",
+  "views": 60440
+ },
  "366n1_4WQ9s": {
   "area": "Engenharia e produtividade",
   "canal": "lustoykov",
@@ -104,6 +125,48 @@
   "titulo_pt": "T3 Code na prática: um espaço para vários agentes de código",
   "url": "https://youtu.be/366n1_4WQ9s",
   "views": 10351
+ },
+ "438fSpJ-FjE": {
+  "area": "Arquitetura de software",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-11-30",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "438fSpJ-FjE",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ensina a impedir que um agente faça chamadas de ferramenta válidas que quebram as regras do seu domínio.",
+  "publicado": "2026-11-29",
+  "repo": "",
+  "resumo": "Frank Coyle mostra como ontologias acrescentam restrições lógicas a agentes com LLM, com verificações antes e depois da execução de ferramentas no loop do agente. Ele liga vocabulários compartilhados e grafos de conhecimento a hooks do Claude Code e a validação com Pydantic, SHACL e SPARQL.",
+  "titulo": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+  "titulo_pt": "Ontologias como guardrails para agentes — Frank Coyle (UC Berkeley)",
+  "url": "https://youtu.be/438fSpJ-FjE",
+  "views": 3493
+ },
+ "5hhlNHRVxB4": {
+  "area": "Banco de dados e dados",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-11-30",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "5hhlNHRVxB4",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Caso real de como evitar uma chamada completa ao LLM em pedidos simples, levando o modelo para perto dos dados.",
+  "publicado": "2026-11-28",
+  "repo": "",
+  "resumo": "Scott Roberts, engenheiro principal da Workday, mostra como o assistente Sana usa um modelo rápido (System One) para escolher o cartão de ação certo enquanto o usuário digita, rodando dentro do DuckDB como filtro SQL.",
+  "titulo": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
+  "titulo_pt": "Autocomplete de ações da interface ao banco de dados — Scott Roberts (Workday)",
+  "url": "https://youtu.be/5hhlNHRVxB4",
+  "views": 31644
  },
  "6qQN_xW_0rc": {
   "area": "Engenharia e produtividade",
@@ -422,6 +485,27 @@
   "url": "https://youtu.be/JSC8eVojIWY",
   "views": 5875
  },
+ "Ln64NESfgzg": {
+  "area": "Engenharia e produtividade",
+  "canal": "Philipp Lackner",
+  "canal_id": "UCKNTZMRHPLXfqlbdOI7mCkg",
+  "duracao_s": 940,
+  "entrada": "2026-11-30",
+  "fontes": [
+   "busca \"spec driven development ai\""
+  ],
+  "id": "Ln64NESfgzg",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a escolher entre duas ferramentas de SDD do radar ou montar o próprio processo.",
+  "publicado": null,
+  "repo": "github/spec-kit",
+  "resumo": "Philipp Lackner compara o Spec-Kit, o OpenSpec e um framework próprio para desenvolvimento guiado por especificação (SDD) com agentes de código.",
+  "titulo": "Spec-Kit vs. OpenSpec vs. your own framework - Which one is best for SDD?",
+  "titulo_pt": "Spec-Kit, OpenSpec ou framework próprio: qual usar para SDD?",
+  "url": "https://youtu.be/Ln64NESfgzg",
+  "views": 9915
+ },
  "MsIAIIO_5GU": {
   "area": "Engenharia e produtividade",
   "canal": "Rafael Quintanilha – QuantBrasil",
@@ -486,6 +570,27 @@
   "url": "https://youtu.be/Sj6tz0lZNm8",
   "views": 3281
  },
+ "Tujwm2CRCd0": {
+  "area": "Arquitetura de software",
+  "canal": "Dr. Maryam Miradi",
+  "canal_id": "UCIQzTfzErmrixae2oFqRxyg",
+  "duracao_s": 2409,
+  "entrada": "2026-11-30",
+  "fontes": [
+   "busca \"ai agents in production\""
+  ],
+  "id": "Tujwm2CRCd0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Dá um vocabulário de arquitetura para decidir como estruturar um agente antes de escrever código.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Maryam Miradi apresenta 15 padrões de design para construir agentes de IA em produção, divididos em três níveis, começando pelos de agente único.",
+  "titulo": "15 Agentic AI Design Patterns Every Engineer Must Know (AI Agent Architecture Guide)",
+  "titulo_pt": "15 padrões de design para agentes de IA em produção",
+  "url": "https://youtu.be/Tujwm2CRCd0",
+  "views": 6233
+ },
  "TvsF67C2F54": {
   "area": "Engenharia e produtividade",
   "canal": "AI Engineer",
@@ -548,6 +653,93 @@
   "titulo_pt": "Pare de rodar o Claude Code no seu notebook",
   "url": "https://youtu.be/Wg9l-ObI90w",
   "views": 16754
+ },
+ "XIO9luFZ_ys": {
+  "area": "Engenharia e produtividade",
+  "canal": "Waldemar Neto - Dev Lab and Tech Leads club 💎",
+  "canal_id": "",
+  "duracao_s": 1065,
+  "entrada": "2026-11-30",
+  "fontes": [
+   "busca \"engenharia de software com ia\""
+  ],
+  "id": "XIO9luFZ_ys",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Relato em português de um time que pôs um agente de código no fluxo real de entrega.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Waldemar Neto conta como o Willi, um agente que trabalha como membro da equipe, virou o segundo que mais entrega tarefas no time dele.",
+  "titulo": "Agentic Software Factory: The 2nd Highest Delivering Person on My Team Isn't Human",
+  "titulo_pt": "Fábrica de software com agentes: um agente entre os que mais entregam no time",
+  "url": "https://youtu.be/XIO9luFZ_ys",
+  "views": 6209
+ },
+ "YMGPttdQF8U": {
+  "area": "Testes e QA",
+  "canal": "Python Simplified",
+  "canal_id": "UCKQdc0-Targ4nDIAUrlfKiA",
+  "duracao_s": 1178,
+  "entrada": "2026-11-30",
+  "fontes": [
+   "busca \"codex cli\"",
+   "busca \"spec driven development ai\"",
+   "busca \"ai code review\"",
+   "busca \"testes automatizados com ia\""
+  ],
+  "id": "YMGPttdQF8U",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra um fluxo concreto para obrigar o agente de código a escrever e passar testes antes de avançar.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "O vídeo usa o Codex CLI para desenvolver um app Python com Flask seguindo desenvolvimento guiado por testes, com Git, pytest e Playwright, e disponibiliza o código inicial.",
+  "titulo": "Stop Vibe Coding! Make AI Follow Test Driven Development",
+  "titulo_pt": "Faça o agente seguir TDD em vez de vibe coding",
+  "url": "https://youtu.be/YMGPttdQF8U",
+  "views": 429
+ },
+ "_rUMZwo_bY0": {
+  "area": "DevOps e infraestrutura",
+  "canal": "NetworkChuck",
+  "canal_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+  "duracao_s": 1021,
+  "entrada": "2026-11-30",
+  "fontes": [
+   "busca \"n8n ai agent\" (repo n8n-io/n8n)"
+  ],
+  "id": "_rUMZwo_bY0",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Introdução prática ao agente auto-hospedado da n8n, projeto do radar.",
+  "publicado": null,
+  "repo": "n8n-io/n8n",
+  "resumo": "NetworkChuck apresenta o Nod, agente de IA open source da n8n, e mostra como colocá-lo para rodar no próprio servidor na nuvem.",
+  "titulo": "you need to try Nod RIGHT NOW!! (n8n's open-source AI agent)",
+  "titulo_pt": "Nod, o agente de IA open source da n8n",
+  "url": "https://youtu.be/_rUMZwo_bY0",
+  "views": 322057
+ },
+ "_slIAc-CU60": {
+  "area": "Engenharia e produtividade",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": 453,
+  "entrada": "2026-11-30",
+  "fontes": [
+   "busca \"ai coding agent\""
+  ],
+  "id": "_slIAc-CU60",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra uma forma de o agente local parar de repetir os mesmos erros no seu código.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Better Stack testa o songe, ferramenta open source da Sous Labs que faz fine-tuning do seu modelo local com as correções que você faz, enquanto a máquina está ociosa.",
+  "titulo": "Your AI Coding Agent Finally Learns From Its Mistakes! (Using songe)",
+  "titulo_pt": "songe: o agente de código aprende com as suas correções",
+  "url": "https://youtu.be/_slIAc-CU60",
+  "views": 15566
  },
  "gOtjSXdWxAI": {
   "area": "DevOps e infraestrutura",
@@ -639,5 +831,26 @@
   "titulo_pt": "Troquei minha classe Result por uma linha de C# 15",
   "url": "https://youtu.be/n_jqdTLrMFA",
   "views": 55654
+ },
+ "vbQeG1-kQcM": {
+  "area": "Backend e APIs",
+  "canal": "kintu",
+  "canal_id": "UCErxiWgasjxeqJGYiCvBqMw",
+  "duracao_s": 548,
+  "entrada": "2026-11-30",
+  "fontes": [
+   "busca \"firecrawl\" (repo firecrawl/firecrawl)"
+  ],
+  "id": "vbQeG1-kQcM",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como dar dados da web aos agentes sem depender da API paga, usando um projeto do radar.",
+  "publicado": null,
+  "repo": "firecrawl/firecrawl",
+  "resumo": "kintu mostra o Firecrawl rodando localmente para coletar conteúdo da web para agentes de IA, com scripts e fluxos de trabalho para acompanhar.",
+  "titulo": "The Best Local Web Scraper for AI Agents ? (Firecrawl Local)",
+  "titulo_pt": "Firecrawl local como raspador web para agentes",
+  "url": "https://youtu.be/vbQeG1-kQcM",
+  "views": 8943
  }
 }

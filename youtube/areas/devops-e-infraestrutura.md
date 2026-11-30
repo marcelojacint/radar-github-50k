@@ -1,6 +1,28 @@
 # 🎬 DevOps e infraestrutura
 
-3 vídeo(s) · atualizado em 29/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+5 vídeo(s) · atualizado em 30/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [llama.cpp 1.0: o que melhorou e onde ainda perde](https://youtu.be/1IxyDY94vLE)
+**Kai** · 27 min · 🇺🇸 inglês · avançado · 60 mil views
+
+Kai testa o llama.cpp 1.0 e o novo cache de experts, que deixa a geração do Qwen 3.8 Flash-Next 40% mais rápida, e mostra que a leitura do prompt ainda leva 166 segundos, comparando com o Strata.
+
+**Por que assistir:** Números de desempenho para decidir se o motor de inferência local do radar serve para o seu caso.
+
+Repositório relacionado: [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
+
+---
+
+### [Nod, o agente de IA open source da n8n](https://youtu.be/_rUMZwo_bY0)
+**NetworkChuck** · 17 min · 🇺🇸 inglês · iniciante · 322 mil views
+
+NetworkChuck apresenta o Nod, agente de IA open source da n8n, e mostra como colocá-lo para rodar no próprio servidor na nuvem.
+
+**Por que assistir:** Introdução prática ao agente auto-hospedado da n8n, projeto do radar.
+
+Repositório relacionado: [n8n-io/n8n](https://github.com/n8n-io/n8n)
+
+---
 
 ### [Pare de rodar o Claude Code no seu notebook](https://youtu.be/Wg9l-ObI90w)
 **Milan Jovanović** · 24/11/2026 · 🇺🇸 inglês · iniciante · 17 mil views

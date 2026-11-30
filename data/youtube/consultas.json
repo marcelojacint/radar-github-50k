@@ -1,5 +1,9 @@
 {
  "repos": {
+  "Egonex-AI/Understand-Anything": {
+   "busca": "understand anything codebase",
+   "desde": "2026-11-30"
+  },
   "Graphify-Labs/graphify": {
    "busca": "graphify claude code",
    "desde": "2026-11-28"
@@ -15,6 +19,14 @@
   "NousResearch/hermes-agent": {
    "busca": "hermes agent nous research",
    "desde": "2026-11-27"
+  },
+  "OpenHands/OpenHands": {
+   "busca": "openhands ai agent",
+   "desde": "2026-11-30"
+  },
+  "PaddlePaddle/PaddleOCR": {
+   "busca": "paddleocr tutorial",
+   "desde": "2026-11-30"
   },
   "Shubhamsaboo/awesome-llm-apps": {
    "busca": "awesome llm apps",
@@ -80,6 +92,14 @@
    "busca": "github spec kit",
    "desde": "2026-11-28"
   },
+  "google-gemini/gemini-cli": {
+   "busca": "gemini cli",
+   "desde": "2026-11-30"
+  },
+  "infiniflow/ragflow": {
+   "busca": "ragflow tutorial",
+   "desde": "2026-11-30"
+  },
   "langchain-ai/langchain": {
    "busca": "langchain agents tutorial",
    "desde": "2026-11-28"
@@ -124,6 +144,10 @@
    "busca": "ui ux pro max skill",
    "desde": "2026-11-28"
   },
+  "nexu-io/open-design": {
+   "busca": "nexu open design",
+   "desde": "2026-11-30"
+  },
   "obra/superpowers": {
    "busca": "superpowers claude code",
    "desde": "2026-11-27"
@@ -152,13 +176,29 @@
    "busca": "impeccable design skill",
    "desde": "2026-11-29"
   },
+  "punkpeye/awesome-mcp-servers": {
+   "busca": "awesome mcp servers",
+   "desde": "2026-11-30"
+  },
   "stablyai/orca": {
    "busca": "stably orca agents",
    "desde": "2026-11-29"
   },
+  "supabase/supabase": {
+   "busca": "supabase tutorial",
+   "desde": "2026-11-30"
+  },
   "thedotmack/claude-mem": {
    "busca": "claude mem",
    "desde": "2026-11-29"
+  },
+  "tt-a1i/archify": {
+   "busca": "archify claude code",
+   "desde": "2026-11-30"
+  },
+  "vllm-project/vllm": {
+   "busca": "vllm tutorial",
+   "desde": "2026-11-30"
   }
  },
  "sem_busca": [
@@ -166,6 +206,11 @@
   "DietrichGebert/ponytail",
   "f/prompts.chat",
   "huggingface/transformers",
-  "Comfy-Org/ComfyUI"
+  "Comfy-Org/ComfyUI",
+  "openai/whisper",
+  "rasbt/LLMs-from-scratch",
+  "pytorch/pytorch",
+  "deepseek-ai/DeepSeek-V3",
+  "microsoft/ML-For-Beginners"
  ]
 }

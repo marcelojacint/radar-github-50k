@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-4 vídeo(s) · atualizado em 29/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+5 vídeo(s) · atualizado em 30/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Faça o agente seguir TDD em vez de vibe coding](https://youtu.be/YMGPttdQF8U)
+**Python Simplified** · 20 min · 🇺🇸 inglês · intermediário · 429 views
+
+O vídeo usa o Codex CLI para desenvolver um app Python com Flask seguindo desenvolvimento guiado por testes, com Git, pytest e Playwright, e disponibiliza o código inicial.
+
+**Por que assistir:** Mostra um fluxo concreto para obrigar o agente de código a escrever e passar testes antes de avançar.
+
+---
 
 ### [Revisão de código com IA consegue impor padrões? 8 tarefas para testar](https://youtu.be/DGw2ObWdP1c)
 **Sebastian Buzdugan** · 9 min · 🇺🇸 inglês · intermediário · 6 mil views

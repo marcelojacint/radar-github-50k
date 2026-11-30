@@ -1,6 +1,6 @@
 # 🎬 Design e UI/UX
 
-2 vídeo(s) · atualizado em 29/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+2 vídeo(s) · atualizado em 30/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
 
 ### [8 lições da Taste Skill para o Claude Code fazer interfaces melhores](https://youtu.be/D5bQKp5_7Tc)
 **Eric Tech** · 12 min · 🇺🇸 inglês · intermediário · 5 mil views
