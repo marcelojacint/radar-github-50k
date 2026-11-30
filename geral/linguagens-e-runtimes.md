@@ -1,12 +1,10 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 29/11/2026 · 52 repositórios · [voltar ao catálogo](../CATALOGO.md)
-
-> 14 ainda sem resumo em português; a tarefa diária traduz os que faltam.
+Atualizado em 30/11/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [golang/go](https://github.com/golang/go) | 139,9 mil | Go | A linguagem de programação Go. |
+| [golang/go](https://github.com/golang/go) | 140 mil | Go | A linguagem de programação Go. |
 | [rust-lang/rust](https://github.com/rust-lang/rust) | 122,6 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 111,9 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
 | [denoland/deno](https://github.com/denoland/deno) | 109 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
@@ -21,7 +19,7 @@ Atualizado em 29/11/2026 · 52 repositórios · [voltar ao catálogo](../CATALOG
 | [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava) | 48,1 mil | Java | Extensões reativas para a JVM: biblioteca para programas assíncronos baseados em eventos com sequências observáveis. |
 | [ziglang/zig](https://github.com/ziglang/zig) | 43,5 mil | Zig | A linguagem Zig; o repositório principal migrou para o Codeberg. |
 | [php/php-src](https://github.com/php/php-src) | 41,9 mil | C | O interpretador da linguagem PHP. |
-| [llvm/llvm-project](https://github.com/llvm/llvm-project) | 41,6 mil | LLVM | Coleção de tecnologias modulares de compiladores e toolchain (LLVM). |
+| [llvm/llvm-project](https://github.com/llvm/llvm-project) | 41,7 mil | LLVM | Coleção de tecnologias modulares de compiladores e toolchain (LLVM). |
 | [vlang/v](https://github.com/vlang/v) | 38,2 mil | V | Linguagem compilada simples, rápida e segura para software de fácil manutenção. |
 | [raysan5/raylib](https://github.com/raysan5/raylib) | 35,8 mil | C | Biblioteca simples e fácil para programar videogames em C. |
 | [nothings/stb](https://github.com/nothings/stb) | 35,1 mil | C | Bibliotecas de arquivo único e domínio público para C/C++. |
@@ -29,7 +27,7 @@ Atualizado em 29/11/2026 · 52 repositórios · [voltar ao catálogo](../CATALOG
 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 33,8 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
 | [meta/folly](https://github.com/meta/folly) | 30,6 mil | C++ | Biblioteca C++ open source desenvolvida e usada pelo Facebook. |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | 30,2 mil | Java | Conjunto de utilitários para Java. |
-| [gabime/spdlog](https://github.com/gabime/spdlog) | 29,8 mil | C++ | Biblioteca de logging rápida para C++. |
+| [gabime/spdlog](https://github.com/gabime/spdlog) | 29,9 mil | C++ | Biblioteca de logging rápida para C++. |
 | [ml-explore/mlx](https://github.com/ml-explore/mlx) | 29,3 mil | C++ | MLX: framework de arrays para chips Apple silicon. |
 | [taichi-dev/taichi](https://github.com/taichi-dev/taichi) | 28,5 mil | C++ | Programação de GPU produtiva, portátil e de alto desempenho em Python. |
 | [meta/zstd](https://github.com/meta/zstd) | 28,4 mil | C | Zstandard: algoritmo de compressão rápido em tempo real. |
@@ -39,22 +37,26 @@ Atualizado em 29/11/2026 · 52 repositórios · [voltar ao catálogo](../CATALOG
 | [ai/nanoid](https://github.com/ai/nanoid) | 27,1 mil | JavaScript | Gerador minúsculo, seguro e amigável a URLs de IDs únicos para JavaScript. |
 | [elixir-lang/elixir](https://github.com/elixir-lang/elixir) | 26,8 mil | Elixir | Linguagem de programação Elixir. |
 | [google/flatbuffers](https://github.com/google/flatbuffers) | 26,7 mil | C++ | Biblioteca de serialização eficiente em memória. |
-| [bendlang/bend](https://github.com/bendlang/bend) | 26 mil | TypeScript | Bend 2: linguagem rápida que bloqueia erros de IA por meio de provas formais. |
+| [bendlang/bend](https://github.com/bendlang/bend) | 26,1 mil | TypeScript | Bend 2: linguagem rápida que bloqueia erros de IA por meio de provas formais. |
 | [fmtlib/fmt](https://github.com/fmtlib/fmt) | 26 mil | C++ | Biblioteca moderna de formatação de texto para C++. |
 | [argotorg/solidity](https://github.com/argotorg/solidity) | 25,8 mil | C++ | Solidity, a linguagem de programação de contratos inteligentes. |
 | [zloirock/core-js](https://github.com/zloirock/core-js) | 25,5 mil | JavaScript | Biblioteca padrão modular de polyfills para JavaScript. |
 | [v8/v8](https://github.com/v8/v8) | 25,4 mil | C++ | Espelho oficial do repositório do V8, motor JavaScript do Chrome. |
-| [simdjson/simdjson](https://github.com/simdjson/simdjson) | 24,7 mil | C++ | _tradução pendente_ |
-| [ruby/ruby](https://github.com/ruby/ruby) | 23,9 mil | Ruby | _tradução pendente_ |
-| [AlDanial/cloc](https://github.com/AlDanial/cloc) | 23,7 mil | Perl | _tradução pendente_ |
-| [sebastianruder/NLP-progress](https://github.com/sebastianruder/NLP-progress) | 22,9 mil | Python | _tradução pendente_ ⚠️ |
-| [RustPython/RustPython](https://github.com/RustPython/RustPython) | 22,5 mil | Rust | _tradução pendente_ |
-| [gleam-lang/gleam](https://github.com/gleam-lang/gleam) | 22,1 mil | Rust | _tradução pendente_ |
-| [AnthonyCalandra/modern-cpp-features](https://github.com/AnthonyCalandra/modern-cpp-features) | 22 mil |  | _tradução pendente_ |
-| [oracle/graal](https://github.com/oracle/graal) | 21,8 mil | Java | _tradução pendente_ |
-| [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | 21,7 mil | Jupyter Notebook | _tradução pendente_ |
-| [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,8 mil | C# | _tradução pendente_ |
-| [toml-lang/toml](https://github.com/toml-lang/toml) | 20,7 mil |  | _tradução pendente_ |
-| [triton-lang/triton](https://github.com/triton-lang/triton) | 20,7 mil | MLIR | _tradução pendente_ |
-| [crystal-lang/crystal](https://github.com/crystal-lang/crystal) | 20,5 mil | Crystal | _tradução pendente_ |
-| [wenyan-lang/wenyan](https://github.com/wenyan-lang/wenyan) | 20,3 mil | TypeScript | _tradução pendente_ ⚠️ |
+| [ramda/ramda](https://github.com/ramda/ramda) | 24,1 mil | JavaScript | Ramda: biblioteca de programação funcional prática em JavaScript. |
+| [ruby/ruby](https://github.com/ruby/ruby) | 23,9 mil | Ruby | Ruby: a linguagem de programação. |
+| [openjdk/jdk](https://github.com/openjdk/jdk) | 23,6 mil | Java | Desenvolvimento principal do JDK (OpenJDK). |
+| [RustPython/RustPython](https://github.com/RustPython/RustPython) | 22,5 mil | Rust | RustPython: interpretador Python escrito em Rust. |
+| [meta/flow](https://github.com/meta/flow) | 22,3 mil | Rust | Flow (Meta): adiciona tipagem estática ao JavaScript. |
+| [micropython/micropython](https://github.com/micropython/micropython) | 22,2 mil | C | MicroPython: implementação enxuta do Python para microcontroladores. |
+| [gleam-lang/gleam](https://github.com/gleam-lang/gleam) | 22,1 mil | Rust | Gleam: linguagem amigável e com tipagem segura para sistemas escaláveis. |
+| [dotnet/core](https://github.com/dotnet/core) | 22,1 mil | PowerShell | Notícias, anúncios e notas de versão do .NET. |
+| [oracle/graal](https://github.com/oracle/graal) | 21,8 mil | Java | GraalVM: compila aplicações Java em executáveis nativos que iniciam na hora e usam menos recursos. |
+| [jart/cosmopolitan](https://github.com/jart/cosmopolitan) | 21,5 mil | C | Cosmopolitan: biblioteca C para compilar uma vez e rodar em qualquer sistema. |
+| [samber/lo](https://github.com/samber/lo) | 21,5 mil | Go | lo: biblioteca de utilitários no estilo Lodash para Go, baseada em generics. |
+| [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | 21,3 mil | Rust | Wasmer: sandboxes rápidas e leves baseadas em WebAssembly para apps e agentes de IA. |
+| [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,8 mil | C# | Roslyn: compilador .NET para C# e Visual Basic com APIs de análise de código. |
+| [python/mypy](https://github.com/python/mypy) | 20,7 mil | Python | mypy: verificador de tipos estáticos opcional para Python. |
+| [toml-lang/toml](https://github.com/toml-lang/toml) | 20,7 mil |  | TOML: linguagem de configuração mínima e óbvia. |
+| [crystal-lang/crystal](https://github.com/crystal-lang/crystal) | 20,5 mil | Crystal | Crystal: linguagem de programação com sintaxe inspirada no Ruby e compilação nativa. |
+| [petkaantonov/bluebird](https://github.com/petkaantonov/bluebird) | 20,5 mil | JavaScript | Bluebird: biblioteca completa de promises com alto desempenho. ⚠️ |
+| [wenyan-lang/wenyan](https://github.com/wenyan-lang/wenyan) | 20,3 mil | TypeScript | Wenyan: linguagem de programação em chinês clássico. ⚠️ |
