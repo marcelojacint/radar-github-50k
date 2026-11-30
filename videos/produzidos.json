@@ -54,5 +54,14 @@
   "agendado_para": "2026-11-29T06:00:00-03:00",
   "postado_em": "2026-11-29",
   "capa_ok": true
+ },
+ "obra/superpowers": {
+  "episodio": 4,
+  "repo": "obra/superpowers",
+  "arquivo": "videos/roteiros/004-superpowers.json",
+  "status": "roteiro",
+  "data": "2026-11-30",
+  "titulo": "Como fazer a IA seguir um PLANO do começo ao fim | Superpowers",
+  "abertura": "Sua IA começa bem e se perde no meio do caminho?"
  }
 }

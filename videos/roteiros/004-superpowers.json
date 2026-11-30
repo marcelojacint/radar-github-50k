@@ -1,0 +1,314 @@
+{
+ "repo": "obra/superpowers",
+ "titulo_youtube": "Como fazer a IA seguir um PLANO do começo ao fim | Superpowers",
+ "descricao_youtube": "Sua IA de código começa bem e se perde no meio do projeto? O Superpowers, com quase 330 mil estrelas no GitHub, dá ao seu agente um método completo: brainstorming, plano, testes antes do código e revisão a cada passo. Neste vídeo você entende as cinco etapas, a diferença para as skills do Matt Pocock, como instalar no Claude Code, no Cursor ou no Gemini CLI e os cuidados antes de usar.",
+ "tags": [
+  "Superpowers",
+  "obra superpowers",
+  "skills para agentes",
+  "Claude Code",
+  "Claude",
+  "agentes de IA",
+  "inteligência artificial",
+  "TDD",
+  "programação com IA",
+  "plugins Claude Code",
+  "subagentes",
+  "engenharia de software"
+ ],
+ "capa": {
+  "linha1": "Planeja, testa e revisa",
+  "linha2": "Superpowers: método para a sua IA"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Sua IA começa bem e se perde no meio do caminho?",
+   "subtitulo": "Superpowers: um método completo de engenharia de software para o seu agente de código",
+   "falas": [
+    {
+     "texto": "Você pede um projeto maior para a IA, ela sai escrevendo código na hora e, meia hora depois, já esqueceu metade do que vocês combinaram. Conhece essa cena?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O Superpowers foi feito para resolver isso. Ele é o número 4 entre os repositórios de IA mais estrelados do GitHub, com quase 330 mil estrelas.",
+     "falado": "O Súper Páuers foi feito para resolver isso. Ele é o número 4 entre os repositórios de IA mais estrelados do GitHub, com quase 330 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Hoje você vai ver as cinco etapas do método, a diferença para as skills de ontem, como instalar e os cuidados antes de usar.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O método em cinco etapas",
+   "itens": [
+    "Brainstorming: perguntas para entender o que você quer de verdade",
+    "Você aprova o projeto em partes curtas, fáceis de ler",
+    "Um plano detalhado, tarefa por tarefa",
+    "Subagentes executam cada tarefa, com o teste antes do código",
+    "Revisão do trabalho a cada passo, até terminar"
+   ],
+   "falas": [
+    {
+     "texto": "O Superpowers é um framework, ou seja, uma estrutura pronta, como a planta de uma casa, para o seu agente de código: a IA que lê e escreve os arquivos do seu projeto.",
+     "falado": "O Súper Páuers é um fréimuork, ou seja, uma estrutura pronta, como a planta de uma casa, para o seu agente de código: a IA que lê e escreve os arquivos do seu projeto.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele é feito de skills, receitas de instruções para o agente. E elas entram em ação sozinhas, sem você chamar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Etapa um: antes de qualquer código, um brainstorming. Ele pergunta o que você quer e por quê, e repete o que entendeu para você corrigir.",
+     "falado": "Etapa um: antes de qualquer código, um brêinstórmin. Ele pergunta o que você quer e por quê, e repete o que entendeu para você corrigir.",
+     "mostra": 0
+    },
+    {
+     "texto": "Etapa dois: ele mostra o projeto em partes curtas, fáceis de ler. Mudança pequena se resolve na conversa; projeto grande vira documento.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Etapa três: com o seu sinal verde, ele cria uma cópia de rascunho isolada do projeto no git e escreve um plano tarefa por tarefa.",
+     "falado": "Etapa três: com o seu sinal verde, ele cria uma cópia de rascunho isolada do projeto no guít e escreve um plano tarefa por tarefa.",
+     "mostra": 2
+    },
+    {
+     "texto": "Etapa quatro: entram os subagentes, como um chefe de obra que distribui o serviço entre ajudantes. Cada um escreve o teste antes do código, o famoso TDD.",
+     "falado": "Etapa quatro: entram os subagentes, como um chefe de obra que distribui o serviço entre ajudantes. Cada um escreve o teste antes do código, o famoso tê dê dê.",
+     "mostra": 3
+    },
+    {
+     "texto": "Etapa cinco: cada tarefa é revisada antes da próxima. Segundo o autor, não é raro o agente trabalhar sozinho por umas duas horas sem fugir do plano.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O plano à prova de júnior",
+   "texto": "Um plano tão claro que até um júnior empolgado, sem contexto e que odeia testes, conseguiria seguir.",
+   "falas": [
+    {
+     "texto": "Uma ideia do README resume bem o projeto: o plano precisa ser tão claro que até um iniciante empolgado, sem contexto e com preguiça de testar, conseguiria seguir.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Faz sentido: com tudo escrito, sobra pouco espaço para a IA improvisar. E o plano evita construir o que você não vai precisar.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Ontem x hoje: qual a diferença?",
+   "esquerda": {
+    "titulo": "Skills do Matt Pocock",
+    "itens": [
+     "Peças pequenas e independentes",
+     "Você chama cada uma quando quer",
+     "Para montar o seu próprio jeito"
+    ]
+   },
+   "direita": {
+    "titulo": "Superpowers",
+    "itens": [
+     "Um processo do começo ao fim",
+     "As skills disparam sozinhas",
+     "Para quem quer um método pronto"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Ontem eu prometi esta comparação. As skills do Matt Pocock são peças pequenas e independentes.",
+     "falado": "Ontem eu prometi esta comparação. As skills do Mét Pócok são peças pequenas e independentes.",
+     "mostra": 0
+    },
+    {
+     "texto": "Você chama cada uma quando quer e monta o seu próprio jeito de trabalhar.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "O Superpowers é um processo inteiro, do brainstorming à revisão final.",
+     "falado": "O Súper Páuers é um processo inteiro, do brêinstórmin à revisão final.",
+     "mostra": 3
+    },
+    {
+     "texto": "E as skills disparam sozinhas. É para quem prefere um método pronto. Nenhum é melhor: depende se você quer montar o seu kit ou receber a caixa completa.",
+     "falado": "",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como instalar",
+   "linhas": [
+    "# Claude Code: loja oficial de plugins",
+    "$ /plugin install superpowers@claude-plugins-official",
+    "# Cursor: no chat do agente",
+    "$ /add-plugin superpowers",
+    "# Gemini CLI",
+    "$ gemini extensions install https://github.com/obra/superpowers",
+    "# Teste: sessão nova + \"Let's make a react todo list\""
+   ],
+   "falas": [
+    {
+     "texto": "O Superpowers funciona em vários agentes de código: Claude Code, Codex, Cursor, Gemini CLI, Copilot CLI e outros.",
+     "falado": "O Súper Páuers funciona em vários agentes de código: Cláude Côud, Códex, Cúrsor, Djémini C L I, Copáilot C L I e outros.",
+     "mostra": 0
+    },
+    {
+     "texto": "No Claude Code, ele está na loja oficial de plugins da Anthropic. Plugin é como um app que você instala no celular.",
+     "falado": "No Cláude Côud, ele está na loja oficial de plugins da Ântropic. Plugin é como um app que você instala no celular.",
+     "mostra": 1
+    },
+    {
+     "texto": "No Cursor, é este comando no chat do agente. No Gemini CLI, você instala pelo endereço do repositório.",
+     "falado": "No Cúrsor, é este comando no chat do agente. No Djémini C L I, você instala pelo endereço do repositório.",
+     "mostra": 5
+    },
+    {
+     "texto": "Usa mais de uma ferramenta? Instale em cada uma. Para testar, peça numa sessão nova uma lista de tarefas em React. Se o agente começar perguntando, funcionou.",
+     "falado": "Usa mais de uma ferramenta? Instale em cada uma. Para testar, peça numa sessão nova uma lista de tarefas em Riéct. Se o agente começar perguntando, funcionou.",
+     "mostra": 6
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha técnica",
+   "falas": [
+    {
+     "texto": "Na ficha: o projeto foi criado em outubro de 2025 pelo usuário obra e recebeu código novo há poucos dias. Está bem vivo.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "A licença é MIT, uma das mais livres: dá para usar, modificar e até aproveitar em projetos comerciais. E são quase 30 mil forks, cópias feitas por outras pessoas.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Cuidados antes de usar",
+   "itens": [
+    "Mais etapas: pedidos simples podem parecer mais lentos",
+    "Horas de trabalho sozinho gastam bastante do seu plano ou da API",
+    "Revise o que o agente entregou: a responsabilidade é sua",
+    "Leia a seção sobre telemetria no README",
+    "Projeto jovem, de 2025, que muda rápido"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, os cuidados. O método faz mais perguntas, então um pedido simples pode parecer mais lento.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Horas de agente trabalhando consomem bastante do seu plano ou do crédito de API, quando você paga pelo uso. Fique de olho.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Trabalhar sozinho não é garantia de acerto. Teste e revise o que foi entregue antes de colocar no ar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O README tem uma seção sobre telemetria, a coleta de dados de uso, de um recurso visual do projeto. Leia antes de instalar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E é um projeto com pouco mais de um ano, que muda o tempo todo. Atualize de vez em quando.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumo",
+   "itens": [
+    "Um método completo para agentes de código",
+    "Brainstorming, plano, testes e revisão",
+    "As skills entram em ação sozinhas",
+    "Plugin para Claude Code, Cursor, Codex e outros",
+    "Acompanhe o custo e revise sempre"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Superpowers dá ao seu agente o método de um engenheiro experiente.",
+     "falado": "Resumindo: o Súper Páuers dá ao seu agente o método de um engenheiro experiente.",
+     "mostra": 0
+    },
+    {
+     "texto": "Ele entende o que você quer, planeja, testa antes de programar e revisa cada passo.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "As skills entram em ação sozinhas.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Instala como plugin no Claude Code, no Cursor, no Codex e em vários outros.",
+     "falado": "Instala como plugin no Cláude Côud, no Cúrsor, no Códex e em vários outros.",
+     "mostra": 3
+    },
+    {
+     "texto": "Só acompanhe o custo e revise sempre o que foi entregue.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "Amanhã, às seis da manhã, vem o ECC, um sistema para turbinar agentes como o Claude Code com skills, memória e segurança. Hoje você ganhou um método; amanhã, o kit de turbinar. Até lá!",
+     "falado": "Amanhã, às seis da manhã, vem o É Cê Cê, um sistema para turbinar agentes como o Cláude Côud com skills, memória e segurança. Hoje você ganhou um método; amanhã, o kit de turbinar. Até lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "episodio": 4,
+ "rank": 4,
+ "total_fila": 372,
+ "dados": {
+  "nome": "obra/superpowers",
+  "descricao": "An agentic skills framework & software development methodology that works.",
+  "estrelas": 329370,
+  "forks": 29318,
+  "linguagem": "Shell",
+  "licenca": "MIT",
+  "topicos": [
+   "ai",
+   "brainstorming",
+   "coding",
+   "obra",
+   "sdlc",
+   "skills",
+   "subagent-driven-development",
+   "superpowers"
+  ],
+  "homepage": "",
+  "criado_em": "2025-10-09",
+  "ultimo_push": "2026-11-28",
+  "url": "https://github.com/obra/superpowers"
+ },
+ "proximo": "affaan-m/ECC",
+ "gerado_em": "2026-11-30",
+ "palavras": 706
+}
