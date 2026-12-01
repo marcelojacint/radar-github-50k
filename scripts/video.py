@@ -1307,11 +1307,16 @@ def enviar_capa(token, video_id, capa):
         return False
 
 
-def reaplicar_capas(token, prod):
-    """Tenta de novo a capa dos vídeos já enviados sem ela (funciona quando o canal for verificado)."""
+def reaplicar_capas(token, prod, cfg=None):
+    """Aplica de novo a capa dos vídeos já enviados com capa_ok falso: quando o canal não era verificado ou
+    quando o desenho da capa mudou. A capa é redesenhada do roteiro com o código atual."""
     pendentes = [p for p in prod.values() if p.get("youtube_id") and not p.get("capa_ok")]
     for p in sorted(pendentes, key=lambda p: p["episodio"]):
         pasta = DIR_SAIDA / Path(p["arquivo"]).stem
+        rot = ler_json(RAIZ / p["arquivo"]) if cfg else None
+        if rot and rot.get("capa"):
+            pasta.mkdir(parents=True, exist_ok=True)
+            Pintor(rot, cfg).capa().convert("RGB").save(pasta / "capa.jpg", quality=92)
         if not (pasta / "capa.jpg").exists():
             pasta.mkdir(parents=True, exist_ok=True)
             try:
@@ -1414,6 +1419,7 @@ def postar_shorts(token, cfg, prod):
                 gh("issue", "comment", p["issue"].rstrip("/").split("/")[-1], "--body",
                    f"📱 **Short enviado:** https://youtube.com/shorts/{vid}\n\nFica público em "
                    f"{no_ar.strftime('%d/%m às %H:%M')} (horário de Brasília).")
+                gh("issue", "close", p["issue"].rstrip("/").split("/")[-1])
             except RuntimeError:
                 pass
 
@@ -1431,7 +1437,7 @@ def postar(cfg):
         log("Sem os secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN: postagem fica manual.")
         return
     prod = ler_json(ARQ_PROD, {})
-    reaplicar_capas(token, prod)
+    reaplicar_capas(token, prod, cfg)
     fila_post = sorted((p for p in prod.values() if p.get("status") == "pronto" and not p.get("youtube_id")),
                        key=lambda p: p["episodio"])
     if not fila_post:

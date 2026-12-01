@@ -341,5 +341,41 @@
  },
  "proximo": "deepseek-ai/deepseek-harness",
  "gerado_em": "2026-12-01",
- "palavras": 709
+ "palavras": 709,
+ "short": {
+  "titulo_youtube": "328 skills para o Claude Code num pacote só? Conheça o ECC",
+  "gancho": "Pare de repetir ordens para a IA",
+  "itens": [
+   "Agentes especialistas prontos",
+   "Regras que ficam salvas no projeto",
+   "Memória entre conversas"
+  ],
+  "falas": [
+   {
+    "texto": "Você também repete as mesmas ordens para a IA toda vez que abre uma conversa nova?",
+    "falado": "Você também repete as mesmas ordens para a I A toda vez que abre uma conversa nova?",
+    "mostra": null
+   },
+   {
+    "texto": "O ECC, com mais de 310 mil estrelas no GitHub, junta agentes especialistas prontos para o Claude Code.",
+    "falado": "O É Cê Cê, com mais de 310 mil estrelas no GitHub, junta agentes especialistas prontos para o Cláude Code.",
+    "mostra": null
+   },
+   {
+    "texto": "Ele traz skills e regras que ficam salvas no projeto, então o seu jeito de trabalhar não se perde.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "E guarda resumos do que vocês combinaram, para a próxima conversa já começar de onde parou.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com instalação e cuidados de segurança, está no canal. Segue lá: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ }
 }
