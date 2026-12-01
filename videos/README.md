@@ -10,7 +10,15 @@ Série do canal [IA para Pessoas](https://www.youtube.com/@iaparapessoas): um v�
 
 Para um episódio ir ao ar na hora, sem esperar as 06:00: `python3 scripts/video.py disparar --agora`, ou rode o workflow **Vídeos — renderizar** em Actions marcando *Publicar no YouTube assim que renderizar*.
 
-`produzidos.json` guarda o que já saiu: episódio, status (`roteiro` → `pronto`), release e issue.
+`produzidos.json` guarda o que já saiu: episódio, status (`roteiro` → `pronto`), release, issue e os números públicos de cada vídeo.
+
+## Short de cada episódio
+
+Com `short.ativo: true` no `config-videos.yml`, o roteiro ganha um campo `short` (gancho, até 3 itens e 3 a 7 falas, de 70 a 120 palavras). O workflow monta uma versão vertical 1080×1920 de 30 a 50 segundos com a mesma voz e a mesma identidade visual, anexa `short.mp4` ao release e envia ao YouTube agendado para `short.horario` (18:00) do mesmo dia, com o link do vídeo completo na descrição. Se o short falhar, o vídeo principal segue normalmente.
+
+## Números do canal
+
+A cada execução do workflow, `video.py postar` lê o feed público do canal (`canal.youtube_id`, sem chave nem escopo extra) e grava `views` e `curtidas` de cada episódio e de cada short em `produzidos.json`. O `proximo` repassa esses números em `ultimos_episodios`, e a tarefa do roteiro usa o estilo dos episódios que foram melhor. Para atualizar na mão: `python3 scripts/video.py estatisticas`.
 
 ## Postagem automática
 

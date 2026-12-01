@@ -160,6 +160,24 @@ def videos_relacionados(nome):
     return list(achados.values())[:8]
 
 
+def resumo_episodio(p):
+    """O que o roteiro de amanhã precisa saber de um episódio anterior, com os números públicos quando houver."""
+    out = {k: p.get(k) for k in ("episodio", "repo", "titulo", "abertura")}
+    if p.get("capa"):
+        out["capa"] = p["capa"]
+    no_ar = p.get("publicado_em") or p.get("agendado_para")
+    if no_ar:
+        try:
+            out["dias_no_ar"] = max(0, (dt.datetime.now(dt.timezone.utc)
+                                        - dt.datetime.fromisoformat(no_ar).astimezone(dt.timezone.utc)).days)
+        except ValueError:
+            pass
+    for k in ("views", "curtidas", "short_titulo", "short_views", "short_curtidas", "stats_em"):
+        if p.get(k) is not None:
+            out[k] = p[k]
+    return out
+
+
 def proximo(cfg, forcar=None):
     prod = ler_json(ARQ_PROD, {})
     itens = fila(cfg)
@@ -188,11 +206,13 @@ def proximo(cfg, forcar=None):
         "readme": baixar_readme(r["nome"]),
         "videos_relacionados": videos_relacionados(r["nome"]),
         "proximo_da_fila": {"nome": depois[0]["nome"], "resumo": (depois[1] or {}).get("resumo")} if depois[0] else None,
-        "ultimos_episodios": [{"episodio": p.get("episodio"), "repo": p.get("repo"), "titulo": p.get("titulo"),
-                               "abertura": p.get("abertura")} for p in ultimos],
+        "ultimos_episodios": [resumo_episodio(p) for p in ultimos],
         "limites": {"palavras_min": cfg["roteiro"]["palavras_min"], "palavras_max": cfg["roteiro"]["palavras_max"],
                     "tipos_de_cena": TIPOS},
     }
+    sh = cfg.get("short") or {}
+    if sh.get("ativo"):
+        saida["limites_short"] = {"palavras_min": sh.get("palavras_min", 70), "palavras_max": sh.get("palavras_max", 120)}
     salvar_json(ARQ_PROX, saida)
     log(f"Próximo: episódio {ep} — {r['nome']} ({fmt_estrelas(r.get('estrelas'))} estrelas, "
         f"{ranks[r['nome']]}º de {len(itens)}). README: {len(saida['readme'])} caracteres; "
@@ -285,7 +305,38 @@ def validar(rot, cfg, prox):
     lim = cfg["roteiro"]
     checa(lim["palavras_min"] <= palavras <= lim["palavras_max"],
           f"narração com {palavras} palavras; precisa ficar entre {lim['palavras_min']} e {lim['palavras_max']}")
+    if rot.get("short") is not None:
+        erros += validar_short(rot["short"], cfg)
     return erros, palavras
+
+
+def validar_short(sh, cfg):
+    erros = []
+
+    def checa(cond, msg):
+        if not cond:
+            erros.append("short: " + msg)
+
+    if not isinstance(sh, dict):
+        return ["short: precisa ser um objeto"]
+    checa(0 < len(sh.get("titulo_youtube", "")) <= 90, "titulo_youtube de 1 a 90 caracteres")
+    checa(0 < len(sh.get("gancho", "")) <= 42, "gancho de 1 a 42 caracteres")
+    itens = sh.get("itens") or []
+    checa(isinstance(itens, list) and len(itens) <= 3, "itens: de 0 a 3")
+    checa(all(0 < len(str(x)) <= 48 for x in itens), "itens com até 48 caracteres")
+    falas = norm_falas(sh.get("falas"))
+    sh["falas"] = falas
+    checa(3 <= len(falas) <= 7, "de 3 a 7 falas")
+    palavras = 0
+    for f in falas:
+        checa(10 <= len(f["texto"]) <= 320, "cada fala com 10 a 320 caracteres")
+        palavras += len(f["texto"].split())
+    for x in [sh.get("gancho", ""), sh.get("titulo_youtube", "")] + [f["texto"] + f["falado"] for f in falas] + itens:
+        checa(not RE_EMOJI.search(str(x)), "sem emoji")
+    lim = cfg.get("short") or {}
+    pmin, pmax = lim.get("palavras_min", 70), lim.get("palavras_max", 120)
+    checa(pmin <= palavras <= pmax, f"narração com {palavras} palavras; precisa ficar entre {pmin} e {pmax}")
+    return sorted(set(erros), key=erros.index)
 
 
 def salvar(arq, cfg):
@@ -307,7 +358,10 @@ def salvar(arq, cfg):
     salvar_json(destino, rot)
     prod = ler_json(ARQ_PROD, {})
     prod[nome] = {"episodio": ep, "repo": nome, "arquivo": str(destino.relative_to(RAIZ)), "status": "roteiro",
-                  "data": HOJE, "titulo": rot["titulo_youtube"], "abertura": rot["cenas"][0].get("titulo")}
+                  "data": HOJE, "titulo": rot["titulo_youtube"], "abertura": rot["cenas"][0].get("titulo"),
+                  "capa": rot.get("capa")}
+    if rot.get("short"):
+        prod[nome]["short_titulo"] = rot["short"]["titulo_youtube"]
     salvar_json(ARQ_PROD, prod)
     log(f"Roteiro salvo em {destino.relative_to(RAIZ)}: {palavras} palavras, "
         f"~{fmt_tempo(palavras / 2.5 + len(rot['cenas']) * 1.5)} de vídeo.")
@@ -653,10 +707,77 @@ class Pintor:
             y += tam + 10
         d.rectangle([62, y + 20, 262, y + 30], fill=p.cor("alerta"))
         y += 54
-        for ln in quebrar(d, capa.get("linha2", ""), fonte("bold", 66), 1100)[:2]:
-            d.text((60, y), ln, font=fonte("bold", 66), fill=p.cor("texto"))
-            y += 78
+        # linha2 numa linha só: diminui a letra até caber; se nem assim couber, usa 2 linhas menores
+        linha2, tam2 = capa.get("linha2", ""), 66
+        while d.textlength(linha2, font=fonte("bold", tam2)) > 1150 and tam2 > 48:
+            tam2 -= 2
+        linhas2 = quebrar(d, linha2, fonte("bold", tam2), 1150)
+        if len(linhas2) > 1:
+            tam2 = min(tam2, 50)
+            linhas2 = quebrar(d, linha2, fonte("bold", tam2), 1150)[:2]
+        espaco = 640 - y                                 # o nome do repositório fica em y = 670
+        while len(linhas2) * (tam2 + 12) > espaco and tam2 > 34:
+            tam2 -= 2
+        for ln in linhas2:
+            d.text((60, y), ln, font=fonte("bold", tam2), fill=p.cor("texto"))
+            y += tam2 + 12
         d.text((60, 670), r["repo"], font=fonte("semi", 34), fill=p.cor("suave"), anchor="lm")
+        return im
+
+    # ── short (vertical 1080×1920) ──
+    def short_quadro(self, estado, progresso=0.0):
+        """Quadro do short: gancho no topo, projeto no meio, itens que entram um por fala e,
+        no último estado, o convite para o vídeo completo. Tudo fora da faixa de baixo e da
+        coluna da direita, que o app do YouTube cobre com botões e título."""
+        r, sh = self.rot, self.rot["short"]
+        dados = r.get("dados") or {}
+        im = self.fundo()
+        d = self.ImageDraw.Draw(im, "RGBA")
+        canal = (self.cfg.get("canal") or {}).get("nome") or "Radar de IA"
+        x0, larg = 80, self.W - 80 - 140                 # 140 px livres à direita (botões do app)
+        d.rounded_rectangle([x0, 150, x0 + larg, 158], radius=4, fill=self.cor("borda"))
+        d.rounded_rectangle([x0, 150, x0 + max(8, larg * progresso), 158], radius=4, fill=self.cor("destaque"))
+        d.ellipse([x0, 196, x0 + 22, 218], fill=self.cor("destaque"))
+        d.text((x0 + 36, 207), f"{canal.upper()}  ·  EP. {r['episodio']:03d}", font=fonte("semi", 32),
+               fill=self.cor("suave"), anchor="lm")
+        gancho = sh.get("gancho", "").upper()             # gancho: 2 linhas grandes; 3 só se não couber
+        tam = 92
+        while tam > 66 and len(quebrar(d, gancho, fonte("bold", tam), larg)) > 2:
+            tam -= 4
+        linhas = quebrar(d, gancho, fonte("bold", tam), larg)
+        while len(linhas) > 3 and tam > 52:
+            tam -= 4
+            linhas = quebrar(d, gancho, fonte("bold", tam), larg)
+        y = 270
+        for ln in linhas[:3]:
+            d.text((x0, y), ln, font=fonte("bold", tam), fill=self.cor("destaque2"))
+            y += tam + 12
+        d.rectangle([x0 + 2, y + 18, x0 + 182, y + 28], fill=self.cor("alerta"))
+        y += 70
+        dono, nome = r["repo"].split("/", 1)
+        d.text((x0, y), f"{dono} /", font=fonte("semi", 44), fill=self.cor("suave"))
+        tn = 120
+        while d.textlength(nome, font=fonte("bold", tn)) > larg and tn > 56:
+            tn -= 6
+        d.text((x0 - 4, y + 52), nome, font=fonte("bold", tn), fill=self.cor("texto"))
+        y += 52 + tn + 34
+        x = self.pilula(d, x0, y, f"{fmt_estrelas(dados.get('estrelas'))} estrelas", fonte("semi", 36),
+                        self.cor("texto"), self.cor("painel"), estrela=True)
+        self.pilula(d, x + 16, y, f"#{r.get('rank')} do GitHub", fonte("semi", 36), self.cor("texto"),
+                    self.cor("painel"))
+        y += 110
+        itens = sh.get("itens") or []
+        if 0 < estado <= len(itens):                     # a legenda fica de y 1290 a 1480
+            self._cartoes(d, itens[:estado], x0, y, larg, 1250 - y, self.cor("destaque"))
+        elif estado > len(itens):                        # última fala: vídeo completo no canal
+            yc = y
+            handle = (self.cfg.get("canal") or {}).get("handle") or canal
+            d.rounded_rectangle([x0, yc, x0 + larg, yc + 170], radius=28, fill=self.cor("destaque", 46),
+                                outline=self.cor("destaque"), width=3)
+            d.text((x0 + 40, yc + 58), "Vídeo completo no canal", font=fonte("bold", 50), fill=self.cor("texto"),
+                   anchor="lm")
+            d.text((x0 + 40, yc + 122), f"{handle}  ·  um repositório por dia", font=fonte("semi", 34),
+                   fill=self.cor("suave"), anchor="lm")
         return im
 
 
@@ -721,7 +842,7 @@ def eventos_cena(c, info):
     return out
 
 
-def encode_segmento(destino, prev, atual, frames, trans):
+def encode_segmento(destino, prev, atual, frames, trans, tam=(W, H)):
     """Um arquivo por segmento: transição (quadros gerados) + o quadro final parado."""
     trans = min(trans, frames) if prev is not None else 0
     parado = frames - trans
@@ -734,7 +855,7 @@ def encode_segmento(destino, prev, atual, frames, trans):
         dados = b"".join(Image.blend(prev, atual, (k + 1) / (trans + 1)).tobytes() for k in range(trans))
         filtro = (f"[0:v]setsar=1[t];[1:v]format=rgb24,loop=-1:1,trim=end_frame={max(parado, 1)},"
                   f"setpts=N/{FPS}/TB,setsar=1[h];[t][h]concat=n=2:v=1,format=yuv420p[v]")
-        cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+        cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{tam[0]}x{tam[1]}",
                "-r", str(FPS), "-i", "pipe:0", "-framerate", str(FPS), "-i", str(png),
                "-filter_complex", filtro, "-map", "[v]", "-frames:v", str(frames)] + enc + [str(tmp)]
         rodar(cmd, entrada=dados)
@@ -822,13 +943,31 @@ def capitulos(rot, cenas):
     return caps
 
 
-def descricao_final(rot, caps, duracao):
+def link_inscricao(cfg):
+    handle = ((cfg or {}).get("canal") or {}).get("handle")
+    return f"https://www.youtube.com/{handle}?sub_confirmation=1" if handle else ""
+
+
+def episodio_anterior(ep):
+    """Link do episódio anterior já enviado ao YouTube, para quem chegou agora maratonar a série."""
+    prod = ler_json(ARQ_PROD, {})
+    ant = next((p for p in prod.values() if p.get("episodio") == ep - 1 and p.get("youtube")), None)
+    return (ant["youtube"], ant["repo"]) if ant else (None, None)
+
+
+def descricao_final(rot, caps, duracao, cfg=None):
     dados = rot.get("dados") or {}
-    linhas = [rot["descricao_youtube"].strip(), "",
-              f"🔗 Repositório: https://github.com/{rot['repo']}",
-              f"⭐ {fmt_estrelas(dados.get('estrelas'))} estrelas no GitHub em {fmt_data(rot.get('gerado_em'))} "
-              f"({rot.get('rank')}º entre {rot.get('total_fila')} repositórios de IA)",
-              f"📋 Ranking completo: https://github.com/{REPO}/blob/main/CATALOGO.md", ""]
+    linhas = [rot["descricao_youtube"].strip(), ""]
+    if link_inscricao(cfg):
+        linhas += [f"🔔 Um repositório de IA por dia, do mais estrelado para o menos. Inscreva-se: {link_inscricao(cfg)}", ""]
+    linhas += [f"🔗 Repositório: https://github.com/{rot['repo']}",
+               f"⭐ {fmt_estrelas(dados.get('estrelas'))} estrelas no GitHub em {fmt_data(rot.get('gerado_em'))} "
+               f"({rot.get('rank')}º entre {rot.get('total_fila')} repositórios de IA)",
+               f"📋 Ranking completo: https://github.com/{REPO}/blob/main/CATALOGO.md"]
+    url_ant, repo_ant = episodio_anterior(rot.get("episodio", 0))
+    if url_ant:
+        linhas.append(f"⏮️ Episódio anterior ({repo_ant}): {url_ant}")
+    linhas.append("")
     if len(caps) >= 3:
         linhas += ["Capítulos"] + [f"{fmt_tempo(t)} {n}" for t, n in caps] + [""]
     linhas += ["Narração com voz sintética. Roteiro feito com ajuda de IA a partir do repositório e da "
@@ -878,14 +1017,139 @@ def renderizar_um(arq, cfg, sem_voz=False):
     caps = capitulos(rot, cenas)
     meta = {"arquivo": str(Path(arq).relative_to(RAIZ)) if Path(arq).is_absolute() else str(arq),
             "repo": rot["repo"], "episodio": rot["episodio"], "titulo": rot["titulo_youtube"],
-            "descricao": descricao_final(rot, caps, dur), "tags": rot.get("tags", []),
+            "descricao": descricao_final(rot, caps, dur, cfg), "tags": rot.get("tags", []),
             "duracao": round(dur, 1), "capitulos": caps,
             "tamanho_mb": round((pasta / "video.mp4").stat().st_size / 1e6, 1)}
+    if rot.get("short") and (cfg.get("short") or {}).get("ativo"):
+        try:                                             # o short nunca segura o vídeo principal
+            meta["short"] = renderizar_short(rot, cfg, pasta, sem_voz)
+        except Exception as e:  # noqa: BLE001
+            log(f"Short não renderizado ({e}); o vídeo principal segue normalmente.")
     salvar_json(pasta / "meta.json", meta)
     if not sem_voz:
         shutil.rmtree(tmp)
     log(f"Pronto: {pasta / 'video.mp4'} — {fmt_tempo(dur)}, {meta['tamanho_mb']} MB, {len(lista)} segmentos.")
     return pasta
+
+
+SW, SH = 1080, 1920                     # short vertical
+
+
+def titulo_short(sh):
+    t = sh["titulo_youtube"].strip()
+    return t if "#short" in t.lower() or len(t) > 91 else f"{t} #shorts"
+
+
+def descricao_short(rot, cfg, url_longo=None):
+    sh = rot["short"]
+    dados = rot.get("dados") or {}
+    linhas = []
+    if url_longo:
+        linhas.append(f"▶️ Vídeo completo: {url_longo}")
+    linhas += [f"🔗 {rot['repo']} — {fmt_estrelas(dados.get('estrelas'))} estrelas, {rot.get('rank')}º entre os "
+               f"repositórios de IA mais estrelados do GitHub: https://github.com/{rot['repo']}"]
+    if link_inscricao(cfg):
+        linhas.append(f"🔔 Um repositório de IA por dia: {link_inscricao(cfg)}")
+    linhas += ["", "Narração com voz sintética; roteiro feito com ajuda de IA a partir da documentação oficial.", "",
+               " ".join(["#shorts"] + ["#" + re.sub(r"[^\w]", "", t) for t in rot.get("tags", [])[:2]])]
+    return "\n".join(linhas)
+
+
+def escrever_ass_short(blocos, destino):
+    """Legenda grande do short, no meio da tela (a faixa de baixo é coberta pelo app)."""
+    ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {SW}", f"PlayResY: {SH}", "WrapStyle: 2", "",
+           "[V4+ Styles]",
+           "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, "
+           "Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, "
+           "MarginL, MarginR, MarginV, Encoding",
+           "Style: Legenda,Inter SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H30000000,0,0,0,0,100,100,0,0,4,18,0,"
+           "2,80,160,440,1", "",
+           "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+    for a, b, txt in blocos:
+        texto_ass = "\\N".join(quebra_legenda(txt, 24))
+        ass.append(f"Dialogue: 0,{ts_ass(a)},{ts_ass(b)},Legenda,,0,0,0,,{texto_ass}")
+    destino.write_text("\n".join(ass) + "\n", encoding="utf-8")
+
+
+def renderizar_short(rot, cfg, pasta, sem_voz=False):
+    """Short vertical de 30 a 50 s: mesma voz e mesma identidade visual do episódio."""
+    sh = rot["short"]
+    tmp = pasta / "tmp_short"
+    tmp.mkdir(parents=True, exist_ok=True)
+    log("Short: narração…")
+    t, trechos, falas = 0.15, [], []                  # começa quase sem respiro: o gancho é a primeira coisa
+    for j, f in enumerate(norm_falas(sh["falas"])):
+        texto = f["falado"] or f["texto"]
+        pcm = silencio_estimado(texto) if sem_voz else narrar(texto, tmp / f"s{j:02d}.mp3", cfg)
+        dur = len(pcm) / 2 / SR
+        falas.append({**f, "ini": t, "fim": t + dur})
+        trechos.append((t, pcm))
+        t += dur + 0.22
+    total = t + 0.5
+    amostras = bytearray(int(total * SR) * 2)
+    for ini, pcm in trechos:
+        k = int(ini * SR) * 2
+        amostras[k:k + len(pcm)] = pcm
+    with wave.open(str(tmp / "narracao.wav"), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes(bytes(amostras))
+    n_itens = len(sh.get("itens") or [])
+    # estado k = itens visíveis: o item j entra na fala j+1; a última fala mostra o convite (n_itens + 1)
+    evs = [(0.0, 0)]
+    for j, f in enumerate(falas):
+        if j == len(falas) - 1 and len(falas) > 1:
+            estado = n_itens + 1
+        else:
+            estado = min(j, n_itens)
+        if estado != evs[-1][1]:
+            evs.append((max(f["ini"] - 0.12, evs[-1][0] + 0.3), estado))
+    pintor = Pintor(rot, cfg, SW, SH)
+    lista, prev = [], None
+    for k, (t0, estado) in enumerate(evs):
+        t1 = evs[k + 1][0] if k + 1 < len(evs) else total
+        f0, f1 = round(t0 * FPS), round(t1 * FPS)
+        if f1 - f0 <= 0:
+            continue
+        img = pintor.short_quadro(estado, progresso=t1 / total)
+        seg = tmp / f"q{k:03d}.mp4"
+        encode_segmento(seg, prev, img, f1 - f0, 8, (SW, SH))
+        lista.append(seg)
+        prev = img
+    (tmp / "lista.txt").write_text("".join(f"file '{p.name}'\n" for p in lista))
+    rodar(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(tmp / "lista.txt"),
+           "-c", "copy", str(tmp / "base.mp4")])
+    blocos = []
+    for f in falas:                                    # trechos curtos: a legenda vertical é estreita
+        palavras, atual, trechos_f = f["texto"].split(), [], []
+        for p in palavras:
+            if len(" ".join(atual + [p])) > 44 and atual:
+                trechos_f.append(" ".join(atual))
+                atual = []
+            atual.append(p)
+        if atual:
+            trechos_f.append(" ".join(atual))
+        soma = sum(len(x) for x in trechos_f) or 1
+        tt = f["ini"]
+        for x in trechos_f:
+            dd = (f["fim"] - f["ini"]) * len(x) / soma
+            blocos.append((tt, tt + dd, x))
+            tt += dd
+    escrever_ass_short(blocos, tmp / "legendas_short.ass")
+    fontsdir = next((str(Path(p).parent) for p in FONTES["semi"] if Path(p).exists()), "/usr/share/fonts")
+    final = pasta / "short.tmp.mp4"
+    rodar(["ffmpeg", "-y", "-v", "error", "-i", str(tmp / "base.mp4"), "-i", str(tmp / "narracao.wav"),
+           "-vf", f"ass={tmp / 'legendas_short.ass'}:fontsdir={fontsdir}", "-map", "0:v", "-map", "1:a",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", "-shortest", str(final)])
+    final.rename(pasta / "short.mp4")
+    dur = float(rodar(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                       str(pasta / "short.mp4")]).decode().strip())
+    if not sem_voz:
+        shutil.rmtree(tmp)
+    log(f"Short pronto: {pasta / 'short.mp4'} — {fmt_tempo(dur)}.")
+    return {"titulo": titulo_short(sh), "duracao": round(dur, 1)}
 
 
 def renderizar(arquivos, cfg, sem_voz=False):
@@ -916,7 +1180,8 @@ def publicar():
         notas = (f"**{meta['titulo']}**\n\nDuração: {fmt_tempo(meta['duracao'])} · {meta['tamanho_mb']} MB\n\n"
                  f"Título, descrição e tags estão na issue do episódio.")
         (pasta / "notas.md").write_text(notas, encoding="utf-8")
-        arquivos = [str(pasta / x) for x in ("video.mp4", "capa.jpg", "legendas.srt", "descricao.txt")]
+        arquivos = [str(pasta / x) for x in ("video.mp4", "capa.jpg", "legendas.srt", "descricao.txt", "short.mp4")
+                    if (pasta / x).exists()]
         try:
             gh("release", "view", tag)
             gh("release", "upload", tag, *arquivos, "--clobber")
@@ -937,7 +1202,10 @@ def publicar():
             "4. Publique na hora ou agende. Depois feche esta issue.", "",
             "### Título", "```", meta["titulo"], "```",
             "### Descrição", "```", meta["descricao"], "```",
-            "### Tags", "```", ", ".join(meta["tags"]), "```"])
+            "### Tags", "```", ", ".join(meta["tags"]), "```"]
+            + ([f"### Short ({fmt_tempo(meta['short']['duracao'])})",
+                f"[Baixar o short]({base}/short.mp4) · sobe sozinho como Short no fim do dia.", "```",
+                meta["short"]["titulo"], "```"] if meta.get("short") else []))
         (pasta / "issue.md").write_text(corpo, encoding="utf-8")
         try:
             gh("label", "create", "video-pronto", "--color", "7C9CFF", "--description", "Vídeo pronto para postar",
@@ -959,6 +1227,8 @@ def publicar():
         if meta["repo"] in prod:
             prod[meta["repo"]].update({"status": "pronto", "release": f"https://github.com/{REPO}/releases/tag/{tag}",
                                        "issue": url, "duracao": meta["duracao"], "renderizado_em": HOJE})
+            if meta.get("short"):
+                prod[meta["repo"]].update({"short_titulo": meta["short"]["titulo"], "short_pronto": True})
         salvar_json(ARQ_PROD, prod)
 
 
@@ -1056,10 +1326,106 @@ def reaplicar_capas(token, prod):
             break                                       # canal ainda não verificado: tenta no próximo dia
 
 
+def atualizar_estatisticas(cfg):
+    """Visualizações e curtidas de cada episódio e short, pelo feed público do canal (sem chave nem escopo extra).
+    O feed traz os 15 envios mais recentes; os números dos mais antigos ficam com o último valor lido."""
+    import xml.etree.ElementTree as ET
+    cid = ((cfg.get("canal") or {}).get("youtube_id") or "").strip()
+    if not cid:
+        return
+    req = urllib.request.Request(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}",
+                                 headers={"User-Agent": "Mozilla/5.0 (radar-github-50k)"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        raiz = ET.fromstring(r.read())
+    ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
+          "m": "http://search.yahoo.com/mrss/"}
+    numeros = {}
+    for e in raiz.findall("a:entry", ns):
+        vid = e.findtext("yt:videoId", "", ns)
+        st = e.find("m:group/m:community/m:statistics", ns)
+        nota = e.find("m:group/m:community/m:starRating", ns)
+        numeros[vid] = (int(st.get("views", 0)) if st is not None else None,
+                        int(nota.get("count", 0)) if nota is not None else None)
+    prod = ler_json(ARQ_PROD, {})
+    n = 0
+    for p in prod.values():
+        for campo, pref in (("youtube_id", ""), ("short_youtube_id", "short_")):
+            if p.get(campo) in numeros:
+                views, curt = numeros[p[campo]]
+                if views is not None:
+                    p[pref + "views"] = views
+                if curt is not None:
+                    p[pref + "curtidas"] = curt
+                p["stats_em"] = HOJE
+                n += 1
+    salvar_json(ARQ_PROD, prod)
+    log(f"Estatísticas: {n} vídeo(s) atualizados pelo feed do canal.")
+
+
+def postar_shorts(token, cfg, prod):
+    """Sobe o short de cada episódio já enviado, agendado para o horário de short do mesmo dia."""
+    sh_cfg = cfg.get("short") or {}
+    if not sh_cfg.get("ativo"):
+        return
+    tz = ZoneInfo("America/Sao_Paulo")
+    agora = dt.datetime.now(tz).replace(microsecond=0)
+    h, m = (int(x) for x in str(sh_cfg.get("horario", "18:00")).split(":"))
+    for p in sorted(prod.values(), key=lambda p: p.get("episodio", 0)):
+        if not p.get("youtube_id") or p.get("short_youtube_id") or not p.get("short_titulo") \
+                or p.get("short_falhas", 0) >= 3 or not p.get("agendado_para"):
+            continue
+        longo = dt.datetime.fromisoformat(p["agendado_para"]).astimezone(tz)
+        if agora - longo > dt.timedelta(days=2):        # short velho não sobe mais
+            continue
+        rot = ler_json(RAIZ / p["arquivo"]) or {}
+        if not rot.get("short"):
+            continue
+        pasta = DIR_SAIDA / Path(p["arquivo"]).stem
+        arq = pasta / "short.mp4"
+        if not arq.exists():
+            pasta.mkdir(parents=True, exist_ok=True)
+            try:
+                gh("release", "download", f"video-{p['episodio']:03d}", "-p", "short.mp4", "-D", str(pasta),
+                   "--clobber")
+            except RuntimeError:
+                log(f"Episódio {p['episodio']}: o release não tem short.mp4.")
+                continue
+        quando = longo.replace(hour=h, minute=m, second=0)
+        if quando <= longo:
+            quando = longo + dt.timedelta(hours=1)
+        publicar_em = quando if quando > agora + dt.timedelta(minutes=20) else None
+        meta = {"titulo": titulo_short(rot["short"]), "descricao": descricao_short(rot, cfg, p["youtube"]),
+                "tags": rot.get("tags", [])}
+        try:
+            vid = enviar_video(token, arq, meta, publicar_em)
+        except (urllib.error.HTTPError, urllib.error.URLError, KeyError) as e:
+            p["short_falhas"] = p.get("short_falhas", 0) + 1
+            salvar_json(ARQ_PROD, prod)
+            log(f"Short do episódio {p['episodio']} não subiu ({e}); tenta de novo na próxima execução.")
+            continue
+        no_ar = publicar_em or agora
+        p.update({"short_youtube_id": vid, "short_youtube": f"https://youtube.com/shorts/{vid}",
+                  "short_agendado_para": no_ar.isoformat()})
+        salvar_json(ARQ_PROD, prod)
+        log(f"Short do episódio {p['episodio']} enviado: https://youtube.com/shorts/{vid} — "
+            f"público em {no_ar.strftime('%d/%m às %H:%M')}")
+        if p.get("issue"):
+            try:
+                gh("issue", "comment", p["issue"].rstrip("/").split("/")[-1], "--body",
+                   f"📱 **Short enviado:** https://youtube.com/shorts/{vid}\n\nFica público em "
+                   f"{no_ar.strftime('%d/%m às %H:%M')} (horário de Brasília).")
+            except RuntimeError:
+                pass
+
+
 def postar(cfg):
     if not (cfg.get("postagem") or {}).get("ativa", False):
         log("Postagem automática desligada no config-videos.yml.")
         return
+    try:
+        atualizar_estatisticas(cfg)
+    except Exception as e:  # noqa: BLE001  (números são extra: nunca seguram a postagem)
+        log(f"Estatísticas não atualizadas ({e}).")
     token = token_youtube()
     if not token:
         log("Sem os secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN: postagem fica manual.")
@@ -1070,7 +1436,11 @@ def postar(cfg):
                        key=lambda p: p["episodio"])
     if not fila_post:
         log("Nada para postar.")
-        return
+    postar_episodios(token, cfg, prod, fila_post)
+    postar_shorts(token, cfg, prod)
+
+
+def postar_episodios(token, cfg, prod, fila_post):
     for p in fila_post:
         pasta = DIR_SAIDA / Path(p["arquivo"]).stem
         tag = f"video-{p['episodio']:03d}"
@@ -1119,7 +1489,7 @@ def main():
     global HOJE
     ap = argparse.ArgumentParser(description="Vídeos do Radar de IA")
     ap.add_argument("comando", choices=["proximo", "salvar", "disparar", "renderizar", "publicar", "postar",
-                                        "quadros"])
+                                        "quadros", "estatisticas"])
     ap.add_argument("args", nargs="*")
     ap.add_argument("--repo", help="proximo: força um repositório da fila")
     ap.add_argument("--sem-voz", action="store_true", help="renderizar sem narração (teste local)")
@@ -1141,6 +1511,8 @@ def main():
         publicar()
     elif a.comando == "postar":
         postar(cfg)
+    elif a.comando == "estatisticas":
+        atualizar_estatisticas(cfg)
     elif a.comando == "quadros":                     # prévia: um quadro por estado de cada cena
         rot = ler_json(a.args[0])
         pasta = Path(a.args[1] if len(a.args) > 1 else DIR_TMP / "quadros")
@@ -1150,6 +1522,10 @@ def main():
             n = len(itens_da_cena(c)) + (1 if c["tipo"] == "encerramento" else 0)
             p.desenhar(c, i, len(rot["cenas"]), n).convert("RGB").save(pasta / f"cena{i + 1:02d}.jpg", quality=90)
         p.capa().convert("RGB").save(pasta / "capa.jpg", quality=90)
+        if rot.get("short"):
+            ps = Pintor(rot, cfg, SW, SH)
+            for k in range(len(rot["short"].get("itens") or []) + 2):
+                ps.short_quadro(k, (k + 1) / 5).convert("RGB").save(pasta / f"short{k}.jpg", quality=90)
         log(f"Quadros em {pasta}")
 
 

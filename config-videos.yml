@@ -11,6 +11,16 @@
 canal:
   nome: "IA para Pessoas"       # aparece na abertura, no encerramento e na capa
   chamada_final: "Se inscreva para acompanhar o ranking inteiro, do mais estrelado para o menos."
+  handle: "@iaparapessoas"      # link de inscrição na descrição e assinatura do short
+  youtube_id: "UCSGT7mLonjwwBnndrRQYutg"   # usado para ler as visualizações pelo feed público (sem chave)
+
+# Short vertical (30 a 50 s) de cada episódio, no mesmo dia, para trazer gente nova ao canal.
+# O roteiro só ganha o campo "short" quando isto está ativo.
+short:
+  ativo: true
+  horario: "18:00"              # o vídeo longo sai às 06:00; o short, no fim do dia (Brasília)
+  palavras_min: 70
+  palavras_max: 120
 
 postagem:
   ativa: true                   # posta sozinho quando os secrets YT_* existem no GitHub (veja videos/README.md)
