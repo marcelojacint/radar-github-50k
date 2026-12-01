@@ -77,9 +77,18 @@
   "episodio": 5,
   "repo": "affaan-m/ECC",
   "arquivo": "videos/roteiros/005-ecc.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-01",
   "titulo": "328 skills, 72 agentes e MEMÓRIA para a sua IA de código | ECC",
-  "abertura": "Cansado de repetir as mesmas ordens para a IA?"
+  "abertura": "Cansado de repetir as mesmas ordens para a IA?",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-005",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/8",
+  "duracao": 275.6,
+  "renderizado_em": "2026-12-01",
+  "youtube_id": "shL4g6-RaDw",
+  "youtube": "https://youtu.be/shL4g6-RaDw",
+  "agendado_para": "2026-12-01T06:00:00-03:00",
+  "postado_em": "2026-12-01",
+  "capa_ok": true
  }
 }
