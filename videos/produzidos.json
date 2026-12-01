@@ -16,7 +16,10 @@
   "agendado_para": "2026-11-27T18:00:00-03:00",
   "postado_em": "2026-11-27",
   "publicado_em": "2026-11-27T13:10:00-03:00",
-  "capa_ok": true
+  "capa_ok": true,
+  "views": 10,
+  "curtidas": 2,
+  "stats_em": "2026-12-01"
  },
  "openclaw/openclaw": {
   "episodio": 2,
@@ -34,8 +37,11 @@
   "youtube": "https://youtu.be/d8aMuxhGdUg",
   "agendado_para": "2026-11-28T11:11:50-03:00",
   "postado_em": "2026-11-28",
-  "capa_ok": false,
-  "publicado_em": "2026-11-28T11:11:50-03:00"
+  "capa_ok": true,
+  "publicado_em": "2026-11-28T11:11:50-03:00",
+  "views": 13,
+  "curtidas": 1,
+  "stats_em": "2026-12-01"
  },
  "mattpocock/skills": {
   "episodio": 3,
@@ -53,7 +59,10 @@
   "youtube": "https://youtu.be/pkN8BECw4ac",
   "agendado_para": "2026-11-29T06:00:00-03:00",
   "postado_em": "2026-11-29",
-  "capa_ok": false
+  "capa_ok": true,
+  "views": 5,
+  "curtidas": 2,
+  "stats_em": "2026-12-01"
  },
  "obra/superpowers": {
   "episodio": 4,
@@ -71,13 +80,16 @@
   "youtube": "https://youtu.be/MXTP5mevSMM",
   "agendado_para": "2026-11-30T06:00:00-03:00",
   "postado_em": "2026-11-30",
-  "capa_ok": false
+  "capa_ok": true,
+  "views": 1,
+  "curtidas": 1,
+  "stats_em": "2026-12-01"
  },
  "affaan-m/ECC": {
   "episodio": 5,
   "repo": "affaan-m/ECC",
   "arquivo": "videos/roteiros/005-ecc.json",
-  "status": "roteiro",
+  "status": "pronto",
   "data": "2026-12-01",
   "titulo": "328 skills, 72 agentes e MEMÓRIA para a sua IA de código | ECC",
   "abertura": "Cansado de repetir as mesmas ordens para a IA?",
@@ -89,7 +101,14 @@
   "youtube": "https://youtu.be/shL4g6-RaDw",
   "agendado_para": "2026-12-01T06:00:00-03:00",
   "postado_em": "2026-12-01",
-  "capa_ok": false,
-  "short_titulo": "328 skills para o Claude Code num pacote só? Conheça o ECC"
+  "capa_ok": true,
+  "short_titulo": "328 skills para o Claude Code num pacote só? Conheça o ECC #shorts",
+  "short_pronto": true,
+  "views": 0,
+  "curtidas": 0,
+  "stats_em": "2026-12-01",
+  "short_youtube_id": "iPIC01v5GKk",
+  "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
+  "short_agendado_para": "2026-12-01T18:00:00-03:00"
  }
 }
