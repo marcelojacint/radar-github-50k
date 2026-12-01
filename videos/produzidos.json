@@ -72,5 +72,14 @@
   "agendado_para": "2026-11-30T06:00:00-03:00",
   "postado_em": "2026-11-30",
   "capa_ok": true
+ },
+ "affaan-m/ECC": {
+  "episodio": 5,
+  "repo": "affaan-m/ECC",
+  "arquivo": "videos/roteiros/005-ecc.json",
+  "status": "roteiro",
+  "data": "2026-12-01",
+  "titulo": "328 skills, 72 agentes e MEMÓRIA para a sua IA de código | ECC",
+  "abertura": "Cansado de repetir as mesmas ordens para a IA?"
  }
 }

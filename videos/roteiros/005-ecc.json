@@ -1,0 +1,345 @@
+{
+ "repo": "affaan-m/ECC",
+ "titulo_youtube": "328 skills, 72 agentes e MEMÓRIA para a sua IA de código | ECC",
+ "descricao_youtube": "Você também repete as mesmas instruções para a IA toda vez que abre uma conversa nova? O ECC, com mais de 310 mil estrelas no GitHub, junta agentes especialistas, skills, hooks, regras e memória num pacote só para o Claude Code, o Codex e outros agentes de código. Neste vídeo você entende o que vem na caixa, como instalar, os comandos do dia a dia e os cuidados de segurança antes de usar.",
+ "tags": [
+  "ECC",
+  "ECC Claude Code",
+  "Claude Code",
+  "Claude",
+  "agentes de IA",
+  "skills para agentes",
+  "inteligência artificial",
+  "programação com IA",
+  "AgentShield",
+  "memória para IA",
+  "hooks Claude Code",
+  "Codex"
+ ],
+ "capa": {
+  "linha1": "Turbine seu Claude Code",
+  "linha2": "328 skills e 72 agentes num pacote"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Cansado de repetir as mesmas ordens para a IA?",
+   "subtitulo": "ECC: agentes, skills, memória e segurança para o Claude Code, o Codex e outros",
+   "falas": [
+    {
+     "texto": "Planeje antes. Escreva os testes. Revise. Lembre do que a gente combinou ontem. Você também repete essas ordens para a IA toda vez que abre uma conversa nova?",
+     "falado": "Planeje antes. Escreva os testes. Revise. Lembre do que a gente combinou ontem. Você também repete essas ordens para a I A toda vez que abre uma conversa nova?",
+     "mostra": null
+    },
+    {
+     "texto": "O ECC quer acabar com isso: você instala o processo uma vez e ele passa a fazer parte do seu agente.",
+     "falado": "O É Cê Cê quer acabar com isso: você instala o processo uma vez e ele passa a fazer parte do seu agente.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele é o número 5 entre os repositórios de IA mais estrelados do GitHub, com mais de 310 mil estrelas.",
+     "falado": "Ele é o número 5 entre os repositórios de I A mais estrelados do GitHub, com mais de 310 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Hoje você vê o que vem na caixa, como instalar, os comandos do dia a dia e os cuidados antes de usar.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que vem na caixa",
+   "itens": [
+    "72 agentes: especialistas em planejar, revisar, consertar o build e segurança",
+    "328 skills: receitas prontas de testes, pesquisa, documentação e mais",
+    "Hooks: verificações automáticas que rodam fora da conversa",
+    "Regras: o padrão que a IA segue sempre, por linguagem",
+    "Memória entre sessões e o AgentShield, um verificador de segurança"
+   ],
+   "falas": [
+    {
+     "texto": "Primeiro: o ECC não é uma IA nova, e sim um pacote para o seu agente de código, a IA que mexe nos arquivos do projeto.",
+     "falado": "Primeiro: o É Cê Cê não é uma I A nova, e sim um pacote para o seu agente de código, a I A que mexe nos arquivos do projeto.",
+     "mostra": null
+    },
+    {
+     "texto": "São 72 agentes, especialistas de uma função só: um planeja, outro revisa, outro conserta o projeto quando ele não compila.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "E 328 skills, receitas de instruções para testes, pesquisa ou documentação. A IA só abre a receita quando a tarefa pede.",
+     "falado": "E 328 skills, receitas de instruções para testes, pesquisa ou documentação. A I A só abre a receita quando a tarefa pede.",
+     "mostra": 1
+    },
+    {
+     "texto": "Os hooks são como um sensor de presença: disparam sozinhos quando a IA edita um arquivo, por exemplo, e conferem se está tudo certo.",
+     "falado": "Os rúks são como um sensor de presença: disparam sozinhos quando a I A edita um arquivo, por exemplo, e conferem se está tudo certo.",
+     "mostra": 2
+    },
+    {
+     "texto": "As regras são o manual da casa, que a IA segue sempre, separadas por linguagem.",
+     "falado": "As regras são o manual da casa, que a I A segue sempre, separadas por linguagem.",
+     "mostra": 3
+    },
+    {
+     "texto": "E ainda memória entre sessões e o AgentShield, que procura brechas de segurança na configuração do próprio agente.",
+     "falado": "E ainda memória entre sessões e o Êidjent Xíld, que procura brechas de segurança na configuração do próprio agente.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Sem um sistema x com o ECC",
+   "esquerda": {
+    "titulo": "Sem um sistema",
+    "itens": [
+     "O plano se perde no histórico da conversa",
+     "A mesma IA escreve e revisa o próprio código",
+     "Memória é guardar a conversa inteira"
+    ]
+   },
+   "direita": {
+    "titulo": "Com o ECC",
+    "itens": [
+     "O plano vira um documento que você edita",
+     "Um revisor de cabeça fresca procura erros",
+     "Resumos e instintos aprendidos com o uso"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Qual a diferença na prática? Sem um sistema, o plano combinado se perde no histórico da conversa.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "A mesma IA que escreveu o código revisa, com os mesmos pontos cegos. E memória vira guardar a conversa inteira.",
+     "falado": "A mesma I A que escreveu o código revisa, com os mesmos pontos cegos. E memória vira guardar a conversa inteira.",
+     "mostra": 2
+    },
+    {
+     "texto": "Com o ECC, o plano vira um documento que você confere antes de qualquer código.",
+     "falado": "Com o É Cê Cê, o plano vira um documento que você confere antes de qualquer código.",
+     "mostra": 3
+    },
+    {
+     "texto": "Quem revisa é um agente que começa do zero, como um colega de fora que enxerga o que passou batido.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "E a memória guarda o essencial: resumos das sessões e instintos, padrões aprendidos com o seu uso.",
+     "falado": "",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como instalar",
+   "linhas": [
+    "# Precisa de Node.js 18+, Git e Claude Code 2.1+",
+    "$ npx ecc-universal@2.2.3 setup",
+    "# Ou, dentro do Claude Code, como plugin:",
+    "$ /plugin marketplace add https://github.com/affaan-m/ECC",
+    "$ /plugin install ecc@ecc",
+    "# Escolha um caminho só, não os dois"
+   ],
+   "falas": [
+    {
+     "texto": "Você precisa do Node JS 18 ou mais novo, o motor que roda programas em JavaScript, além do Git e do Claude Code.",
+     "falado": "Você precisa do Node J S 18 ou mais novo, o motor que roda programas em Djáva Scrípt, além do Guít e do Cláude Côud.",
+     "mostra": 0
+    },
+    {
+     "texto": "O caminho recomendado é este comando: um assistente pergunta onde instalar e quão rígidas devem ser as verificações.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Ou instale direto no Claude Code, como plugin, uma extensão como as do navegador.",
+     "falado": "Ou instale direto no Cláude Côud, como plugin, uma extensão como as do navegador.",
+     "mostra": 4
+    },
+    {
+     "texto": "Só não faça os dois. Funciona também no Codex, no Cursor e em outros, mas o suporte mais completo é no Claude Code.",
+     "falado": "Só não faça os dois. Funciona também no Códex, no Cúrsor e em outros, mas o suporte mais completo é no Cláude Côud.",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "No dia a dia",
+   "linhas": [
+    "# Planejar algo novo",
+    "$ /ecc:plan \"Adicionar login com Google\"",
+    "# Revisar o código que acabou de escrever",
+    "$ /code-review",
+    "# Consertar o build quebrado",
+    "$ /build-fix",
+    "# Fechar o dia e continuar depois",
+    "$ /save-session",
+    "$ /resume-session"
+   ],
+   "falas": [
+    {
+     "texto": "Instalado, e agora? Comece pelo que precisa, não pelo catálogo inteiro. Algo novo? Peça um plano.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Escreveu código? Peça uma revisão, feita por um agente com o contexto limpo.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "O projeto parou de compilar? Tem um comando só para consertar o build.",
+     "falado": "O projeto parou de compilar? Tem um comando só para consertar o bíld.",
+     "mostra": 5
+    },
+    {
+     "texto": "No fim do dia, salve a sessão e retome amanhã de onde parou. É aqui que aquela repetição do começo some.",
+     "falado": "",
+     "mostra": 8
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Atenção",
+   "texto": "Instale só pelos canais oficiais: o repositório affaan-m/ECC, o pacote ecc-universal no npm e o site ecc.tools.",
+   "falas": [
+    {
+     "texto": "Um alerta que o próprio autor coloca no topo da página: cópias de terceiros não são revisadas e podem conter programas maliciosos.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Instale só pelo repositório oficial, pelo pacote ecc-universal no npm ou pelo site ecc.tools.",
+     "falado": "Instale só pelo repositório oficial, pelo pacote é cê cê iunivérsal no N P M ou pelo site é cê cê ponto túls.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Antes de instalar",
+   "itens": [
+    "É enorme: comece pelo perfil mínimo e adote por partes",
+    "Hooks executam scripts no seu computador: entenda antes de ativar",
+    "Mais agentes trabalhando gastam mais do seu plano ou da API",
+    "Fora do Claude Code, o suporte ainda é beta ou experimental",
+    "Código aberto e grátis; o ECC Pro, pago, é opcional"
+   ],
+   "falas": [
+    {
+     "texto": "Mais cuidados. O ECC é enorme, e o que você instala ocupa a janela de contexto, a memória de curto prazo da IA. Comece pelo perfil mínimo.",
+     "falado": "Mais cuidados. O É Cê Cê é enorme, e o que você instala ocupa a janela de contexto, a memória de curto prazo da I A. Comece pelo perfil mínimo.",
+     "mostra": 0
+    },
+    {
+     "texto": "Os hooks executam scripts no seu computador, e o instalador pede a sua decisão antes de ativá-los. Leia o que cada um faz.",
+     "falado": "Os rúks executam scripts no seu computador, e o instalador pede a sua decisão antes de ativá-los. Leia o que cada um faz.",
+     "mostra": 1
+    },
+    {
+     "texto": "Vários agentes trabalhando ao mesmo tempo consomem mais do seu plano ou do crédito de API.",
+     "falado": "Vários agentes trabalhando ao mesmo tempo consomem mais do seu plano ou do crédito de A P I.",
+     "mostra": 2
+    },
+    {
+     "texto": "Fora do Claude Code, no Cursor ou no OpenCode, por exemplo, o suporte ainda é beta ou experimental.",
+     "falado": "Fora do Cláude Côud, no Cúrsor ou no Ôupen Côud, por exemplo, o suporte ainda é beta ou experimental.",
+     "mostra": 3
+    },
+    {
+     "texto": "E o código é aberto e grátis. O ECC Pro, pago, é opcional, para repositórios privados.",
+     "falado": "E o código é aberto e grátis. O É Cê Cê Pró, pago, é opcional, para repositórios privados.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha técnica",
+   "falas": [
+    {
+     "texto": "Na ficha: criado em janeiro de 2026, com menos de um ano de vida e código novo ontem mesmo. Versão atual: 2.2.3.",
+     "falado": "Na ficha: criado em janeiro de 2026, com menos de um ano de vida e código novo ontem mesmo. Versão atual: dois ponto dois ponto três.",
+     "mostra": null
+    },
+    {
+     "texto": "Licença MIT, que permite até uso comercial, quase 46 mil forks e, segundo a página, um único mantenedor publicando novidades toda semana.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "O que levar deste vídeo",
+   "itens": [
+    "Uma caixa de ferramentas para agentes de código",
+    "Agentes, skills, hooks, regras e memória",
+    "Planeja, testa, revisa e lembra o que importa",
+    "Instale só pelos canais oficiais",
+    "Comece pequeno e acompanhe o gasto"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o ECC é uma caixa de ferramentas para o seu agente, para você parar de repetir instruções.",
+     "falado": "Resumindo: o É Cê Cê é uma caixa de ferramentas para o seu agente, para você parar de repetir instruções.",
+     "mostra": 0
+    },
+    {
+     "texto": "Agentes, skills, hooks, regras e memória, para a IA planejar, testar, revisar e lembrar do que importa.",
+     "falado": "Agentes, skills, rúks, regras e memória, para a I A planejar, testar, revisar e lembrar do que importa.",
+     "mostra": 2
+    },
+    {
+     "texto": "Instale só pelos canais oficiais, comece pequeno e acompanhe o gasto.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "Amanhã, às seis da manhã, vem o DeepSeek Harness, um ambiente para agentes de IA em que tudo é plugin, peça por peça. Hoje você turbinou o seu agente; amanhã, vê outro jeito de montar um. Até lá!",
+     "falado": "Amanhã, às seis da manhã, vem o Dípsíc Rárness, um ambiente para agentes de I A em que tudo é plugin, peça por peça. Hoje você turbinou o seu agente; amanhã, vê outro jeito de montar um. Até lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "episodio": 5,
+ "rank": 5,
+ "total_fila": 373,
+ "dados": {
+  "nome": "affaan-m/ECC",
+  "descricao": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+  "estrelas": 313218,
+  "forks": 45988,
+  "linguagem": "JavaScript",
+  "licenca": "MIT",
+  "topicos": [
+   "ai-agents",
+   "anthropic",
+   "claude",
+   "claude-code",
+   "developer-tools",
+   "llm",
+   "mcp",
+   "productivity"
+  ],
+  "homepage": "https://ecc.tools",
+  "criado_em": "2026-01-18",
+  "ultimo_push": "2026-11-30",
+  "url": "https://github.com/affaan-m/ECC"
+ },
+ "proximo": "deepseek-ai/deepseek-harness",
+ "gerado_em": "2026-12-01",
+ "palavras": 709
+}
