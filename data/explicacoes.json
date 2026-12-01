@@ -241,12 +241,14 @@
  },
  "101033179": {
   "categoria": "Design e interfaces com IA",
+  "categoria_geral": "Frontend e UI",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "Sem commits há 2 anos — verifique se ainda é mantido.",
   "por_que_importa": "",
-  "resumo": "The Inter font family",
-  "segmentos": []
+  "resumo": "Família de fontes Inter, tipografia open source pensada para interfaces de tela.",
+  "segmentos": [],
+  "traduzido": true
  },
  "1010681419": {
   "categoria": "Aprendizado de IA",
@@ -1837,13 +1839,15 @@
  },
  "110216866": {
   "categoria": "Outros",
+  "categoria_geral": "Apps prontos e self-hosted",
   "foco": false,
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "daily.dev is the personalized developer news feed and community. Get the best tech content from all over the web in your browser new tab or on mobile. Free and open source.",
-  "segmentos": []
+  "resumo": "Feed de notícias e comunidade para desenvolvedores, com conteúdo técnico personalizado na nova aba do navegador ou no celular.",
+  "segmentos": [],
+  "traduzido": true
  },
  "1103012935": {
   "categoria": "Frameworks de agentes e orquestração",
@@ -2188,12 +2192,14 @@
  },
  "112150776": {
   "categoria": "Outros",
+  "categoria_geral": "Frontend e UI",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "A simpler site generator. Transforms a directory of templates (of varying types) into HTML.",
-  "segmentos": []
+  "resumo": "Gerador de sites estáticos simples (antigo Eleventy) que transforma uma pasta de templates de vários tipos em HTML.",
+  "segmentos": [],
+  "traduzido": true
  },
  "11225014": {
   "categoria": "Dados e Bancos de dados",
@@ -3246,12 +3252,14 @@
  },
  "115857954": {
   "categoria": "Outros",
+  "categoria_geral": "Aprendizado e listas de recursos",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": ":books: 《Go语言高级编程》开源图书，涵盖CGO、Go汇编语言、RPC实现、Protobuf插件实现、Web框架实现、分布式系统等高阶主题(完稿)",
-  "segmentos": []
+  "resumo": "Livro open source de Go avançado, cobrindo CGO, assembly em Go, RPC, plugins de Protobuf, frameworks web e sistemas distribuídos.",
+  "segmentos": [],
+  "traduzido": true
  },
  "1158588224": {
   "categoria": "Modelos, inferência e gateways",
@@ -3948,12 +3956,14 @@
  },
  "11829145": {
   "categoria": "Outros",
+  "categoria_geral": "Frontend e UI",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "A rich text editor for everyday writing",
-  "segmentos": []
+  "resumo": "Editor de texto rico (WYSIWYG) para a escrita do dia a dia, da Basecamp.",
+  "segmentos": [],
+  "traduzido": true
  },
  "1183325896": {
   "categoria": "Skills e configurações para agentes",
@@ -5969,12 +5979,14 @@
  },
  "131212638": {
   "categoria": "Outros",
+  "categoria_geral": "Sistemas operacionais e infraestrutura",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "Application Kernel for Containers",
-  "segmentos": []
+  "resumo": "Kernel de aplicação que isola containers com uma camada de sandbox entre o app e o kernel do Linux.",
+  "segmentos": [],
+  "traduzido": true
  },
  "13124802": {
   "categoria": "Outros",
@@ -7145,6 +7157,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1437814166": {
+  "categoria": "Outros",
+  "categoria_geral": "Apps prontos e self-hosted",
+  "foco": false,
+  "gerado_em": "2026-12-01",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Gerenciador de downloads multiplataforma escrito do zero em Rust, com suporte a torrents, links magnet, playlists e vídeos.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "143822069": {
   "categoria": "Aprendizado de IA",
   "categoria_geral": "Aprendizado e listas de recursos",
@@ -7428,12 +7452,14 @@
  },
  "148496687": {
   "categoria": "Outros",
+  "categoria_geral": "Aprendizado e listas de recursos",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "Sem commits há 3 anos — verifique se ainda é mantido.",
   "por_que_importa": "",
-  "resumo": "一个涵盖六个专栏：Spring Boot 2.X、Spring Cloud、Spring Cloud Alibaba、Dubbo、分布式消息队列、分布式事务的仓库。希望胖友小手一抖，右上角来个 Star，感恩 1024",
-  "segmentos": []
+  "resumo": "Laboratórios e exemplos de Spring Boot, Spring Cloud, Spring Cloud Alibaba, Dubbo, filas de mensagens e transações distribuídas.",
+  "segmentos": [],
+  "traduzido": true
  },
  "148641954": {
   "categoria": "Outros",
@@ -9315,12 +9341,14 @@
  },
  "186309296": {
   "categoria": "Aprendizado de IA",
+  "categoria_geral": "Aprendizado e listas de recursos",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "Sem commits há 3 anos — verifique se ainda é mantido.",
   "por_que_importa": "",
-  "resumo": "🎮 A step-by-step guide to implementing SSAO, depth of field, lighting, normal mapping, and more for your 3D game.",
-  "segmentos": []
+  "resumo": "Guia passo a passo para implementar efeitos de shader em jogos 3D, como SSAO, profundidade de campo, iluminação e normal mapping.",
+  "segmentos": [],
+  "traduzido": true
  },
  "1863329": {
   "categoria": "Backend e APIs",
@@ -10048,12 +10076,14 @@
  },
  "201454051": {
   "categoria": "Aprendizado de IA",
+  "categoria_geral": "Aprendizado e listas de recursos",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "Sem commits há 2 anos — verifique se ainda é mantido.",
   "por_que_importa": "",
-  "resumo": "A curated list of awesome things related to HarmonyOS. 华为鸿蒙操作系统。",
-  "segmentos": []
+  "resumo": "Lista curada de recursos sobre o HarmonyOS, sistema operacional da Huawei.",
+  "segmentos": [],
+  "traduzido": true
  },
  "201570219": {
   "categoria": "Outros",
@@ -10481,12 +10511,14 @@
  },
  "211381291": {
   "categoria": "Outros",
+  "categoria_geral": "Mobile e Desktop",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency.",
-  "segmentos": []
+  "resumo": "Driver de loopback de áudio para macOS que passa o som de um aplicativo para outro sem latência extra.",
+  "segmentos": [],
+  "traduzido": true
  },
  "212037775": {
   "categoria": "MCP, ferramentas e integrações",
@@ -11288,12 +11320,14 @@
  },
  "23044617": {
   "categoria": "Outros",
+  "categoria_geral": "Frontend e UI",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "Sem commits há 3 anos — verifique se ainda é mantido.",
   "por_que_importa": "",
-  "resumo": "Simple animation libraries for delightful user interfaces",
-  "segmentos": []
+  "resumo": "Bibliotecas simples de animação em JavaScript para interfaces, com interpolação, física e suporte a CSS e SVG.",
+  "segmentos": [],
+  "traduzido": true
  },
  "230660669": {
   "categoria": "Outros",
@@ -12138,12 +12172,14 @@
  },
  "254327261": {
   "categoria": "Outros",
+  "categoria_geral": "Segurança",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "Sandboxie Plus & Classic",
-  "segmentos": []
+  "resumo": "Sandbox para Windows que roda programas isolados do sistema, nas versões Plus e Classic.",
+  "segmentos": [],
+  "traduzido": true
  },
  "254832799": {
   "categoria": "Segurança",
@@ -12784,12 +12820,14 @@
  },
  "276279192": {
   "categoria": "Outros",
+  "categoria_geral": "Aprendizado e listas de recursos",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "Sem commits há 3 anos — verifique se ainda é mantido.",
   "por_que_importa": "",
-  "resumo": "汇总各大互联网公司容易考察的高频leetcode题🔥",
-  "segmentos": []
+  "resumo": "Compilação das questões do LeetCode mais cobradas em entrevistas das grandes empresas de internet.",
+  "segmentos": [],
+  "traduzido": true
  },
  "277168957": {
   "categoria": "Treino e frameworks de ML",
@@ -14420,12 +14458,14 @@
  },
  "3282": {
   "categoria": "Outros",
+  "categoria_geral": "Ferramentas de desenvolvimento",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "A tree explorer plugin for vim.",
-  "segmentos": []
+  "resumo": "Plugin do Vim que mostra um explorador de arquivos em árvore.",
+  "segmentos": [],
+  "traduzido": true
  },
  "328349603": {
   "categoria": "RAG e processamento de documentos",
@@ -14610,12 +14650,14 @@
  },
  "33352201": {
   "categoria": "Outros",
+  "categoria_geral": "Backend e APIs",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "gRPC to JSON proxy generator following the gRPC HTTP spec",
-  "segmentos": []
+  "resumo": "Gerador de proxy que expõe serviços gRPC como API REST/JSON, seguindo a especificação HTTP do gRPC e gerando OpenAPI.",
+  "segmentos": [],
+  "traduzido": true
  },
  "334110599": {
   "categoria": "Outros",
@@ -14956,12 +14998,14 @@
  },
  "347404990": {
   "categoria": "Outros",
+  "categoria_geral": "Apps prontos e self-hosted",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "支持 Python3、JavaScript、Shell、Typescript 的定时任务管理平台（Timed task management platform supporting Python3, JavaScript, Shell, Typescript）",
-  "segmentos": []
+  "resumo": "Plataforma de gerenciamento de tarefas agendadas que roda scripts em Python, JavaScript, Shell e TypeScript.",
+  "segmentos": [],
+  "traduzido": true
  },
  "34757182": {
   "categoria": "Outros",
@@ -16858,12 +16902,14 @@
  },
  "448045": {
   "categoria": "Outros",
+  "categoria_geral": "Ferramentas de desenvolvimento",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "The PHP Unit Testing framework.",
-  "segmentos": []
+  "resumo": "Framework de testes unitários para PHP.",
+  "segmentos": [],
+  "traduzido": true
  },
  "44838949": {
   "categoria": "Linguagens e runtimes",
@@ -16931,12 +16977,14 @@
  },
  "450143450": {
   "categoria": "Outros",
+  "categoria_geral": "Outros",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "🚀 免费订阅地址，🚀 免费节点，🚀 6小时更新一次，共享节点，节点质量高可用，完全免费。免费clash订阅地址，免费翻墙、免费科学上网、免费梯子、免费ss/v2ray/trojan节点、谷歌商店、翻墙梯子。🚀 Free subscription address, 🚀 Free node, 🚀 Updated every 6 hours, shared node, high-quality node availability, completely free. Free clash subscription address, free ss/v2ray/trojan node.",
-  "segmentos": []
+  "resumo": "Lista de assinaturas e nós de proxy gratuitos (Clash, V2Ray, Trojan) atualizada periodicamente para contornar bloqueios de internet.",
+  "segmentos": [],
+  "traduzido": true
  },
  "45055693": {
   "categoria": "Outros",
@@ -17236,12 +17284,14 @@
  },
  "46622323": {
   "categoria": "Outros",
+  "categoria_geral": "Aprendizado e listas de recursos",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "Examples of how to do query, style, dom, ajax, event etc like jQuery with plain javascript.",
-  "segmentos": []
+  "resumo": "Exemplos de como fazer seleção, estilos, manipulação do DOM, Ajax e eventos em JavaScript puro, sem jQuery.",
+  "segmentos": [],
+  "traduzido": true
  },
  "46629305": {
   "categoria": "Outros",
@@ -18791,12 +18841,14 @@
  },
  "538663825": {
   "categoria": "Outros",
+  "categoria_geral": "Frontend e UI",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "💌 Build and send emails using React",
-  "segmentos": []
+  "resumo": "Biblioteca para criar e enviar e-mails usando componentes React.",
+  "segmentos": [],
+  "traduzido": true
  },
  "538746": {
   "categoria": "Outros",
@@ -20339,13 +20391,15 @@
  },
  "611305072": {
   "categoria": "Outros",
+  "categoria_geral": "Outros",
   "foco": false,
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "Use ChatGPT to summarize the arXiv papers. 全流程加速科研，利用chatgpt进行论文全文总结+专业翻译+润色+审稿+审稿回复",
-  "segmentos": []
+  "resumo": "Ferramenta que usa o ChatGPT para resumir, traduzir, revisar e responder a revisões de artigos científicos do arXiv.",
+  "segmentos": [],
+  "traduzido": true
  },
  "61137153": {
   "categoria": "Outros",
@@ -22885,12 +22939,14 @@
  },
  "69798748": {
   "categoria": "Aprendizado de IA",
+  "categoria_geral": "Aprendizado e listas de recursos",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "Sem commits há 2 anos — verifique se ainda é mantido.",
   "por_que_importa": "",
-  "resumo": "🛠️⚡ Step-by-step tutorial to build a modern JavaScript stack.",
-  "segmentos": []
+  "resumo": "Tutorial passo a passo para montar uma stack moderna de JavaScript do zero.",
+  "segmentos": [],
+  "traduzido": true
  },
  "698041": {
   "categoria": "Outros",
@@ -23422,12 +23478,14 @@
  },
  "72103891": {
   "categoria": "Outros",
+  "categoria_geral": "Aprendizado e listas de recursos",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "全栈工程师培训材料",
-  "segmentos": []
+  "resumo": "Material de treinamento para engenheiros full stack.",
+  "segmentos": [],
+  "traduzido": true
  },
  "7212645": {
   "categoria": "Outros",
@@ -26205,12 +26263,14 @@
  },
  "86733463": {
   "categoria": "Outros",
+  "categoria_geral": "DevOps e Cloud",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "Faster way to switch between clusters and namespaces in kubectl",
-  "segmentos": []
+  "resumo": "Ferramentas de linha de comando (kubectx e kubens) para alternar rapidamente entre clusters e namespaces no kubectl.",
+  "segmentos": [],
+  "traduzido": true
  },
  "8681349": {
   "categoria": "IA e Machine Learning",
@@ -26353,12 +26413,14 @@
  },
  "877521380": {
   "categoria": "Outros",
+  "categoria_geral": "Outros",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "Sem descrição no GitHub.",
-  "segmentos": []
+  "resumo": "Repositório com o whitepaper (documento técnico em LaTeX) da Unicity Network.",
+  "segmentos": [],
+  "traduzido": true
  },
  "88011908": {
   "categoria": "Aprendizado e listas de recursos",
@@ -28211,12 +28273,14 @@
  },
  "976731654": {
   "categoria": "Outros",
+  "categoria_geral": "Ferramentas de desenvolvimento",
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "An extremely fast Python type checker and language server, written in Rust.",
-  "segmentos": []
+  "resumo": "Verificador de tipos e servidor de linguagem para Python, extremamente rápido e escrito em Rust, da Astral.",
+  "segmentos": [],
+  "traduzido": true
  },
  "976921297": {
   "categoria": "IA e Machine Learning",

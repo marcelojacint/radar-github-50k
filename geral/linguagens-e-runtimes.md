@@ -1,18 +1,18 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 30/11/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 01/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [golang/go](https://github.com/golang/go) | 140 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,6 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
-| [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 111,9 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
-| [denoland/deno](https://github.com/denoland/deno) | 109 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
-| [python/cpython](https://github.com/python/cpython) | 78,4 mil | Python | A linguagem de programação Python (CPython). |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,7 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
+| [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
+| [python/cpython](https://github.com/python/cpython) | 78,5 mil | Python | A linguagem de programação Python (CPython). |
 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,6 mil | Swift | A linguagem de programação Swift. |
 | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 67,1 mil | Python | Coleção de acessos a modelos de linguagem sem custo, por meio de provedores de terceiros. |
 | [FuelLabs/sway](https://github.com/FuelLabs/sway) | 61,3 mil | Rust | Linguagem para escrever contratos inteligentes confiáveis e eficientes. |
-| [typst/typst](https://github.com/typst/typst) | 57,5 mil | Rust | Typst: sistema de composição de documentos baseado em marcação, poderoso e fácil de aprender. |
+| [typst/typst](https://github.com/typst/typst) | 57,6 mil | Rust | Typst: sistema de composição de documentos baseado em marcação, poderoso e fácil de aprender. |
 | [JetBrains/kotlin](https://github.com/JetBrains/kotlin) | 53,7 mil | Kotlin | A linguagem de programação Kotlin. |
 | [charlax/professional-programming](https://github.com/charlax/professional-programming) | 51,7 mil | Python | Coleção de recursos de aprendizado para engenheiros de software curiosos. |
 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49,3 mil | Julia | A linguagem de programação Julia, voltada a computação numérica de alto desempenho. |
@@ -21,10 +21,10 @@ Atualizado em 30/11/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [php/php-src](https://github.com/php/php-src) | 41,9 mil | C | O interpretador da linguagem PHP. |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | 41,7 mil | LLVM | Coleção de tecnologias modulares de compiladores e toolchain (LLVM). |
 | [vlang/v](https://github.com/vlang/v) | 38,2 mil | V | Linguagem compilada simples, rápida e segura para software de fácil manutenção. |
-| [raysan5/raylib](https://github.com/raysan5/raylib) | 35,8 mil | C | Biblioteca simples e fácil para programar videogames em C. |
+| [raysan5/raylib](https://github.com/raysan5/raylib) | 35,9 mil | C | Biblioteca simples e fácil para programar videogames em C. |
 | [nothings/stb](https://github.com/nothings/stb) | 35,1 mil | C | Bibliotecas de arquivo único e domínio público para C/C++. |
 | [carbon-language/carbon-lang](https://github.com/carbon-language/carbon-lang) | 34 mil | C++ | Repositório principal da linguagem experimental Carbon. |
-| [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 33,8 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
+| [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 33,9 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
 | [meta/folly](https://github.com/meta/folly) | 30,6 mil | C++ | Biblioteca C++ open source desenvolvida e usada pelo Facebook. |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | 30,2 mil | Java | Conjunto de utilitários para Java. |
 | [gabime/spdlog](https://github.com/gabime/spdlog) | 29,9 mil | C++ | Biblioteca de logging rápida para C++. |
