@@ -190,6 +190,27 @@
   "url": "https://youtu.be/6qQN_xW_0rc",
   "views": 5546
  },
+ "7gGMPFzQXl0": {
+  "area": "Testes e QA",
+  "canal": "Automation Testing with Joe Colantonio",
+  "canal_id": "UC1IuOajCAtHvLyZgkIK47dQ",
+  "duracao_s": 2307,
+  "entrada": "2026-12-01",
+  "fontes": [
+   "busca \"ai test automation playwright\""
+  ],
+  "id": "7gGMPFzQXl0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Trata de um ponto cego comum: teste gerado por IA também precisa de verificação para servir de rede de segurança.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Joe Colantonio conversa com Donovan Brady sobre como garantir a qualidade de testes escritos por agentes de código.",
+  "titulo": "Your Coding Agent Wrote the Test. Who Checks It?",
+  "titulo_pt": "Seu agente de código escreveu o teste. Quem confere?",
+  "url": "https://youtu.be/7gGMPFzQXl0",
+  "views": 1241
+ },
  "7lx_yNe7LSQ": {
   "area": "Engenharia e produtividade",
   "canal": "Sam Natale",
@@ -358,6 +379,27 @@
   "url": "https://youtu.be/BrbSt579BP4",
   "views": 3354
  },
+ "CPFzXqnxIfk": {
+  "area": "Arquitetura de software",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-01",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "CPFzXqnxIfk",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Mostra problemas reais de agentes em produção em larga escala e práticas concretas para torná-los confiáveis.",
+  "publicado": "2026-11-30",
+  "repo": "",
+  "resumo": "Lições da implantação do conjunto interno de agentes da Netflix para mais de 10 mil funcionários: por que só conectar ferramentas via MCP não resolve quem é dono dos dados nem métricas ambíguas, e como usar controle de acesso por papel, avaliações de regressão, integração contínua e critérios para resolver conflitos entre fontes.",
+  "titulo": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
+  "titulo_pt": "Além do MCP: lições da Netflix ao levar agentes para a empresa toda — Utkarsh Shrivastava",
+  "url": "https://youtu.be/CPFzXqnxIfk",
+  "views": 164
+ },
  "D5bQKp5_7Tc": {
   "area": "Design e UI/UX",
   "canal": "Eric Tech",
@@ -420,6 +462,48 @@
   "titulo_pt": "Seu juiz de LLM também alucina — Brian Kennedy (ZoomInfo)",
   "url": "https://youtu.be/DQwcuXgAIA0",
   "views": 1150
+ },
+ "FwcvrWEldKI": {
+  "area": "Backend e APIs",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2026-12-01",
+  "fontes": [
+   "canal Better Stack"
+  ],
+  "id": "FwcvrWEldKI",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a entender um padrão de arquitetura para processos longos e críticos, como pagamentos e pedidos, sem cobrança duplicada nem pedido perdido.",
+  "publicado": "2026-11-28",
+  "repo": "temporalio/temporal",
+  "resumo": "Explica como o Temporal retoma workflows a partir do último passo concluído, sem colunas de status nem cron jobs, e como funcionam a execução durável e o replay, partindo do exemplo de um pagamento interrompido pela queda do servidor.",
+  "titulo": "How Netflix Cut Crashes To Almost Zero (Temporal)",
+  "titulo_pt": "Temporal: execução durável para código que sobrevive a falhas",
+  "url": "https://youtu.be/FwcvrWEldKI",
+  "views": 38289
+ },
+ "I2uKGtp57r8": {
+  "area": "Engenharia e produtividade",
+  "canal": "Cole Medin",
+  "canal_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+  "duracao_s": null,
+  "entrada": "2026-12-01",
+  "fontes": [
+   "canal @ColeMedin"
+  ],
+  "id": "I2uKGtp57r8",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Traz lições de uma migração real feita com agentes de código que valem para qualquer projeto grande construído com IA.",
+  "publicado": "2026-11-30",
+  "repo": "",
+  "resumo": "Analisa como a Anthropic usou o Claude Code e uma fábrica de software com IA para migrar uma parte crítica da sua infraestrutura de Python para Rust: por que a fábrica foi necessária, como ela funciona e as lições aprendidas.",
+  "titulo": "How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)",
+  "titulo_pt": "Como a Anthropic usou o Claude Code para migrar infraestrutura de Python para Rust",
+  "url": "https://youtu.be/I2uKGtp57r8",
+  "views": 3564
  },
  "ICLA157JrpM": {
   "area": "Engenharia e produtividade",
@@ -612,6 +696,27 @@
   "url": "https://youtu.be/TvsF67C2F54",
   "views": 48577
  },
+ "U8Acw5RftHk": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": 1004,
+  "entrada": "2026-12-01",
+  "fontes": [
+   "busca \"claude code português\""
+  ],
+  "id": "U8Acw5RftHk",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra em português como o fluxo /ship se comporta num projeto real antes de você adotá-lo.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Testa o Claude Ship, recurso do Claude Code que abre pull requests e revisa código sozinho, num projeto de encurtador de links.",
+  "titulo": "Claude Ship IS HERE! Claude Code now opens PRs and reviews code by itself (/ship)",
+  "titulo_pt": "Claude Ship na prática: Claude Code abrindo PRs e revisando código (/ship)",
+  "url": "https://youtu.be/U8Acw5RftHk",
+  "views": 6941
+ },
  "VsPfCtHwNQQ": {
   "area": "Engenharia e produtividade",
   "canal": "DevOps Toolbox",
@@ -787,6 +892,27 @@
   "url": "https://youtu.be/h4tHDFCPmQE",
   "views": 543065
  },
+ "jHnQycWHW-s": {
+  "area": "DevOps e infraestrutura",
+  "canal": "NetworkChuck",
+  "canal_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+  "duracao_s": 1541,
+  "entrada": "2026-12-01",
+  "fontes": [
+   "busca \"awesome mcp servers\" (repo punkpeye/awesome-mcp-servers)"
+  ],
+  "id": "jHnQycWHW-s",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Útil para quem quer manter o código e o fluxo de trabalho com agentes em infraestrutura própria.",
+  "publicado": null,
+  "repo": "go-gitea/gitea",
+  "resumo": "Mostra como hospedar o próprio servidor Git como alternativa ao GitHub e conectar o Claude Code pelo servidor MCP oficial do Gitea, para que o agente trabalhe em issues e abra pull requests num servidor próprio.",
+  "titulo": "you need to self-host Github RIGHT NOW!!",
+  "titulo_pt": "Gitea auto-hospedado com Claude Code via MCP",
+  "url": "https://youtu.be/jHnQycWHW-s",
+  "views": 238126
+ },
  "mU8WKII1gpk": {
   "area": "Engenharia e produtividade",
   "canal": "NetworkChuck and Matt Pocock",
@@ -832,6 +958,49 @@
   "url": "https://youtu.be/n_jqdTLrMFA",
   "views": 55654
  },
+ "r64_O3DTVms": {
+  "area": "Engenharia e produtividade",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2026-12-01",
+  "fontes": [
+   "canal Better Stack"
+  ],
+  "id": "r64_O3DTVms",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Útil para quem trabalha com vários agentes em paralelo e quer organizar sessões locais e remotas num só lugar.",
+  "publicado": "2026-11-21",
+  "repo": "herdrdev/herdr",
+  "resumo": "Apresenta o app desktop do Herdr, que roda Claude Code e Codex lado a lado, mantém agentes ativos em uma máquina remota via SSH e muda a própria interface, até para um quadro Kanban, com um prompt.",
+  "titulo": "Herdr Desktop Is The Most Customizable Agent Orchestrator",
+  "titulo_pt": "Herdr Desktop: orquestrador de agentes de código personalizável",
+  "url": "https://youtu.be/r64_O3DTVms",
+  "views": 109662
+ },
+ "uzf5HXtZUEc": {
+  "area": "Frontend",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2026-12-01",
+  "fontes": [
+   "canal Better Stack",
+   "busca \"ai coding agent\""
+  ],
+  "id": "uzf5HXtZUEc",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra na prática como guias de boas práticas melhoram o HTML e a acessibilidade do código gerado pelo agente.",
+  "publicado": "2026-11-30",
+  "repo": "GoogleChrome/modern-web-guidance",
+  "resumo": "Testa o Modern Web Guidance 1.0, plugin da equipe do Chrome com mais de 200 guias para agentes de código, construindo o mesmo accordion no Claude Code com e sem o plugin. Com o plugin, o componente usa details/summary, abre e fecha sem JavaScript e corrige dois erros de acessibilidade.",
+  "titulo": "Google Just Fixed AI-Written Frontend Code (Modern Web Guidance)",
+  "titulo_pt": "Modern Web Guidance no Claude Code: frontend melhor com o plugin do Chrome",
+  "url": "https://youtu.be/uzf5HXtZUEc",
+  "views": 42731
+ },
  "vbQeG1-kQcM": {
   "area": "Backend e APIs",
   "canal": "kintu",
@@ -852,5 +1021,47 @@
   "titulo_pt": "Firecrawl local como raspador web para agentes",
   "url": "https://youtu.be/vbQeG1-kQcM",
   "views": 8943
+ },
+ "xhvt1cfPS68": {
+  "area": "Arquitetura de software",
+  "canal": "n8n",
+  "canal_id": "UCiHVTkJtWSdc9N3h0nUGWLg",
+  "duracao_s": 526,
+  "entrada": "2026-12-01",
+  "fontes": [
+   "busca \"n8n ai agent\" (repo n8n-io/n8n)"
+  ],
+  "id": "xhvt1cfPS68",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ajuda a decidir com critério onde um agente compensa e onde uma automação determinística resolve melhor.",
+  "publicado": null,
+  "repo": "n8n-io/n8n",
+  "resumo": "Segunda aula do curso de agentes de IA para iniciantes do n8n, sobre quando resolver uma tarefa com um agente de IA e quando um workflow é a melhor escolha.",
+  "titulo": "When to Use an Agent vs Workflow (n8n Agents Course 2/7)",
+  "titulo_pt": "Agente ou workflow? Quando usar cada um no n8n (curso de agentes 2/7)",
+  "url": "https://youtu.be/xhvt1cfPS68",
+  "views": 4976
+ },
+ "xky0HQS6fu4": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Gao Dalie (高達烈)",
+  "canal_id": "UC6P5WCWjqhhXVFBqbJHNxyw",
+  "duracao_s": 501,
+  "entrada": "2026-12-01",
+  "fontes": [
+   "busca \"ai agent reverse engineering\" (repo morluto/rea)"
+  ],
+  "id": "xky0HQS6fu4",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Apresenta um projeto do radar para analisar o funcionamento de aplicações com agentes, útil em segurança e em sistemas sem documentação.",
+  "publicado": null,
+  "repo": "morluto/rea",
+  "resumo": "Guia sobre o Reverse Engineer Anything (rea), ferramenta que usa agentes de IA para explorar e entender como um software funciona.",
+  "titulo": "Forget Claude Code: Reverse Engineer Anything 10x Better (Full Guide)",
+  "titulo_pt": "REA: engenharia reversa de software com agentes de IA",
+  "url": "https://youtu.be/xky0HQS6fu4",
+  "views": 5734
  }
 }

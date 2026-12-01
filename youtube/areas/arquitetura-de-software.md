@@ -1,6 +1,26 @@
 # 🎬 Arquitetura de software
 
-5 vídeo(s) · atualizado em 30/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+7 vídeo(s) · atualizado em 01/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Agente ou workflow? Quando usar cada um no n8n (curso de agentes 2/7)](https://youtu.be/xhvt1cfPS68)
+**n8n** · 9 min · 🇺🇸 inglês · iniciante · 5 mil views
+
+Segunda aula do curso de agentes de IA para iniciantes do n8n, sobre quando resolver uma tarefa com um agente de IA e quando um workflow é a melhor escolha.
+
+**Por que assistir:** Ajuda a decidir com critério onde um agente compensa e onde uma automação determinística resolve melhor.
+
+Repositório relacionado: [n8n-io/n8n](https://github.com/n8n-io/n8n)
+
+---
+
+### [Além do MCP: lições da Netflix ao levar agentes para a empresa toda — Utkarsh Shrivastava](https://youtu.be/CPFzXqnxIfk)
+**AI Engineer** · 30/11/2026 · 🇺🇸 inglês · avançado · 164 views
+
+Lições da implantação do conjunto interno de agentes da Netflix para mais de 10 mil funcionários: por que só conectar ferramentas via MCP não resolve quem é dono dos dados nem métricas ambíguas, e como usar controle de acesso por papel, avaliações de regressão, integração contínua e critérios para resolver conflitos entre fontes.
+
+**Por que assistir:** Mostra problemas reais de agentes em produção em larga escala e práticas concretas para torná-los confiáveis.
+
+---
 
 ### [15 padrões de design para agentes de IA em produção](https://youtu.be/Tujwm2CRCd0)
 **Dr. Maryam Miradi** · 40 min · 🇺🇸 inglês · intermediário · 6 mil views

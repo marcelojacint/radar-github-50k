@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**40 vídeos** no catálogo · atualizado em 30/11/2026 · 22 canais seguidos
+**50 vídeos** no catálogo · atualizado em 01/12/2026 · 24 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 5 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 17 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 7 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 20 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 2 vídeo(s)
-- [Frontend](areas/frontend.md) — 0 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 3 vídeo(s)
+- [Frontend](areas/frontend.md) — 1 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 4 vídeo(s)
 - [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 2 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 1 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 5 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 5 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 2 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 6 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 6 vídeo(s)
 
 ## Últimos que entraram
+
+### [Seu agente de código escreveu o teste. Quem confere?](https://youtu.be/7gGMPFzQXl0)
+**Automation Testing with Joe Colantonio** · 38 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Joe Colantonio conversa com Donovan Brady sobre como garantir a qualidade de testes escritos por agentes de código.
+
+**Por que assistir:** Trata de um ponto cego comum: teste gerado por IA também precisa de verificação para servir de rede de segurança.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Claude Ship na prática: Claude Code abrindo PRs e revisando código (/ship)](https://youtu.be/U8Acw5RftHk)
+**Matheus Battisti - Hora de Codar** · 17 min · 🇧🇷 português · iniciante · 7 mil views
+
+Testa o Claude Ship, recurso do Claude Code que abre pull requests e revisa código sozinho, num projeto de encurtador de links.
+
+**Por que assistir:** Mostra em português como o fluxo /ship se comporta num projeto real antes de você adotá-lo.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Gitea auto-hospedado com Claude Code via MCP](https://youtu.be/jHnQycWHW-s)
+**NetworkChuck** · 26 min · 🇺🇸 inglês · intermediário · 238 mil views
+
+Mostra como hospedar o próprio servidor Git como alternativa ao GitHub e conectar o Claude Code pelo servidor MCP oficial do Gitea, para que o agente trabalhe em issues e abra pull requests num servidor próprio.
+
+**Por que assistir:** Útil para quem quer manter o código e o fluxo de trabalho com agentes em infraestrutura própria.
+
+Repositório relacionado: [go-gitea/gitea](https://github.com/go-gitea/gitea) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [Agente ou workflow? Quando usar cada um no n8n (curso de agentes 2/7)](https://youtu.be/xhvt1cfPS68)
+**n8n** · 9 min · 🇺🇸 inglês · iniciante · 5 mil views
+
+Segunda aula do curso de agentes de IA para iniciantes do n8n, sobre quando resolver uma tarefa com um agente de IA e quando um workflow é a melhor escolha.
+
+**Por que assistir:** Ajuda a decidir com critério onde um agente compensa e onde uma automação determinística resolve melhor.
+
+Repositório relacionado: [n8n-io/n8n](https://github.com/n8n-io/n8n) · Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [REA: engenharia reversa de software com agentes de IA](https://youtu.be/xky0HQS6fu4)
+**Gao Dalie (高達烈)** · 8 min · 🇺🇸 inglês · intermediário · 6 mil views
+
+Guia sobre o Reverse Engineer Anything (rea), ferramenta que usa agentes de IA para explorar e entender como um software funciona.
+
+**Por que assistir:** Apresenta um projeto do radar para analisar o funcionamento de aplicações com agentes, útil em segurança e em sistemas sem documentação.
+
+Repositório relacionado: [morluto/rea](https://github.com/morluto/rea) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [Além do MCP: lições da Netflix ao levar agentes para a empresa toda — Utkarsh Shrivastava](https://youtu.be/CPFzXqnxIfk)
+**AI Engineer** · 30/11/2026 · 🇺🇸 inglês · avançado · 164 views
+
+Lições da implantação do conjunto interno de agentes da Netflix para mais de 10 mil funcionários: por que só conectar ferramentas via MCP não resolve quem é dono dos dados nem métricas ambíguas, e como usar controle de acesso por papel, avaliações de regressão, integração contínua e critérios para resolver conflitos entre fontes.
+
+**Por que assistir:** Mostra problemas reais de agentes em produção em larga escala e práticas concretas para torná-los confiáveis.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Como a Anthropic usou o Claude Code para migrar infraestrutura de Python para Rust](https://youtu.be/I2uKGtp57r8)
+**Cole Medin** · 30/11/2026 · 🇺🇸 inglês · avançado · 4 mil views
+
+Analisa como a Anthropic usou o Claude Code e uma fábrica de software com IA para migrar uma parte crítica da sua infraestrutura de Python para Rust: por que a fábrica foi necessária, como ela funciona e as lições aprendidas.
+
+**Por que assistir:** Traz lições de uma migração real feita com agentes de código que valem para qualquer projeto grande construído com IA.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Modern Web Guidance no Claude Code: frontend melhor com o plugin do Chrome](https://youtu.be/uzf5HXtZUEc)
+**Better Stack** · 30/11/2026 · 🇺🇸 inglês · intermediário · 43 mil views
+
+Testa o Modern Web Guidance 1.0, plugin da equipe do Chrome com mais de 200 guias para agentes de código, construindo o mesmo accordion no Claude Code com e sem o plugin. Com o plugin, o componente usa details/summary, abre e fecha sem JavaScript e corrige dois erros de acessibilidade.
+
+**Por que assistir:** Mostra na prática como guias de boas práticas melhoram o HTML e a acessibilidade do código gerado pelo agente.
+
+Repositório relacionado: [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) · Área: [Frontend](areas/frontend.md)
+
+---
+
+### [Temporal: execução durável para código que sobrevive a falhas](https://youtu.be/FwcvrWEldKI)
+**Better Stack** · 28/11/2026 · 🇺🇸 inglês · intermediário · 38 mil views
+
+Explica como o Temporal retoma workflows a partir do último passo concluído, sem colunas de status nem cron jobs, e como funcionam a execução durável e o replay, partindo do exemplo de um pagamento interrompido pela queda do servidor.
+
+**Por que assistir:** Ajuda a entender um padrão de arquitetura para processos longos e críticos, como pagamentos e pedidos, sem cobrança duplicada nem pedido perdido.
+
+Repositório relacionado: [temporalio/temporal](https://github.com/temporalio/temporal) · Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Herdr Desktop: orquestrador de agentes de código personalizável](https://youtu.be/r64_O3DTVms)
+**Better Stack** · 21/11/2026 · 🇺🇸 inglês · intermediário · 110 mil views
+
+Apresenta o app desktop do Herdr, que roda Claude Code e Codex lado a lado, mantém agentes ativos em uma máquina remota via SSH e muda a própria interface, até para um quadro Kanban, com um prompt.
+
+**Por que assistir:** Útil para quem trabalha com vários agentes em paralelo e quer organizar sessões locais e remotas num só lugar.
+
+Repositório relacionado: [herdrdev/herdr](https://github.com/herdrdev/herdr) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
 
 ### [llama.cpp 1.0: o que melhorou e onde ainda perde](https://youtu.be/1IxyDY94vLE)
 **Kai** · 27 min · 🇺🇸 inglês · avançado · 60 mil views
@@ -235,116 +345,6 @@ Rafael Quintanilha testa o novo aplicativo do Google Antigravity, compara com o 
 Brian Kennedy mostra uma auditoria de 500 passos de um agente em produção em que o juiz de LLM acertou só 65% das vezes, por confiar no relato do agente em vez do resultado das ferramentas. A correção foi trocar a pergunta única "está bom?" por sete perguntas de sim ou não.
 
 **Por que assistir:** Método concreto para avaliar agentes em produção sem confiar cegamente no LLM que faz o papel de juiz.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Claude Code com e sem skills de web design](https://youtu.be/85Avki4ihNE)
-**Create With AI** · 11 min · 🇺🇸 inglês · iniciante · 58 mil views
-
-O autor dá ao Claude Code o mesmo briefing de site duas vezes, primeiro sem skills e depois com três skills de web design, entre elas a Taste Skill, e compara os resultados.
-
-**Por que assistir:** Mostra lado a lado o quanto skills de design mudam a interface gerada pelo agente.
-
-Repositório relacionado: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · Área: [Design e UI/UX](areas/design-e-ui-ux.md)
-
----
-
-### [Code Mode do Claude Code: menos tokens por tarefa](https://youtu.be/8Ofrox5ycgQ)
-**Matheus Battisti - Hora de Codar** · 24 min · 🇧🇷 português · intermediário · 17 mil views
-
-Matheus Battisti explica o Code Mode, modo do Claude Code em que o agente escreve um pequeno código para acionar as ferramentas em vez de chamá-las uma a uma, reduzindo o consumo de tokens.
-
-**Por que assistir:** Explicação em português de um recurso que corta o custo de tokens em tarefas com muitas ferramentas.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Dando poderes de programação ao agente Hermes](https://youtu.be/BDdy1MamCfE)
-**Wanderloots** · 30 min · 🇺🇸 inglês · intermediário · 78 mil views
-
-Wanderloots mostra como deu capacidade de programar ao agente Hermes para montar um sistema próprio sem recomeçar do zero cada vez que surge um novo 'melhor' agente de código.
-
-**Por que assistir:** Ideias para montar um fluxo com agentes que sobrevive à troca constante de ferramentas.
-
-Repositório relacionado: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Playwright MCP explicado: automatize o navegador com IA](https://youtu.be/QCR7WXzQRN0)
-**Java Techie** · 14 min · 🇺🇸 inglês · iniciante · 12 mil views
-
-Java Techie apresenta o servidor Playwright MCP e mostra como usá-lo para automatizar interações no navegador e fazer testes ponta a ponta de aplicações web.
-
-**Por que assistir:** Introdução prática para dar ao agente de IA controle do navegador em testes E2E.
-
-Repositório relacionado: [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) · Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Testando o Open Code Review, revisor de código open source](https://youtu.be/VsPfCtHwNQQ)
-**DevOps Toolbox** · 14 min · 🇺🇸 inglês · intermediário · 46 mil views
-
-DevOps Toolbox coloca o Open Code Review à prova para ver se ele encontra bugs de verdade, melhora a revisão de PRs e substitui ferramentas pagas de revisão com IA.
-
-**Por que assistir:** Avaliação na prática de uma alternativa open source para revisão automática de pull requests.
-
-Repositório relacionado: [alibaba/open-code-review](https://github.com/alibaba/open-code-review) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Como programar com IA na prática, com Matt Pocock](https://youtu.be/mU8WKII1gpk)
-**NetworkChuck and Matt Pocock** · 2h03 · 🇺🇸 inglês · intermediário · 666 mil views
-
-Em pouco mais de duas horas, NetworkChuck e Matt Pocock tratam de como programar com IA na prática.
-
-**Por que assistir:** Matt Pocock, educador de TypeScript e autor de skills populares para agentes de código, é uma boa referência de fluxo de trabalho com IA.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Apps de IA com Oracle, .NET e EF Core 11](https://youtu.be/8vxdOlv-n9g)
-**dotnet** · 20/11/2026 · 🇺🇸 inglês · intermediário · 2 mil views
-
-Demonstra o suporte do EF Core 11 a VECTOR_SEARCH() e a índices vetoriais no Oracle AI Database 26ai, o conector Vector Store integrado ao Microsoft Agent Framework e o acesso de menor privilégio para agentes.
-
-**Por que assistir:** Mostra busca vetorial para RAG direto pelo EF Core, sem sair do .NET.
-
-Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [Repensando microsserviços com Orleans](https://youtu.be/Sj6tz0lZNm8)
-**dotnet** · 20/11/2026 · 🇺🇸 inglês · avançado · 3 mil views
-
-Com base em backends de jogos e outros serviços, a palestra mostra como o Orleans separa a estrutura da aplicação da topologia de implantação, permitindo evoluir de um único processo para vários clusters e regiões sem mudar o modelo de programação.
-
-**Por que assistir:** Alternativa concreta ao dilema monólito versus microsserviços no ecossistema .NET.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Infraestrutura como código de verdade com C# 15 e .NET 11](https://youtu.be/gOtjSXdWxAI)
-**dotnet** · 20/11/2026 · 🇺🇸 inglês · intermediário · 5 mil views
-
-A sessão usa o SDK .NET open source do Pulumi para criar e implantar infraestrutura real no Azure em C# puro, com recursos do C# 15 e do .NET 11 para o compilador pegar erros de infraestrutura antes de chegarem à nuvem.
-
-**Por que assistir:** IaC tipada para quem já é de .NET, útil também para validar a infraestrutura que agentes de IA escrevem.
-
-Repositório relacionado: [pulumi/pulumi](https://github.com/pulumi/pulumi) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Como o time do GitHub Copilot otimiza o agente para cada novo modelo](https://youtu.be/JSC8eVojIWY)
-**GitHub** · 18/11/2026 · 🇺🇸 inglês · avançado · 6 mil views
-
-Julia Kasper (Microsoft) mostra o harness de avaliação que o time do Copilot usa para testar o agente de código numa matriz de clientes, modelos e configurações, com benchmarks reproduzíveis, milhares de execuções autônomas e asserções avaliadas por LLM.
-
-**Por que assistir:** Modelo concreto de avaliação contínua para pegar regressões de um agente antes dos usuários.
 
 Área: [Testes e QA](areas/testes-e-qa.md)
 

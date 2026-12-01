@@ -40,6 +40,10 @@
    "busca": "awesome design md",
    "desde": "2026-11-29"
   },
+  "abi/screenshot-to-code": {
+   "busca": "screenshot to code ai",
+   "desde": "2026-12-01"
+  },
   "addyosmani/agent-skills": {
    "busca": "addy osmani agent skills",
    "desde": "2026-11-29"
@@ -63,6 +67,10 @@
   "browser-use/browser-use": {
    "busca": "browser use agent",
    "desde": "2026-11-29"
+  },
+  "bytedance/deer-flow": {
+   "busca": "deerflow bytedance agent",
+   "desde": "2026-12-01"
   },
   "deepseek-ai/deepseek-harness": {
    "busca": "deepseek harness",
@@ -96,6 +104,10 @@
    "busca": "gemini cli",
    "desde": "2026-11-30"
   },
+  "headroomlabs-ai/headroom": {
+   "busca": "headroom context compression",
+   "desde": "2026-12-01"
+  },
   "infiniflow/ragflow": {
    "busca": "ragflow tutorial",
    "desde": "2026-11-30"
@@ -116,6 +128,10 @@
    "busca": "matt pocock skills",
    "desde": "2026-11-27"
   },
+  "microsoft/ai-agents-for-beginners": {
+   "busca": "microsoft ai agents for beginners",
+   "desde": "2026-12-01"
+  },
   "microsoft/generative-ai-for-beginners": {
    "busca": "microsoft generative ai beginners",
    "desde": "2026-11-29"
@@ -123,6 +139,10 @@
   "microsoft/markitdown": {
    "busca": "markitdown",
    "desde": "2026-11-27"
+  },
+  "modelcontextprotocol/servers": {
+   "busca": "mcp servers tutorial",
+   "desde": "2026-12-01"
   },
   "morluto/rea": {
    "busca": "ai agent reverse engineering",
@@ -168,6 +188,10 @@
    "busca": "openclaw",
    "desde": "2026-11-27"
   },
+  "opendatalab/MinerU": {
+   "busca": "mineru pdf markdown",
+   "desde": "2026-12-01"
+  },
   "paperclipai/paperclip": {
    "busca": "paperclip ai agents",
    "desde": "2026-11-29"
@@ -176,9 +200,25 @@
    "busca": "impeccable design skill",
    "desde": "2026-11-29"
   },
+  "pingdotgg/t3code": {
+   "busca": "t3 code theo",
+   "desde": "2026-12-01"
+  },
   "punkpeye/awesome-mcp-servers": {
    "busca": "awesome mcp servers",
    "desde": "2026-11-30"
+  },
+  "rtk-ai/rtk": {
+   "busca": "rtk tokens claude code",
+   "desde": "2026-12-01"
+  },
+  "ruvnet/ruflo": {
+   "busca": "ruflo ruvnet",
+   "desde": "2026-12-01"
+  },
+  "shareAI-lab/learn-claude-code": {
+   "busca": "build claude code from scratch",
+   "desde": "2026-12-01"
   },
   "stablyai/orca": {
    "busca": "stably orca agents",
@@ -196,6 +236,10 @@
    "busca": "archify claude code",
    "desde": "2026-11-30"
   },
+  "unclecode/crawl4ai": {
+   "busca": "crawl4ai tutorial",
+   "desde": "2026-12-01"
+  },
   "vllm-project/vllm": {
    "busca": "vllm tutorial",
    "desde": "2026-11-30"
@@ -211,6 +255,10 @@
   "rasbt/LLMs-from-scratch",
   "pytorch/pytorch",
   "deepseek-ai/DeepSeek-V3",
-  "microsoft/ML-For-Beginners"
+  "microsoft/ML-For-Beginners",
+  "deepseek-ai/DeepSeek-R1",
+  "opencv/opencv",
+  "mlabonne/llm-course",
+  "rohitg00/ai-engineering-from-scratch"
  ]
 }

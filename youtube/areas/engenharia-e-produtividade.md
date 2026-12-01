@@ -1,6 +1,24 @@
 # 🎬 Engenharia e produtividade
 
-17 vídeo(s) · atualizado em 30/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+20 vídeo(s) · atualizado em 01/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Claude Ship na prática: Claude Code abrindo PRs e revisando código (/ship)](https://youtu.be/U8Acw5RftHk)
+**Matheus Battisti - Hora de Codar** · 17 min · 🇧🇷 português · iniciante · 7 mil views
+
+Testa o Claude Ship, recurso do Claude Code que abre pull requests e revisa código sozinho, num projeto de encurtador de links.
+
+**Por que assistir:** Mostra em português como o fluxo /ship se comporta num projeto real antes de você adotá-lo.
+
+---
+
+### [Como a Anthropic usou o Claude Code para migrar infraestrutura de Python para Rust](https://youtu.be/I2uKGtp57r8)
+**Cole Medin** · 30/11/2026 · 🇺🇸 inglês · avançado · 4 mil views
+
+Analisa como a Anthropic usou o Claude Code e uma fábrica de software com IA para migrar uma parte crítica da sua infraestrutura de Python para Rust: por que a fábrica foi necessária, como ela funciona e as lições aprendidas.
+
+**Por que assistir:** Traz lições de uma migração real feita com agentes de código que valem para qualquer projeto grande construído com IA.
+
+---
 
 ### [Spec-Kit, OpenSpec ou framework próprio: qual usar para SDD?](https://youtu.be/Ln64NESfgzg)
 **Philipp Lackner** · 16 min · 🇺🇸 inglês · intermediário · 10 mil views
@@ -168,5 +186,16 @@ A partir de um benchmark que mede como agentes evoluem uma base de código ao lo
 Armin Ronacher mostra dados das próprias sessões com o agente de código Pi: as ferramentas continuam as mesmas de um ano atrás, mas o agente faz muito mais porque os modelos melhoraram, com menos correções e tarefas mais longas rodando sozinhas.
 
 **Por que assistir:** Ajuda a decidir onde investir: em vez de montar uma "fábrica" de agentes complexa, deixar o ambiente de trabalho do agente simples e bem preparado.
+
+---
+
+### [Herdr Desktop: orquestrador de agentes de código personalizável](https://youtu.be/r64_O3DTVms)
+**Better Stack** · 21/11/2026 · 🇺🇸 inglês · intermediário · 110 mil views
+
+Apresenta o app desktop do Herdr, que roda Claude Code e Codex lado a lado, mantém agentes ativos em uma máquina remota via SSH e muda a própria interface, até para um quadro Kanban, com um prompt.
+
+**Por que assistir:** Útil para quem trabalha com vários agentes em paralelo e quer organizar sessões locais e remotas num só lugar.
+
+Repositório relacionado: [herdrdev/herdr](https://github.com/herdrdev/herdr)
 
 ---

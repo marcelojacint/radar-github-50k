@@ -1,6 +1,6 @@
 # 🎬 Backend e APIs
 
-3 vídeo(s) · atualizado em 30/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+4 vídeo(s) · atualizado em 01/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
 
 ### [Firecrawl local como raspador web para agentes](https://youtu.be/vbQeG1-kQcM)
 **kintu** · 9 min · 🇺🇸 inglês · intermediário · 9 mil views
@@ -19,6 +19,17 @@ Repositório relacionado: [firecrawl/firecrawl](https://github.com/firecrawl/fir
 Povilas Korop, do Laravel Daily, mostra um novo servidor MCP que construiu com Laravel para expor uma aplicação a agentes de IA.
 
 **Por que assistir:** Exemplo de backend em PHP para quem quer ligar a própria aplicação a agentes via MCP.
+
+---
+
+### [Temporal: execução durável para código que sobrevive a falhas](https://youtu.be/FwcvrWEldKI)
+**Better Stack** · 28/11/2026 · 🇺🇸 inglês · intermediário · 38 mil views
+
+Explica como o Temporal retoma workflows a partir do último passo concluído, sem colunas de status nem cron jobs, e como funcionam a execução durável e o replay, partindo do exemplo de um pagamento interrompido pela queda do servidor.
+
+**Por que assistir:** Ajuda a entender um padrão de arquitetura para processos longos e críticos, como pagamentos e pedidos, sem cobrança duplicada nem pedido perdido.
+
+Repositório relacionado: [temporalio/temporal](https://github.com/temporalio/temporal)
 
 ---
 

@@ -1,6 +1,6 @@
 # 🎬 Banco de dados e dados
 
-2 vídeo(s) · atualizado em 30/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+2 vídeo(s) · atualizado em 01/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
 
 ### [Autocomplete de ações da interface ao banco de dados — Scott Roberts (Workday)](https://youtu.be/5hhlNHRVxB4)
 **AI Engineer** · 28/11/2026 · 🇺🇸 inglês · avançado · 32 mil views

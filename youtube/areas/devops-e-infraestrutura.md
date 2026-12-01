@@ -1,6 +1,17 @@
 # 🎬 DevOps e infraestrutura
 
-5 vídeo(s) · atualizado em 30/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+6 vídeo(s) · atualizado em 01/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Gitea auto-hospedado com Claude Code via MCP](https://youtu.be/jHnQycWHW-s)
+**NetworkChuck** · 26 min · 🇺🇸 inglês · intermediário · 238 mil views
+
+Mostra como hospedar o próprio servidor Git como alternativa ao GitHub e conectar o Claude Code pelo servidor MCP oficial do Gitea, para que o agente trabalhe em issues e abra pull requests num servidor próprio.
+
+**Por que assistir:** Útil para quem quer manter o código e o fluxo de trabalho com agentes em infraestrutura própria.
+
+Repositório relacionado: [go-gitea/gitea](https://github.com/go-gitea/gitea)
+
+---
 
 ### [llama.cpp 1.0: o que melhorou e onde ainda perde](https://youtu.be/1IxyDY94vLE)
 **Kai** · 27 min · 🇺🇸 inglês · avançado · 60 mil views

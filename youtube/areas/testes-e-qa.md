@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-5 vídeo(s) · atualizado em 30/11/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+6 vídeo(s) · atualizado em 01/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Seu agente de código escreveu o teste. Quem confere?](https://youtu.be/7gGMPFzQXl0)
+**Automation Testing with Joe Colantonio** · 38 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Joe Colantonio conversa com Donovan Brady sobre como garantir a qualidade de testes escritos por agentes de código.
+
+**Por que assistir:** Trata de um ponto cego comum: teste gerado por IA também precisa de verificação para servir de rede de segurança.
+
+---
 
 ### [Faça o agente seguir TDD em vez de vibe coding](https://youtu.be/YMGPttdQF8U)
 **Python Simplified** · 20 min · 🇺🇸 inglês · intermediário · 429 views
