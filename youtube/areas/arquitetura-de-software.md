@@ -1,6 +1,17 @@
 # 🎬 Arquitetura de software
 
-7 vídeo(s) · atualizado em 01/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+8 vídeo(s) · atualizado em 02/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Busca de contexto e memória para agentes, com exemplos do Deep Agents](https://youtu.be/lpfenT47boI)
+**LangChain** · 01/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
+
+Explica as três formas mais comuns de a busca de contexto de um agente dar errado e a correção de cada uma, com exemplos do Deep Agents: leitura de arquivos grandes em blocos de cerca de 100 linhas, glob e grep, busca semântica e envio para arquivo de resultados de ferramenta muito grandes.
+
+**Por que assistir:** Dá padrões diretos para o agente não estourar a janela de contexto, úteis para quem constrói agentes próprios.
+
+Repositório relacionado: [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents)
+
+---
 
 ### [Agente ou workflow? Quando usar cada um no n8n (curso de agentes 2/7)](https://youtu.be/xhvt1cfPS68)
 **n8n** · 9 min · 🇺🇸 inglês · iniciante · 5 mil views

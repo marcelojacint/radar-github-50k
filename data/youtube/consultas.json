@@ -1,8 +1,16 @@
 {
  "repos": {
+  "ComposioHQ/awesome-claude-skills": {
+   "busca": "awesome claude skills",
+   "desde": "2026-12-02"
+  },
   "Egonex-AI/Understand-Anything": {
    "busca": "understand anything codebase",
    "desde": "2026-11-30"
+  },
+  "Fission-AI/OpenSpec": {
+   "busca": "openspec spec driven development",
+   "desde": "2026-12-02"
   },
   "Graphify-Labs/graphify": {
    "busca": "graphify claude code",
@@ -71,6 +79,26 @@
   "bytedance/deer-flow": {
    "busca": "deerflow bytedance agent",
    "desde": "2026-12-01"
+  },
+  "cathrynlavery/diagram-design": {
+   "busca": "diagram design skill claude",
+   "desde": "2026-12-02"
+  },
+  "cline/cline": {
+   "busca": "cline coding agent",
+   "desde": "2026-12-02"
+  },
+  "cloudflare/security-audit-skill": {
+   "busca": "cloudflare security audit skill",
+   "desde": "2026-12-02"
+  },
+  "colbymchenry/codegraph": {
+   "busca": "codegraph claude code",
+   "desde": "2026-12-02"
+  },
+  "dair-ai/Prompt-Engineering-Guide": {
+   "busca": "dair-ai prompt engineering guide",
+   "desde": "2026-12-02"
   },
   "deepseek-ai/deepseek-harness": {
    "busca": "deepseek harness",
@@ -168,6 +196,10 @@
    "busca": "nexu open design",
    "desde": "2026-11-30"
   },
+  "nomic-ai/gpt4all": {
+   "busca": "gpt4all local llm",
+   "desde": "2026-12-02"
+  },
   "obra/superpowers": {
    "busca": "superpowers claude code",
    "desde": "2026-11-27"
@@ -208,6 +240,10 @@
    "busca": "awesome mcp servers",
    "desde": "2026-11-30"
   },
+  "redis/redis": {
+   "busca": "redis vector search",
+   "desde": "2026-12-02"
+  },
   "rtk-ai/rtk": {
    "busca": "rtk tokens claude code",
    "desde": "2026-12-01"
@@ -240,6 +276,10 @@
    "busca": "crawl4ai tutorial",
    "desde": "2026-12-01"
   },
+  "usestrix/strix": {
+   "busca": "strix ai pentest",
+   "desde": "2026-12-02"
+  },
   "vllm-project/vllm": {
    "busca": "vllm tutorial",
    "desde": "2026-11-30"
@@ -259,6 +299,11 @@
   "deepseek-ai/DeepSeek-R1",
   "opencv/opencv",
   "mlabonne/llm-course",
-  "rohitg00/ai-engineering-from-scratch"
+  "rohitg00/ai-engineering-from-scratch",
+  "unslothai/unsloth",
+  "tesseract-ocr/tesseract",
+  "openai/openai-cookbook",
+  "hiyouga/LlamaFactory",
+  "josephmisiti/awesome-machine-learning"
  ]
 }

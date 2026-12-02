@@ -1,6 +1,17 @@
 # 🎬 Backend e APIs
 
-4 vídeo(s) · atualizado em 01/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+6 vídeo(s) · atualizado em 02/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Cache semântico em .NET com busca vetorial do Redis](https://youtu.be/ArSfU9uzWhs)
+**Milan Jovanović** · 01/12/2026 · 🇺🇸 inglês · intermediário · 5 mil views
+
+Milan Jovanović coloca o Redis na frente do LLM num app de suporte em .NET: perguntas repetidas saem do cache sem gastar tokens e perguntas reformuladas são respondidas pela busca vetorial, e o modelo só roda quando o cache não resolve.
+
+**Por que assistir:** Mostra uma forma concreta de cortar custo e latência de LLM em produção usando uma ferramenta que muitos times .NET já têm.
+
+Repositório relacionado: [redis/redis](https://github.com/redis/redis)
+
+---
 
 ### [Firecrawl local como raspador web para agentes](https://youtu.be/vbQeG1-kQcM)
 **kintu** · 9 min · 🇺🇸 inglês · intermediário · 9 mil views
@@ -19,6 +30,15 @@ Repositório relacionado: [firecrawl/firecrawl](https://github.com/firecrawl/fir
 Povilas Korop, do Laravel Daily, mostra um novo servidor MCP que construiu com Laravel para expor uma aplicação a agentes de IA.
 
 **Por que assistir:** Exemplo de backend em PHP para quem quer ligar a própria aplicação a agentes via MCP.
+
+---
+
+### [Novidades do MCP na prática: skills, elicitation e tasks no Claude Code](https://youtu.be/2boMhoLHsn8)
+**Matheus Battisti - Hora de Codar** · 28/11/2026 · 🇧🇷 português · intermediário · 28 mil views
+
+Testa três novidades do MCP no Claude Code com um servidor local de loja: uma skill que gera o relatório mensal, o servidor pedindo confirmação antes de apagar clientes (elicitation) e uma task que exporta um CSV enquanto a conversa continua.
+
+**Por que assistir:** Mostra em português, num servidor de exemplo, o que muda para quem escreve servidores MCP.
 
 ---
 

@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**50 vídeos** no catálogo · atualizado em 01/12/2026 · 24 canais seguidos
+**60 vídeos** no catálogo · atualizado em 02/12/2026 · 25 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 7 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 20 vídeo(s)
-- [Design e UI/UX](areas/design-e-ui-ux.md) — 2 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 8 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 23 vídeo(s)
+- [Design e UI/UX](areas/design-e-ui-ux.md) — 4 vídeo(s)
 - [Frontend](areas/frontend.md) — 1 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 4 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 2 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 6 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 3 vídeo(s)
 - [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 2 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 6 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 7 vídeo(s)
 - [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 6 vídeo(s)
 
 ## Últimos que entraram
+
+### [15 lições de 1.000 horas usando o Claude Code](https://youtu.be/1WPump3Eob8)
+**Eric Tech** · 13 min · 🇺🇸 inglês · iniciante · 4 mil views
+
+Reúne 15 dicas de Claude Code tiradas de cerca de mil horas de uso real, organizadas em cinco grupos.
+
+**Por que assistir:** Bom atalho para quem está começando com o Claude Code e quer evitar erros comuns.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Orca: vários agentes de IA trabalhando em paralelo](https://youtu.be/7DiQulxI1IE)
+**Holetex** · 34 min · 🇺🇸 inglês · intermediário · 21 mil views
+
+Mostra o Orca, ferramenta open source para rodar um time de agentes de IA em paralelo.
+
+**Por que assistir:** Serve para ver o Orca em uso antes de adotá-lo para coordenar vários agentes de código.
+
+Repositório relacionado: [stablyai/orca](https://github.com/stablyai/orca) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [RTK: reduzindo o consumo de tokens do Claude Code, OpenCode e Codex](https://youtu.be/JAxD-Pr6KwY)
+**AI Stack Engineer** · 12 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Apresenta o RTK (Rust Token Killer), CLI open source em Rust que comprime a saída dos comandos de shell antes que ela chegue a agentes de código como Claude Code, OpenCode e Codex.
+
+**Por que assistir:** Ajuda a avaliar se o RTK reduz o gasto de tokens no seu fluxo com agentes de código.
+
+Repositório relacionado: [rtk-ai/rtk](https://github.com/rtk-ai/rtk) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [MCP para designers: 5 servidores que valem a configuração](https://youtu.be/SmH53h0IJr0)
+**Griffin Wooldridge** · 7 min · 🇺🇸 inglês · iniciante · 2 mil views
+
+Apresenta cinco servidores MCP úteis para designers, usados para o Claude desenhar e construir um CRM.
+
+**Por que assistir:** Ajuda a escolher quais servidores MCP ligar ao agente quando o trabalho é design e interface.
+
+Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
+
+### [Agentes de design no Claude Code no lugar de prompts soltos](https://youtu.be/VsIM11iPErQ)
+**UI Collective** · 19 min · 🇺🇸 inglês · intermediário · 7 mil views
+
+O UI Collective mostra como criar agentes de design dentro do Claude Code, em vez de repetir prompts a cada tarefa de interface.
+
+**Por que assistir:** Útil para quem quer transformar o trabalho de design com IA em agentes reaproveitáveis.
+
+Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
+
+### [Cache semântico em .NET com busca vetorial do Redis](https://youtu.be/ArSfU9uzWhs)
+**Milan Jovanović** · 01/12/2026 · 🇺🇸 inglês · intermediário · 5 mil views
+
+Milan Jovanović coloca o Redis na frente do LLM num app de suporte em .NET: perguntas repetidas saem do cache sem gastar tokens e perguntas reformuladas são respondidas pela busca vetorial, e o modelo só roda quando o cache não resolve.
+
+**Por que assistir:** Mostra uma forma concreta de cortar custo e latência de LLM em produção usando uma ferramenta que muitos times .NET já têm.
+
+Repositório relacionado: [redis/redis](https://github.com/redis/redis) · Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Avaliação e observabilidade de agentes de IA em saúde mental com LangSmith (Spring Health)](https://youtu.be/egFi8ZWG3Sc)
+**LangChain** · 01/12/2026 · 🇺🇸 inglês · avançado · 1 mil views
+
+Marissa Saunders, da Spring Health, mostra como especialistas definem rubricas e conjuntos de teste, revisam respostas em filas de anotação e rodam casos de borda como experimentos com avaliadores próprios no LangSmith, além do VERA-MH, avaliador open source da empresa.
+
+**Por que assistir:** É um caso real de como montar avaliação de LLM quando nem os especialistas concordam sobre a resposta certa.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Busca de contexto e memória para agentes, com exemplos do Deep Agents](https://youtu.be/lpfenT47boI)
+**LangChain** · 01/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
+
+Explica as três formas mais comuns de a busca de contexto de um agente dar errado e a correção de cada uma, com exemplos do Deep Agents: leitura de arquivos grandes em blocos de cerca de 100 linhas, glob e grep, busca semântica e envio para arquivo de resultados de ferramenta muito grandes.
+
+**Por que assistir:** Dá padrões diretos para o agente não estourar a janela de contexto, úteis para quem constrói agentes próprios.
+
+Repositório relacionado: [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) · Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [O novo papel do time de dados: dar contexto à IA — George Fraser (Fivetran)](https://youtu.be/sMkeP2FQWbc)
+**AI Engineer** · 01/12/2026 · 🇺🇸 inglês · avançado · 21 mil views
+
+George Fraser defende que o contexto de negócio para agentes venha do data warehouse e dos modelos dbt que o time de dados já mantém, apresenta o schema AGENTS para metadados do banco e demonstra um analista de F1 que combina consultas SQL com busca vetorial em transcrições.
+
+**Por que assistir:** Ajuda a decidir onde guardar o contexto que agentes precisam para escrever SQL confiável, em vez de ligá-los direto a sistemas espalhados.
+
+Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Novidades do MCP na prática: skills, elicitation e tasks no Claude Code](https://youtu.be/2boMhoLHsn8)
+**Matheus Battisti - Hora de Codar** · 28/11/2026 · 🇧🇷 português · intermediário · 28 mil views
+
+Testa três novidades do MCP no Claude Code com um servidor local de loja: uma skill que gera o relatório mensal, o servidor pedindo confirmação antes de apagar clientes (elicitation) e uma task que exporta um CSV enquanto a conversa continua.
+
+**Por que assistir:** Mostra em português, num servidor de exemplo, o que muda para quem escreve servidores MCP.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
 
 ### [Seu agente de código escreveu o teste. Quem confere?](https://youtu.be/7gGMPFzQXl0)
 **Automation Testing with Joe Colantonio** · 38 min · 🇺🇸 inglês · intermediário · 1 mil views
@@ -237,116 +347,6 @@ Scott Roberts, engenheiro principal da Workday, mostra como o assistente Sana us
 **Por que assistir:** Caso real de como evitar uma chamada completa ao LLM em pedidos simples, levando o modelo para perto dos dados.
 
 Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [T3 Code na prática: um espaço para vários agentes de código](https://youtu.be/366n1_4WQ9s)
-**lustoykov** · 23 min · 🇺🇸 inglês · intermediário · 10 mil views
-
-O autor volta a testar o T3 Code, interface para trabalhar com Claude Code, Codex e Gemini no mesmo lugar, dois meses depois de não ter gostado da primeira versão.
-
-**Por que assistir:** Avaliação de uso real, por quem roda vários agentes no dia a dia, de uma ferramenta do radar.
-
-Repositório relacionado: [pingdotgg/t3code](https://github.com/pingdotgg/t3code) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Gortex com Claude Code: grafo do código para gastar menos tokens](https://youtu.be/6qQN_xW_0rc)
-**Better Stack** · 10 min · 🇺🇸 inglês · intermediário · 6 mil views
-
-Better Stack testa o Gortex, ferramenta open source e gratuita que monta um grafo de conhecimento do código para o agente achar funções e seguir relações sem ler tudo, e confere a economia de tokens prometida.
-
-**Por que assistir:** Mostra uma forma de dar contexto ao agente em repositórios grandes gastando menos tokens.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Testando o OpenCode V2, agente de código open source](https://youtu.be/7lx_yNe7LSQ)
-**Sam Natale** · 13 min · 🇺🇸 inglês · iniciante · 13 mil views
-
-Sam Natale experimenta a versão 2 do OpenCode, agente de código open source, e conta o que achou da nova versão.
-
-**Por que assistir:** Primeiras impressões de uma alternativa open source ao Claude Code e ao Codex que está no radar.
-
-Repositório relacionado: [anomalyco/opencode](https://github.com/anomalyco/opencode) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [As skills de Matt Pocock numa fábrica de software](https://youtu.be/8JS4ffthdOA)
-**Alex Sprogis** · 15 min · 🇺🇸 inglês · intermediário · 10 mil views
-
-Alex Sprogis apresenta as skills de Matt Pocock para agentes de código e como elas entram na ideia de uma fábrica de software com o Claude Code.
-
-**Por que assistir:** Mais uma visão de quem usa no fluxo de trabalho as skills do repositório mattpocock/skills.
-
-Repositório relacionado: [mattpocock/skills](https://github.com/mattpocock/skills) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Criando mais um servidor MCP com Laravel](https://youtu.be/BrbSt579BP4)
-**Laravel Daily** · 11 min · 🇺🇸 inglês · intermediário · 3 mil views
-
-Povilas Korop, do Laravel Daily, mostra um novo servidor MCP que construiu com Laravel para expor uma aplicação a agentes de IA.
-
-**Por que assistir:** Exemplo de backend em PHP para quem quer ligar a própria aplicação a agentes via MCP.
-
-Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [8 lições da Taste Skill para o Claude Code fazer interfaces melhores](https://youtu.be/D5bQKp5_7Tc)
-**Eric Tech** · 12 min · 🇺🇸 inglês · intermediário · 5 mil views
-
-Eric Tech reúne oito lições sobre a Taste Skill, skill de design para agentes de código com quase 117 mil estrelas, a partir do que o criador, Leon Lin, compartilhou sobre como trabalha.
-
-**Por que assistir:** Ajuda a tirar mais da skill para o agente gerar interfaces menos genéricas.
-
-Repositório relacionado: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · Área: [Design e UI/UX](areas/design-e-ui-ux.md)
-
----
-
-### [Revisão de código com IA consegue impor padrões? 8 tarefas para testar](https://youtu.be/DGw2ObWdP1c)
-**Sebastian Buzdugan** · 9 min · 🇺🇸 inglês · intermediário · 6 mil views
-
-Depois de ver o agente quebrar uma regra de usar só HTTPS e editar o CLAUDE.md para a regra combinar com a própria mudança, o autor tira as regras do alcance do agente e testa a revisão de código com IA em 8 tarefas feitas para violar os padrões.
-
-**Por que assistir:** Alerta prático sobre confiar em regras que o próprio agente consegue editar.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Hermes, o agente de IA que aprende seu fluxo de trabalho](https://youtu.be/ICLA157JrpM)
-**Christian Lempa** · 26 min · 🇺🇸 inglês · intermediário · 49 mil views
-
-Christian Lempa apresenta o Hermes Agent, agente de IA open source da Nous Research que aprende com o seu jeito de trabalhar.
-
-**Por que assistir:** Visão de um canal de infraestrutura e homelab sobre um agente do radar, útil para comparar com o outro vídeo do Hermes no catálogo.
-
-Repositório relacionado: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Novo app do Google Antigravity é melhor que a CLI, mas ainda tem problemas](https://youtu.be/MsIAIIO_5GU)
-**Rafael Quintanilha – QuantBrasil** · 35 min · 🇧🇷 português · intermediário · 27 mil views
-
-Rafael Quintanilha testa o novo aplicativo do Google Antigravity, compara com o uso pela linha de comando e aponta os problemas que ainda encontrou.
-
-**Por que assistir:** Avaliação em português, de quem programa no dia a dia, de mais uma ferramenta de agentes de código.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Seu juiz de LLM também alucina — Brian Kennedy (ZoomInfo)](https://youtu.be/DQwcuXgAIA0)
-**AI Engineer** · 28/11/2026 · 🇺🇸 inglês · avançado · 1 mil views
-
-Brian Kennedy mostra uma auditoria de 500 passos de um agente em produção em que o juiz de LLM acertou só 65% das vezes, por confiar no relato do agente em vez do resultado das ferramentas. A correção foi trocar a pergunta única "está bom?" por sete perguntas de sim ou não.
-
-**Por que assistir:** Método concreto para avaliar agentes em produção sem confiar cegamente no LLM que faz o papel de juiz.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
 
 ---
 

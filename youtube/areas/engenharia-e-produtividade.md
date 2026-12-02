@@ -1,6 +1,37 @@
 # 🎬 Engenharia e produtividade
 
-20 vídeo(s) · atualizado em 01/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+23 vídeo(s) · atualizado em 02/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [15 lições de 1.000 horas usando o Claude Code](https://youtu.be/1WPump3Eob8)
+**Eric Tech** · 13 min · 🇺🇸 inglês · iniciante · 4 mil views
+
+Reúne 15 dicas de Claude Code tiradas de cerca de mil horas de uso real, organizadas em cinco grupos.
+
+**Por que assistir:** Bom atalho para quem está começando com o Claude Code e quer evitar erros comuns.
+
+---
+
+### [Orca: vários agentes de IA trabalhando em paralelo](https://youtu.be/7DiQulxI1IE)
+**Holetex** · 34 min · 🇺🇸 inglês · intermediário · 21 mil views
+
+Mostra o Orca, ferramenta open source para rodar um time de agentes de IA em paralelo.
+
+**Por que assistir:** Serve para ver o Orca em uso antes de adotá-lo para coordenar vários agentes de código.
+
+Repositório relacionado: [stablyai/orca](https://github.com/stablyai/orca)
+
+---
+
+### [RTK: reduzindo o consumo de tokens do Claude Code, OpenCode e Codex](https://youtu.be/JAxD-Pr6KwY)
+**AI Stack Engineer** · 12 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Apresenta o RTK (Rust Token Killer), CLI open source em Rust que comprime a saída dos comandos de shell antes que ela chegue a agentes de código como Claude Code, OpenCode e Codex.
+
+**Por que assistir:** Ajuda a avaliar se o RTK reduz o gasto de tokens no seu fluxo com agentes de código.
+
+Repositório relacionado: [rtk-ai/rtk](https://github.com/rtk-ai/rtk)
+
+---
 
 ### [Claude Ship na prática: Claude Code abrindo PRs e revisando código (/ship)](https://youtu.be/U8Acw5RftHk)
 **Matheus Battisti - Hora de Codar** · 17 min · 🇧🇷 português · iniciante · 7 mil views

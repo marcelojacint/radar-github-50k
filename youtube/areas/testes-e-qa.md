@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-6 vídeo(s) · atualizado em 01/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+7 vídeo(s) · atualizado em 02/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Avaliação e observabilidade de agentes de IA em saúde mental com LangSmith (Spring Health)](https://youtu.be/egFi8ZWG3Sc)
+**LangChain** · 01/12/2026 · 🇺🇸 inglês · avançado · 1 mil views
+
+Marissa Saunders, da Spring Health, mostra como especialistas definem rubricas e conjuntos de teste, revisam respostas em filas de anotação e rodam casos de borda como experimentos com avaliadores próprios no LangSmith, além do VERA-MH, avaliador open source da empresa.
+
+**Por que assistir:** É um caso real de como montar avaliação de LLM quando nem os especialistas concordam sobre a resposta certa.
+
+---
 
 ### [Seu agente de código escreveu o teste. Quem confere?](https://youtu.be/7gGMPFzQXl0)
 **Automation Testing with Joe Colantonio** · 38 min · 🇺🇸 inglês · intermediário · 1 mil views

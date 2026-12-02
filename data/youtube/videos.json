@@ -105,6 +105,48 @@
   "url": "https://youtu.be/1IxyDY94vLE",
   "views": 60440
  },
+ "1WPump3Eob8": {
+  "area": "Engenharia e produtividade",
+  "canal": "Eric Tech",
+  "canal_id": "UCOXRjenlq9PmlTqd_JhAbMQ",
+  "duracao_s": 780,
+  "entrada": "2026-12-02",
+  "fontes": [
+   "busca \"claude code\""
+  ],
+  "id": "1WPump3Eob8",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Bom atalho para quem está começando com o Claude Code e quer evitar erros comuns.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Reúne 15 dicas de Claude Code tiradas de cerca de mil horas de uso real, organizadas em cinco grupos.",
+  "titulo": "What 1,000 Hours of Claude Code Taught Me (15 Lessons)",
+  "titulo_pt": "15 lições de 1.000 horas usando o Claude Code",
+  "url": "https://youtu.be/1WPump3Eob8",
+  "views": 3639
+ },
+ "2boMhoLHsn8": {
+  "area": "Backend e APIs",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-02",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "2boMhoLHsn8",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra em português, num servidor de exemplo, o que muda para quem escreve servidores MCP.",
+  "publicado": "2026-11-28",
+  "repo": "",
+  "resumo": "Testa três novidades do MCP no Claude Code com um servidor local de loja: uma skill que gera o relatório mensal, o servidor pedindo confirmação antes de apagar clientes (elicitation) e uma task que exporta um CSV enquanto a conversa continua.",
+  "titulo": "A Anthropic MUDOU TUDO no MCP: o servidor agora ensina, pergunta e trabalha sozinho (MCP 2.0)",
+  "titulo_pt": "Novidades do MCP na prática: skills, elicitation e tasks no Claude Code",
+  "url": "https://youtu.be/2boMhoLHsn8",
+  "views": 28193
+ },
  "366n1_4WQ9s": {
   "area": "Engenharia e produtividade",
   "canal": "lustoykov",
@@ -189,6 +231,27 @@
   "titulo_pt": "Gortex com Claude Code: grafo do código para gastar menos tokens",
   "url": "https://youtu.be/6qQN_xW_0rc",
   "views": 5546
+ },
+ "7DiQulxI1IE": {
+  "area": "Engenharia e produtividade",
+  "canal": "Holetex",
+  "canal_id": "UCd3lwxW89gegn-6rgLdXugw",
+  "duracao_s": 2058,
+  "entrada": "2026-12-02",
+  "fontes": [
+   "busca \"stably orca agents\" (repo stablyai/orca)"
+  ],
+  "id": "7DiQulxI1IE",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Serve para ver o Orca em uso antes de adotá-lo para coordenar vários agentes de código.",
+  "publicado": null,
+  "repo": "stablyai/orca",
+  "resumo": "Mostra o Orca, ferramenta open source para rodar um time de agentes de IA em paralelo.",
+  "titulo": "Orca: Run a Whole Team of AI Agents in Parallel 24/7",
+  "titulo_pt": "Orca: vários agentes de IA trabalhando em paralelo",
+  "url": "https://youtu.be/7DiQulxI1IE",
+  "views": 20684
  },
  "7gGMPFzQXl0": {
   "area": "Testes e QA",
@@ -336,6 +399,27 @@
   "titulo_pt": "O que são subagentes? Explicado em 4 minutos",
   "url": "https://youtu.be/AekKS44xBhI",
   "views": 6207
+ },
+ "ArSfU9uzWhs": {
+  "area": "Backend e APIs",
+  "canal": "Milan Jovanović",
+  "canal_id": "UCC_dVe-RI-vgCZfls06mDZQ",
+  "duracao_s": null,
+  "entrada": "2026-12-02",
+  "fontes": [
+   "canal @MilanJovanovicTech"
+  ],
+  "id": "ArSfU9uzWhs",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra uma forma concreta de cortar custo e latência de LLM em produção usando uma ferramenta que muitos times .NET já têm.",
+  "publicado": "2026-12-01",
+  "repo": "redis/redis",
+  "resumo": "Milan Jovanović coloca o Redis na frente do LLM num app de suporte em .NET: perguntas repetidas saem do cache sem gastar tokens e perguntas reformuladas são respondidas pela busca vetorial, e o modelo só roda quando o cache não resolve.",
+  "titulo": "Semantic Caching in .NET With Redis Vector Search and Agent Playbooks",
+  "titulo_pt": "Cache semântico em .NET com busca vetorial do Redis",
+  "url": "https://youtu.be/ArSfU9uzWhs",
+  "views": 4782
  },
  "BDdy1MamCfE": {
   "area": "Engenharia e produtividade",
@@ -526,6 +610,27 @@
   "url": "https://youtu.be/ICLA157JrpM",
   "views": 48896
  },
+ "JAxD-Pr6KwY": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": 691,
+  "entrada": "2026-12-02",
+  "fontes": [
+   "busca \"rtk tokens claude code\" (repo rtk-ai/rtk)"
+  ],
+  "id": "JAxD-Pr6KwY",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a avaliar se o RTK reduz o gasto de tokens no seu fluxo com agentes de código.",
+  "publicado": null,
+  "repo": "rtk-ai/rtk",
+  "resumo": "Apresenta o RTK (Rust Token Killer), CLI open source em Rust que comprime a saída dos comandos de shell antes que ela chegue a agentes de código como Claude Code, OpenCode e Codex.",
+  "titulo": "RTK CLI: Cuts Claude Code OpenCode and Codex Token Usage up to 90%",
+  "titulo_pt": "RTK: reduzindo o consumo de tokens do Claude Code, OpenCode e Codex",
+  "url": "https://youtu.be/JAxD-Pr6KwY",
+  "views": 1376
+ },
  "JNexz3Tbiu8": {
   "area": "Engenharia e produtividade",
   "canal": "AI Engineer",
@@ -654,6 +759,29 @@
   "url": "https://youtu.be/Sj6tz0lZNm8",
   "views": 3281
  },
+ "SmH53h0IJr0": {
+  "area": "Design e UI/UX",
+  "canal": "Griffin Wooldridge",
+  "canal_id": "UCdPfG6El0NYgLdSOc8LfP4Q",
+  "duracao_s": 425,
+  "entrada": "2026-12-02",
+  "fontes": [
+   "busca \"mcp server tutorial\"",
+   "busca \"figma mcp design to code\"",
+   "busca \"mcp servers tutorial\" (repo modelcontextprotocol/servers)"
+  ],
+  "id": "SmH53h0IJr0",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ajuda a escolher quais servidores MCP ligar ao agente quando o trabalho é design e interface.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Apresenta cinco servidores MCP úteis para designers, usados para o Claude desenhar e construir um CRM.",
+  "titulo": "MCP for Designers: The 5 Servers Worth Setting Up",
+  "titulo_pt": "MCP para designers: 5 servidores que valem a configuração",
+  "url": "https://youtu.be/SmH53h0IJr0",
+  "views": 1523
+ },
  "Tujwm2CRCd0": {
   "area": "Arquitetura de software",
   "canal": "Dr. Maryam Miradi",
@@ -716,6 +844,29 @@
   "titulo_pt": "Claude Ship na prática: Claude Code abrindo PRs e revisando código (/ship)",
   "url": "https://youtu.be/U8Acw5RftHk",
   "views": 6941
+ },
+ "VsIM11iPErQ": {
+  "area": "Design e UI/UX",
+  "canal": "UI Collective",
+  "canal_id": "UCBB1ZWZyf0RaKuHgpTjpcug",
+  "duracao_s": 1117,
+  "entrada": "2026-12-02",
+  "fontes": [
+   "busca \"claude code\"",
+   "busca \"claude code subagents\"",
+   "busca \"build claude code from scratch\" (repo shareAI-lab/learn-claude-code)"
+  ],
+  "id": "VsIM11iPErQ",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Útil para quem quer transformar o trabalho de design com IA em agentes reaproveitáveis.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "O UI Collective mostra como criar agentes de design dentro do Claude Code, em vez de repetir prompts a cada tarefa de interface.",
+  "titulo": "Stop Prompting. Build Design Agents in Claude Code Instead",
+  "titulo_pt": "Agentes de design no Claude Code no lugar de prompts soltos",
+  "url": "https://youtu.be/VsIM11iPErQ",
+  "views": 7272
  },
  "VsPfCtHwNQQ": {
   "area": "Engenharia e produtividade",
@@ -846,6 +997,27 @@
   "url": "https://youtu.be/_slIAc-CU60",
   "views": 15566
  },
+ "egFi8ZWG3Sc": {
+  "area": "Testes e QA",
+  "canal": "LangChain",
+  "canal_id": "UCC-lyoTfSrcJzA1ab3APAgw",
+  "duracao_s": null,
+  "entrada": "2026-12-02",
+  "fontes": [
+   "canal @LangChain"
+  ],
+  "id": "egFi8ZWG3Sc",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "É um caso real de como montar avaliação de LLM quando nem os especialistas concordam sobre a resposta certa.",
+  "publicado": "2026-12-01",
+  "repo": "",
+  "resumo": "Marissa Saunders, da Spring Health, mostra como especialistas definem rubricas e conjuntos de teste, revisam respostas em filas de anotação e rodam casos de borda como experimentos com avaliadores próprios no LangSmith, além do VERA-MH, avaliador open source da empresa.",
+  "titulo": "The Safety Net Behind the Conversation: LangSmith for Mental Health AI",
+  "titulo_pt": "Avaliação e observabilidade de agentes de IA em saúde mental com LangSmith (Spring Health)",
+  "url": "https://youtu.be/egFi8ZWG3Sc",
+  "views": 1361
+ },
  "gOtjSXdWxAI": {
   "area": "DevOps e infraestrutura",
   "canal": "dotnet",
@@ -913,6 +1085,27 @@
   "url": "https://youtu.be/jHnQycWHW-s",
   "views": 238126
  },
+ "lpfenT47boI": {
+  "area": "Arquitetura de software",
+  "canal": "LangChain",
+  "canal_id": "UCC-lyoTfSrcJzA1ab3APAgw",
+  "duracao_s": null,
+  "entrada": "2026-12-02",
+  "fontes": [
+   "canal @LangChain"
+  ],
+  "id": "lpfenT47boI",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Dá padrões diretos para o agente não estourar a janela de contexto, úteis para quem constrói agentes próprios.",
+  "publicado": "2026-12-01",
+  "repo": "langchain-ai/deepagents",
+  "resumo": "Explica as três formas mais comuns de a busca de contexto de um agente dar errado e a correção de cada uma, com exemplos do Deep Agents: leitura de arquivos grandes em blocos de cerca de 100 linhas, glob e grep, busca semântica e envio para arquivo de resultados de ferramenta muito grandes.",
+  "titulo": "Context Retrieval and Memory for Agents",
+  "titulo_pt": "Busca de contexto e memória para agentes, com exemplos do Deep Agents",
+  "url": "https://youtu.be/lpfenT47boI",
+  "views": 2917
+ },
  "mU8WKII1gpk": {
   "area": "Engenharia e produtividade",
   "canal": "NetworkChuck and Matt Pocock",
@@ -978,6 +1171,27 @@
   "titulo_pt": "Herdr Desktop: orquestrador de agentes de código personalizável",
   "url": "https://youtu.be/r64_O3DTVms",
   "views": 109662
+ },
+ "sMkeP2FQWbc": {
+  "area": "Banco de dados e dados",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-02",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "sMkeP2FQWbc",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ajuda a decidir onde guardar o contexto que agentes precisam para escrever SQL confiável, em vez de ligá-los direto a sistemas espalhados.",
+  "publicado": "2026-12-01",
+  "repo": "",
+  "resumo": "George Fraser defende que o contexto de negócio para agentes venha do data warehouse e dos modelos dbt que o time de dados já mantém, apresenta o schema AGENTS para metadados do banco e demonstra um analista de F1 que combina consultas SQL com busca vetorial em transcrições.",
+  "titulo": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+  "titulo_pt": "O novo papel do time de dados: dar contexto à IA — George Fraser (Fivetran)",
+  "url": "https://youtu.be/sMkeP2FQWbc",
+  "views": 21091
  },
  "uzf5HXtZUEc": {
   "area": "Frontend",

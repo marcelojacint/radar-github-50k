@@ -1,6 +1,24 @@
 # 🎬 Design e UI/UX
 
-2 vídeo(s) · atualizado em 01/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+4 vídeo(s) · atualizado em 02/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [MCP para designers: 5 servidores que valem a configuração](https://youtu.be/SmH53h0IJr0)
+**Griffin Wooldridge** · 7 min · 🇺🇸 inglês · iniciante · 2 mil views
+
+Apresenta cinco servidores MCP úteis para designers, usados para o Claude desenhar e construir um CRM.
+
+**Por que assistir:** Ajuda a escolher quais servidores MCP ligar ao agente quando o trabalho é design e interface.
+
+---
+
+### [Agentes de design no Claude Code no lugar de prompts soltos](https://youtu.be/VsIM11iPErQ)
+**UI Collective** · 19 min · 🇺🇸 inglês · intermediário · 7 mil views
+
+O UI Collective mostra como criar agentes de design dentro do Claude Code, em vez de repetir prompts a cada tarefa de interface.
+
+**Por que assistir:** Útil para quem quer transformar o trabalho de design com IA em agentes reaproveitáveis.
+
+---
 
 ### [8 lições da Taste Skill para o Claude Code fazer interfaces melhores](https://youtu.be/D5bQKp5_7Tc)
 **Eric Tech** · 12 min · 🇺🇸 inglês · intermediário · 5 mil views
