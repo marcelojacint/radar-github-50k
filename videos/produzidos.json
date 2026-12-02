@@ -110,5 +110,19 @@
   "short_youtube_id": "iPIC01v5GKk",
   "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
   "short_agendado_para": "2026-12-01T18:00:00-03:00"
+ },
+ "deepseek-ai/deepseek-harness": {
+  "episodio": 6,
+  "repo": "deepseek-ai/deepseek-harness",
+  "arquivo": "videos/roteiros/006-deepseek-harness.json",
+  "status": "roteiro",
+  "data": "2026-12-02",
+  "titulo": "DeepSeek Harness: o agente de IA ABERTO que você monta peça por peça",
+  "abertura": "E se cada peça do seu agente de IA fosse trocável?",
+  "capa": {
+   "linha1": "Monte seu agente de IA",
+   "linha2": "O agente aberto da DeepSeek"
+  },
+  "short_titulo": "A DeepSeek fez um agente de IA em que TUDO é plugin: DeepSeek Harness"
  }
 }

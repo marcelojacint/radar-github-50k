@@ -1,0 +1,390 @@
+{
+ "repo": "deepseek-ai/deepseek-harness",
+ "titulo_youtube": "DeepSeek Harness: o agente de IA ABERTO que você monta peça por peça",
+ "descricao_youtube": "Já quis trocar a IA por trás do seu assistente de código, ou ensinar um truque novo para ele? O DeepSeek Harness, com quase 290 mil estrelas no GitHub, é o agente de IA aberto da DeepSeek em que tudo é plugin, uma alternativa aberta a ferramentas como o Claude Code. Neste vídeo você entende o que é um harness, como começar com um único comando, com quais modelos ele funciona e o aviso de segurança que a própria DeepSeek pede para você ler antes de instalar.",
+ "tags": [
+  "DeepSeek Harness",
+  "agente de IA",
+  "Claude Code",
+  "DeepSeek",
+  "agente de código",
+  "programar com IA",
+  "plugins",
+  "inteligência artificial",
+  "open source",
+  "MCP",
+  "GitHub"
+ ],
+ "capa": {
+  "linha1": "Monte seu agente de IA",
+  "linha2": "O agente aberto da DeepSeek"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "E se cada peça do seu agente de IA fosse trocável?",
+   "subtitulo": "O agente aberto da DeepSeek em que tudo é plugin",
+   "falas": [
+    {
+     "texto": "Você usa um assistente de IA para programar e queria trocar a IA por trás dele, ou ensinar um truque novo, mas não dá?",
+     "falado": "Você usa um assistente de I A para programar e queria trocar a I A por trás dele, ou ensinar um truque novo, mas não dá?",
+     "mostra": null
+    },
+    {
+     "texto": "O DeepSeek Harness nasceu dessa ideia. É o número 6 entre os repositórios de IA mais estrelados do GitHub, com quase 290 mil estrelas em menos de quatro meses.",
+     "falado": "O Dípsik Rárnes nasceu dessa ideia. É o número 6 entre os repositórios de I A mais estrelados do GitHub, com quase 290 mil estrelas em menos de quatro meses.",
+     "mostra": null
+    },
+    {
+     "texto": "Hoje você entende o que é um harness e como começar. E no final, o aviso da própria DeepSeek que você precisa ler antes de instalar.",
+     "falado": "Hoje você entende o que é um rárnes e como começar. E no final, o aviso da própria Dípsik que você precisa ler antes de instalar.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O que é um harness?",
+   "texto": "O modelo de IA é o motor. O harness é o resto do carro: volante, freio e painel.",
+   "falas": [
+    {
+     "texto": "Começando pelo nome. O modelo de IA, o cérebro que lê e escreve texto, é o motor de um carro. Sozinho, não sai do lugar.",
+     "falado": "Começando pelo nome. O modelo de I A, o cérebro que lê e escreve texto, é o motor de um carro. Sozinho, não sai do lugar.",
+     "mostra": null
+    },
+    {
+     "texto": "O harness é o resto do carro: volante, freio, painel. É o programa que deixa a IA abrir arquivos, rodar comandos e pedir permissão antes de agir.",
+     "falado": "O rárnes é o resto do carro: volante, freio, painel. É o programa que deixa a I A abrir arquivos, rodar comandos e pedir permissão antes de agir.",
+     "mostra": null
+    },
+    {
+     "texto": "Claude Code e Codex são agentes desse tipo. O diferencial do da DeepSeek é o lema: tudo é plugin.",
+     "falado": "Cláude Côud e Códex são agentes desse tipo. O diferencial do da Dípsik é o lema: tudo é plugin.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Tudo é plugin: o que isso quer dizer",
+   "itens": [
+    "Plugin: peça que você encaixa ou tira, como no Lego",
+    "Lê e edita arquivos, roda comandos e segue um plano",
+    "Divide o trabalho com subagentes",
+    "Lembretes agendados e ferramentas externas via MCP",
+    "Dá para criar e publicar os seus próprios plugins"
+   ],
+   "falas": [
+    {
+     "texto": "Plugin é uma peça que você encaixa ou tira, como num Lego. No Harness, até as partes principais são peças assim.",
+     "falado": "Plugin é uma peça que você encaixa ou tira, como num Légo. No Rárnes, até as partes principais são peças assim.",
+     "mostra": 0
+    },
+    {
+     "texto": "Você escolhe a pasta do projeto e conversa. O agente lê e edita arquivos, roda comandos e mantém um plano.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Ele divide o serviço com subagentes, como um gerente que reparte o trabalho.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Agenda lembretes e liga ferramentas externas pelo MCP, uma espécie de tomada padrão entre a IA e outros programas.",
+     "falado": "Agenda lembretes e liga ferramentas externas pelo M C P, uma espécie de tomada padrão entre a I A e outros programas.",
+     "mostra": 3
+    },
+    {
+     "texto": "E se faltar algo, você cria o seu próprio plugin em TypeScript.",
+     "falado": "E se faltar algo, você cria o seu próprio plugin em Táipscript.",
+     "mostra": 4
+    },
+    {
+     "texto": "Curtindo esses achados? Se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Você escolhe o motor",
+   "esquerda": {
+    "titulo": "Provedores prontos",
+    "itens": [
+     "DeepSeek: cole a chave e pronto",
+     "Anthropic, do Claude, e OpenAI, do ChatGPT",
+     "Kimi, GLM e outros da lista"
+    ]
+   },
+   "direita": {
+    "titulo": "API personalizada",
+    "itens": [
+     "Servidor da sua empresa",
+     "Intermediário ou modelo hospedado por você",
+     "Padrão OpenAI, Anthropic ou Gemini"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "E o motor, você escolhe. Com a DeepSeek, é só colar a chave de API, a senha que libera o modelo.",
+     "falado": "E o motor, você escolhe. Com a Dípsik, é só colar a chave de A P I, a senha que libera o modelo.",
+     "mostra": 0
+    },
+    {
+     "texto": "A lista já traz outros, como a Anthropic, do Claude, a OpenAI, do ChatGPT, o Kimi e o GLM.",
+     "falado": "A lista já traz outros, como a Ântrópic, do Cláude, a Ôupen Ei Ai, do Tchát G P T, o Kími e o G L M.",
+     "mostra": 2
+    },
+    {
+     "texto": "Ou você aponta para uma API própria: o servidor da empresa, um intermediário ou um modelo que você hospeda.",
+     "falado": "Ou você aponta para uma A P I própria: o servidor da empresa, um intermediário ou um modelo que você hospeda.",
+     "mostra": 4
+    },
+    {
+     "texto": "Basta ela falar um padrão aceito, como o da OpenAI. E trocar de modelo não exige reiniciar nada.",
+     "falado": "Basta ela falar um padrão aceito, como o da Ôupen Ei Ai. E trocar de modelo não exige reiniciar nada.",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como começar",
+   "linhas": [
+    "# Precisa do Node.js instalado",
+    "$ npx @deepseek-ai/dsh web",
+    "# Abre no navegador: http://127.0.0.1:3080",
+    "# Settings > Models: cole a chave de API",
+    "# Choose workspace: escolha a pasta do projeto",
+    "# Também: app para Mac e Windows e SDK em Python"
+   ],
+   "falas": [
+    {
+     "texto": "Para começar, você precisa do Node JS, o programa que roda aplicações JavaScript no computador.",
+     "falado": "Para começar, você precisa do Node J S, o programa que roda aplicações Java Script no computador.",
+     "mostra": 0
+    },
+    {
+     "texto": "Depois, um único comando no terminal. O NPX baixa e roda o Harness na hora.",
+     "falado": "Depois, um único comando no terminal. O N P X baixa e roda o Rárnes na hora.",
+     "mostra": 1
+    },
+    {
+     "texto": "A tela abre no navegador, mas o programa roda no seu computador. Só o modelo fica na nuvem.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Em Settings, Models, você cola a chave. Escolhe a pasta do projeto e, como teste, pede um resumo do repositório.",
+     "falado": "Em Séttings, Módels, você cola a chave. Escolhe a pasta do projeto e, como teste, pede um resumo do repositório.",
+     "mostra": 4
+    },
+    {
+     "texto": "Também tem aplicativo para Mac e Windows e um kit para Python.",
+     "falado": "Também tem aplicativo para Méc e Uíndous e um kit para Páiton.",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Para quem vale a pena?",
+   "itens": [
+    "Quem programa e quer um agente aberto e adaptável",
+    "Quem já usa os modelos da DeepSeek",
+    "Quem gosta de criar plugins e automações",
+    "Nunca programou? Melhor esperar amadurecer"
+   ],
+   "falas": [
+    {
+     "texto": "Para quem vale a pena? Quem programa e quer um agente aberto, para entender e adaptar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Para quem já usa os modelos da DeepSeek.",
+     "falado": "Para quem já usa os modelos da Dípsik.",
+     "mostra": null
+    },
+    {
+     "texto": "E para quem gosta de construir os próprios plugins e automações.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Mas se você nunca programou e só quer conversar com uma IA, vale esperar amadurecer.",
+     "falado": "Mas se você nunca programou e só quer conversar com uma I A, vale esperar amadurecer.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha técnica",
+   "falas": [
+    {
+     "texto": "Na ficha: criado em agosto de 2026, menos de quatro meses atrás, e com código novo há poucos dias.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Licença MIT, que permite até uso comercial, em TypeScript e com mais de 36 mil forks, as cópias feitas por outras pessoas.",
+     "falado": "Licença M I T, que permite até uso comercial, em Táipscript e com mais de 36 mil fórks, as cópias feitas por outras pessoas.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O aviso da própria DeepSeek",
+   "texto": "Software experimental, sem auditoria de segurança. Pode alterar ou apagar arquivos e expor senhas.",
+   "falas": [
+    {
+     "texto": "Agora, o aviso prometido. A DeepSeek diz que o projeto é experimental e não passou por auditoria de segurança.",
+     "falado": "Agora, o aviso prometido. A Dípsik diz que o projeto é experimental e não passou por auditoria de segurança.",
+     "mostra": null
+    },
+    {
+     "texto": "Como o agente executa comandos criados pela IA, um erro ou um plugin duvidoso pode alterar ou apagar arquivos e até expor senhas.",
+     "falado": "Como o agente executa comandos criados pela I A, um erro ou um plugin duvidoso pode alterar ou apagar arquivos e até expor senhas.",
+     "mostra": null
+    },
+    {
+     "texto": "A recomendação: usar uma máquina virtual, um computador simulado dentro do seu, ter backup e revisar comandos antes de liberar.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Mais três cuidados",
+   "itens": [
+    "Prévia para desenvolvedores: vai ter mudança que quebra",
+    "O programa é grátis, mas o modelo é pago pelo uso",
+    "Plugin de terceiros é código no seu computador"
+   ],
+   "falas": [
+    {
+     "texto": "Mais três cuidados. É uma prévia, e o README avisa em maiúsculas: vai ter mudança que quebra a compatibilidade.",
+     "falado": "Mais três cuidados. É uma prévia, e o ríd mí avisa em maiúsculas: vai ter mudança que quebra a compatibilidade.",
+     "mostra": null
+    },
+    {
+     "texto": "O programa é gratuito, mas a chave de API é cobrada pelo uso. Acompanhe o gasto.",
+     "falado": "O programa é gratuito, mas a chave de A P I é cobrada pelo uso. Acompanhe o gasto.",
+     "mostra": null
+    },
+    {
+     "texto": "E plugin é código rodando no seu computador: instale só de quem você confia.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "O que levar deste vídeo",
+   "itens": [
+    "Harness: o carro em volta do motor, que é a IA",
+    "Tudo é plugin: dá para trocar e criar peças",
+    "Modelos da DeepSeek, Anthropic, OpenAI e outros",
+    "Um comando para começar, de preferência isolado"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o harness é o carro em volta do motor, que é o modelo de IA.",
+     "falado": "Resumindo: o rárnes é o carro em volta do motor, que é o modelo de I A.",
+     "mostra": null
+    },
+    {
+     "texto": "No da DeepSeek, tudo é plugin: dá para trocar peças e criar as suas.",
+     "falado": "No da Dípsik, tudo é plugin: dá para trocar peças e criar as suas.",
+     "mostra": null
+    },
+    {
+     "texto": "Funciona com a DeepSeek e vários outros provedores.",
+     "falado": "Funciona com a Dípsik e vários outros provedores.",
+     "mostra": null
+    },
+    {
+     "texto": "E começa com um comando, de preferência num ambiente separado.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E você, deixaria um agente de IA rodar comandos direto no seu computador? Me conta nos comentários.",
+     "falado": "E você, deixaria um agente de I A rodar comandos direto no seu computador? Me conta nos comentários.",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã, às seis da manhã, vem o Hermes Agent, um agente de IA que aprende e evolui com o uso. Você montou um agente hoje; amanhã, vê um que aprende com você. Até lá!",
+     "falado": "Amanhã, às seis da manhã, vem o Érmes Êidjent, um agente de I A que aprende e evolui com o uso. Você montou um agente hoje; amanhã, vê um que aprende com você. Até lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "A DeepSeek fez um agente de IA em que TUDO é plugin: DeepSeek Harness",
+  "gancho": "Um agente de IA montado como Lego",
+  "itens": [
+   "Lê, edita e roda comandos no seu projeto",
+   "Troque o cérebro: DeepSeek, Claude, GPT...",
+   "Experimental: leia o aviso antes"
+  ],
+  "falas": [
+   {
+    "texto": "E se o seu agente de IA fosse montado como Lego, peça por peça?",
+    "falado": "E se o seu agente de I A fosse montado como Légo, peça por peça?",
+    "mostra": null
+   },
+   {
+    "texto": "É o DeepSeek Harness, da própria DeepSeek, com quase 290 mil estrelas no GitHub. Ele lê, edita e roda comandos no seu projeto.",
+    "falado": "É o Dípsik Rárnes, da própria Dípsik, com quase 290 mil estrelas no GitHub. Ele lê, edita e roda comandos no seu projeto.",
+    "mostra": null
+   },
+   {
+    "texto": "E o cérebro é trocável: os modelos da DeepSeek, da Anthropic, da OpenAI ou até o servidor da sua empresa.",
+    "falado": "E o cérebro é trocável: os modelos da Dípsik, da Ântrópic, da Ôupen Ei Ai ou até o servidor da sua empresa.",
+    "mostra": null
+   },
+   {
+    "texto": "Faltou alguma coisa? Você cria um plugin novo. Só leia antes o aviso de segurança: é uma versão experimental.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com o passo a passo e os cuidados, está no canal. Segue lá: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 6,
+ "rank": 6,
+ "total_fila": 373,
+ "dados": {
+  "nome": "deepseek-ai/deepseek-harness",
+  "descricao": "DeepSeek Harness: Everything is a Plugin.",
+  "estrelas": 289478,
+  "forks": 36241,
+  "linguagem": "TypeScript",
+  "licenca": "MIT",
+  "topicos": [
+   "ai-agents",
+   "cordis",
+   "dsh",
+   "dsh-plugin"
+  ],
+  "homepage": "https://deepseek.com/harness",
+  "criado_em": "2026-08-13",
+  "ultimo_push": "2026-11-28",
+  "url": "https://github.com/deepseek-ai/deepseek-harness"
+ },
+ "proximo": "NousResearch/hermes-agent",
+ "gerado_em": "2026-12-02",
+ "palavras": 706
+}
