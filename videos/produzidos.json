@@ -19,7 +19,7 @@
   "capa_ok": true,
   "views": 10,
   "curtidas": 2,
-  "stats_em": "2026-12-01"
+  "stats_em": "2026-12-02"
  },
  "openclaw/openclaw": {
   "episodio": 2,
@@ -41,7 +41,7 @@
   "publicado_em": "2026-11-28T11:11:50-03:00",
   "views": 13,
   "curtidas": 1,
-  "stats_em": "2026-12-01"
+  "stats_em": "2026-12-02"
  },
  "mattpocock/skills": {
   "episodio": 3,
@@ -62,7 +62,7 @@
   "capa_ok": true,
   "views": 5,
   "curtidas": 2,
-  "stats_em": "2026-12-01"
+  "stats_em": "2026-12-02"
  },
  "obra/superpowers": {
   "episodio": 4,
@@ -83,7 +83,7 @@
   "capa_ok": true,
   "views": 1,
   "curtidas": 1,
-  "stats_em": "2026-12-01"
+  "stats_em": "2026-12-02"
  },
  "affaan-m/ECC": {
   "episodio": 5,
@@ -104,18 +104,20 @@
   "capa_ok": true,
   "short_titulo": "328 skills para o Claude Code num pacote só? Conheça o ECC #shorts",
   "short_pronto": true,
-  "views": 0,
+  "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-01",
+  "stats_em": "2026-12-02",
   "short_youtube_id": "iPIC01v5GKk",
   "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
-  "short_agendado_para": "2026-12-01T18:00:00-03:00"
+  "short_agendado_para": "2026-12-01T18:00:00-03:00",
+  "short_views": 43,
+  "short_curtidas": 1
  },
  "deepseek-ai/deepseek-harness": {
   "episodio": 6,
   "repo": "deepseek-ai/deepseek-harness",
   "arquivo": "videos/roteiros/006-deepseek-harness.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-02",
   "titulo": "DeepSeek Harness: o agente de IA ABERTO que você monta peça por peça",
   "abertura": "E se cada peça do seu agente de IA fosse trocável?",
@@ -123,6 +125,19 @@
    "linha1": "Monte seu agente de IA",
    "linha2": "O agente aberto da DeepSeek"
   },
-  "short_titulo": "A DeepSeek fez um agente de IA em que TUDO é plugin: DeepSeek Harness"
+  "short_titulo": "A DeepSeek fez um agente de IA em que TUDO é plugin: DeepSeek Harness #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-006",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/9",
+  "duracao": 272.8,
+  "renderizado_em": "2026-12-02",
+  "short_pronto": true,
+  "youtube_id": "gC4PUkLX6ug",
+  "youtube": "https://youtu.be/gC4PUkLX6ug",
+  "agendado_para": "2026-12-02T06:00:00-03:00",
+  "postado_em": "2026-12-02",
+  "capa_ok": true,
+  "short_youtube_id": "3YqWQ4sIg2I",
+  "short_youtube": "https://youtube.com/shorts/3YqWQ4sIg2I",
+  "short_agendado_para": "2026-12-02T18:00:00-03:00"
  }
 }
