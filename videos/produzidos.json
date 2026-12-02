@@ -110,8 +110,8 @@
   "short_youtube_id": "iPIC01v5GKk",
   "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
   "short_agendado_para": "2026-12-01T18:00:00-03:00",
-  "short_views": 43,
-  "short_curtidas": 1
+  "short_views": 48,
+  "short_curtidas": 2
  },
  "deepseek-ai/deepseek-harness": {
   "episodio": 6,
@@ -138,6 +138,9 @@
   "capa_ok": true,
   "short_youtube_id": "3YqWQ4sIg2I",
   "short_youtube": "https://youtube.com/shorts/3YqWQ4sIg2I",
-  "short_agendado_para": "2026-12-02T18:00:00-03:00"
+  "short_agendado_para": "2026-12-02T18:00:00-03:00",
+  "views": 0,
+  "curtidas": 0,
+  "stats_em": "2026-12-02"
  }
 }
