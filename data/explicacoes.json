@@ -366,6 +366,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1015815983": {
+  "categoria": "MCP, ferramentas e integrações",
+  "categoria_geral": "Apps prontos e self-hosted",
+  "foco": false,
+  "gerado_em": "2026-12-02",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Aplicativo desktop local e servidor MCP que usa IA para cortar vídeos longos (podcasts, entrevistas, aulas) em vídeos curtos com legendas, capas e textos de publicação para TikTok, Reels, YouTube Shorts, Douyin e Xiaohongshu; alternativa open source ao OpusClip.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "1016323751": {
   "categoria": "RAG e processamento de documentos",
   "foco": true,

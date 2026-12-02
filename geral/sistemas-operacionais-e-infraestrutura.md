@@ -1,13 +1,13 @@
 # Sistemas operacionais e infraestrutura — repositórios com 20 mil+ estrelas
 
-Atualizado em 01/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 02/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [torvalds/linux](https://github.com/torvalds/linux) | 257,4 mil | C | Código-fonte do kernel do Linux. |
-| [omacom/omarchy](https://github.com/omacom/omarchy) | 47,9 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
+| [torvalds/linux](https://github.com/torvalds/linux) | 257,5 mil | C | Código-fonte do kernel do Linux. |
+| [omacom/omarchy](https://github.com/omacom/omarchy) | 48 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
 | [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 40,9 mil | C++ | Compositor Wayland com janelas lado a lado, dinâmico e muito personalizável. |
-| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40,1 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
 | [pbatard/rufus](https://github.com/pbatard/rufus) | 38,6 mil | C | Utilitário confiável para formatar pendrives e criar mídias de boot. |
 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) | 38,3 mil | Rust | MicroVMs seguras e rápidas para computação serverless. |
 | [aristocratos/btop](https://github.com/aristocratos/btop) | 35,6 mil | C++ | Monitor de recursos do sistema no terminal. |
@@ -18,7 +18,7 @@ Atualizado em 01/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOG
 | [ValveSoftware/Proton](https://github.com/ValveSoftware/Proton) | 33,4 mil | C++ | Camada de compatibilidade da Steam para rodar jogos de Windows no Linux. |
 | [coolsnowwolf/lede](https://github.com/coolsnowwolf/lede) | 31,6 mil | C | Código-fonte do LEDE mantido por Lean, firmware baseado em OpenWrt para roteadores. |
 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | 29,4 mil | C | Espelho do repositório do OpenWrt, sistema operacional para roteadores (apenas para referência). |
-| [niri-wm/niri](https://github.com/niri-wm/niri) | 29,3 mil | Rust | Compositor Wayland com mosaico rolável. |
+| [niri-wm/niri](https://github.com/niri-wm/niri) | 29,4 mil | Rust | Compositor Wayland com mosaico rolável. |
 | [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) | 27 mil | Nix | Coleção de pacotes do Nix e o NixOS. |
 | [arendst/Tasmota](https://github.com/arendst/Tasmota) | 25,1 mil | C | Firmware alternativo para dispositivos ESP8266 e ESP32, com interface web, atualização OTA e automação. |
 | [uutils/coreutils](https://github.com/uutils/coreutils) | 24,5 mil | Rust | Reescrita multiplataforma em Rust dos GNU coreutils. |
