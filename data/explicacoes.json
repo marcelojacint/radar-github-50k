@@ -20303,12 +20303,13 @@
  },
  "60667730": {
   "categoria": "Design e interfaces com IA",
-  "categoria_geral": "Mobile e Desktop",
+  "categoria_geral": "Frontend e UI",
+  "foco": false,
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "Biblioteca gratuita e completa de interface gráfica para microcontroladores e sistemas embarcados.",
+  "resumo": "Biblioteca gratuita em C para criar interfaces gráficas em microcontroladores e sistemas embarcados com telas, com modo declarativo em XML, importação do Figma e pré-visualização ao vivo.",
   "segmentos": [],
   "traduzido": true
  },

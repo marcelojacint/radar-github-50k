@@ -1,36 +1,36 @@
 # Outros — repositórios com 20 mil+ estrelas
 
-Atualizado em 02/12/2026 · 297 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 03/12/2026 · 297 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 194,7 mil | Rust | "Exposição de museu" gerenciada por agentes, escrita em Rust e mantida sem intervenção humana. |
-| [iptv-org/iptv](https://github.com/iptv-org/iptv) | 145,2 mil | TypeScript | Coleção de canais de IPTV públicos do mundo todo. |
-| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124,4 mil | TypeScript | TradingAgents: pesquisa financeira com agentes de IA. |
-| [mrdoob/three.js](https://github.com/mrdoob/three.js) | 120 mil | JavaScript | Biblioteca JavaScript de gráficos 3D. |
-| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 100,9 mil | Python | Agentes de IA que fazem pesquisa automaticamente sobre treinamento de modelos em uma única GPU. |
+| [iptv-org/iptv](https://github.com/iptv-org/iptv) | 145,5 mil | TypeScript | Coleção de canais de IPTV públicos do mundo todo. |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124,5 mil | TypeScript | TradingAgents: pesquisa financeira com agentes de IA. |
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | 120,1 mil | JavaScript | Biblioteca JavaScript de gráficos 3D. |
+| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 101 mil | Python | Agentes de IA que fazem pesquisa automaticamente sobre treinamento de modelos em uma única GPU. |
 | [ryanmcdermott/clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) | 94,7 mil | JavaScript | Conceitos de Clean Code adaptados para JavaScript. ⚠️ |
 | [astral-sh/uv](https://github.com/astral-sh/uv) | 92,9 mil | Rust | Gerenciador de pacotes e projetos Python extremamente rápido, escrito em Rust. |
 | [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | 91,3 mil | TypeScript | Gera diagramas (fluxogramas, sequência etc.) a partir de texto, no estilo Markdown. |
-| [syncthing/syncthing](https://github.com/syncthing/syncthing) | 91,1 mil | Go | Sincronização contínua de arquivos open source. |
+| [syncthing/syncthing](https://github.com/syncthing/syncthing) | 91,2 mil | Go | Sincronização contínua de arquivos open source. |
 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 90,8 mil | C++ | Bitcoin Core: implementação de referência do Bitcoin. |
-| [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | 87,3 mil | Python | Motor de inteligência de enxame simples e genérico para fazer previsões. |
+| [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | 87,4 mil | Python | Motor de inteligência de enxame simples e genérico para fazer previsões. |
 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | 86,4 mil | TypeScript | LobeHub: superagentes de IA que entram nos chats do seu time e assumem tarefas sozinhos. |
 | [d2l-ai/d2l-zh](https://github.com/d2l-ai/d2l-zh) | 82,9 mil | Python | Livro "Dive into Deep Learning" em chinês, com código executável, usado em mais de 500 universidades. ⚠️ |
 | [tensorflow/models](https://github.com/tensorflow/models) | 77,6 mil | Python | Modelos e exemplos construídos com TensorFlow. |
 | [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11) | 77 mil | Assembly | Código-fonte original do computador de bordo da Apollo 11. |
-| [blader/humanizer](https://github.com/blader/humanizer) | 76,1 mil | Python | Skill de agente que remove do texto os sinais de escrita gerada por IA. |
-| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 74,6 mil | Python | Treine do zero seu próprio LLM de 64M parâmetros em 2 horas. |
+| [blader/humanizer](https://github.com/blader/humanizer) | 76,5 mil | Python | Skill de agente que remove do texto os sinais de escrita gerada por IA. |
+| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 75,1 mil | Python | Treine do zero seu próprio LLM de 64M parâmetros em 2 horas. |
 | [twitter/the-algorithm](https://github.com/twitter/the-algorithm) | 74,1 mil | Scala | Código-fonte do algoritmo de recomendação do X (antigo Twitter). |
-| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 73,9 mil | Python | Coletânea de system prompts vazados de chatbots e ferramentas de IA populares, atualizada diariamente. |
+| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 74 mil | Python | Coletânea de system prompts vazados de chatbots e ferramentas de IA populares, atualizada diariamente. |
 | [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 72,1 mil | Python | Coletor de posts e comentários de redes sociais chinesas (Xiaohongshu, Douyin, Kuaishou, Bilibili, Weibo, Zhihu). |
 | [binary-husky/gpt_academic](https://github.com/binary-husky/gpt_academic) | 71,7 mil | Python | Interface prática para LLMs, otimizada para ler, revisar, traduzir e escrever artigos acadêmicos. |
-| [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) | 70,2 mil | Rust | Navegador web realmente independente. |
+| [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) | 70,3 mil | Rust | Navegador web realmente independente. |
 | [gorhill/uBlock](https://github.com/gorhill/uBlock) | 69,9 mil | JavaScript | uBlock Origin: bloqueador de anúncios eficiente para Chromium e Firefox. |
 | [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | 67,9 mil | JavaScript | Chart.js: gráficos simples em HTML5 usando canvas. |
 | [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | 65,3 mil | Python | Repositório mais simples e rápido para treinar ou ajustar GPTs de tamanho médio. |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 65 mil | Python | Tutor personalizado com IA para aprendizado contínuo. |
-| [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 64,9 mil | Python | Equipe de agentes de IA que simula um fundo de investimentos (projeto educacional). |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 65,3 mil | Python | Tutor personalizado com IA para aprendizado contínuo. |
+| [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65 mil | Python | Equipe de agentes de IA que simula um fundo de investimentos (projeto educacional). |
 | [rust-lang/rustlings](https://github.com/rust-lang/rustlings) | 64,9 mil | Rust | Pequenos exercícios para se acostumar a ler e escrever código Rust. |
 | [commaai/openpilot](https://github.com/commaai/openpilot) | 64,3 mil | Python | openpilot: sistema operacional para robótica que melhora a assistência ao motorista em mais de 300 carros. |
 | [socketio/socket.io](https://github.com/socketio/socket.io) | 63,3 mil | TypeScript | Socket.IO: comunicação bidirecional e de baixa latência em tempo real. |
@@ -38,14 +38,14 @@ Atualizado em 02/12/2026 · 297 repositórios · [voltar ao catálogo](../CATALO
 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 61,7 mil | Python | Estúdio de voz com IA open source: clonagem, ditado e criação de áudio. |
 | [reduxjs/redux](https://github.com/reduxjs/redux) | 61,4 mil | TypeScript | Redux: biblioteca JavaScript para gerenciar estado global de forma previsível. |
 | [lodash/lodash](https://github.com/lodash/lodash) | 61,4 mil | JavaScript | Lodash: biblioteca moderna de utilitários para JavaScript. |
-| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 60,6 mil | Python | Livro open source sobre princípios de design e engenharia de agentes de IA, com PDF e código por capítulo (em chinês). |
+| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 60,7 mil | Python | Livro open source sobre princípios de design e engenharia de agentes de IA, com PDF e código por capítulo (em chinês). |
 | [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | 60,3 mil | Python | Clona uma voz em 5 segundos para gerar fala em tempo real. |
 | [adam-p/markdown-here](https://github.com/adam-p/markdown-here) | 60,2 mil | JavaScript | Extensão para Chrome, Firefox e Thunderbird que permite escrever e-mails em Markdown. |
-| [jquery/jquery](https://github.com/jquery/jquery) | 60,1 mil | JavaScript | jQuery: biblioteca JavaScript. |
+| [jquery/jquery](https://github.com/jquery/jquery) | 60,2 mil | JavaScript | jQuery: biblioteca JavaScript. |
 | [meta-llama/llama](https://github.com/meta-llama/llama) | 59,6 mil | Python | Código de inferência dos modelos Llama. |
-| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 59,4 mil | Python | Skills de pesquisa acadêmica para o Claude Code: pesquisar, escrever, revisar e finalizar. |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,2 mil | Python | Biblioteca de skills científicas para agentes de IA: biologia, química, medicina e descoberta de fármacos. |
-| [ultralytics/yolov5](https://github.com/ultralytics/yolov5) | 58,3 mil | Python | YOLOv5 em PyTorch para detecção de objetos, segmentação e classificação. |
+| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 59,5 mil | Python | Skills de pesquisa acadêmica para o Claude Code: pesquisar, escrever, revisar e finalizar. |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,4 mil | Python | Biblioteca de skills científicas para agentes de IA: biologia, química, medicina e descoberta de fármacos. |
+| [ultralytics/yolov5](https://github.com/ultralytics/yolov5) | 58,4 mil | Python | YOLOv5 em PyTorch para detecção de objetos, segmentação e classificação. |
 | [scutan90/DeepLearning-500-questions](https://github.com/scutan90/DeepLearning-500-questions) | 57,7 mil | JavaScript | 500 perguntas e respostas sobre deep learning, probabilidade, álgebra linear, ML e visão computacional (em chinês). ⚠️ |
 | [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) | 57,7 mil | Python | IA de voz de ponta open source da Microsoft. |
 | [deepfakes/faceswap](https://github.com/deepfakes/faceswap) | 57,6 mil | Python | Software de deepfake (troca de rostos em vídeo). |
@@ -53,9 +53,9 @@ Atualizado em 02/12/2026 · 297 repositórios · [voltar ao catálogo](../CATALO
 | [golang-standards/project-layout](https://github.com/golang-standards/project-layout) | 56,8 mil | Makefile | Estrutura padrão de projetos em Go. |
 | [FuelLabs/fuel-core](https://github.com/FuelLabs/fuel-core) | 56,7 mil | Rust | Nó completo em Rust do protocolo blockchain Fuel v2. |
 | [odoo/odoo](https://github.com/odoo/odoo) | 56,3 mil | Python | Odoo: suíte de aplicativos empresariais open source (ERP, CRM, vendas, estoque, contabilidade e mais). |
+| [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 56 mil | Python | Skill para escrita acadêmica e figuras científicas no padrão de artigos da Nature. |
 | [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | 56 mil | TypeScript | Ghost: plataforma independente de publicação com assinaturas, membros e newsletters. |
-| [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 55,9 mil | Python | Skill para escrita acadêmica e figuras científicas no padrão de artigos da Nature. |
-| [JustVugg/colibri](https://github.com/JustVugg/colibri) | 54,3 mil | C | Motor de inferência para modelos MoE que distribui especialistas entre GPU, RAM e NVMe, em C. |
+| [JustVugg/colibri](https://github.com/JustVugg/colibri) | 54,4 mil | C | Motor de inferência para modelos MoE que distribui especialistas entre GPU, RAM e NVMe, em C. |
 | [mozilla/pdf.js](https://github.com/mozilla/pdf.js) | 54,2 mil | JavaScript | Leitor de PDF em JavaScript. |
 | [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) | 54 mil | Python | Fooocus: gerador de imagens com IA focado em simplicidade de prompts. |
 | [xai-org/grok-1](https://github.com/xai-org/grok-1) | 52,3 mil | Python | Lançamento aberto do modelo Grok-1. ⚠️ |
@@ -65,39 +65,39 @@ Atualizado em 02/12/2026 · 297 repositórios · [voltar ao catálogo](../CATALO
 | [chenglou/pretext](https://github.com/chenglou/pretext) | 51,1 mil | TypeScript | Medição e layout de texto rápidos e precisos. |
 | [nlohmann/json](https://github.com/nlohmann/json) | 51,1 mil | C++ | Biblioteca de JSON para C++ moderno. |
 | [microsoft/qlib](https://github.com/microsoft/qlib) | 50,8 mil | Python | Plataforma de investimento quantitativo orientada a IA, da pesquisa à produção. |
-| [tmux/tmux](https://github.com/tmux/tmux) | 50,7 mil | C | Código-fonte do tmux (multiplexador de terminal). |
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 49,9 mil | C++ | Instalador de um clique para rodar um modelo Qwen em hardware comum, com motor de inferência próprio e API local compatível com OpenAI e Anthropic. |
+| [tmux/tmux](https://github.com/tmux/tmux) | 50,8 mil | C | Código-fonte do tmux (multiplexador de terminal). |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 50,2 mil | C++ | Instalador de um clique para rodar um modelo Qwen em hardware comum, com motor de inferência próprio e API local compatível com OpenAI e Anthropic. |
 | [NARKOZ/hacker-scripts](https://github.com/NARKOZ/hacker-scripts) | 49,9 mil | JavaScript | Scripts bem-humorados que automatizam tarefas do dia a dia de um programador, baseados numa história real. ⚠️ |
 | [SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) | 48,5 mil | Python | Vagas de estágio de verão 2027 em engenharia de software, dados, IA e produto, atualizadas diariamente. |
 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 48,4 mil | Python | Kronos: modelo de base para a linguagem dos mercados financeiros. |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 47,2 mil | Rust | Ferramenta em Rust para entender como qualquer software funciona e criar o seu. |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 47,7 mil | Rust | Ferramenta em Rust para entender como qualquer software funciona e criar o seu. |
 | [chatanywhere/GPT_API_free](https://github.com/chatanywhere/GPT_API_free) | 47,1 mil |  | Serviço que promete acesso gratuito a APIs de modelos como GPT e DeepSeek, com cota diária. |
-| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | 46,9 mil | Go | Serviço de repasse que junta assinaturas de Claude, OpenAI, Gemini e Grok numa API única para dividir custos. |
+| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | 47 mil | Go | Serviço de repasse que junta assinaturas de Claude, OpenAI, Gemini e Grok numa API única para dividir custos. |
 | [v2ray/v2ray-core](https://github.com/v2ray/v2ray-core) | 46,9 mil | Go | Plataforma para criar proxies que contornam restrições de rede. |
 | [vnpy/vnpy](https://github.com/vnpy/vnpy) | 46,6 mil | Python | Framework em Python para desenvolver plataformas de trading quantitativo. |
 | [coqui-ai/TTS](https://github.com/coqui-ai/TTS) | 46,3 mil | Python | Kit de deep learning para conversão de texto em fala. ⚠️ |
-| [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | 45,5 mil | TypeScript | Sala de aula interativa com vários agentes de IA para uma experiência de aprendizado imersiva. |
+| [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | 45,6 mil | TypeScript | Sala de aula interativa com vários agentes de IA para uma experiência de aprendizado imersiva. |
+| [yetone/magpie](https://github.com/yetone/magpie) | 45,1 mil | Go | Junta várias assinaturas de IA (Claude, ChatGPT, Copilot e outras) para usar em qualquer agente, trocando quando uma acaba. |
 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | 45,1 mil | Python | API unificada de trading para mais de 100 corretoras de criptomoedas. |
 | [zbezj/HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) | 44,7 mil |  | Ativador KMS não oficial para Windows e Office. |
-| [yetone/magpie](https://github.com/yetone/magpie) | 44,7 mil | Go | Junta várias assinaturas de IA (Claude, ChatGPT, Copilot e outras) para usar em qualquer agente, trocando quando uma acaba. |
 | [freefq/free](https://github.com/freefq/free) | 43,6 mil |  | Lista de nós e ferramentas gratuitas para contornar a censura da internet na China. ⚠️ |
-| [p-e-w/heretic](https://github.com/p-e-w/heretic) | 43,5 mil | Python | Modifica modelos de linguagem sem treino para remover censura, reduzir bajulação e textos genéricos. |
 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 43,5 mil | Python | Modelo de texto para fala multilíngue com design e clonagem de voz. |
+| [p-e-w/heretic](https://github.com/p-e-w/heretic) | 43,5 mil | Python | Modifica modelos de linguagem sem treino para remover censura, reduzir bajulação e textos genéricos. |
+| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | 43,3 mil | Python | Framework Python para criar animações matemáticas. |
 | [XTLS/Xray-core](https://github.com/XTLS/Xray-core) | 43,3 mil | Go | Plataforma de proxy para contornar restrições de rede, evolução do v2ray-core. |
-| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | 43,2 mil | Python | Framework Python para criar animações matemáticas. |
-| [FuelLabs/fuels-rs](https://github.com/FuelLabs/fuels-rs) | 42,9 mil | Rust | SDK em Rust para a rede blockchain Fuel. |
 | [storytold/artcraft](https://github.com/storytold/artcraft) | 42,9 mil | Rust | Ferramenta de criação com IA para artistas, designers e cineastas. |
+| [FuelLabs/fuels-rs](https://github.com/FuelLabs/fuels-rs) | 42,9 mil | Rust | SDK em Rust para a rede blockchain Fuel. |
 | [FuelLabs/fuels-ts](https://github.com/FuelLabs/fuels-ts) | 42,9 mil | TypeScript | SDK em TypeScript para a rede blockchain Fuel. |
 | [666ghj/BettaFish](https://github.com/666ghj/BettaFish) | 42,8 mil | Python | Assistente multiagente de análise de opinião pública que coleta e resume o debate nas redes. |
-| [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) | 42,1 mil | JavaScript | Ferramenta em JavaScript para obter links diretos de download de serviços de armazenamento chineses. |
-| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 41,7 mil | Shell | Transforma o Claude Code num estúdio de desenvolvimento de jogos com dezenas de agentes e skills. |
-| [anthropics/financial-services](https://github.com/anthropics/financial-services) | 41,6 mil | Python | Repositório da Anthropic voltado a serviços financeiros. |
+| [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) | 42,2 mil | JavaScript | Ferramenta em JavaScript para obter links diretos de download de serviços de armazenamento chineses. |
+| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 41,8 mil | Shell | Transforma o Claude Code num estúdio de desenvolvimento de jogos com dezenas de agentes e skills. |
+| [anthropics/financial-services](https://github.com/anthropics/financial-services) | 41,7 mil | Python | Repositório da Anthropic voltado a serviços financeiros. |
 | [zai-org/ChatGLM-6B](https://github.com/zai-org/ChatGLM-6B) | 40,8 mil | Python | ChatGLM-6B: modelo de linguagem de diálogo bilíngue (chinês e inglês) e aberto. ⚠️ |
 | [SagerNet/sing-box](https://github.com/SagerNet/sing-box) | 40,5 mil | Go | Plataforma universal de proxy. |
 | [hehonghui/awesome-english-ebooks](https://github.com/hehonghui/awesome-english-ebooks) | 40,1 mil | CSS | Download gratuito de revistas em inglês, como The Economist e The New Yorker. |
 | [2noise/ChatTTS](https://github.com/2noise/ChatTTS) | 40,1 mil | Python | Modelo generativo de fala para diálogos do dia a dia. |
+| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 39,6 mil | Python | Skill que tenta reproduzir a forma de pensar de uma pessoa: modelos mentais, heurísticas e estilo. |
 | [google-research/google-research](https://github.com/google-research/google-research) | 39,6 mil | Jupyter Notebook | Código dos projetos do Google Research. |
-| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 39,5 mil | Python | Skill que tenta reproduzir a forma de pensar de uma pessoa: modelos mentais, heurísticas e estilo. |
 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39,5 mil | Python | Agente pessoal de trading. |
 | [RVC-Project/Retrieval-based-Voice-Conversion-WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) | 39,4 mil | Python | Interface para treinar modelos de conversão de voz com até 10 minutos de áudio. |
 | [suno-ai/bark](https://github.com/suno-ai/bark) | 39,4 mil | Jupyter Notebook | Modelo generativo de áudio guiado por texto. ⚠️ |
@@ -105,15 +105,15 @@ Atualizado em 02/12/2026 · 297 repositórios · [voltar ao catálogo](../CATALO
 | [chatchat-space/Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | 38,7 mil | Python | App de RAG e agentes com base de conhecimento local, usando LangChain e modelos como ChatGLM, Qwen e Llama. |
 | [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) | 38,4 mil | Python | Clonagem instantânea de voz, do MIT e da MyShell. |
 | [block/buzz](https://github.com/block/buzz) | 37,9 mil | Rust | Plataforma de comunicação em formato de mente coletiva. |
-| [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | 37,8 mil | Python | Algoritmos práticos para restauração de imagens e vídeos. ⚠️ |
+| [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | 37,9 mil | Python | Algoritmos práticos para restauração de imagens e vídeos. ⚠️ |
 | [TencentARC/GFPGAN](https://github.com/TencentARC/GFPGAN) | 37,7 mil | Python | Algoritmos práticos para restaurar rostos em fotos reais. ⚠️ |
-| [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | 37,5 mil | Python | Plugins open source da Anthropic para profissionais do conhecimento usarem no Claude Cowork. |
+| [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | 37,6 mil | Python | Plugins open source da Anthropic para profissionais do conhecimento usarem no Claude Cowork. |
+| [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) | 37,5 mil | JavaScript | Estúdio de geração de imagens e vídeos com centenas de modelos e sem filtros de conteúdo. |
 | [LAION-AI/Open-Assistant](https://github.com/LAION-AI/Open-Assistant) | 37,3 mil | Python | Assistente de chat aberto da LAION que entende tarefas, interage com sistemas externos e busca informações. ⚠️ |
-| [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) | 37,3 mil | JavaScript | Estúdio de geração de imagens e vídeos com centenas de modelos e sem filtros de conteúdo. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 37,3 mil | Dart | App Android que roda o DeepSeek Harness no celular e controla o computador remotamente. |
 | [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) | 37,1 mil | Lua | Ferramenta para contornar bloqueios do Discord e do YouTube. |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 36,9 mil | Python | Plugin da comunidade para controlar o Blender 3D com qualquer LLM. |
 | [babysor/MockingBird](https://github.com/babysor/MockingBird) | 36,9 mil | Python | Clona uma voz em 5 segundos para gerar fala em tempo real. |
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 36,7 mil | Python | Plugin da comunidade para controlar o Blender 3D com qualquer LLM. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 36,6 mil | Dart | App Android que roda o DeepSeek Harness no celular e controla o computador remotamente. |
 | [hankcs/HanLP](https://github.com/hankcs/HanLP) | 36,5 mil | Python | Kit de processamento de linguagem natural em chinês: segmentação, entidades, sintaxe e mais. |
 | [formulahendry/955.WLB](https://github.com/formulahendry/955.WLB) | 36,5 mil |  | Lista de empresas chinesas que respeitam a jornada das 9h às 17h, 5 dias por semana. |
 | [inkonchain/docs](https://github.com/inkonchain/docs) | 36,4 mil | MDX | Documentação da blockchain Ink. |
@@ -121,93 +121,93 @@ Atualizado em 02/12/2026 · 297 repositórios · [voltar ao catálogo](../CATALO
 | [geekan/HowToLiveLonger](https://github.com/geekan/HowToLiveLonger) | 36,4 mil | HTML | Guia de longevidade para programadores, em oito idiomas. |
 | [inkonchain/node](https://github.com/inkonchain/node) | 36,4 mil | Shell | Instruções para rodar um nó da blockchain Ink. |
 | [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo) | 36,3 mil | Python | Modelo Pydantic em Python para dados do jogo Honkai: Star Rail. |
-| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 36,1 mil | Python | Motor de decisão não autorregressivo para classificação, pontuação e sim/não sobre textos em mais de 100 idiomas. |
+| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 36,2 mil | Python | Motor de decisão não autorregressivo para classificação, pontuação e sim/não sobre textos em mais de 100 idiomas. |
 | [google-research/timesfm](https://github.com/google-research/timesfm) | 35,9 mil | Python | TimesFM: modelo de base pré-treinado do Google para previsão de séries temporais. |
 | [XingangPan/DragGAN](https://github.com/XingangPan/DragGAN) | 35,8 mil | Python | Código oficial do DragGAN, que edita imagens arrastando pontos. ⚠️ |
+| [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | 35,3 mil | Python | Chromium furtivo que burla detecção de bots, substituto direto do Playwright. |
 | [fxsjy/jieba](https://github.com/fxsjy/jieba) | 35,3 mil | Python | Biblioteca de segmentação de palavras em chinês. ⚠️ |
-| [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | 35,2 mil | Python | Chromium furtivo que burla detecção de bots, substituto direto do Playwright. |
 | [facebookresearch/detectron2](https://github.com/facebookresearch/detectron2) | 35 mil | Python | Plataforma da Meta para detecção de objetos, segmentação e outras tarefas de visão computacional. |
 | [v2fly/v2ray-core](https://github.com/v2fly/v2ray-core) | 34,8 mil | Go | Plataforma para criar proxies que contornam restrições de rede. |
-| [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | 34,7 mil | Rust | Gerenciador e alternador de contas do Antigravity. |
+| [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | 34,8 mil | Rust | Gerenciador e alternador de contas do Antigravity. |
 | [hiddify/hiddify-app](https://github.com/hiddify/hiddify-app) | 34,7 mil | Dart | Cliente de proxy automático multiplataforma compatível com vários protocolos. |
 | [openai/CLIP](https://github.com/openai/CLIP) | 34,7 mil | Jupyter Notebook | CLIP, da OpenAI: modelo que relaciona imagens e textos. |
-| [CMU-Perceptual-Computing-Lab/openpose](https://github.com/CMU-Perceptual-Computing-Lab/openpose) | 34,6 mil | C++ | Detecção em tempo real de pontos-chave de corpo, rosto, mãos e pés de várias pessoas. ⚠️ |
 | [Twigpine/openclaude](https://github.com/Twigpine/openclaude) | 34,6 mil | TypeScript | Ferramenta de IA de linha de comando para programação que roda em qualquer lugar e usa qualquer modelo. |
+| [CMU-Perceptual-Computing-Lab/openpose](https://github.com/CMU-Perceptual-Computing-Lab/openpose) | 34,6 mil | C++ | Detecção em tempo real de pontos-chave de corpo, rosto, mãos e pés de várias pessoas. ⚠️ |
 | [BVLC/caffe](https://github.com/BVLC/caffe) | 34,5 mil | C++ | Caffe: framework rápido e aberto de deep learning, hoje pouco usado. ⚠️ |
 | [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) | 34,5 mil | Rust | Algoritmo que monta o feed Para Você do X. |
-| [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | 34,4 mil | C++ | Aplicativo de finanças com análise de mercado, pesquisa de investimentos e dados econômicos. |
+| [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | 34,5 mil | C++ | Aplicativo de finanças com análise de mercado, pesquisa de investimentos e dados econômicos. |
 | [shadps4-emu/shadPS4](https://github.com/shadps4-emu/shadPS4) | 34,4 mil | C++ | Emulador de PlayStation 4 para Windows, Linux, macOS e FreeBSD. |
+| [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 34,4 mil | Python | Skill de SEO para Claude Code com subskills e subagentes. |
 | [lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet) | 34,2 mil | Python | ControlNet: técnica para controlar modelos de difusão na geração de imagens. ⚠️ |
-| [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | 34,1 mil | C++ | Chatbot baseado em MCP para placas ESP32. |
+| [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | 34,2 mil | C++ | Chatbot baseado em MCP para placas ESP32. |
 | [tinygrad/tinygrad](https://github.com/tinygrad/tinygrad) | 34,1 mil | Python | Framework de deep learning minimalista, entre o PyTorch e o micrograd. |
-| [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 34,1 mil | Python | Skill de SEO para Claude Code com subskills e subagentes. |
 | [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | 34 mil | Python | Modelo open source de texto para fala de ponta. |
 | [chenfei-wu/TaskMatrix](https://github.com/chenfei-wu/TaskMatrix) | 33,9 mil | Python | TaskMatrix: projeto de pesquisa que conecta modelos de linguagem a modelos de visão. ⚠️ |
 | [garrytan/gbrain](https://github.com/garrytan/gbrain) | 33,8 mil | TypeScript | Cérebro opinativo para agentes OpenClaw e Hermes, de Garry Tan. |
-| [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 33,7 mil | C# | Suíte de escritório de linha de comando para agentes de IA lerem, editarem e automatizarem Word, Excel e PowerPoint. |
+| [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 33,8 mil | C# | Suíte de escritório de linha de comando para agentes de IA lerem, editarem e automatizarem Word, Excel e PowerPoint. |
 | [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer) | 33,7 mil | C# | Extensão de interface para o app Wand (WeMod). |
 | [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,7 mil | Rust | Infraestrutura rápida e pequena para assistentes pessoais de IA autônomos. |
+| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 33,6 mil | JavaScript | Cria slides bonitos na web usando as habilidades de frontend de um agente de código. |
 | [anoma/anoma](https://github.com/anoma/anoma) | 33,5 mil | Elixir | Implementação de referência do Anoma, uma blockchain. |
+| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | 33,5 mil | Rust | Ferramenta que melhora a experiência de uso do app do Codex e de outros agentes de IA. |
 | [shadowsocks/shadowsocks](https://github.com/shadowsocks/shadowsocks) | 33,5 mil | Python | Ferramenta de proxy Shadowsocks. ⚠️ |
 | [XX-net/XX-Net](https://github.com/XX-net/XX-Net) | 33,5 mil | Python | Ferramenta de proxy para contornar o grande firewall da China. |
-| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | 33,5 mil | Rust | Ferramenta que melhora a experiência de uso do app do Codex e de outros agentes de IA. |
-| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 33,4 mil | JavaScript | Cria slides bonitos na web usando as habilidades de frontend de um agente de código. |
-| [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) | 33,1 mil | Python | Framework de trading financeiro com múltiplos agentes de LLM, versão chinesa do TradingAgents. |
+| [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) | 33,2 mil | Python | Framework de trading financeiro com múltiplos agentes de LLM, versão chinesa do TradingAgents. |
 | [decolua/9router](https://github.com/decolua/9router) | 33,1 mil | JavaScript | Roteador que promete IA de programação gratuita conectando agentes a dezenas de provedores. |
 | [open-mmlab/mmdetection](https://github.com/open-mmlab/mmdetection) | 33,1 mil | Python | Caixa de ferramentas de detecção de objetos do OpenMMLab. ⚠️ |
 | [The-Run-Philosophy-Organization/run](https://github.com/The-Run-Philosophy-Organization/run) | 32,9 mil |  | Repositório sobre emigração da China: motivos, destinos e relatos. ⚠️ |
 | [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) | 32,7 mil | Python | Bot de IA que procura vagas e se candidata automaticamente. |
-| [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | 32,6 mil | Python | Automatiza formas de ganhar dinheiro online. |
+| [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | 32,7 mil | Python | Automatiza formas de ganhar dinheiro online. |
 | [Johnshall/Shadowrocket-ADBlock-Rules-Forever](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever) | 32,6 mil |  | Regras para o Shadowrocket com filtro de anúncios. |
 | [XIU2/TrackersListCollection](https://github.com/XIU2/TrackersListCollection) | 32,5 mil |  | Lista de trackers de BitTorrent populares, atualizada diariamente. |
-| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 32,1 mil | TypeScript | Agentes de IA que clonam vídeos virais trocando rosto, falas e imagens de apoio e geram dezenas de variações de uma vez. |
-| [linera-io/linera-protocol](https://github.com/linera-io/linera-protocol) | 32 mil | Rust | Repositório principal do protocolo de blockchain Linera. |
+| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 32,2 mil | TypeScript | Agentes de IA que clonam vídeos virais trocando rosto, falas e imagens de apoio e geram dezenas de variações de uma vez. |
 | [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | 32 mil | Rust | Motor de trading em Rust, de nível de produção, com arquitetura orientada a eventos determinística. |
-| [browser-use/video-use](https://github.com/browser-use/video-use) | 31,8 mil | Python | Edição de vídeos com agentes de código. |
+| [linera-io/linera-protocol](https://github.com/linera-io/linera-protocol) | 32 mil | Rust | Repositório principal do protocolo de blockchain Linera. |
+| [browser-use/video-use](https://github.com/browser-use/video-use) | 31,9 mil | Python | Edição de vídeos com agentes de código. |
 | [the1812/Bilibili-Evolved](https://github.com/the1812/Bilibili-Evolved) | 31,3 mil | TypeScript | Script de melhorias para o site Bilibili. |
 | [shardeum/shardeum](https://github.com/shardeum/shardeum) | 31,1 mil | TypeScript | Blockchain compatível com EVM e com escalonamento automático. |
 | [facefusion/facefusion](https://github.com/facefusion/facefusion) | 30,9 mil | Python | Plataforma de manipulação e troca de rostos em imagens e vídeos (deepfake). |
-| [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 30,7 mil | HTML | Skill para agentes de IA que gera apresentações em HTML com layouts editoriais e estilo suíço. |
+| [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | 30,8 mil | HTML | Skill para agentes de IA que gera apresentações em HTML com layouts editoriais e estilo suíço. |
 | [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 30,7 mil | Python | Motor de IA que gera vídeos curtos de forma totalmente automática. |
-| [deepinsight/insightface](https://github.com/deepinsight/insightface) | 30,3 mil | Python | Projeto de ponta para análise facial 2D e 3D. |
-| [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) | 30,3 mil | Python | Plataforma de simulação para robótica de uso geral e aprendizado de IA incorporada. |
-| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 30,1 mil | JavaScript | Skill para agentes que cria ilustrações isométricas interativas e detalhadas de máquinas e sistemas complexos em SVG. |
+| [deepinsight/insightface](https://github.com/deepinsight/insightface) | 30,4 mil | Python | Projeto de ponta para análise facial 2D e 3D. |
+| [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) | 30,4 mil | Python | Plataforma de simulação para robótica de uso geral e aprendizado de IA incorporada. |
+| [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 30,3 mil | JavaScript | Skill para agentes que cria ilustrações isométricas interativas e detalhadas de máquinas e sistemas complexos em SVG. |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 30,2 mil | TypeScript | Alternativa open source a um bot do Grok, com máquina virtual que os bots podem usar. |
 | [Anuken/Mindustry](https://github.com/Anuken/Mindustry) | 30 mil | Java | Jogo de estratégia em tempo real com automação e defesa de torres. |
 | [hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora) | 30 mil | Python | Modelo open source para geração eficiente de vídeos. |
-| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 29,9 mil | TypeScript | Alternativa open source a um bot do Grok, com máquina virtual que os bots podem usar. |
-| [4ian/GDevelop](https://github.com/4ian/GDevelop) | 29,5 mil | JavaScript | Motor de jogos 2D/3D/multiplayer open source e multiplataforma, feito para qualquer pessoa. |
-| [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | 29,4 mil | Python | App focado em privacidade que remove marcas d'água de IA de conteúdos que você possui. |
+| [4ian/GDevelop](https://github.com/4ian/GDevelop) | 29,6 mil | JavaScript | Motor de jogos 2D/3D/multiplayer open source e multiplataforma, feito para qualquer pessoa. |
+| [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | 29,5 mil | Python | App focado em privacidade que remove marcas d'água de IA de conteúdos que você possui. |
 | [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) | 29,2 mil | TypeScript | Motor criativo que usa modelos de geração de imagem e vídeo para profissionais e artistas. |
 | [huggingface/lerobot](https://github.com/huggingface/lerobot) | 29,2 mil | Python | LeRobot, da Hugging Face: torna a IA para robótica mais acessível com aprendizado ponta a ponta. |
 | [posquit0/Awesome-CV](https://github.com/posquit0/Awesome-CV) | 29,1 mil | TeX | Modelo de currículo em LaTeX. |
-| [fanmingming/live](https://github.com/fanmingming/live) | 29 mil | JavaScript | Biblioteca de logotipos de canais de TV e rádio e ferramentas relacionadas. |
+| [fanmingming/live](https://github.com/fanmingming/live) | 29,1 mil | JavaScript | Biblioteca de logotipos de canais de TV e rádio e ferramentas relacionadas. |
 | [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable) | 29 mil | TypeScript | Clona e recria qualquer site como um app React moderno em segundos, com IA. |
 | [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | 29 mil | TypeScript | Ferramenta com IA para criar e publicar conteúdo automaticamente em redes sociais e monetizar. |
 | [deezer/spleeter](https://github.com/deezer/spleeter) | 28,5 mil | Python | Biblioteca da Deezer para separar faixas de áudio (voz, bateria, baixo), com modelos pré-treinados. |
-| [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 28,4 mil |  | Marketplace com mais de 100 skills, comandos e plugins para gestão de produto, da descoberta ao crescimento. |
-| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | 28,3 mil | Python | Modelo open source de síntese de voz (TTS) de ponta. |
+| [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 28,5 mil |  | Marketplace com mais de 100 skills, comandos e plugins para gestão de produto, da descoberta ao crescimento. |
+| [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | 28,4 mil | Python | Modelo open source de síntese de voz (TTS) de ponta. |
 | [nagadomi/waifu2x](https://github.com/nagadomi/waifu2x) | 28,2 mil | Lua | Super-resolução de imagens em estilo anime. ⚠️ |
-| [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | 28,1 mil | TypeScript | Coleção de skills para agentes como Claude Code, Codex e OpenClaw. |
+| [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | 28,2 mil | TypeScript | Coleção de skills para agentes como Claude Code, Codex e OpenClaw. |
 | [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite) | 28,1 mil | Rust | Aplicativo comunitário de criação de conteúdo 2D para design gráfico, arte digital e motion graphics. |
 | [virattt/dexter](https://github.com/virattt/dexter) | 28,1 mil | TypeScript | Agente autônomo para pesquisa financeira aprofundada. |
 | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) | 28 mil | Python | Projeto de produtos físicos (CAD) com IA. |
 | [NawfalMotii79/PLFM_RADAR](https://github.com/NawfalMotii79/PLFM_RADAR) | 27,6 mil | PLSQL | Sistema de radar de baixo custo e open source, com antena em fase de 10,5 GHz. |
 | [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models) | 27,4 mil | Python | Modelos generativos de imagem e vídeo da Stability AI. |
-| [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | 27,2 mil | Python | Modelo multimodal que vê, ouve e interage em dispositivos locais. |
 | [karpathy/llm-council](https://github.com/karpathy/llm-council) | 27,2 mil | Python | Conselho de vários LLMs que trabalham juntos para responder às suas perguntas mais difíceis. |
+| [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | 27,2 mil | Python | Modelo multimodal que vê, ouve e interage em dispositivos locais. |
 | [titanwings/distilly](https://github.com/titanwings/distilly) | 27 mil | Python | Destila o jeito de pensar de pessoas em skills reutilizáveis para agentes e bots. |
 | [ApolloAuto/apollo](https://github.com/ApolloAuto/apollo) | 26,9 mil | C++ | Plataforma aberta de direção autônoma. |
 | [zai-org/Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) | 26,7 mil | Python | Modelo e framework abertos de agente para operar celulares. |
+| [google-research/harness2](https://github.com/google-research/harness2) | 26,6 mil | Python | Projeto do Google Research ainda sem descrição no GitHub. |
 | [pjreddie/darknet](https://github.com/pjreddie/darknet) | 26,5 mil | C | Framework de redes neurais convolucionais (Darknet). ⚠️ |
 | [huggingface/open-r1](https://github.com/huggingface/open-r1) | 26,5 mil | Python | Reprodução totalmente aberta do DeepSeek-R1. |
 | [Guovin/iptv-api](https://github.com/Guovin/iptv-api) | 26,4 mil | Python | Ferramenta que atualiza automaticamente fontes de IPTV, validando e testando a velocidade dos canais. |
-| [google-research/harness2](https://github.com/google-research/harness2) | 26,4 mil | Python | Projeto do Google Research ainda sem descrição no GitHub. |
 | [black-forest-labs/flux](https://github.com/black-forest-labs/flux) | 26,1 mil | Python | Repositório oficial de inferência dos modelos de geração de imagem FLUX.1. |
+| [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 26 mil | JavaScript | Navegador rápido para agentes de IA automatizarem tarefas, compartilhando o estado logado do navegador com agentes como Codex e Claude. |
+| [pascalorg/editor](https://github.com/pascalorg/editor) | 26 mil | TypeScript | Software open source de arquitetura 3D para construção civil (scan-to-BIM), amigável a agentes, no navegador, com MCP e CLI. |
 | [yuaotian/go-cursor-help](https://github.com/yuaotian/go-cursor-help) | 25,9 mil | Shell | Script para contornar os bloqueios e limites de uso do período de teste gratuito do Cursor. |
-| [pascalorg/editor](https://github.com/pascalorg/editor) | 25,9 mil | TypeScript | Software open source de arquitetura 3D para construção civil (scan-to-BIM), amigável a agentes, no navegador, com MCP e CLI. |
 | [danielgatis/rembg](https://github.com/danielgatis/rembg) | 25,9 mil | Python | Ferramenta para remover o fundo de imagens. |
 | [microsoft/JARVIS](https://github.com/microsoft/JARVIS) | 25,8 mil | Python | Sistema que conecta LLMs a modelos da comunidade de ML para resolver tarefas complexas (HuggingGPT). |
-| [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 25,8 mil | JavaScript | Navegador rápido para agentes de IA automatizarem tarefas, compartilhando o estado logado do navegador com agentes como Codex e Claude. |
 | [lucidrains/vit-pytorch](https://github.com/lucidrains/vit-pytorch) | 25,6 mil | Python | Implementação em PyTorch do Vision Transformer, para classificação de imagens. |
 | [mxgmn/WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse) | 25,6 mil | C# | Gera bitmaps e mapas de blocos a partir de um único exemplo, com ideias da mecânica quântica. |
 | [matterport/Mask_RCNN](https://github.com/matterport/Mask_RCNN) | 25,6 mil | Python | Mask R-CNN para detecção de objetos e segmentação de instâncias com Keras e TensorFlow. ⚠️ |
@@ -216,79 +216,79 @@ Atualizado em 02/12/2026 · 297 repositórios · [voltar ao catálogo](../CATALO
 | [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) | 25,4 mil | Python | Atenção exata rápida e eficiente em memória para modelos transformer (FlashAttention). |
 | [junyanz/pytorch-CycleGAN-and-pix2pix](https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix) | 25,3 mil | Python | Tradução de imagem para imagem em PyTorch (CycleGAN e pix2pix). |
 | [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA) | 25,1 mil | Python | LLaVA: ajuste por instruções visuais para modelos multimodais de visão e linguagem. ⚠️ |
-| [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | 25 mil | TypeScript | Protótipo da DeepSeek rumo a um sistema de agentes mais autônomo. |
+| [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | 25,1 mil | TypeScript | Protótipo da DeepSeek rumo a um sistema de agentes mais autônomo. |
+| [AZeC4/TelegramGroup](https://github.com/AZeC4/TelegramGroup) | 24,9 mil |  | Coleção de grupos e bots do Telegram, em chinês. |
 | [Gar-b-age/CookLikeHOC](https://github.com/Gar-b-age/CookLikeHOC) | 24,9 mil | JavaScript | Receitas para cozinhar como a rede de restaurantes Lao Xiang Ji, compiladas a partir do relatório público da empresa. |
+| [jbiaojerry/ebook-treasure-chest](https://github.com/jbiaojerry/ebook-treasure-chest) | 24,9 mil | Python | Coleção de links para download de e-books de vários gêneros, em chinês. |
 | [MaaAssistantArknights/MaaAssistantArknights](https://github.com/MaaAssistantArknights/MaaAssistantArknights) | 24,9 mil | C++ | Assistente que automatiza as tarefas diárias do jogo Arknights com um clique. |
 | [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 24,8 mil | Python | Agente web mais rápido e barato, da equipe do browser-use. |
-| [AZeC4/TelegramGroup](https://github.com/AZeC4/TelegramGroup) | 24,8 mil |  | Coleção de grupos e bots do Telegram, em chinês. |
-| [jbiaojerry/ebook-treasure-chest](https://github.com/jbiaojerry/ebook-treasure-chest) | 24,8 mil | Python | Coleção de links para download de e-books de vários gêneros, em chinês. |
+| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 24,7 mil |  | Lista de prompts de jailbreak para modelos de IA. |
 | [graphdeco-inria/gaussian-splatting](https://github.com/graphdeco-inria/gaussian-splatting) | 24,6 mil | Python | Implementação de referência do 3D Gaussian Splatting para renderização de campos de radiância em tempo real. |
 | [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) | 24,6 mil | Python | CosyVoice: modelo multilíngue de geração de voz, com inferência, treino e deploy. |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 24,5 mil | JavaScript | Caixa de ferramentas de estilos de filme feitos em código para o Claude Code, com 99 estilos prontos. |
 | [verl-project/verl](https://github.com/verl-project/verl) | 24,4 mil | Python | verl: framework flexível e eficiente de pós-treino de LLMs com aprendizado por reforço. |
+| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 24,4 mil | TypeScript | Skill de vídeo para Claude Code e Codex que gera vídeos promocionais de produto com Remotion. |
 | [deepseek-ai/DeepSeek-Coder](https://github.com/deepseek-ai/DeepSeek-Coder) | 24,4 mil | Python | DeepSeek Coder: modelos de linguagem especializados em código, da DeepSeek. |
-| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 24,4 mil |  | Lista de prompts de jailbreak para modelos de IA. |
 | [felixrieseberg/windows95](https://github.com/felixrieseberg/windows95) | 24,3 mil | TypeScript | Windows 95 rodando como aplicativo no macOS, Linux e Windows. |
-| [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | 24,2 mil | Python | Versão em chinês do Humanizer, skill do Claude Code que remove marcas de texto gerado por IA. |
-| [pyg-team/pytorch_geometric](https://github.com/pyg-team/pytorch_geometric) | 24,2 mil | Python | PyTorch Geometric: biblioteca de redes neurais em grafos para PyTorch. |
+| [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | 24,3 mil | Python | Versão em chinês do Humanizer, skill do Claude Code que remove marcas de texto gerado por IA. |
 | [jundot/omlx](https://github.com/jundot/omlx) | 24,2 mil | Python | oMLX: servidor de inferência de LLMs para Apple Silicon, com batching contínuo e cache em SSD, gerenciado pela barra de menus do macOS. |
 | [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) | 24,2 mil |  | Coleção de exemplos de imagens criadas com o Nano Banana (Gemini). |
-| [PaddlePaddle/Paddle](https://github.com/PaddlePaddle/Paddle) | 24,2 mil | C++ | PaddlePaddle: framework de deep learning da Baidu para treino distribuído e deploy multiplataforma. |
-| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 24,1 mil | TypeScript | Skill de vídeo para Claude Code e Codex que gera vídeos promocionais de produto com Remotion. |
+| [pyg-team/pytorch_geometric](https://github.com/pyg-team/pytorch_geometric) | 24,2 mil | Python | PyTorch Geometric: biblioteca de redes neurais em grafos para PyTorch. |
+| [PaddlePaddle/Paddle](https://github.com/PaddlePaddle/Paddle) | 24,1 mil | C++ | PaddlePaddle: framework de deep learning da Baidu para treino distribuído e deploy multiplataforma. |
 | [Tencent/ncnn](https://github.com/Tencent/ncnn) | 24,1 mil | C++ | ncnn: framework de inferência de redes neurais otimizado para celulares, da Tencent. |
 | [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) | 24 mil | Jupyter Notebook | Audiocraft (Meta): biblioteca de processamento e geração de áudio com deep learning, incluindo MusicGen. |
 | [EnterpriseQualityCoding/FizzBuzzEnterpriseEdition](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition) | 24 mil | Java | FizzBuzz Enterprise Edition: paródia de código corporativo excessivamente complexo. ⚠️ |
-| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 23,9 mil | JavaScript | Caixa de ferramentas de estilos de filme feitos em código para o Claude Code, com 99 estilos prontos. |
-| [mementum/backtrader](https://github.com/mementum/backtrader) | 23,8 mil | Python | Backtrader: biblioteca Python para backtesting de estratégias de trading. ⚠️ |
-| [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | 23,8 mil |  | Lista de plugins e temas da comunidade e lançamentos do Obsidian. |
+| [mementum/backtrader](https://github.com/mementum/backtrader) | 23,9 mil | Python | Backtrader: biblioteca Python para backtesting de estratégias de trading. ⚠️ |
+| [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | 23,9 mil |  | Lista de plugins e temas da comunidade e lançamentos do Obsidian. |
 | [jhao104/proxy_pool](https://github.com/jhao104/proxy_pool) | 23,8 mil | Python | Pool de proxies em Python para web scraping. |
 | [serengil/deepface](https://github.com/serengil/deepface) | 23,8 mil | Python | DeepFace: biblioteca Python leve de reconhecimento facial e análise de atributos do rosto. |
 | [elder-plinius/L1B3RT4S](https://github.com/elder-plinius/L1B3RT4S) | 23,7 mil |  | Coleção de prompts de jailbreak para modelos de IA. |
+| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | 23,6 mil | TypeScript | Toonflow: plataforma open source de criação de dramas curtos e quadrinhos animados com IA. |
 | [akfamily/akshare](https://github.com/akfamily/akshare) | 23,6 mil | Python | AKShare: biblioteca Python de acesso a dados financeiros. |
-| [claude-code-best/claude-code](https://github.com/claude-code-best/claude-code) | 23,5 mil | TypeScript | Versão não oficial do código do Claude Code adaptada para rodar, compilar e depurar, em chinês. |
-| [hwanz/SSR-V2ray-Trojan](https://github.com/hwanz/SSR-V2ray-Trojan) | 23,5 mil |  | Recomendações e avaliações de serviços de proxy para 2026, em chinês. |
-| [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | 23,5 mil | TypeScript | Toonflow: plataforma open source de criação de dramas curtos e quadrinhos animados com IA. |
+| [hwanz/SSR-V2ray-Trojan](https://github.com/hwanz/SSR-V2ray-Trojan) | 23,6 mil |  | Recomendações e avaliações de serviços de proxy para 2026, em chinês. |
+| [claude-code-best/claude-code](https://github.com/claude-code-best/claude-code) | 23,6 mil | TypeScript | Versão não oficial do código do Claude Code adaptada para rodar, compilar e depurar, em chinês. |
 | [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) | 23,5 mil | Python | AI-Trader: agentes de IA para trading totalmente automatizado. |
-| [latent-spaces/brag](https://github.com/latent-spaces/brag) | 23,1 mil | Python | Brag: skill que transforma o projeto que você criou em um vídeo curto de lançamento com um comando. |
+| [latent-spaces/brag](https://github.com/latent-spaces/brag) | 23,2 mil | Python | Brag: skill que transforma o projeto que você criou em um vídeo curto de lançamento com um comando. |
 | [k4yt3x/video2x](https://github.com/k4yt3x/video2x) | 23 mil | C++ | Video2X: aumento de resolução e interpolação de quadros de vídeo com machine learning. |
 | [DarkFlippers/unleashed-firmware](https://github.com/DarkFlippers/unleashed-firmware) | 22,9 mil | C | Unleashed: firmware alternativo para o Flipper Zero. |
-| [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 22,8 mil | C# | Lean (QuantConnect): motor de trading algorítmico em Python e C#. |
+| [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 22,9 mil | C# | Lean (QuantConnect): motor de trading algorítmico em Python e C#. |
 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 22,8 mil | Python | Coleção de skills de IA para Claude Code, Codex e outros agentes, em chinês. |
-| [cat-milk/Anime-Girls-Holding-Programming-Books](https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books) | 22,7 mil |  | Coleção de imagens de personagens de anime segurando livros de programação. |
+| [cat-milk/Anime-Girls-Holding-Programming-Books](https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books) | 22,8 mil |  | Coleção de imagens de personagens de anime segurando livros de programação. |
 | [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | 22,6 mil | Rust | Screenpipe: grava localmente o uso do computador, encontra fluxos repetitivos e entrega o contexto a agentes de IA. |
+| [bradautomates/claude-video](https://github.com/bradautomates/claude-video) | 22,5 mil | Python | Dá ao Claude a capacidade de assistir vídeos: baixa, extrai quadros, transcreve e envia tudo ao modelo. |
+| [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | 22,5 mil | Python | Reconstrói o objeto de uma imagem como modelo 3D procedural em código Three.js, com agentes de IA. |
 | [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 22,5 mil | Shell | 277 papéis de especialistas de IA prontos para Claude Code, Cursor, Copilot e outras ferramentas, em chinês. |
 | [joonspk-research/generative_agents](https://github.com/joonspk-research/generative_agents) | 22,4 mil |  | Generative Agents: código do artigo que simula comportamento humano com agentes generativos. ⚠️ |
-| [bradautomates/claude-video](https://github.com/bradautomates/claude-video) | 22,4 mil | Python | Dá ao Claude a capacidade de assistir vídeos: baixa, extrai quadros, transcreve e envia tudo ao modelo. |
 | [scottbez1/smartknob](https://github.com/scottbez1/smartknob) | 22,4 mil | C++ | SmartKnob: botão giratório com retorno háptico e limites e detentes definidos por software. ⚠️ |
-| [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | 22,4 mil | Python | Reconstrói o objeto de uma imagem como modelo 3D procedural em código Three.js, com agentes de IA. |
 | [yoheinakajima/babyagi](https://github.com/yoheinakajima/babyagi) | 22,4 mil | Python | BabyAGI: experimento pioneiro de agente autônomo de IA que cria e executa as próprias tarefas. |
 | [microsoft/unilm](https://github.com/microsoft/unilm) | 22,3 mil | Python | UniLM (Microsoft): pesquisa em pré-treino auto-supervisionado em larga escala, com modelos como BEiT e BitNet. |
 | [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) | 22,2 mil | Jupyter Notebook | Código do livro "Machine Learning for Trading", da coleta de dados à execução. |
 | [QwenLM/Qwen](https://github.com/QwenLM/Qwen) | 22,1 mil | Python | Repositório oficial da primeira geração dos modelos de linguagem Qwen, da Alibaba Cloud. |
 | [zijie0/HumanSystemOptimization](https://github.com/zijie0/HumanSystemOptimization) | 21,9 mil |  | Guia em chinês de hábitos para otimizar o funcionamento do corpo humano. |
+| [zhishile/codex-auth-helper](https://github.com/zhishile/codex-auth-helper) | 21,9 mil | CSS | Ajudante que exporta localmente a sessão do ChatGPT para gerar o arquivo auth.json do Codex. |
 | [jina-ai/serve](https://github.com/jina-ai/serve) | 21,9 mil | Python | Jina Serve: framework para construir e servir aplicações de IA multimodal em stack nativa da nuvem. |
+| [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) | 21,8 mil | C | Ferramenta que promete até dobrar a vazão dos tensor cores das placas GeForce séries 20, 30 e 40 em cargas de IA. |
 | [Zeyi-Lin/HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) | 21,8 mil | Python | HivisionIDPhotos: ferramenta leve de IA para criar fotos de documento. |
-| [zhishile/codex-auth-helper](https://github.com/zhishile/codex-auth-helper) | 21,8 mil | CSS | Ajudante que exporta localmente a sessão do ChatGPT para gerar o arquivo auth.json do Codex. |
 | [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | 21,8 mil | Jupyter Notebook | FinGPT: modelos de linguagem open source para finanças. |
-| [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) | 21,7 mil | C | Ferramenta que promete até dobrar a vazão dos tensor cores das placas GeForce séries 20, 30 e 40 em cargas de IA. |
 | [bloc97/Anime4K](https://github.com/bloc97/Anime4K) | 21,7 mil | Jupyter Notebook | Anime4K: aumento de resolução de vídeos de anime em tempo real e alta qualidade. ⚠️ |
 | [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | 21,7 mil | Python | API auto-hospedada para coletar dados e baixar vídeos sem marca d'água do Douyin, TikTok e Bilibili. |
 | [w-okada/voice-changer](https://github.com/w-okada/voice-changer) | 21,5 mil | Python | Modificador de voz em tempo real. |
-| [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | 21,5 mil | Python | Hummingbot: software open source para criar e operar bots de trading de criptomoedas. |
 | [huggingface/candle](https://github.com/huggingface/candle) | 21,5 mil | Rust | Candle (Hugging Face): framework minimalista de machine learning em Rust. |
-| [game1024/OpenSpeedy](https://github.com/game1024/OpenSpeedy) | 21,4 mil | TypeScript | OpenSpeedy: modificador de velocidade de jogos open source. |
-| [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) | 21,4 mil | Python | Sistema de monitoramento e análise com IA de anúncios no Xianyu (marketplace chinês), com Playwright. |
+| [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | 21,5 mil | Python | Hummingbot: software open source para criar e operar bots de trading de criptomoedas. |
+| [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) | 21,5 mil | Python | Sistema de monitoramento e análise com IA de anúncios no Xianyu (marketplace chinês), com Playwright. |
+| [game1024/OpenSpeedy](https://github.com/game1024/OpenSpeedy) | 21,5 mil | TypeScript | OpenSpeedy: modificador de velocidade de jogos open source. |
 | [LiLittleCat/awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt) | 21,4 mil | Python | Lista de sites espelho gratuitos do ChatGPT, em chinês. |
 | [modelscope/FunASR](https://github.com/modelscope/FunASR) | 21,2 mil | Python | FunASR: kit open source de reconhecimento de fala com treino, inferência, streaming e servidor compatível com OpenAI e MCP. |
 | [nikivdev/code](https://github.com/nikivdev/code) | 21,1 mil | Rust | Repositório pessoal de código com experimentos em agentes autônomos, sem descrição. |
 | [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools) | 20,9 mil | Rust | Gerenciador de contas de IDEs com IA (Codex, Copilot, Cursor e outras), com troca de contas e monitoramento de cotas. |
 | [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) | 20,9 mil | JavaScript | DSHDesktop: versão desktop do DeepSeek Harness. |
-| [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS) | 20,8 mil | TypeScript | Kortix CompanyOS: sistema operacional open source para empresas nativas em IA, conectando dados e orquestrando agentes. |
+| [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS) | 20,9 mil | TypeScript | Kortix CompanyOS: sistema operacional open source para empresas nativas em IA, conectando dados e orquestrando agentes. |
 | [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware) | 20,8 mil | C | QMK: firmware open source para teclados. |
 | [voyager-crew/voyager](https://github.com/voyager-crew/voyager) | 20,8 mil | TypeScript | Voyager: extensão que melhora Gemini, AI Studio, Claude, ChatGPT e DeepSeek, com gerenciador de prompts. |
-| [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | 20,7 mil | Python | Gera audiolivros a partir de e-books com mais de 50 motores de voz e clonagem de voz. |
-| [triton-lang/triton](https://github.com/triton-lang/triton) | 20,7 mil | MLIR | Triton: linguagem e compilador para escrever kernels de GPU eficientes. |
+| [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | 20,8 mil | Python | Gera audiolivros a partir de e-books com mais de 50 motores de voz e clonagem de voz. |
+| [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | 20,7 mil | TypeScript | Motor open source de mapas de Zi Wei Dou Shu (astrologia chinesa), com algoritmo de cálculo, sistema de transformações, base de padrões e textos clássicos. |
 | [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS) | 20,7 mil | TypeScript | LifeOS: sistema operacional pessoal com IA para organizar metas e rotinas. |
-| [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | 20,6 mil | TypeScript | Motor open source de mapas de Zi Wei Dou Shu (astrologia chinesa), com algoritmo de cálculo, sistema de transformações, base de padrões e textos clássicos. |
+| [triton-lang/triton](https://github.com/triton-lang/triton) | 20,7 mil | MLIR | Triton: linguagem e compilador para escrever kernels de GPU eficientes. |
 | [RPCS3/rpcs3](https://github.com/RPCS3/rpcs3) | 20,6 mil | C++ | RPCS3: emulador e depurador de PlayStation 3. |
 | [googlehosts/hosts](https://github.com/googlehosts/hosts) | 20,5 mil |  | Arquivo hosts para acessar serviços do Google na China. ⚠️ |
 | [iDvel/rime-ice](https://github.com/iDvel/rime-ice) | 20,5 mil | Lua | Rime Ice: configuração e dicionário de pinyin para o método de entrada Rime. |
