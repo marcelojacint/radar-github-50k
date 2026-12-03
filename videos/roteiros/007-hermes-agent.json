@@ -1,0 +1,416 @@
+{
+ "repo": "NousResearch/hermes-agent",
+ "titulo_youtube": "Sua IA esquece tudo? O Hermes Agent APRENDE com você e atende no WhatsApp",
+ "descricao_youtube": "Cansado de explicar tudo de novo para a IA a cada conversa nova? O Hermes Agent, da Nous Research, tem quase 270 mil estrelas no GitHub e é um agente de IA que guarda memória, cria as próprias skills e conversa com você pelo Telegram ou pelo WhatsApp. Neste vídeo você entende como ele aprende, como instalar e qual cuidado de segurança tomar antes de deixar um agente trabalhando sozinho na sua automação.",
+ "tags": [
+  "Hermes Agent",
+  "agente de IA",
+  "inteligência artificial",
+  "IA com memória",
+  "automação com IA",
+  "agentes de IA",
+  "Nous Research",
+  "skills de IA",
+  "bot no Telegram",
+  "open source",
+  "ChatGPT",
+  "Claude"
+ ],
+ "capa": {
+  "linha1": "IA que aprende com você",
+  "linha2": "E responde no seu WhatsApp"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "E se a sua IA lembrasse de tudo que já fez com você?",
+   "subtitulo": "Hermes Agent: memória, skills próprias e conversa pelo Telegram ou WhatsApp",
+   "falas": [
+    {
+     "texto": "Toda conversa nova com a IA começa do zero, como se ela nunca tivesse te visto. E se ela aprendesse com você?",
+     "falado": "Toda conversa nova com a I A começa do zero, como se ela nunca tivesse te visto. E se ela aprendesse com você?",
+     "mostra": null
+    },
+    {
+     "texto": "Essa é a proposta do Hermes Agent, da Nous Research. Ele é o número 7 entre os repositórios de IA mais estrelados do GitHub, com quase 270 mil estrelas.",
+     "falado": "Essa é a proposta do Hérmes Êidjent, da Nús Rissêrtch. Ele é o número 7 entre os repositórios de I A mais estrelados do GitHub, com quase 270 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Hoje você vê como ele aprende, onde mora e como começar. E no final, o cuidado mais importante antes de deixar um agente trabalhando sozinho.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Chat comum x agente que aprende",
+   "esquerda": {
+    "titulo": "Chat comum",
+    "itens": [
+     "Cada conversa começa do zero",
+     "Você repete as mesmas instruções",
+     "Ele responde, mas quem executa é você"
+    ]
+   },
+   "direita": {
+    "titulo": "Hermes Agent",
+    "itens": [
+     "Executa os passos usando ferramentas",
+     "Guarda memória entre conversas",
+     "Cria skills com o que já resolveu"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Pensa no chat de IA que você já usa. Cada conversa nova começa do zero.",
+     "falado": "Pensa no chat de I A que você já usa. Cada conversa nova começa do zero.",
+     "mostra": 0
+    },
+    {
+     "texto": "Aí você repete as mesmas instruções toda vez.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "E ele só responde. Quem copia, cola e executa é você.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Um agente de IA é diferente. É como um assistente com acesso ao computador: você passa a tarefa e ele executa os passos.",
+     "falado": "Um agente de I A é diferente. É como um assistente com acesso ao computador: você passa a tarefa e ele executa os passos.",
+     "mostra": 3
+    },
+    {
+     "texto": "E o Hermes ainda guarda memória entre conversas.",
+     "falado": "E o Hérmes ainda guarda memória entre conversas.",
+     "mostra": 4
+    },
+    {
+     "texto": "E, depois de uma tarefa difícil, transforma o que aprendeu numa habilidade que pode usar de novo.",
+     "falado": "",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Como o Hermes aprende",
+   "itens": [
+    "Memória: ele mesmo decide o que vale guardar",
+    "Skills: receitas escritas depois de tarefas difíceis",
+    "As skills são ajustadas enquanto ele usa",
+    "Busca nas conversas antigas para recuperar o contexto",
+    "Um perfil seu, que fica mais preciso a cada sessão"
+   ],
+   "falas": [
+    {
+     "texto": "O segredo do Hermes é o que o projeto chama de ciclo de aprendizado.",
+     "falado": "O segredo do Hérmes é o que o projeto chama de ciclo de aprendizado.",
+     "mostra": null
+    },
+    {
+     "texto": "Primeiro, a memória: o próprio agente decide o que vale guardar.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Depois, as skills. Uma skill é como uma receita anotada: depois de uma tarefa difícil, ele escreve o passo a passo para repetir depois.",
+     "falado": "Depois, as skíls. Uma skíl é como uma receita anotada: depois de uma tarefa difícil, ele escreve o passo a passo para repetir depois.",
+     "mostra": 1
+    },
+    {
+     "texto": "E essas receitas melhoram com o uso.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Ele também pesquisa nas conversas antigas, então dá para retomar um assunto da semana passada.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E monta um perfil de quem você é, sessão após sessão.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Onde ele mora",
+   "itens": [
+    "Telegram, WhatsApp, Discord, Slack, Signal e terminal",
+    "Roda num servidor barato, longe do seu notebook",
+    "Tarefas agendadas pedidas com as suas palavras",
+    "Você escolhe o modelo: OpenRouter, OpenAI e outros",
+    "Subagentes para dividir tarefas grandes"
+   ],
+   "falas": [
+    {
+     "texto": "E o Hermes não fica preso ao seu notebook. Um processo chamado gateway liga o agente ao Telegram, WhatsApp, Discord, Slack e Signal.",
+     "falado": "E o Hérmes não fica preso ao seu notebook. Um processo chamado gueitwei liga o agente ao Telegram, WhatsApp, Discord, Slack e Sígnal.",
+     "mostra": 0
+    },
+    {
+     "texto": "Dá para deixar ele num servidor de uns 5 dólares por mês e mandar tarefas pelo celular.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Tem agendador: você pede, com as suas palavras, um relatório toda manhã, e ele entrega no app.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "O modelo, que é o cérebro do agente, você escolhe: OpenRouter, OpenAI, o portal da Nous ou um servidor seu.",
+     "falado": "O modelo, que é o cérebro do agente, você escolhe: Ôupen Râuter, Ôupen Ei Ai, o portal da Nús ou um servidor seu.",
+     "mostra": 3
+    },
+    {
+     "texto": "E, em tarefas grandes, cria subagentes: ajudantes que trabalham em paralelo.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Na prática: como começar",
+   "linhas": [
+    "# Linux, macOS ou WSL2:",
+    "$ curl -fsSL \\",
+    "  https://hermes-agent.nousresearch.com/install.sh | bash",
+    "$ source ~/.bashrc",
+    "$ hermes setup    # assistente de configuração",
+    "$ hermes model    # escolhe provedor e modelo",
+    "$ hermes          # começa a conversar",
+    "$ hermes gateway setup   # Telegram, WhatsApp..."
+   ],
+   "falas": [
+    {
+     "texto": "No Linux, no Mac ou no WSL2, que é o Linux dentro do Windows, a instalação é um comando só.",
+     "falado": "No Línux, no Méc ou no W S L 2, que é o Línux dentro do Windows, a instalação é um comando só.",
+     "mostra": 2
+    },
+    {
+     "texto": "No Windows sem WSL, tem um comando para o PowerShell na página do projeto.",
+     "falado": "No Windows sem W S L, tem um comando para o Pauer Xél na página do projeto.",
+     "mostra": null
+    },
+    {
+     "texto": "Depois, recarregue o terminal e rode hermes setup, um assistente que configura tudo.",
+     "falado": "Depois, recarregue o terminal e rode hérmes sétap, um assistente que configura tudo.",
+     "mostra": 4
+    },
+    {
+     "texto": "Com hermes model você escolhe o modelo e coloca a chave de API, que é como a senha que libera o uso.",
+     "falado": "Com hérmes môdel você escolhe o modelo e coloca a chave de A P I, que é como a senha que libera o uso.",
+     "mostra": 5
+    },
+    {
+     "texto": "Aí é só digitar hermes e conversar.",
+     "falado": "Aí é só digitar hérmes e conversar.",
+     "mostra": 6
+    },
+    {
+     "texto": "E o hermes gateway setup liga os aplicativos de mensagem.",
+     "falado": "E o hérmes gueitwei sétap liga os aplicativos de mensagem.",
+     "mostra": 7
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Para quem faz sentido",
+   "itens": [
+    "Quem quer um assistente que lembra e automatiza tarefas",
+    "Devs e curiosos que topam usar o terminal",
+    "Só quer conversar de vez em quando? Um app pronto basta"
+   ],
+   "falas": [
+    {
+     "texto": "Faz sentido para quem quer um assistente que lembra do contexto e tem tarefas repetitivas para automatizar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E para devs e curiosos que topam usar o terminal.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Agora, se você só conversa com uma IA de vez em quando, um app pronto como o ChatGPT ou o Claude resolve com menos trabalho.",
+     "falado": "Agora, se você só conversa com uma I A de vez em quando, um app pronto como o Tchat G P T ou o Cláude resolve com menos trabalho.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O cuidado mais importante",
+   "texto": "Agente com terminal e acesso às suas mensagens precisa de limites: comece isolado e com poucas ferramentas ligadas.",
+   "falas": [
+    {
+     "texto": "Agora, o cuidado prometido. Um agente roda comandos de verdade no computador onde está instalado.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Ligado às suas mensagens e trabalhando sozinho, um pedido mal entendido ou uma instrução maliciosa escondida num texto pode virar uma ação real.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Por isso, rode os comandos isolados, por exemplo no Docker, que é como uma caixa fechada separada do sistema. E use o hermes tools para ligar só o que precisa.",
+     "falado": "Por isso, rode os comandos isolados, por exemplo no Dóquer, que é como uma caixa fechada separada do sistema. E use o hérmes túls para ligar só o que precisa.",
+     "mostra": null
+    },
+    {
+     "texto": "Então comece isolado, com poucas ferramentas e sem dados sensíveis. Depois vá liberando.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do Hermes Agent",
+   "falas": [
+    {
+     "texto": "Na ficha: feito em Python, licença MIT, que permite até uso comercial, e mais de 60 mil forks, que são cópias feitas por outros devs.",
+     "falado": "Na ficha: feito em Páiton, licença M I T, que permite até uso comercial, e mais de 60 mil forks, que são cópias feitas por outros devs.",
+     "mostra": null
+    },
+    {
+     "texto": "É de julho de 2025 e segue muito ativo, mas ainda é recente: espere mudanças frequentes.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Sobre custo: o Hermes é grátis, mas o modelo de IA normalmente não é. Você paga a API do provedor que escolher ou a assinatura do portal da Nous.",
+     "falado": "Sobre custo: o Hérmes é grátis, mas o modelo de I A normalmente não é. Você paga a A P I do provedor que escolher ou a assinatura do portal da Nús.",
+     "mostra": null
+    },
+    {
+     "texto": "E como ele guarda um perfil seu, veja na documentação o que fica salvo antes de usar com dados de trabalho.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Agente de IA com memória e skills que melhoram com o uso",
+    "Atende pelo terminal, Telegram, WhatsApp e outros apps",
+    "Instala com um comando e usa o modelo que você escolher",
+    "Cuidado: comece isolado e com poucas ferramentas ligadas"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Hermes Agent é um agente de IA com memória e skills que melhoram com o uso.",
+     "falado": "Resumindo: o Hérmes Êidjent é um agente de I A com memória e skíls que melhoram com o uso.",
+     "mostra": 0
+    },
+    {
+     "texto": "Atende do terminal ao Telegram e funciona com o modelo que você escolher.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E o cuidado: comece isolado, com poucas ferramentas ligadas.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Agora me conta nos comentários: que tarefa repetitiva você entregaria para um agente que aprende com você?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E amanhã tem o próximo do ranking: um único arquivo de instruções, inspirado no Andrej Karpathy, que promete fazer o Claude Code errar menos. Até amanhã!",
+     "falado": "E amanhã tem o próximo do ranking: um único arquivo de instruções, inspirado no Andrêi Kárpati, que promete fazer o Cláude Côud errar menos. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Um agente de IA que escreve as próprias skills? É o Hermes Agent",
+  "gancho": "A IA que escreve as próprias skills",
+  "itens": [
+   "Memória entre conversas",
+   "Cria skills depois de tarefas difíceis",
+   "Conversa pelo Telegram ou WhatsApp"
+  ],
+  "falas": [
+   {
+    "texto": "E se a sua IA anotasse sozinha como resolveu um problema, para fazer melhor da próxima vez?",
+    "falado": "E se a sua I A anotasse sozinha como resolveu um problema, para fazer melhor da próxima vez?",
+    "mostra": null
+   },
+   {
+    "texto": "Esse é o Hermes Agent, da Nous Research, com quase 270 mil estrelas no GitHub. Ele guarda memória entre as conversas.",
+    "falado": "Esse é o Hérmes Êidjent, da Nús Rissêrtch, com quase 270 mil estrelas no GitHub. Ele guarda memória entre as conversas.",
+    "mostra": null
+   },
+   {
+    "texto": "Depois de uma tarefa difícil, ele escreve uma skill, uma espécie de receita, e vai ajustando essa receita a cada uso.",
+    "falado": "Depois de uma tarefa difícil, ele escreve uma skíl, uma espécie de receita, e vai ajustando essa receita a cada uso.",
+    "mostra": null
+   },
+   {
+    "texto": "E você conversa com ele pelo Telegram ou pelo WhatsApp, enquanto ele trabalha num servidor.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com o cuidado de segurança, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 7,
+ "rank": 7,
+ "total_fila": 373,
+ "dados": {
+  "nome": "NousResearch/hermes-agent",
+  "descricao": "The agent that grows with you",
+  "estrelas": 267629,
+  "forks": 60930,
+  "linguagem": "Python",
+  "licenca": "MIT",
+  "topicos": [
+   "ai",
+   "ai-agent",
+   "ai-agents",
+   "anthropic",
+   "chatgpt",
+   "claude",
+   "claude-code",
+   "codex",
+   "hermes",
+   "hermes-agent",
+   "llm",
+   "nous-research",
+   "openai"
+  ],
+  "homepage": "https://hermes-agent.nousresearch.com",
+  "criado_em": "2025-07-22",
+  "ultimo_push": "2026-12-02",
+  "url": "https://github.com/NousResearch/hermes-agent"
+ },
+ "proximo": "multica-ai/andrej-karpathy-skills",
+ "gerado_em": "2026-12-03",
+ "palavras": 738
+}

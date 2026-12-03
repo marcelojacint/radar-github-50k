@@ -142,5 +142,19 @@
   "views": 0,
   "curtidas": 0,
   "stats_em": "2026-12-02"
+ },
+ "NousResearch/hermes-agent": {
+  "episodio": 7,
+  "repo": "NousResearch/hermes-agent",
+  "arquivo": "videos/roteiros/007-hermes-agent.json",
+  "status": "roteiro",
+  "data": "2026-12-03",
+  "titulo": "Sua IA esquece tudo? O Hermes Agent APRENDE com você e atende no WhatsApp",
+  "abertura": "E se a sua IA lembrasse de tudo que já fez com você?",
+  "capa": {
+   "linha1": "IA que aprende com você",
+   "linha2": "E responde no seu WhatsApp"
+  },
+  "short_titulo": "Um agente de IA que escreve as próprias skills? É o Hermes Agent"
  }
 }
