@@ -110,8 +110,8 @@
   "short_youtube_id": "iPIC01v5GKk",
   "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
   "short_agendado_para": "2026-12-01T18:00:00-03:00",
-  "short_views": 205,
-  "short_curtidas": 3
+  "short_views": 227,
+  "short_curtidas": 4
  },
  "deepseek-ai/deepseek-harness": {
   "episodio": 6,
@@ -142,7 +142,7 @@
   "views": 0,
   "curtidas": 0,
   "stats_em": "2026-12-03",
-  "short_views": 13,
+  "short_views": 27,
   "short_curtidas": 1
  },
  "NousResearch/hermes-agent": {
@@ -170,6 +170,9 @@
   "capa_ok": true,
   "short_youtube_id": "x_1dcLocC-U",
   "short_youtube": "https://youtube.com/shorts/x_1dcLocC-U",
-  "short_agendado_para": "2026-12-03T18:00:00-03:00"
+  "short_agendado_para": "2026-12-03T18:00:00-03:00",
+  "views": 1,
+  "curtidas": 0,
+  "stats_em": "2026-12-03"
  }
 }
