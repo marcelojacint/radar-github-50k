@@ -1,6 +1,44 @@
 # 🎬 Engenharia e produtividade
 
-23 vídeo(s) · atualizado em 02/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+27 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Como ampliar a memória do Hermes Agent](https://youtu.be/55tlVUHNdFs)
+**Komputer Mechanic** · 31 min · 🇺🇸 inglês · intermediário · 8 mil views
+
+Mostra como melhorar a memória do Hermes Agent usando os provedores de memória descritos na documentação oficial do projeto.
+
+**Por que assistir:** Ajuda a entender as opções de memória do Hermes Agent antes de escolher uma para o seu uso.
+
+Repositório relacionado: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+---
+
+### [Como revisar código gerado por IA em uma fábrica de software](https://youtu.be/tPkrKJ923aU)
+**Owain Lewis** · 17 min · 🇺🇸 inglês · intermediário · 6 mil views
+
+Owain Lewis, com 20 anos de desenvolvimento, mostra como revisa o código produzido por agentes de IA dentro de um fluxo de fábrica de software.
+
+**Por que assistir:** Útil para quem já gera muito código com agentes e precisa de uma forma de revisão que acompanhe esse volume.
+
+---
+
+### [Fechando o ciclo dos agentes de código — Kent C. Dodds](https://youtu.be/Zo4hSRXD1Ww)
+**AI Engineer** · 02/12/2026 · 🇺🇸 inglês · avançado · 17 mil views
+
+Kent C. Dodds mostra como mantém uma base de 1,5 milhão de linhas com agentes de código, guiados por um mapa de primitivas reutilizáveis, registros de decisão de arquitetura (ADRs) e um AGENTS.md curto. Contratos de pull request, verificações determinísticas de entrega, feature flags, backups testados e feedback de produção fecham o ciclo.
+
+**Por que assistir:** Mostra um fluxo completo e verificável para usar agentes em um código grande sem perder o controle sobre intenção e qualidade.
+
+---
+
+### [Modelo gratuito de 6 GB no PC com OpenCode: Bonsai 2.5 contra Claude Haiku](https://youtu.be/quH2_AX1wDs)
+**Matheus Battisti - Hora de Codar** · 02/12/2026 · 🇧🇷 português · iniciante · 13 mil views
+
+Mostra como rodar o Bonsai 2.5, modelo aberto de 6 GB, e programar com ele pelo OpenCode, criando um Pomodoro ao vivo com teste e correção de bugs. Depois compara com o Claude Haiku em três projetos com os mesmos pedidos, medindo tempo e número de pedidos.
+
+**Por que assistir:** Ajuda a avaliar se um modelo local e gratuito já dá conta de projetos reais antes de pagar por API.
+
+---
 
 ### [15 lições de 1.000 horas usando o Claude Code](https://youtu.be/1WPump3Eob8)
 **Eric Tech** · 13 min · 🇺🇸 inglês · iniciante · 4 mil views

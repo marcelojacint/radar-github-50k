@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-7 vídeo(s) · atualizado em 02/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+8 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Agente de IA que escreve e testa código a partir de especificações](https://youtu.be/eboK7ZFFsyM)
+**AI with Lena Hall** · 11 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Lena Hall constrói um agente que transforma especificações de produto em código testado e funcionando, e discute como pessoas e agentes colaboram nesse fluxo.
+
+**Por que assistir:** Bom exemplo de como amarrar especificação, geração de código e testes automatizados em um mesmo agente.
+
+---
 
 ### [Avaliação e observabilidade de agentes de IA em saúde mental com LangSmith (Spring Health)](https://youtu.be/egFi8ZWG3Sc)
 **LangChain** · 01/12/2026 · 🇺🇸 inglês · avançado · 1 mil views

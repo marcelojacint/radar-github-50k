@@ -1,6 +1,6 @@
 # 🎬 DevOps e infraestrutura
 
-6 vídeo(s) · atualizado em 02/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+6 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
 
 ### [Gitea auto-hospedado com Claude Code via MCP](https://youtu.be/jHnQycWHW-s)
 **NetworkChuck** · 26 min · 🇺🇸 inglês · intermediário · 238 mil views

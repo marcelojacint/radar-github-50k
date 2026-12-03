@@ -1,6 +1,6 @@
 # 🎬 Segurança e cibersegurança
 
-2 vídeo(s) · atualizado em 02/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+2 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
 
 ### [REA: engenharia reversa de software com agentes de IA](https://youtu.be/xky0HQS6fu4)
 **Gao Dalie (高達烈)** · 8 min · 🇺🇸 inglês · intermediário · 6 mil views

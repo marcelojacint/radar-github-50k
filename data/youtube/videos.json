@@ -189,6 +189,27 @@
   "url": "https://youtu.be/438fSpJ-FjE",
   "views": 3493
  },
+ "55tlVUHNdFs": {
+  "area": "Engenharia e produtividade",
+  "canal": "Komputer Mechanic",
+  "canal_id": "UCQagAa6u1LBisEJTND5L42Q",
+  "duracao_s": 1842,
+  "entrada": "2026-12-03",
+  "fontes": [
+   "busca \"hermes agent nous research\" (repo NousResearch/hermes-agent)"
+  ],
+  "id": "55tlVUHNdFs",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a entender as opções de memória do Hermes Agent antes de escolher uma para o seu uso.",
+  "publicado": null,
+  "repo": "NousResearch/hermes-agent",
+  "resumo": "Mostra como melhorar a memória do Hermes Agent usando os provedores de memória descritos na documentação oficial do projeto.",
+  "titulo": "How to Give Hermes Agent a Memory Upgrade",
+  "titulo_pt": "Como ampliar a memória do Hermes Agent",
+  "url": "https://youtu.be/55tlVUHNdFs",
+  "views": 8177
+ },
  "5hhlNHRVxB4": {
   "area": "Banco de dados e dados",
   "canal": "AI Engineer",
@@ -547,6 +568,27 @@
   "url": "https://youtu.be/DQwcuXgAIA0",
   "views": 1150
  },
+ "EQHbmhPT4oY": {
+  "area": "Banco de dados e dados",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-03",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "EQHbmhPT4oY",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Caso real de como preparar dados de empresa para RAG e MCP indo muito além de ligar um conector.",
+  "publicado": "2026-12-03",
+  "repo": "",
+  "resumo": "Joe Zein explica o trabalho de engenharia para transformar décadas de pastas de documentos em uma base útil para agentes: deduplicação, parsing de documentos, extração tipada e resolução de entidades. Mostra por que o sistema de registro fica no Postgres, onde entram cálculos em grafo e como ferramentas MCP com escopo e revisão humana mantêm o conhecimento confiável.",
+  "titulo": "From Filesystems to Databases — Joe Zein, Soal Labs",
+  "titulo_pt": "De pastas de arquivos a um banco de dados para agentes",
+  "url": "https://youtu.be/EQHbmhPT4oY",
+  "views": 4019
+ },
  "FwcvrWEldKI": {
   "area": "Backend e APIs",
   "canal": "Better Stack",
@@ -673,6 +715,27 @@
   "titulo_pt": "Como o time do GitHub Copilot otimiza o agente para cada novo modelo",
   "url": "https://youtu.be/JSC8eVojIWY",
   "views": 5875
+ },
+ "L7hEflQAQeg": {
+  "area": "Arquitetura de software",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-03",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "L7hEflQAQeg",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ajuda a decidir onde usar LLM e onde usar lógica determinística ao desenhar sistemas com agentes.",
+  "publicado": "2026-12-02",
+  "repo": "",
+  "resumo": "Chibi Vikram e Kevin Bernstein mostram como a UiPath combina fluxos determinísticos, decisões rápidas e raciocínio de agentes no Maestro Flow, a partir de uma investigação de fraude ao vivo. Depois mostram experimentos de busca guiada por avaliação, com reranking em torneio e classificação de e-mails, para achar arquiteturas que concentram o raciocínio caro onde ele vale a pena.",
+  "titulo": "Your Automation Is Overthinking It — Chibi Vikram & Kevin Bernstein, UiPath",
+  "titulo_pt": "Nem todo passo da automação precisa de um LLM",
+  "url": "https://youtu.be/L7hEflQAQeg",
+  "views": 7856
  },
  "Ln64NESfgzg": {
   "area": "Engenharia e produtividade",
@@ -845,6 +908,27 @@
   "url": "https://youtu.be/U8Acw5RftHk",
   "views": 6941
  },
+ "UrqpEhTr8Ow": {
+  "area": "Banco de dados e dados",
+  "canal": "NeuralNine",
+  "canal_id": "UC8wZnXYK_CGKlBcZp-GxYPA",
+  "duracao_s": 2445,
+  "entrada": "2026-12-03",
+  "fontes": [
+   "busca \"rag tutorial\""
+  ],
+  "id": "UrqpEhTr8Ow",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Bom próximo passo para quem já tem um RAG básico e quer melhorar a qualidade do que é recuperado.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Curso rápido de RAG avançado que vai da busca híbrida até o reranking dos resultados recuperados.",
+  "titulo": "Advanced RAG Crash Course - From Hybrid Search to Reranking",
+  "titulo_pt": "RAG avançado: da busca híbrida ao reranking",
+  "url": "https://youtu.be/UrqpEhTr8Ow",
+  "views": 4388
+ },
  "VsIM11iPErQ": {
   "area": "Design e UI/UX",
   "canal": "UI Collective",
@@ -955,6 +1039,27 @@
   "url": "https://youtu.be/YMGPttdQF8U",
   "views": 429
  },
+ "Zo4hSRXD1Ww": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-03",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "Zo4hSRXD1Ww",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Mostra um fluxo completo e verificável para usar agentes em um código grande sem perder o controle sobre intenção e qualidade.",
+  "publicado": "2026-12-02",
+  "repo": "",
+  "resumo": "Kent C. Dodds mostra como mantém uma base de 1,5 milhão de linhas com agentes de código, guiados por um mapa de primitivas reutilizáveis, registros de decisão de arquitetura (ADRs) e um AGENTS.md curto. Contratos de pull request, verificações determinísticas de entrega, feature flags, backups testados e feedback de produção fecham o ciclo.",
+  "titulo": "Closing the Agentic Loop — Kent C. Dodds",
+  "titulo_pt": "Fechando o ciclo dos agentes de código — Kent C. Dodds",
+  "url": "https://youtu.be/Zo4hSRXD1Ww",
+  "views": 17157
+ },
  "_rUMZwo_bY0": {
   "area": "DevOps e infraestrutura",
   "canal": "NetworkChuck",
@@ -976,6 +1081,27 @@
   "url": "https://youtu.be/_rUMZwo_bY0",
   "views": 322057
  },
+ "_rgh-bOfmV8": {
+  "area": "Backend e APIs",
+  "canal": "The Desi Architect",
+  "canal_id": "UCd9ZF8ds-J2Bt4RPPMxu6hQ",
+  "duracao_s": 660,
+  "entrada": "2026-12-03",
+  "fontes": [
+   "busca \"spec driven development ai\""
+  ],
+  "id": "_rgh-bOfmV8",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra lado a lado as diferenças entre as três abordagens para escolher qual usar em código de produção.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Compara vibe coding, desenvolvimento guiado por especificação (spec-driven) e TDD assistido por IA resolvendo o mesmo problema real de backend: uma API de reembolso parcial.",
+  "titulo": "Vibe Coding vs Spec-Driven Development vs AI-TDD: What Senior Engineers Actually Do",
+  "titulo_pt": "Vibe coding, especificação e TDD com IA no mesmo problema",
+  "url": "https://youtu.be/_rgh-bOfmV8",
+  "views": 3131
+ },
  "_slIAc-CU60": {
   "area": "Engenharia e produtividade",
   "canal": "Better Stack",
@@ -996,6 +1122,27 @@
   "titulo_pt": "songe: o agente de código aprende com as suas correções",
   "url": "https://youtu.be/_slIAc-CU60",
   "views": 15566
+ },
+ "eboK7ZFFsyM": {
+  "area": "Testes e QA",
+  "canal": "AI with Lena Hall",
+  "canal_id": "UC93BPd533EKzu_L3LeMo6Gw",
+  "duracao_s": 652,
+  "entrada": "2026-12-03",
+  "fontes": [
+   "busca \"testes automatizados com ia\""
+  ],
+  "id": "eboK7ZFFsyM",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Bom exemplo de como amarrar especificação, geração de código e testes automatizados em um mesmo agente.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Lena Hall constrói um agente que transforma especificações de produto em código testado e funcionando, e discute como pessoas e agentes colaboram nesse fluxo.",
+  "titulo": "I Built an AI Agent That Writes & Tests Code from PM Specs",
+  "titulo_pt": "Agente de IA que escreve e testa código a partir de especificações",
+  "url": "https://youtu.be/eboK7ZFFsyM",
+  "views": 1613
  },
  "egFi8ZWG3Sc": {
   "area": "Testes e QA",
@@ -1085,6 +1232,27 @@
   "url": "https://youtu.be/jHnQycWHW-s",
   "views": 238126
  },
+ "kuGrQJUKnY8": {
+  "area": "Backend e APIs",
+  "canal": "Codesistency",
+  "canal_id": "UCiuh2rVpl8I_wZQASC6wxbg",
+  "duracao_s": 6235,
+  "entrada": "2026-12-03",
+  "fontes": [
+   "busca \"ai agents in production\""
+  ],
+  "id": "kuGrQJUKnY8",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Bom para quem quer acompanhar a construção de um agente de ponta a ponta com o código em mãos.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Tutorial longo, de quase duas horas, sobre como construir agentes de IA, com o código-fonte do projeto disponível.",
+  "titulo": "How Senior Engineers Build AI Agents - Full Guide",
+  "titulo_pt": "Como engenheiros experientes constroem agentes de IA (guia completo)",
+  "url": "https://youtu.be/kuGrQJUKnY8",
+  "views": 38656
+ },
  "lpfenT47boI": {
   "area": "Arquitetura de software",
   "canal": "LangChain",
@@ -1151,6 +1319,27 @@
   "url": "https://youtu.be/n_jqdTLrMFA",
   "views": 55654
  },
+ "quH2_AX1wDs": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-03",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "quH2_AX1wDs",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ajuda a avaliar se um modelo local e gratuito já dá conta de projetos reais antes de pagar por API.",
+  "publicado": "2026-12-02",
+  "repo": "",
+  "resumo": "Mostra como rodar o Bonsai 2.5, modelo aberto de 6 GB, e programar com ele pelo OpenCode, criando um Pomodoro ao vivo com teste e correção de bugs. Depois compara com o Claude Haiku em três projetos com os mesmos pedidos, medindo tempo e número de pedidos.",
+  "titulo": "Rodei uma IA GRATUITA de 6 GB no meu PC e ela criou um sistema inteiro (Bonsai 2.5)",
+  "titulo_pt": "Modelo gratuito de 6 GB no PC com OpenCode: Bonsai 2.5 contra Claude Haiku",
+  "url": "https://youtu.be/quH2_AX1wDs",
+  "views": 13479
+ },
  "r64_O3DTVms": {
   "area": "Engenharia e produtividade",
   "canal": "Better Stack",
@@ -1192,6 +1381,27 @@
   "titulo_pt": "O novo papel do time de dados: dar contexto à IA — George Fraser (Fivetran)",
   "url": "https://youtu.be/sMkeP2FQWbc",
   "views": 21091
+ },
+ "tPkrKJ923aU": {
+  "area": "Engenharia e produtividade",
+  "canal": "Owain Lewis",
+  "canal_id": "UC08YjBHjjPFu8T1KbHGomnQ",
+  "duracao_s": 1047,
+  "entrada": "2026-12-03",
+  "fontes": [
+   "busca \"ai code review\""
+  ],
+  "id": "tPkrKJ923aU",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Útil para quem já gera muito código com agentes e precisa de uma forma de revisão que acompanhe esse volume.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Owain Lewis, com 20 anos de desenvolvimento, mostra como revisa o código produzido por agentes de IA dentro de um fluxo de fábrica de software.",
+  "titulo": "How I Review AI Code In A Software Factory",
+  "titulo_pt": "Como revisar código gerado por IA em uma fábrica de software",
+  "url": "https://youtu.be/tPkrKJ923aU",
+  "views": 5763
  },
  "uzf5HXtZUEc": {
   "area": "Frontend",

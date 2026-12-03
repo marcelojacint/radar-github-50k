@@ -1,6 +1,24 @@
 # 🎬 Backend e APIs
 
-6 vídeo(s) · atualizado em 02/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+8 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Vibe coding, especificação e TDD com IA no mesmo problema](https://youtu.be/_rgh-bOfmV8)
+**The Desi Architect** · 11 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+Compara vibe coding, desenvolvimento guiado por especificação (spec-driven) e TDD assistido por IA resolvendo o mesmo problema real de backend: uma API de reembolso parcial.
+
+**Por que assistir:** Mostra lado a lado as diferenças entre as três abordagens para escolher qual usar em código de produção.
+
+---
+
+### [Como engenheiros experientes constroem agentes de IA (guia completo)](https://youtu.be/kuGrQJUKnY8)
+**Codesistency** · 1h44 · 🇺🇸 inglês · intermediário · 39 mil views
+
+Tutorial longo, de quase duas horas, sobre como construir agentes de IA, com o código-fonte do projeto disponível.
+
+**Por que assistir:** Bom para quem quer acompanhar a construção de um agente de ponta a ponta com o código em mãos.
+
+---
 
 ### [Cache semântico em .NET com busca vetorial do Redis](https://youtu.be/ArSfU9uzWhs)
 **Milan Jovanović** · 01/12/2026 · 🇺🇸 inglês · intermediário · 5 mil views

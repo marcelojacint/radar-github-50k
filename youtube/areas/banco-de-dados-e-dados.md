@@ -1,6 +1,24 @@
 # 🎬 Banco de dados e dados
 
-3 vídeo(s) · atualizado em 02/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+5 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [De pastas de arquivos a um banco de dados para agentes](https://youtu.be/EQHbmhPT4oY)
+**AI Engineer** · 03/12/2026 · 🇺🇸 inglês · avançado · 4 mil views
+
+Joe Zein explica o trabalho de engenharia para transformar décadas de pastas de documentos em uma base útil para agentes: deduplicação, parsing de documentos, extração tipada e resolução de entidades. Mostra por que o sistema de registro fica no Postgres, onde entram cálculos em grafo e como ferramentas MCP com escopo e revisão humana mantêm o conhecimento confiável.
+
+**Por que assistir:** Caso real de como preparar dados de empresa para RAG e MCP indo muito além de ligar um conector.
+
+---
+
+### [RAG avançado: da busca híbrida ao reranking](https://youtu.be/UrqpEhTr8Ow)
+**NeuralNine** · 41 min · 🇺🇸 inglês · intermediário · 4 mil views
+
+Curso rápido de RAG avançado que vai da busca híbrida até o reranking dos resultados recuperados.
+
+**Por que assistir:** Bom próximo passo para quem já tem um RAG básico e quer melhorar a qualidade do que é recuperado.
+
+---
 
 ### [O novo papel do time de dados: dar contexto à IA — George Fraser (Fivetran)](https://youtu.be/sMkeP2FQWbc)
 **AI Engineer** · 01/12/2026 · 🇺🇸 inglês · avançado · 21 mil views

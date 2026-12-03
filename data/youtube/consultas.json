@@ -12,9 +12,17 @@
    "busca": "openspec spec driven development",
    "desde": "2026-12-02"
   },
+  "FoundationAgents/MetaGPT": {
+   "busca": "metagpt multi agent",
+   "desde": "2026-12-03"
+  },
   "Graphify-Labs/graphify": {
    "busca": "graphify claude code",
    "desde": "2026-11-28"
+  },
+  "HKUDS/CLI-Anything": {
+   "busca": "cli anything hkuds",
+   "desde": "2026-12-03"
   },
   "JuliusBrussee/caveman": {
    "busca": "caveman claude code",
@@ -24,9 +32,17 @@
    "busca": "taste skill claude",
    "desde": "2026-11-29"
   },
+  "Mintplex-Labs/anything-llm": {
+   "busca": "anythingllm tutorial",
+   "desde": "2026-12-03"
+  },
   "NousResearch/hermes-agent": {
    "busca": "hermes agent nous research",
    "desde": "2026-11-27"
+  },
+  "Nutlope/hallmark": {
+   "busca": "hallmark design skill",
+   "desde": "2026-12-03"
   },
   "OpenHands/OpenHands": {
    "busca": "openhands ai agent",
@@ -92,6 +108,10 @@
    "busca": "cloudflare security audit skill",
    "desde": "2026-12-02"
   },
+  "code-yeongyu/oh-my-openagent": {
+   "busca": "oh my opencode",
+   "desde": "2026-12-03"
+  },
   "colbymchenry/codegraph": {
    "busca": "codegraph claude code",
    "desde": "2026-12-02"
@@ -103,6 +123,10 @@
   "deepseek-ai/deepseek-harness": {
    "busca": "deepseek harness",
    "desde": "2026-11-27"
+  },
+  "docling-project/docling": {
+   "busca": "docling tutorial",
+   "desde": "2026-12-03"
   },
   "earendil-works/pi": {
    "busca": "pi coding agent",
@@ -136,6 +160,10 @@
    "busca": "headroom context compression",
    "desde": "2026-12-01"
   },
+  "hindsightai/hindsight": {
+   "busca": "hindsight agent memory",
+   "desde": "2026-12-03"
+  },
   "infiniflow/ragflow": {
    "busca": "ragflow tutorial",
    "desde": "2026-11-30"
@@ -155,6 +183,10 @@
   "mattpocock/skills": {
    "busca": "matt pocock skills",
    "desde": "2026-11-27"
+  },
+  "mem0ai/mem0": {
+   "busca": "mem0 memory agents",
+   "desde": "2026-12-03"
   },
   "microsoft/ai-agents-for-beginners": {
    "busca": "microsoft ai agents for beginners",
@@ -224,6 +256,10 @@
    "busca": "mineru pdf markdown",
    "desde": "2026-12-01"
   },
+  "openinterpreter/openinterpreter": {
+   "busca": "open interpreter tutorial",
+   "desde": "2026-12-03"
+  },
   "paperclipai/paperclip": {
    "busca": "paperclip ai agents",
    "desde": "2026-11-29"
@@ -276,6 +312,10 @@
    "busca": "crawl4ai tutorial",
    "desde": "2026-12-01"
   },
+  "upstash/context7": {
+   "busca": "context7 mcp",
+   "desde": "2026-12-03"
+  },
   "usestrix/strix": {
    "busca": "strix ai pentest",
    "desde": "2026-12-02"
@@ -283,6 +323,10 @@
   "vllm-project/vllm": {
    "busca": "vllm tutorial",
    "desde": "2026-11-30"
+  },
+  "warpdotdev/warp": {
+   "busca": "warp terminal agents",
+   "desde": "2026-12-03"
   }
  },
  "sem_busca": [
@@ -304,6 +348,10 @@
   "tesseract-ocr/tesseract",
   "openai/openai-cookbook",
   "hiyouga/LlamaFactory",
-  "josephmisiti/awesome-machine-learning"
+  "josephmisiti/awesome-machine-learning",
+  "microsoft/AI-For-Beginners",
+  "shanraisshan/claude-code-best-practice",
+  "scikit-learn/scikit-learn",
+  "keras-team/keras"
  ]
 }

@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**60 vídeos** no catálogo · atualizado em 02/12/2026 · 25 canais seguidos
+**70 vídeos** no catálogo · atualizado em 03/12/2026 · 25 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 8 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 23 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 9 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 27 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 4 vídeo(s)
 - [Frontend](areas/frontend.md) — 1 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 6 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 3 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 8 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 5 vídeo(s)
 - [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 2 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 7 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 8 vídeo(s)
 - [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 6 vídeo(s)
 
 ## Últimos que entraram
+
+### [Como ampliar a memória do Hermes Agent](https://youtu.be/55tlVUHNdFs)
+**Komputer Mechanic** · 31 min · 🇺🇸 inglês · intermediário · 8 mil views
+
+Mostra como melhorar a memória do Hermes Agent usando os provedores de memória descritos na documentação oficial do projeto.
+
+**Por que assistir:** Ajuda a entender as opções de memória do Hermes Agent antes de escolher uma para o seu uso.
+
+Repositório relacionado: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [De pastas de arquivos a um banco de dados para agentes](https://youtu.be/EQHbmhPT4oY)
+**AI Engineer** · 03/12/2026 · 🇺🇸 inglês · avançado · 4 mil views
+
+Joe Zein explica o trabalho de engenharia para transformar décadas de pastas de documentos em uma base útil para agentes: deduplicação, parsing de documentos, extração tipada e resolução de entidades. Mostra por que o sistema de registro fica no Postgres, onde entram cálculos em grafo e como ferramentas MCP com escopo e revisão humana mantêm o conhecimento confiável.
+
+**Por que assistir:** Caso real de como preparar dados de empresa para RAG e MCP indo muito além de ligar um conector.
+
+Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [RAG avançado: da busca híbrida ao reranking](https://youtu.be/UrqpEhTr8Ow)
+**NeuralNine** · 41 min · 🇺🇸 inglês · intermediário · 4 mil views
+
+Curso rápido de RAG avançado que vai da busca híbrida até o reranking dos resultados recuperados.
+
+**Por que assistir:** Bom próximo passo para quem já tem um RAG básico e quer melhorar a qualidade do que é recuperado.
+
+Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Vibe coding, especificação e TDD com IA no mesmo problema](https://youtu.be/_rgh-bOfmV8)
+**The Desi Architect** · 11 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+Compara vibe coding, desenvolvimento guiado por especificação (spec-driven) e TDD assistido por IA resolvendo o mesmo problema real de backend: uma API de reembolso parcial.
+
+**Por que assistir:** Mostra lado a lado as diferenças entre as três abordagens para escolher qual usar em código de produção.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Agente de IA que escreve e testa código a partir de especificações](https://youtu.be/eboK7ZFFsyM)
+**AI with Lena Hall** · 11 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Lena Hall constrói um agente que transforma especificações de produto em código testado e funcionando, e discute como pessoas e agentes colaboram nesse fluxo.
+
+**Por que assistir:** Bom exemplo de como amarrar especificação, geração de código e testes automatizados em um mesmo agente.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Como engenheiros experientes constroem agentes de IA (guia completo)](https://youtu.be/kuGrQJUKnY8)
+**Codesistency** · 1h44 · 🇺🇸 inglês · intermediário · 39 mil views
+
+Tutorial longo, de quase duas horas, sobre como construir agentes de IA, com o código-fonte do projeto disponível.
+
+**Por que assistir:** Bom para quem quer acompanhar a construção de um agente de ponta a ponta com o código em mãos.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Como revisar código gerado por IA em uma fábrica de software](https://youtu.be/tPkrKJ923aU)
+**Owain Lewis** · 17 min · 🇺🇸 inglês · intermediário · 6 mil views
+
+Owain Lewis, com 20 anos de desenvolvimento, mostra como revisa o código produzido por agentes de IA dentro de um fluxo de fábrica de software.
+
+**Por que assistir:** Útil para quem já gera muito código com agentes e precisa de uma forma de revisão que acompanhe esse volume.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Nem todo passo da automação precisa de um LLM](https://youtu.be/L7hEflQAQeg)
+**AI Engineer** · 02/12/2026 · 🇺🇸 inglês · avançado · 8 mil views
+
+Chibi Vikram e Kevin Bernstein mostram como a UiPath combina fluxos determinísticos, decisões rápidas e raciocínio de agentes no Maestro Flow, a partir de uma investigação de fraude ao vivo. Depois mostram experimentos de busca guiada por avaliação, com reranking em torneio e classificação de e-mails, para achar arquiteturas que concentram o raciocínio caro onde ele vale a pena.
+
+**Por que assistir:** Ajuda a decidir onde usar LLM e onde usar lógica determinística ao desenhar sistemas com agentes.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Fechando o ciclo dos agentes de código — Kent C. Dodds](https://youtu.be/Zo4hSRXD1Ww)
+**AI Engineer** · 02/12/2026 · 🇺🇸 inglês · avançado · 17 mil views
+
+Kent C. Dodds mostra como mantém uma base de 1,5 milhão de linhas com agentes de código, guiados por um mapa de primitivas reutilizáveis, registros de decisão de arquitetura (ADRs) e um AGENTS.md curto. Contratos de pull request, verificações determinísticas de entrega, feature flags, backups testados e feedback de produção fecham o ciclo.
+
+**Por que assistir:** Mostra um fluxo completo e verificável para usar agentes em um código grande sem perder o controle sobre intenção e qualidade.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Modelo gratuito de 6 GB no PC com OpenCode: Bonsai 2.5 contra Claude Haiku](https://youtu.be/quH2_AX1wDs)
+**Matheus Battisti - Hora de Codar** · 02/12/2026 · 🇧🇷 português · iniciante · 13 mil views
+
+Mostra como rodar o Bonsai 2.5, modelo aberto de 6 GB, e programar com ele pelo OpenCode, criando um Pomodoro ao vivo com teste e correção de bugs. Depois compara com o Claude Haiku em três projetos com os mesmos pedidos, medindo tempo e número de pedidos.
+
+**Por que assistir:** Ajuda a avaliar se um modelo local e gratuito já dá conta de projetos reais antes de pagar por API.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
 
 ### [15 lições de 1.000 horas usando o Claude Code](https://youtu.be/1WPump3Eob8)
 **Eric Tech** · 13 min · 🇺🇸 inglês · iniciante · 4 mil views
@@ -237,116 +347,6 @@ Apresenta o app desktop do Herdr, que roda Claude Code e Codex lado a lado, mant
 **Por que assistir:** Útil para quem trabalha com vários agentes em paralelo e quer organizar sessões locais e remotas num só lugar.
 
 Repositório relacionado: [herdrdev/herdr](https://github.com/herdrdev/herdr) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [llama.cpp 1.0: o que melhorou e onde ainda perde](https://youtu.be/1IxyDY94vLE)
-**Kai** · 27 min · 🇺🇸 inglês · avançado · 60 mil views
-
-Kai testa o llama.cpp 1.0 e o novo cache de experts, que deixa a geração do Qwen 3.8 Flash-Next 40% mais rápida, e mostra que a leitura do prompt ainda leva 166 segundos, comparando com o Strata.
-
-**Por que assistir:** Números de desempenho para decidir se o motor de inferência local do radar serve para o seu caso.
-
-Repositório relacionado: [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Spec-Kit, OpenSpec ou framework próprio: qual usar para SDD?](https://youtu.be/Ln64NESfgzg)
-**Philipp Lackner** · 16 min · 🇺🇸 inglês · intermediário · 10 mil views
-
-Philipp Lackner compara o Spec-Kit, o OpenSpec e um framework próprio para desenvolvimento guiado por especificação (SDD) com agentes de código.
-
-**Por que assistir:** Ajuda a escolher entre duas ferramentas de SDD do radar ou montar o próprio processo.
-
-Repositório relacionado: [github/spec-kit](https://github.com/github/spec-kit) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [15 padrões de design para agentes de IA em produção](https://youtu.be/Tujwm2CRCd0)
-**Dr. Maryam Miradi** · 40 min · 🇺🇸 inglês · intermediário · 6 mil views
-
-Maryam Miradi apresenta 15 padrões de design para construir agentes de IA em produção, divididos em três níveis, começando pelos de agente único.
-
-**Por que assistir:** Dá um vocabulário de arquitetura para decidir como estruturar um agente antes de escrever código.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Fábrica de software com agentes: um agente entre os que mais entregam no time](https://youtu.be/XIO9luFZ_ys)
-**Waldemar Neto - Dev Lab and Tech Leads club 💎** · 18 min · 🇧🇷 português · intermediário · 6 mil views
-
-Waldemar Neto conta como o Willi, um agente que trabalha como membro da equipe, virou o segundo que mais entrega tarefas no time dele.
-
-**Por que assistir:** Relato em português de um time que pôs um agente de código no fluxo real de entrega.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Faça o agente seguir TDD em vez de vibe coding](https://youtu.be/YMGPttdQF8U)
-**Python Simplified** · 20 min · 🇺🇸 inglês · intermediário · 429 views
-
-O vídeo usa o Codex CLI para desenvolver um app Python com Flask seguindo desenvolvimento guiado por testes, com Git, pytest e Playwright, e disponibiliza o código inicial.
-
-**Por que assistir:** Mostra um fluxo concreto para obrigar o agente de código a escrever e passar testes antes de avançar.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Nod, o agente de IA open source da n8n](https://youtu.be/_rUMZwo_bY0)
-**NetworkChuck** · 17 min · 🇺🇸 inglês · iniciante · 322 mil views
-
-NetworkChuck apresenta o Nod, agente de IA open source da n8n, e mostra como colocá-lo para rodar no próprio servidor na nuvem.
-
-**Por que assistir:** Introdução prática ao agente auto-hospedado da n8n, projeto do radar.
-
-Repositório relacionado: [n8n-io/n8n](https://github.com/n8n-io/n8n) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [songe: o agente de código aprende com as suas correções](https://youtu.be/_slIAc-CU60)
-**Better Stack** · 8 min · 🇺🇸 inglês · intermediário · 16 mil views
-
-Better Stack testa o songe, ferramenta open source da Sous Labs que faz fine-tuning do seu modelo local com as correções que você faz, enquanto a máquina está ociosa.
-
-**Por que assistir:** Mostra uma forma de o agente local parar de repetir os mesmos erros no seu código.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Firecrawl local como raspador web para agentes](https://youtu.be/vbQeG1-kQcM)
-**kintu** · 9 min · 🇺🇸 inglês · intermediário · 9 mil views
-
-kintu mostra o Firecrawl rodando localmente para coletar conteúdo da web para agentes de IA, com scripts e fluxos de trabalho para acompanhar.
-
-**Por que assistir:** Mostra como dar dados da web aos agentes sem depender da API paga, usando um projeto do radar.
-
-Repositório relacionado: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Ontologias como guardrails para agentes — Frank Coyle (UC Berkeley)](https://youtu.be/438fSpJ-FjE)
-**AI Engineer** · 29/11/2026 · 🇺🇸 inglês · avançado · 3 mil views
-
-Frank Coyle mostra como ontologias acrescentam restrições lógicas a agentes com LLM, com verificações antes e depois da execução de ferramentas no loop do agente. Ele liga vocabulários compartilhados e grafos de conhecimento a hooks do Claude Code e a validação com Pydantic, SHACL e SPARQL.
-
-**Por que assistir:** Ensina a impedir que um agente faça chamadas de ferramenta válidas que quebram as regras do seu domínio.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Autocomplete de ações da interface ao banco de dados — Scott Roberts (Workday)](https://youtu.be/5hhlNHRVxB4)
-**AI Engineer** · 28/11/2026 · 🇺🇸 inglês · avançado · 32 mil views
-
-Scott Roberts, engenheiro principal da Workday, mostra como o assistente Sana usa um modelo rápido (System One) para escolher o cartão de ação certo enquanto o usuário digita, rodando dentro do DuckDB como filtro SQL.
-
-**Por que assistir:** Caso real de como evitar uma chamada completa ao LLM em pedidos simples, levando o modelo para perto dos dados.
-
-Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
 
 ---
 

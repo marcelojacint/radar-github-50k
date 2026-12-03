@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-8 vídeo(s) · atualizado em 02/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+9 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Nem todo passo da automação precisa de um LLM](https://youtu.be/L7hEflQAQeg)
+**AI Engineer** · 02/12/2026 · 🇺🇸 inglês · avançado · 8 mil views
+
+Chibi Vikram e Kevin Bernstein mostram como a UiPath combina fluxos determinísticos, decisões rápidas e raciocínio de agentes no Maestro Flow, a partir de uma investigação de fraude ao vivo. Depois mostram experimentos de busca guiada por avaliação, com reranking em torneio e classificação de e-mails, para achar arquiteturas que concentram o raciocínio caro onde ele vale a pena.
+
+**Por que assistir:** Ajuda a decidir onde usar LLM e onde usar lógica determinística ao desenhar sistemas com agentes.
+
+---
 
 ### [Busca de contexto e memória para agentes, com exemplos do Deep Agents](https://youtu.be/lpfenT47boI)
 **LangChain** · 01/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
