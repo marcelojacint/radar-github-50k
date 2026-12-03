@@ -17,9 +17,9 @@
   "postado_em": "2026-11-27",
   "publicado_em": "2026-11-27T13:10:00-03:00",
   "capa_ok": true,
-  "views": 10,
+  "views": 11,
   "curtidas": 2,
-  "stats_em": "2026-12-02"
+  "stats_em": "2026-12-03"
  },
  "openclaw/openclaw": {
   "episodio": 2,
@@ -41,7 +41,7 @@
   "publicado_em": "2026-11-28T11:11:50-03:00",
   "views": 13,
   "curtidas": 1,
-  "stats_em": "2026-12-02"
+  "stats_em": "2026-12-03"
  },
  "mattpocock/skills": {
   "episodio": 3,
@@ -60,9 +60,9 @@
   "agendado_para": "2026-11-29T06:00:00-03:00",
   "postado_em": "2026-11-29",
   "capa_ok": true,
-  "views": 5,
+  "views": 7,
   "curtidas": 2,
-  "stats_em": "2026-12-02"
+  "stats_em": "2026-12-03"
  },
  "obra/superpowers": {
   "episodio": 4,
@@ -83,7 +83,7 @@
   "capa_ok": true,
   "views": 1,
   "curtidas": 1,
-  "stats_em": "2026-12-02"
+  "stats_em": "2026-12-03"
  },
  "affaan-m/ECC": {
   "episodio": 5,
@@ -106,12 +106,12 @@
   "short_pronto": true,
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-02",
+  "stats_em": "2026-12-03",
   "short_youtube_id": "iPIC01v5GKk",
   "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
   "short_agendado_para": "2026-12-01T18:00:00-03:00",
-  "short_views": 48,
-  "short_curtidas": 2
+  "short_views": 205,
+  "short_curtidas": 3
  },
  "deepseek-ai/deepseek-harness": {
   "episodio": 6,
@@ -141,13 +141,15 @@
   "short_agendado_para": "2026-12-02T18:00:00-03:00",
   "views": 0,
   "curtidas": 0,
-  "stats_em": "2026-12-02"
+  "stats_em": "2026-12-03",
+  "short_views": 13,
+  "short_curtidas": 1
  },
  "NousResearch/hermes-agent": {
   "episodio": 7,
   "repo": "NousResearch/hermes-agent",
   "arquivo": "videos/roteiros/007-hermes-agent.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-03",
   "titulo": "Sua IA esquece tudo? O Hermes Agent APRENDE com você e atende no WhatsApp",
   "abertura": "E se a sua IA lembrasse de tudo que já fez com você?",
@@ -155,6 +157,19 @@
    "linha1": "IA que aprende com você",
    "linha2": "E responde no seu WhatsApp"
   },
-  "short_titulo": "Um agente de IA que escreve as próprias skills? É o Hermes Agent"
+  "short_titulo": "Um agente de IA que escreve as próprias skills? É o Hermes Agent #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-007",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/10",
+  "duracao": 276.7,
+  "renderizado_em": "2026-12-03",
+  "short_pronto": true,
+  "youtube_id": "SUOrCkjv6cw",
+  "youtube": "https://youtu.be/SUOrCkjv6cw",
+  "agendado_para": "2026-12-03T06:00:00-03:00",
+  "postado_em": "2026-12-03",
+  "capa_ok": true,
+  "short_youtube_id": "x_1dcLocC-U",
+  "short_youtube": "https://youtube.com/shorts/x_1dcLocC-U",
+  "short_agendado_para": "2026-12-03T18:00:00-03:00"
  }
 }
