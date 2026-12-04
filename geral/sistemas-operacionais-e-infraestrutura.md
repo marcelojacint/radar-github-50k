@@ -1,15 +1,15 @@
 # Sistemas operacionais e infraestrutura — repositórios com 20 mil+ estrelas
 
-Atualizado em 03/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 04/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [torvalds/linux](https://github.com/torvalds/linux) | 257,3 mil | C | Código-fonte do kernel do Linux. |
-| [omacom/omarchy](https://github.com/omacom/omarchy) | 48 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
+| [torvalds/linux](https://github.com/torvalds/linux) | 257,4 mil | C | Código-fonte do kernel do Linux. |
+| [omacom/omarchy](https://github.com/omacom/omarchy) | 48,1 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
 | [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 40,9 mil | C++ | Compositor Wayland com janelas lado a lado, dinâmico e muito personalizável. |
 | [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40,2 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
 | [pbatard/rufus](https://github.com/pbatard/rufus) | 38,6 mil | C | Utilitário confiável para formatar pendrives e criar mídias de boot. |
-| [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) | 38,3 mil | Rust | MicroVMs seguras e rápidas para computação serverless. |
+| [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) | 38,4 mil | Rust | MicroVMs seguras e rápidas para computação serverless. |
 | [aristocratos/btop](https://github.com/aristocratos/btop) | 35,6 mil | C++ | Monitor de recursos do sistema no terminal. |
 | [microsoft/WSL](https://github.com/microsoft/WSL) | 34,5 mil | C++ | Subsistema do Windows para Linux (WSL). |
 | [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 34,5 mil | C | Melhora o ambiente de trabalho do Windows. |
@@ -26,8 +26,8 @@ Atualizado em 03/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOG
 | [copy/v86](https://github.com/copy/v86) | 23,8 mil | JavaScript | v86: emulador de PC x86 que roda no navegador via WebAssembly. |
 | [winboat-org/winboat](https://github.com/winboat-org/winboat) | 23,5 mil | TypeScript | WinBoat: roda apps do Windows no Linux com integração transparente. |
 | [ipfs/ipfs](https://github.com/ipfs/ipfs) | 23,1 mil |  | IPFS: protocolo de hipermídia ponto a ponto. |
-| [iovisor/bcc](https://github.com/iovisor/bcc) | 22,8 mil | C | BCC: ferramentas baseadas em BPF para análise de I/O, rede e monitoramento no Linux. |
 | [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) | 22,8 mil | C# | Tiny11 Builder: cria imagens menores e personalizadas do Windows 11. |
+| [iovisor/bcc](https://github.com/iovisor/bcc) | 22,8 mil | C | BCC: ferramentas baseadas em BPF para análise de I/O, rede e monitoramento no Linux. |
 | [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22,4 mil | PowerShell | Atlas: modificação leve e aberta do Windows para melhorar desempenho, privacidade e usabilidade. |
 | [dockur/macos](https://github.com/dockur/macos) | 21,8 mil | Shell | macOS rodando dentro de um contêiner Docker. |
 | [Chuyu-Team/Dism-Multi-language](https://github.com/Chuyu-Team/Dism-Multi-language) | 20,9 mil | HTML | Dism++: suporte multilíngue e relatórios de bugs da ferramenta de manutenção do Windows. |

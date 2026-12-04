@@ -3262,6 +3262,28 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1158198234": {
+  "categoria": "Frameworks de agentes e orquestração",
+  "foco": true,
+  "gerado_em": "2026-12-04",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Projeto de pesquisa acadêmica (Stanford, artigo aceito na NeurIPS 2026) com menos de um ano; a API ainda pode mudar entre versões.",
+  "por_que_importa": "Ajuda a decidir quando um modelo local basta e quando vale pagar pela nuvem, porque mede energia, latência, FLOPs e custo junto com a precisão; útil para quem precisa de agentes com dados sensíveis fora de APIs externas ou quer reduzir custo de inferência.",
+  "resumo": "Framework de Stanford para agentes de IA pessoais que rodam localmente no próprio dispositivo e só recorrem a APIs na nuvem quando necessário, com agentes prontos, catálogo de skills, CLI e interface desktop.",
+  "segmentos": [
+   {
+    "como_usar": "Avaliar uma arquitetura híbrida local + nuvem para um agente, usando os benchmarks de custo e latência do framework antes de escolher onde cada tarefa roda.",
+    "relevancia": "média",
+    "segmento": "Arquitetura de software"
+   },
+   {
+    "como_usar": "Rodar agentes em máquinas da equipe com Ollama para tarefas internas que não podem mandar dados para fora.",
+    "relevancia": "média",
+    "segmento": "DevOps e infraestrutura"
+   }
+  ],
+  "versao": 2
+ },
  "115857954": {
   "categoria": "Outros",
   "categoria_geral": "Aprendizado e listas de recursos",
@@ -5944,6 +5966,33 @@
   "resumo": "Skill de vídeo para Claude Code e Codex que gera vídeos promocionais de produto com Remotion.",
   "segmentos": [],
   "traduzido": true
+ },
+ "1306128367": {
+  "categoria": "Gestão de agentes e produtividade",
+  "foco": true,
+  "gerado_em": "2026-12-04",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Criado em julho de 2026 e ainda em beta aberto, com crescimento de estrelas muito rápido; o build de Windows não é assinado e a autoaprovação por modelo revisor é um julgamento, não uma garantia.",
+  "por_que_importa": "Mostra um modelo concreto de agente local com aprovação humana para escrita e comandos, sandbox para o terminal e registro de auditoria de cada chamada de ferramenta; os 'coworkers' de segurança já fazem revisão de vulnerabilidades no código, auditoria de nuvem e triagem de incidentes. Também serve de referência para quem quer montar seu próprio harness de agente sobre o aisuite.",
+  "resumo": "Colega de trabalho de IA de código aberto, ligado ao Andrew Ng, que roda no desktop e entrega trabalho pronto (revisão de documento, triagem de caixa de entrada, relatório de varredura) usando mais de 25 conectores, como GitHub, Slack, Jira e Linear, além de qualquer servidor MCP.",
+  "segmentos": [
+   {
+    "como_usar": "Usar o coworker de segurança para revisar vulnerabilidades de um repositório ou auditar a postura de nuvem, mantendo a aprovação manual para qualquer ação de escrita.",
+    "relevancia": "alta",
+    "segmento": "Segurança e cibersegurança"
+   },
+   {
+    "como_usar": "Agendar relatórios recorrentes que cruzam GitHub, Jira ou Linear e Slack, como o resumo semanal de PRs abertos e tickets travados.",
+    "relevancia": "média",
+    "segmento": "Engenharia e produtividade"
+   },
+   {
+    "como_usar": "Estudar o desenho de permissões em camadas, sandbox e trilha de auditoria como referência ao projetar um agente interno.",
+    "relevancia": "média",
+    "segmento": "Arquitetura de software"
+   }
+  ],
+  "versao": 2
  },
  "130688011": {
   "categoria": "RAG e processamento de documentos",
