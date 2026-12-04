@@ -19,7 +19,7 @@
   "capa_ok": true,
   "views": 11,
   "curtidas": 2,
-  "stats_em": "2026-12-03"
+  "stats_em": "2026-12-04"
  },
  "openclaw/openclaw": {
   "episodio": 2,
@@ -41,7 +41,7 @@
   "publicado_em": "2026-11-28T11:11:50-03:00",
   "views": 13,
   "curtidas": 1,
-  "stats_em": "2026-12-03"
+  "stats_em": "2026-12-04"
  },
  "mattpocock/skills": {
   "episodio": 3,
@@ -60,9 +60,9 @@
   "agendado_para": "2026-11-29T06:00:00-03:00",
   "postado_em": "2026-11-29",
   "capa_ok": true,
-  "views": 7,
+  "views": 8,
   "curtidas": 2,
-  "stats_em": "2026-12-03"
+  "stats_em": "2026-12-04"
  },
  "obra/superpowers": {
   "episodio": 4,
@@ -83,7 +83,7 @@
   "capa_ok": true,
   "views": 1,
   "curtidas": 1,
-  "stats_em": "2026-12-03"
+  "stats_em": "2026-12-04"
  },
  "affaan-m/ECC": {
   "episodio": 5,
@@ -106,11 +106,11 @@
   "short_pronto": true,
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-03",
+  "stats_em": "2026-12-04",
   "short_youtube_id": "iPIC01v5GKk",
   "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
   "short_agendado_para": "2026-12-01T18:00:00-03:00",
-  "short_views": 227,
+  "short_views": 240,
   "short_curtidas": 4
  },
  "deepseek-ai/deepseek-harness": {
@@ -139,10 +139,10 @@
   "short_youtube_id": "3YqWQ4sIg2I",
   "short_youtube": "https://youtube.com/shorts/3YqWQ4sIg2I",
   "short_agendado_para": "2026-12-02T18:00:00-03:00",
-  "views": 0,
+  "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-03",
-  "short_views": 27,
+  "stats_em": "2026-12-04",
+  "short_views": 47,
   "short_curtidas": 1
  },
  "NousResearch/hermes-agent": {
@@ -173,13 +173,15 @@
   "short_agendado_para": "2026-12-03T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-03"
+  "stats_em": "2026-12-04",
+  "short_views": 12,
+  "short_curtidas": 0
  },
  "multica-ai/andrej-karpathy-skills": {
   "episodio": 8,
   "repo": "multica-ai/andrej-karpathy-skills",
   "arquivo": "videos/roteiros/008-andrej-karpathy-skills.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-04",
   "titulo": "Um arquivo para o Claude Code errar MENOS | Karpathy Skills",
   "abertura": "Você pede uma linha e a IA muda o arquivo todo?",
@@ -187,6 +189,19 @@
    "linha1": "Claude Code erra menos",
    "linha2": "Com ideias do Karpathy"
   },
-  "short_titulo": "Um ÚNICO arquivo com 238 mil estrelas para o Claude Code? Karpathy Skills"
+  "short_titulo": "Um ÚNICO arquivo com 238 mil estrelas para o Claude Code? Karpathy Skills #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-008",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/11",
+  "duracao": 290.9,
+  "renderizado_em": "2026-12-04",
+  "short_pronto": true,
+  "youtube_id": "6lVOckJzlE4",
+  "youtube": "https://youtu.be/6lVOckJzlE4",
+  "agendado_para": "2026-12-04T06:00:00-03:00",
+  "postado_em": "2026-12-04",
+  "capa_ok": true,
+  "short_youtube_id": "QobqoE5dhSA",
+  "short_youtube": "https://youtube.com/shorts/QobqoE5dhSA",
+  "short_agendado_para": "2026-12-04T18:00:00-03:00"
  }
 }
