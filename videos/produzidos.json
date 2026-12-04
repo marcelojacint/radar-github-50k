@@ -60,7 +60,7 @@
   "agendado_para": "2026-11-29T06:00:00-03:00",
   "postado_em": "2026-11-29",
   "capa_ok": true,
-  "views": 8,
+  "views": 9,
   "curtidas": 2,
   "stats_em": "2026-12-04"
  },
@@ -104,13 +104,13 @@
   "capa_ok": true,
   "short_titulo": "328 skills para o Claude Code num pacote só? Conheça o ECC #shorts",
   "short_pronto": true,
-  "views": 2,
+  "views": 3,
   "curtidas": 0,
   "stats_em": "2026-12-04",
   "short_youtube_id": "iPIC01v5GKk",
   "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
   "short_agendado_para": "2026-12-01T18:00:00-03:00",
-  "short_views": 240,
+  "short_views": 249,
   "short_curtidas": 4
  },
  "deepseek-ai/deepseek-harness": {
@@ -142,7 +142,7 @@
   "views": 1,
   "curtidas": 0,
   "stats_em": "2026-12-04",
-  "short_views": 47,
+  "short_views": 60,
   "short_curtidas": 1
  },
  "NousResearch/hermes-agent": {
@@ -174,8 +174,8 @@
   "views": 1,
   "curtidas": 0,
   "stats_em": "2026-12-04",
-  "short_views": 12,
-  "short_curtidas": 0
+  "short_views": 31,
+  "short_curtidas": 1
  },
  "multica-ai/andrej-karpathy-skills": {
   "episodio": 8,
@@ -202,6 +202,11 @@
   "capa_ok": true,
   "short_youtube_id": "QobqoE5dhSA",
   "short_youtube": "https://youtube.com/shorts/QobqoE5dhSA",
-  "short_agendado_para": "2026-12-04T18:00:00-03:00"
+  "short_agendado_para": "2026-12-04T18:00:00-03:00",
+  "views": 3,
+  "curtidas": 0,
+  "stats_em": "2026-12-04",
+  "short_views": 0,
+  "short_curtidas": 0
  }
 }
