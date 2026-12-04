@@ -1,0 +1,425 @@
+{
+ "repo": "multica-ai/andrej-karpathy-skills",
+ "titulo_youtube": "Um arquivo para o Claude Code errar MENOS | Karpathy Skills",
+ "descricao_youtube": "O Claude Code muda o arquivo inteiro quando você pediu uma linha, complica o código ou sai fazendo sem perguntar? O andrej-karpathy-skills tem 238 mil estrelas no GitHub e é um único CLAUDE.md com quatro regras, inspiradas nas críticas de Andrej Karpathy, para o agente de IA programar com mais cuidado. Você vê as regras, um truque para programar com IA que funciona até sem instalar nada, como colocar no seu projeto e o cuidado que quase ninguém comenta antes de copiar instruções de outra pessoa.",
+ "tags": [
+  "Karpathy Skills",
+  "Claude Code",
+  "agentes de IA",
+  "CLAUDE.md",
+  "Andrej Karpathy",
+  "programar com IA",
+  "inteligência artificial",
+  "boas práticas com IA",
+  "erros da IA no código",
+  "plugin Claude Code",
+  "Cursor",
+  "Claude"
+ ],
+ "capa": {
+  "linha1": "Claude Code erra menos",
+  "linha2": "Com ideias do Karpathy"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Você pede uma linha e a IA muda o arquivo todo?",
+   "subtitulo": "Um único arquivo com quatro regras para o Claude Code programar com mais cuidado",
+   "falas": [
+    {
+     "texto": "Você pede para a IA corrigir uma linha e ela reescreve o arquivo inteiro, sem perguntar nada?",
+     "falado": "Você pede para a I A corrigir uma linha e ela reescreve o arquivo inteiro, sem perguntar nada?",
+     "mostra": null
+    },
+    {
+     "texto": "A resposta de hoje é um simples arquivo de texto. É o andrej karpathy skills, o número 8 entre os repositórios de IA mais estrelados do GitHub, com 238 mil estrelas.",
+     "falado": "A resposta de hoje é um simples arquivo de texto. É o Ândrei Carpáti skíls, o número 8 entre os repositórios de I A mais estrelados do GitHub, com 238 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Isso mesmo: um arquivo de texto com mais estrelas que muito programa famoso.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver as quatro regras, um truque que funciona sem instalar nada e, no final, o cuidado que quase ninguém comenta.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Os tropeços que todo mundo já viu",
+   "itens": [
+    "Supõe o que você quis dizer e sai fazendo",
+    "Complica: mil linhas onde cem resolveriam",
+    "Mexe no que nem fazia parte do pedido",
+    "Fica confusa e não avisa, não pergunta, não discorda"
+   ],
+   "falas": [
+    {
+     "texto": "Quem programa com IA conhece esses tropeços, listados por Andrej Karpathy, cofundador da OpenAI e ex-chefe de IA da Tesla.",
+     "falado": "Quem programa com I A conhece esses tropeços, listados por Ândrei Carpáti, cofundador da Ôupen Ei Ai e ex-chefe de I A da Tesla.",
+     "mostra": null
+    },
+    {
+     "texto": "Ela supõe o que você quis dizer e sai fazendo, sem conferir.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Complica tudo: escreve mil linhas onde cem resolveriam.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Mexe em código que nem fazia parte do pedido.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E quando fica confusa, não avisa, não pergunta e não discorda.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "A solução: um bilhete para a IA",
+   "texto": "CLAUDE.md: um arquivo de regras que o Claude Code lê no começo de toda sessão.",
+   "falas": [
+    {
+     "texto": "Um desenvolvedor da comunidade transformou essas críticas em regras. Não foi o Karpathy que escreveu: é inspirado nele.",
+     "falado": "Um desenvolvedor da comunidade transformou essas críticas em regras. Não foi o Carpáti que escreveu: é inspirado nele.",
+     "mostra": null
+    },
+    {
+     "texto": "As regras são para o Claude Code, um agente de IA: um assistente que lê e altera os arquivos do seu projeto.",
+     "falado": "As regras são para o Cláude Côud, um agente de I A: um assistente que lê e altera os arquivos do seu projeto.",
+     "mostra": null
+    },
+    {
+     "texto": "O CLAUDE.md é como um bilhete de regras na geladeira: o agente lê antes de qualquer trabalho.",
+     "falado": "O Cláude ponto M D é como um bilhete de regras na geladeira: o agente lê antes de qualquer trabalho.",
+     "mostra": null
+    },
+    {
+     "texto": "Curtiu o achado? Se inscreve: todo dia tem um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "As quatro regras do arquivo",
+   "itens": [
+    "Pensar antes de programar: dizer o que supôs e perguntar na dúvida",
+    "Simplicidade primeiro: só o que foi pedido, nada de extra",
+    "Mudanças cirúrgicas: mexer só no necessário",
+    "Execução guiada por metas: definir como provar que deu certo"
+   ],
+   "falas": [
+    {
+     "texto": "São quatro regras, bem diretas.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Um: pensar antes de programar. O agente diz o que está supondo e, na dúvida, pergunta.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Dois: simplicidade. Nada de recurso que você não pediu, nem estrutura complicada à toa.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Três: mudanças cirúrgicas. Cada linha alterada tem que ter a ver com o pedido. Achou código abandonado? Avisa, mas não apaga.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Quatro: metas. Em vez de uma ordem vaga, o agente define como provar que deu certo e repete até conseguir.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "O truque que funciona sem instalar",
+   "esquerda": {
+    "titulo": "Pedido vago",
+    "itens": [
+     "Conserta o bug",
+     "Adiciona validação"
+    ]
+   },
+   "direita": {
+    "titulo": "Pedido com meta",
+    "itens": [
+     "Cria um teste que mostra o bug e faz ele passar",
+     "Cria testes com dados errados e faz todos passarem"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Essa quarta regra vira um truque que você pode usar hoje, mesmo sem instalar nada.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Quando você diz só conserta o bug, a IA decide sozinha o que é estar pronto.",
+     "falado": "Quando você diz só conserta o bug, a I A decide sozinha o que é estar pronto.",
+     "mostra": 0
+    },
+    {
+     "texto": "Mesma coisa com adiciona validação: validar o quê?",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Agora compare: cria um teste que mostra o bug e faz ele passar. Teste é um pequeno programa que confere se o código funciona.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E para a validação: testes com dados errados, e todos passando.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "O próprio Karpathy resumiu: dê à IA um critério de sucesso e deixe ela tentar até chegar lá.",
+     "falado": "O próprio Carpáti resumiu: dê à I A um critério de sucesso e deixe ela tentar até chegar lá.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como colocar no seu projeto",
+   "linhas": [
+    "# Opção A: como plugin, dentro do Claude Code",
+    "$ /plugin marketplace add forrestchang/andrej-karpathy-skills",
+    "$ /plugin install andrej-karpathy-skills@karpathy-skills",
+    "# Opção B: só o arquivo CLAUDE.md na pasta do projeto",
+    "# (o comando com curl está no README do repositório)",
+    "# Usa o Cursor? Veja o arquivo CURSOR.md do repositório"
+   ],
+   "falas": [
+    {
+     "texto": "O jeito recomendado é instalar como plugin, um pacote de extras para o Claude Code, como um aplicativo no celular.",
+     "falado": "O jeito recomendado é instalar como plúguin, um pacote de extras para o Cláude Côud, como um aplicativo no celular.",
+     "mostra": 0
+    },
+    {
+     "texto": "Dentro do Claude Code, você adiciona a loja de plugins do autor...",
+     "falado": "Dentro do Cláude Côud, você adiciona a loja de plúguins do autor...",
+     "mostra": 1
+    },
+    {
+     "texto": "e instala o plugin. As regras passam a valer em todos os seus projetos.",
+     "falado": "e instala o plúguin. As regras passam a valer em todos os seus projetos.",
+     "mostra": 2
+    },
+    {
+     "texto": "Ou baixe só o arquivo CLAUDE.md para a pasta do projeto. O comando completo está no README.",
+     "falado": "Ou baixe só o arquivo Cláude ponto M D para a pasta do projeto. O comando completo está no rídmi.",
+     "mostra": 4
+    },
+    {
+     "texto": "Usa o Cursor, outro editor com IA? O repositório traz as regras para ele também.",
+     "falado": "Usa o Kêrsor, outro editor com I A? O repositório traz as regras para ele também.",
+     "mostra": 5
+    },
+    {
+     "texto": "Sinal de que funcionou: mudanças menores e perguntas antes do código, não depois do erro.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Antes de adotar, saiba disso",
+   "itens": [
+    "Não é do Karpathy: é inspirado em posts dele",
+    "São orientações, não garantia: a IA ainda erra",
+    "Puxa para a cautela, às vezes à custa da velocidade",
+    "O README diz MIT, mas o GitHub não mostra a licença",
+    "Último commit em abril de 2026"
+   ],
+   "falas": [
+    {
+     "texto": "Agora os cuidados. O nome tem Karpathy, mas o arquivo não é dele: é uma leitura das críticas que ele fez.",
+     "falado": "Agora os cuidados. O nome tem Carpáti, mas o arquivo não é dele: é uma leitura das críticas que ele fez.",
+     "mostra": 0
+    },
+    {
+     "texto": "É texto, não mágica. O modelo ainda pode ignorar uma regra ou errar, então revisar continua com você.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "O próprio autor avisa: as regras puxam para a cautela, não para a velocidade.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "O README fala em licença MIT, bem livre, mas o GitHub não mostra a licença. Na empresa, confira.",
+     "falado": "O rídmi fala em licença M I T, bem livre, mas o GitHub não mostra a licença. Na empresa, confira.",
+     "mostra": 3
+    },
+    {
+     "texto": "E o último commit foi em abril. Por ser só um arquivo, isso pesa menos.",
+     "falado": "E o último cómit foi em abril. Por ser só um arquivo, isso pesa menos.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O cuidado que quase ninguém comenta",
+   "texto": "Um CLAUDE.md é uma ordem para a sua IA. Leia tudo antes de colar instruções que outra pessoa escreveu.",
+   "falas": [
+    {
+     "texto": "E o cuidado que eu prometi: um CLAUDE.md é uma ordem para um agente que altera arquivos e roda comandos no seu computador.",
+     "falado": "E o cuidado que eu prometi: um Cláude ponto M D é uma ordem para um agente que altera arquivos e roda comandos no seu computador.",
+     "mostra": null
+    },
+    {
+     "texto": "Baixou um desses da internet? Quem escreveu passa a dar instruções para a sua IA.",
+     "falado": "Baixou um desses da internet? Quem escreveu passa a dar instruções para a sua I A.",
+     "mostra": null
+    },
+    {
+     "texto": "Leia tudo antes, guarde a sua cópia e confira quando atualizar. E prefira o original: existem mais de 23 mil cópias, os forks.",
+     "falado": "Leia tudo antes, guarde a sua cópia e confira quando atualizar. E prefira o original: existem mais de 23 mil cópias, os fórks.",
+     "mostra": null
+    },
+    {
+     "texto": "Vale para qualquer CLAUDE.md, skill ou plugin que você pegar por aí.",
+     "falado": "Vale para qualquer Cláude ponto M D, skíl ou plúguin que você pegar por aí.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do Karpathy Skills",
+   "falas": [
+    {
+     "texto": "Na ficha: 238 mil estrelas, mais de 23 mil forks, criado em janeiro de 2026.",
+     "falado": "Na ficha: 238 mil estrelas, mais de 23 mil fórks, criado em janeiro de 2026.",
+     "mostra": null
+    },
+    {
+     "texto": "Sem linguagem de programação, porque é praticamente só texto.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Em poucas palavras",
+   "itens": [
+    "Um arquivo de regras que o Claude Code lê sempre",
+    "Pensar antes, simplificar, mudar pouco e provar",
+    "Troque ordens vagas por metas que dá para conferir",
+    "Leia instruções de terceiros antes de usar"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: um arquivo de regras que o Claude Code lê em toda sessão.",
+     "falado": "Resumindo: um arquivo de regras que o Cláude Côud lê em toda sessão.",
+     "mostra": 0
+    },
+    {
+     "texto": "Pensar antes, manter simples, mudar pouco e provar que deu certo.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Troque ordens vagas por metas que dá para conferir.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E leia instruções de terceiros antes de entregar para a sua IA.",
+     "falado": "E leia instruções de terceiros antes de entregar para a sua I A.",
+     "mostra": 3
+    },
+    {
+     "texto": "E você: qual mania da IA mais te irrita quando ela programa? Me conta nos comentários.",
+     "falado": "E você: qual mania da I A mais te irrita quando ela programa? Me conta nos comentários.",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã é a vez do OpenCode, um agente de programação de código aberto, para programar com IA sem depender de uma empresa só. Te vejo lá!",
+     "falado": "Amanhã é a vez do Ôupen Côud, um agente de programação de código aberto, para programar com I A sem depender de uma empresa só. Te vejo lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Um ÚNICO arquivo com 238 mil estrelas para o Claude Code? Karpathy Skills",
+  "gancho": "1 arquivo de texto, 238 mil estrelas",
+  "itens": [
+   "Vago: conserta o bug",
+   "Com meta: um teste que mostra o bug",
+   "A IA tenta até o teste passar"
+  ],
+  "falas": [
+   {
+    "texto": "Um arquivo de texto com 238 mil estrelas no GitHub.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "É o andrej karpathy skills: regras para o Claude Code, inspiradas nas críticas do Andrej Karpathy às IAs que programam. Uma delas você pode usar hoje. Em vez de pedir só conserta o bug...",
+    "falado": "É o Ândrei Carpáti skíls: regras para o Cláude Côud, inspiradas nas críticas do Ândrei Carpáti às I As que programam. Uma delas você pode usar hoje. Em vez de pedir só conserta o bug...",
+    "mostra": null
+   },
+   {
+    "texto": "peça um teste que mostre o bug acontecendo e depois faça esse teste passar.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Com uma meta que dá para conferir, a IA tenta de novo sozinha até provar que deu certo, em vez de chutar.",
+    "falado": "Com uma meta que dá para conferir, a I A tenta de novo sozinha até provar que deu certo, em vez de chutar.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com as quatro regras e como instalar, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 8,
+ "rank": 8,
+ "total_fila": 373,
+ "dados": {
+  "nome": "multica-ai/andrej-karpathy-skills",
+  "descricao": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+  "estrelas": 238163,
+  "forks": 23639,
+  "linguagem": "",
+  "licenca": "",
+  "topicos": [],
+  "homepage": "",
+  "criado_em": "2026-01-27",
+  "ultimo_push": "2026-04-20",
+  "url": "https://github.com/multica-ai/andrej-karpathy-skills"
+ },
+ "proximo": "anomalyco/opencode",
+ "gerado_em": "2026-12-04",
+ "palavras": 744
+}

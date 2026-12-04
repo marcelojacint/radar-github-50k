@@ -174,5 +174,19 @@
   "views": 1,
   "curtidas": 0,
   "stats_em": "2026-12-03"
+ },
+ "multica-ai/andrej-karpathy-skills": {
+  "episodio": 8,
+  "repo": "multica-ai/andrej-karpathy-skills",
+  "arquivo": "videos/roteiros/008-andrej-karpathy-skills.json",
+  "status": "roteiro",
+  "data": "2026-12-04",
+  "titulo": "Um arquivo para o Claude Code errar MENOS | Karpathy Skills",
+  "abertura": "Você pede uma linha e a IA muda o arquivo todo?",
+  "capa": {
+   "linha1": "Claude Code erra menos",
+   "linha2": "Com ideias do Karpathy"
+  },
+  "short_titulo": "Um ÚNICO arquivo com 238 mil estrelas para o Claude Code? Karpathy Skills"
  }
 }
