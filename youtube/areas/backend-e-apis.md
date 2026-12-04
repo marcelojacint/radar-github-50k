@@ -1,6 +1,24 @@
 # 🎬 Backend e APIs
 
-8 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+10 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Servidores MCP para iniciantes, com um servidor feito do zero em Python](https://youtu.be/hAHdf8aN4Yw)
+**Internet Made Coder** · 13 min · 🇺🇸 inglês · iniciante · 2 mil views
+
+Explica o que é o Model Context Protocol (MCP) e, no final, constrói um servidor MCP do zero em Python.
+
+**Por que assistir:** Introdução direta para quem quer expor as próprias ferramentas a agentes via MCP.
+
+---
+
+### [.NET e Aspire como cérebro de IA de um robô](https://youtu.be/zGwX09sGVK8)
+**dotnet** · 51 min · 🇺🇸 inglês · intermediário · 4 mil views
+
+Constrói o backend de IA de um robô StackChan em .NET, orquestrado pelo .NET Aspire, e conecta esse backend ao dispositivo.
+
+**Por que assistir:** Exemplo prático de como organizar um backend .NET com IA usando o Aspire.
+
+---
 
 ### [Vibe coding, especificação e TDD com IA no mesmo problema](https://youtu.be/_rgh-bOfmV8)
 **The Desi Architect** · 11 min · 🇺🇸 inglês · intermediário · 3 mil views

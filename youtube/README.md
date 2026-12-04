@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**70 vídeos** no catálogo · atualizado em 03/12/2026 · 25 canais seguidos
+**80 vídeos** no catálogo · atualizado em 04/12/2026 · 25 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 9 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 27 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 10 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 30 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 4 vídeo(s)
 - [Frontend](areas/frontend.md) — 1 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 8 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 5 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 2 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 10 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 6 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 4 vídeo(s)
 - [Testes e QA](areas/testes-e-qa.md) — 8 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 6 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 7 vídeo(s)
 
 ## Últimos que entraram
+
+### [OpenClaw com Hannes Rudolph no Open Source Friday](https://youtu.be/I6ceGEW5Gu0)
+**GitHub** · 1h03 · 🇺🇸 inglês · intermediário · 4 mil views
+
+No canal do GitHub, Hannes Rudolph fala sobre o OpenClaw, assistente de IA local e open source, e responde perguntas do público sobre assistentes de IA.
+
+**Por que assistir:** Boa fonte para entender o OpenClaw contado por quem trabalha no projeto.
+
+Repositório relacionado: [openclaw/openclaw](https://github.com/openclaw/openclaw) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Arquitetura de backend: de um servidor a agentes de IA](https://youtu.be/_I07DBZNUNM)
+**Anton Putra** · 1h20 · 🇺🇸 inglês · intermediário · 9 mil views
+
+Explica a arquitetura de backend passo a passo: um único servidor cresce até virar um backend completo, e cada componente entra para resolver uma falha real, até chegar aos agentes de IA.
+
+**Por que assistir:** Mostra por que cada peça de um backend existe, o que ajuda a desenhar sistemas que vão receber agentes.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [DeepSeek Harness com OpenRouter: tutorial completo](https://youtu.be/b6iiw7qo5dk)
+**Tech2AI** · 18 min · 🇺🇸 inglês · iniciante · 826 views
+
+Tutorial que instala o DeepSeek Harness, agente de código no estilo do Claude Code, e o conecta a modelos gratuitos pelo OpenRouter.
+
+**Por que assistir:** Caminho rápido para testar um agente de código no terminal sem pagar assinatura.
+
+Repositório relacionado: [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Strix: pentest autônomo com IA open source na prática](https://youtu.be/dYtydVLu3fw)
+**Cybersegurançanapratica** · 21 min · 🇧🇷 português · intermediário · 10 mil views
+
+Aula prática com o Strix, ferramenta open source em que agentes de IA procuram vulnerabilidades por conta própria, escrevem o exploit e comprovam que ele funciona.
+
+**Por que assistir:** Mostra em português como um pentest automatizado com IA pode entrar na rotina de segurança de uma aplicação.
+
+Repositório relacionado: [usestrix/strix](https://github.com/usestrix/strix) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [Servidores MCP para iniciantes, com um servidor feito do zero em Python](https://youtu.be/hAHdf8aN4Yw)
+**Internet Made Coder** · 13 min · 🇺🇸 inglês · iniciante · 2 mil views
+
+Explica o que é o Model Context Protocol (MCP) e, no final, constrói um servidor MCP do zero em Python.
+
+**Por que assistir:** Introdução direta para quem quer expor as próprias ferramentas a agentes via MCP.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Aider, OpenCode, Goose e Cline: comparação de agentes de código open source](https://youtu.be/k4eC6zjBupw)
+**Full Stack** · 15 min · 🇺🇸 inglês · intermediário · 917 views
+
+Compara quatro agentes de código open source em sete rodadas, entre elas instalação, uso com modelos locais e gestão de contexto.
+
+**Por que assistir:** Ajuda a escolher um agente open source por critérios práticos, não só pela popularidade.
+
+Repositório relacionado: [anomalyco/opencode](https://github.com/anomalyco/opencode) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Um LLM em 3 GPUs com vLLM e balanceador de carga em Python](https://youtu.be/sW6OhnnqKzA)
+**AI INFRA ACADEMY** · 8 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Sobe o mesmo modelo de linguagem em três GPUs como três servidores vLLM separados, coloca um balanceador de carga em Python na frente e testa o conjunto.
+
+**Por que assistir:** Exemplo direto de como escalar a inferência de um LLM próprio em produção sem depender de API externa.
+
+Repositório relacionado: [vllm-project/vllm](https://github.com/vllm-project/vllm) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [Segurança de agentes de IA: prompt injection e guardrails (Stanford CS329Z)](https://youtu.be/svGRZtwuUs4)
+**Stanford Online** · 1h17 · 🇺🇸 inglês · avançado · 9 mil views
+
+Aula de Diyi Yang no curso CS329Z de Stanford sobre o que pode dar errado quando agentes de IA ganham acesso aos seus sistemas, com foco em prompt injection e guardrails.
+
+**Por que assistir:** Base conceitual sólida para quem vai dar ferramentas e permissões a agentes em produção.
+
+Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [RAG em 60 minutos: banco vetorial, Postgres e busca semântica](https://youtu.be/tJNroDId2Ks)
+**RoadsideCoder** · 1h01 · 🇺🇸 inglês · iniciante · 19 mil views
+
+Curso de RAG em uma hora que passa por banco de dados vetorial, Postgres e busca semântica.
+
+**Por que assistir:** Bom ponto de partida para montar o primeiro RAG com um banco de dados de verdade.
+
+Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [.NET e Aspire como cérebro de IA de um robô](https://youtu.be/zGwX09sGVK8)
+**dotnet** · 51 min · 🇺🇸 inglês · intermediário · 4 mil views
+
+Constrói o backend de IA de um robô StackChan em .NET, orquestrado pelo .NET Aspire, e conecta esse backend ao dispositivo.
+
+**Por que assistir:** Exemplo prático de como organizar um backend .NET com IA usando o Aspire.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
 
 ### [Como ampliar a memória do Hermes Agent](https://youtu.be/55tlVUHNdFs)
 **Komputer Mechanic** · 31 min · 🇺🇸 inglês · intermediário · 8 mil views
@@ -237,116 +347,6 @@ Testa três novidades do MCP no Claude Code com um servidor local de loja: uma s
 **Por que assistir:** Mostra em português, num servidor de exemplo, o que muda para quem escreve servidores MCP.
 
 Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Seu agente de código escreveu o teste. Quem confere?](https://youtu.be/7gGMPFzQXl0)
-**Automation Testing with Joe Colantonio** · 38 min · 🇺🇸 inglês · intermediário · 1 mil views
-
-Joe Colantonio conversa com Donovan Brady sobre como garantir a qualidade de testes escritos por agentes de código.
-
-**Por que assistir:** Trata de um ponto cego comum: teste gerado por IA também precisa de verificação para servir de rede de segurança.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Claude Ship na prática: Claude Code abrindo PRs e revisando código (/ship)](https://youtu.be/U8Acw5RftHk)
-**Matheus Battisti - Hora de Codar** · 17 min · 🇧🇷 português · iniciante · 7 mil views
-
-Testa o Claude Ship, recurso do Claude Code que abre pull requests e revisa código sozinho, num projeto de encurtador de links.
-
-**Por que assistir:** Mostra em português como o fluxo /ship se comporta num projeto real antes de você adotá-lo.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Gitea auto-hospedado com Claude Code via MCP](https://youtu.be/jHnQycWHW-s)
-**NetworkChuck** · 26 min · 🇺🇸 inglês · intermediário · 238 mil views
-
-Mostra como hospedar o próprio servidor Git como alternativa ao GitHub e conectar o Claude Code pelo servidor MCP oficial do Gitea, para que o agente trabalhe em issues e abra pull requests num servidor próprio.
-
-**Por que assistir:** Útil para quem quer manter o código e o fluxo de trabalho com agentes em infraestrutura própria.
-
-Repositório relacionado: [go-gitea/gitea](https://github.com/go-gitea/gitea) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Agente ou workflow? Quando usar cada um no n8n (curso de agentes 2/7)](https://youtu.be/xhvt1cfPS68)
-**n8n** · 9 min · 🇺🇸 inglês · iniciante · 5 mil views
-
-Segunda aula do curso de agentes de IA para iniciantes do n8n, sobre quando resolver uma tarefa com um agente de IA e quando um workflow é a melhor escolha.
-
-**Por que assistir:** Ajuda a decidir com critério onde um agente compensa e onde uma automação determinística resolve melhor.
-
-Repositório relacionado: [n8n-io/n8n](https://github.com/n8n-io/n8n) · Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [REA: engenharia reversa de software com agentes de IA](https://youtu.be/xky0HQS6fu4)
-**Gao Dalie (高達烈)** · 8 min · 🇺🇸 inglês · intermediário · 6 mil views
-
-Guia sobre o Reverse Engineer Anything (rea), ferramenta que usa agentes de IA para explorar e entender como um software funciona.
-
-**Por que assistir:** Apresenta um projeto do radar para analisar o funcionamento de aplicações com agentes, útil em segurança e em sistemas sem documentação.
-
-Repositório relacionado: [morluto/rea](https://github.com/morluto/rea) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [Além do MCP: lições da Netflix ao levar agentes para a empresa toda — Utkarsh Shrivastava](https://youtu.be/CPFzXqnxIfk)
-**AI Engineer** · 30/11/2026 · 🇺🇸 inglês · avançado · 164 views
-
-Lições da implantação do conjunto interno de agentes da Netflix para mais de 10 mil funcionários: por que só conectar ferramentas via MCP não resolve quem é dono dos dados nem métricas ambíguas, e como usar controle de acesso por papel, avaliações de regressão, integração contínua e critérios para resolver conflitos entre fontes.
-
-**Por que assistir:** Mostra problemas reais de agentes em produção em larga escala e práticas concretas para torná-los confiáveis.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Como a Anthropic usou o Claude Code para migrar infraestrutura de Python para Rust](https://youtu.be/I2uKGtp57r8)
-**Cole Medin** · 30/11/2026 · 🇺🇸 inglês · avançado · 4 mil views
-
-Analisa como a Anthropic usou o Claude Code e uma fábrica de software com IA para migrar uma parte crítica da sua infraestrutura de Python para Rust: por que a fábrica foi necessária, como ela funciona e as lições aprendidas.
-
-**Por que assistir:** Traz lições de uma migração real feita com agentes de código que valem para qualquer projeto grande construído com IA.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Modern Web Guidance no Claude Code: frontend melhor com o plugin do Chrome](https://youtu.be/uzf5HXtZUEc)
-**Better Stack** · 30/11/2026 · 🇺🇸 inglês · intermediário · 43 mil views
-
-Testa o Modern Web Guidance 1.0, plugin da equipe do Chrome com mais de 200 guias para agentes de código, construindo o mesmo accordion no Claude Code com e sem o plugin. Com o plugin, o componente usa details/summary, abre e fecha sem JavaScript e corrige dois erros de acessibilidade.
-
-**Por que assistir:** Mostra na prática como guias de boas práticas melhoram o HTML e a acessibilidade do código gerado pelo agente.
-
-Repositório relacionado: [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) · Área: [Frontend](areas/frontend.md)
-
----
-
-### [Temporal: execução durável para código que sobrevive a falhas](https://youtu.be/FwcvrWEldKI)
-**Better Stack** · 28/11/2026 · 🇺🇸 inglês · intermediário · 38 mil views
-
-Explica como o Temporal retoma workflows a partir do último passo concluído, sem colunas de status nem cron jobs, e como funcionam a execução durável e o replay, partindo do exemplo de um pagamento interrompido pela queda do servidor.
-
-**Por que assistir:** Ajuda a entender um padrão de arquitetura para processos longos e críticos, como pagamentos e pedidos, sem cobrança duplicada nem pedido perdido.
-
-Repositório relacionado: [temporalio/temporal](https://github.com/temporalio/temporal) · Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Herdr Desktop: orquestrador de agentes de código personalizável](https://youtu.be/r64_O3DTVms)
-**Better Stack** · 21/11/2026 · 🇺🇸 inglês · intermediário · 110 mil views
-
-Apresenta o app desktop do Herdr, que roda Claude Code e Codex lado a lado, mantém agentes ativos em uma máquina remota via SSH e muda a própria interface, até para um quadro Kanban, com um prompt.
-
-**Por que assistir:** Útil para quem trabalha com vários agentes em paralelo e quer organizar sessões locais e remotas num só lugar.
-
-Repositório relacionado: [herdrdev/herdr](https://github.com/herdrdev/herdr) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
 
 ---
 

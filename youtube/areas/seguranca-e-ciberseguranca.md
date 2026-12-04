@@ -1,6 +1,26 @@
 # 🎬 Segurança e cibersegurança
 
-2 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+4 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Strix: pentest autônomo com IA open source na prática](https://youtu.be/dYtydVLu3fw)
+**Cybersegurançanapratica** · 21 min · 🇧🇷 português · intermediário · 10 mil views
+
+Aula prática com o Strix, ferramenta open source em que agentes de IA procuram vulnerabilidades por conta própria, escrevem o exploit e comprovam que ele funciona.
+
+**Por que assistir:** Mostra em português como um pentest automatizado com IA pode entrar na rotina de segurança de uma aplicação.
+
+Repositório relacionado: [usestrix/strix](https://github.com/usestrix/strix)
+
+---
+
+### [Segurança de agentes de IA: prompt injection e guardrails (Stanford CS329Z)](https://youtu.be/svGRZtwuUs4)
+**Stanford Online** · 1h17 · 🇺🇸 inglês · avançado · 9 mil views
+
+Aula de Diyi Yang no curso CS329Z de Stanford sobre o que pode dar errado quando agentes de IA ganham acesso aos seus sistemas, com foco em prompt injection e guardrails.
+
+**Por que assistir:** Base conceitual sólida para quem vai dar ferramentas e permissões a agentes em produção.
+
+---
 
 ### [REA: engenharia reversa de software com agentes de IA](https://youtu.be/xky0HQS6fu4)
 **Gao Dalie (高達烈)** · 8 min · 🇺🇸 inglês · intermediário · 6 mil views

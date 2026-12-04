@@ -1,6 +1,15 @@
 # 🎬 Banco de dados e dados
 
-5 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+6 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [RAG em 60 minutos: banco vetorial, Postgres e busca semântica](https://youtu.be/tJNroDId2Ks)
+**RoadsideCoder** · 1h01 · 🇺🇸 inglês · iniciante · 19 mil views
+
+Curso de RAG em uma hora que passa por banco de dados vetorial, Postgres e busca semântica.
+
+**Por que assistir:** Bom ponto de partida para montar o primeiro RAG com um banco de dados de verdade.
+
+---
 
 ### [De pastas de arquivos a um banco de dados para agentes](https://youtu.be/EQHbmhPT4oY)
 **AI Engineer** · 03/12/2026 · 🇺🇸 inglês · avançado · 4 mil views

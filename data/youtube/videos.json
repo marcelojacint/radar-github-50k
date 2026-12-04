@@ -631,6 +631,27 @@
   "url": "https://youtu.be/I2uKGtp57r8",
   "views": 3564
  },
+ "I6ceGEW5Gu0": {
+  "area": "Engenharia e produtividade",
+  "canal": "GitHub",
+  "canal_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
+  "duracao_s": 3755,
+  "entrada": "2026-12-04",
+  "fontes": [
+   "busca \"openclaw\" (repo openclaw/openclaw)"
+  ],
+  "id": "I6ceGEW5Gu0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Boa fonte para entender o OpenClaw contado por quem trabalha no projeto.",
+  "publicado": null,
+  "repo": "openclaw/openclaw",
+  "resumo": "No canal do GitHub, Hannes Rudolph fala sobre o OpenClaw, assistente de IA local e open source, e responde perguntas do público sobre assistentes de IA.",
+  "titulo": "Open Source Friday: OpenClaw with Hannes Rudolph",
+  "titulo_pt": "OpenClaw com Hannes Rudolph no Open Source Friday",
+  "url": "https://youtu.be/I6ceGEW5Gu0",
+  "views": 4276
+ },
  "ICLA157JrpM": {
   "area": "Engenharia e produtividade",
   "canal": "Christian Lempa",
@@ -1060,6 +1081,27 @@
   "url": "https://youtu.be/Zo4hSRXD1Ww",
   "views": 17157
  },
+ "_I07DBZNUNM": {
+  "area": "Arquitetura de software",
+  "canal": "Anton Putra",
+  "canal_id": "UCeLvlbC754U6FyFQbKc0UnQ",
+  "duracao_s": 4787,
+  "entrada": "2026-12-04",
+  "fontes": [
+   "busca \"ai software architecture\""
+  ],
+  "id": "_I07DBZNUNM",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra por que cada peça de um backend existe, o que ajuda a desenhar sistemas que vão receber agentes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Explica a arquitetura de backend passo a passo: um único servidor cresce até virar um backend completo, e cada componente entra para resolver uma falha real, até chegar aos agentes de IA.",
+  "titulo": "Backend Architecture Explained: From One Server to AI Agents",
+  "titulo_pt": "Arquitetura de backend: de um servidor a agentes de IA",
+  "url": "https://youtu.be/_I07DBZNUNM",
+  "views": 9216
+ },
  "_rUMZwo_bY0": {
   "area": "DevOps e infraestrutura",
   "canal": "NetworkChuck",
@@ -1122,6 +1164,48 @@
   "titulo_pt": "songe: o agente de código aprende com as suas correções",
   "url": "https://youtu.be/_slIAc-CU60",
   "views": 15566
+ },
+ "b6iiw7qo5dk": {
+  "area": "Engenharia e produtividade",
+  "canal": "Tech2AI",
+  "canal_id": "UC2oeYPhtSJ5C6ULZ9swTG8w",
+  "duracao_s": 1079,
+  "entrada": "2026-12-04",
+  "fontes": [
+   "busca \"deepseek harness\" (repo deepseek-ai/deepseek-harness)"
+  ],
+  "id": "b6iiw7qo5dk",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Caminho rápido para testar um agente de código no terminal sem pagar assinatura.",
+  "publicado": null,
+  "repo": "deepseek-ai/deepseek-harness",
+  "resumo": "Tutorial que instala o DeepSeek Harness, agente de código no estilo do Claude Code, e o conecta a modelos gratuitos pelo OpenRouter.",
+  "titulo": "The New Claude Code Is FREE (DeepSeek Harness + OpenRouter) - Full Tutorial",
+  "titulo_pt": "DeepSeek Harness com OpenRouter: tutorial completo",
+  "url": "https://youtu.be/b6iiw7qo5dk",
+  "views": 826
+ },
+ "dYtydVLu3fw": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Cybersegurançanapratica",
+  "canal_id": "UCJSj9Ge-M8w6dxWO3U4LiCg",
+  "duracao_s": 1244,
+  "entrada": "2026-12-04",
+  "fontes": [
+   "busca \"strix ai pentest\" (repo usestrix/strix)"
+  ],
+  "id": "dYtydVLu3fw",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra em português como um pentest automatizado com IA pode entrar na rotina de segurança de uma aplicação.",
+  "publicado": null,
+  "repo": "usestrix/strix",
+  "resumo": "Aula prática com o Strix, ferramenta open source em que agentes de IA procuram vulnerabilidades por conta própria, escrevem o exploit e comprovam que ele funciona.",
+  "titulo": "STRIX AI: THE OPEN SOURCE AI THAT HACKS BY ITSELF 🤖 (AUTONOMOUS PENTESTING IN PRACTICE)",
+  "titulo_pt": "Strix: pentest autônomo com IA open source na prática",
+  "url": "https://youtu.be/dYtydVLu3fw",
+  "views": 9528
  },
  "eboK7ZFFsyM": {
   "area": "Testes e QA",
@@ -1211,6 +1295,27 @@
   "url": "https://youtu.be/h4tHDFCPmQE",
   "views": 543065
  },
+ "hAHdf8aN4Yw": {
+  "area": "Backend e APIs",
+  "canal": "Internet Made Coder",
+  "canal_id": "UCcJQ96WlEhJ0Ve0SLmU310Q",
+  "duracao_s": 778,
+  "entrada": "2026-12-04",
+  "fontes": [
+   "busca \"mcp server tutorial\""
+  ],
+  "id": "hAHdf8aN4Yw",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Introdução direta para quem quer expor as próprias ferramentas a agentes via MCP.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Explica o que é o Model Context Protocol (MCP) e, no final, constrói um servidor MCP do zero em Python.",
+  "titulo": "MCP Servers Explained for Beginners (AI basics for devs)",
+  "titulo_pt": "Servidores MCP para iniciantes, com um servidor feito do zero em Python",
+  "url": "https://youtu.be/hAHdf8aN4Yw",
+  "views": 1515
+ },
  "jHnQycWHW-s": {
   "area": "DevOps e infraestrutura",
   "canal": "NetworkChuck",
@@ -1231,6 +1336,27 @@
   "titulo_pt": "Gitea auto-hospedado com Claude Code via MCP",
   "url": "https://youtu.be/jHnQycWHW-s",
   "views": 238126
+ },
+ "k4eC6zjBupw": {
+  "area": "Engenharia e produtividade",
+  "canal": "Full Stack",
+  "canal_id": "UC_GBIzXUzVTV9r7GKpu6IWw",
+  "duracao_s": 913,
+  "entrada": "2026-12-04",
+  "fontes": [
+   "busca \"opencode ai\" (repo anomalyco/opencode)"
+  ],
+  "id": "k4eC6zjBupw",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a escolher um agente open source por critérios práticos, não só pela popularidade.",
+  "publicado": null,
+  "repo": "anomalyco/opencode",
+  "resumo": "Compara quatro agentes de código open source em sete rodadas, entre elas instalação, uso com modelos locais e gestão de contexto.",
+  "titulo": "Aider vs OpenCode vs Goose vs Cline: Which Open-Source AI Coding Agent Should You Trust?",
+  "titulo_pt": "Aider, OpenCode, Goose e Cline: comparação de agentes de código open source",
+  "url": "https://youtu.be/k4eC6zjBupw",
+  "views": 917
  },
  "kuGrQJUKnY8": {
   "area": "Backend e APIs",
@@ -1382,6 +1508,69 @@
   "url": "https://youtu.be/sMkeP2FQWbc",
   "views": 21091
  },
+ "sW6OhnnqKzA": {
+  "area": "DevOps e infraestrutura",
+  "canal": "AI INFRA ACADEMY",
+  "canal_id": "UCC9etMcHdTRjhb1z28zHPQA",
+  "duracao_s": 461,
+  "entrada": "2026-12-04",
+  "fontes": [
+   "busca \"vllm tutorial\" (repo vllm-project/vllm)"
+  ],
+  "id": "sW6OhnnqKzA",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo direto de como escalar a inferência de um LLM próprio em produção sem depender de API externa.",
+  "publicado": null,
+  "repo": "vllm-project/vllm",
+  "resumo": "Sobe o mesmo modelo de linguagem em três GPUs como três servidores vLLM separados, coloca um balanceador de carga em Python na frente e testa o conjunto.",
+  "titulo": "Build a Distributed LLM System: 3 GPUs, vLLM and a Python Load Balancer",
+  "titulo_pt": "Um LLM em 3 GPUs com vLLM e balanceador de carga em Python",
+  "url": "https://youtu.be/sW6OhnnqKzA",
+  "views": 1711
+ },
+ "svGRZtwuUs4": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Stanford Online",
+  "canal_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
+  "duracao_s": 4630,
+  "entrada": "2026-12-04",
+  "fontes": [
+   "busca \"llm security prompt injection\""
+  ],
+  "id": "svGRZtwuUs4",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Base conceitual sólida para quem vai dar ferramentas e permissões a agentes em produção.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Aula de Diyi Yang no curso CS329Z de Stanford sobre o que pode dar errado quando agentes de IA ganham acesso aos seus sistemas, com foco em prompt injection e guardrails.",
+  "titulo": "AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang",
+  "titulo_pt": "Segurança de agentes de IA: prompt injection e guardrails (Stanford CS329Z)",
+  "url": "https://youtu.be/svGRZtwuUs4",
+  "views": 8719
+ },
+ "tJNroDId2Ks": {
+  "area": "Banco de dados e dados",
+  "canal": "RoadsideCoder",
+  "canal_id": "UCIPZVAwDGa-A4ZJxCBvXRuQ",
+  "duracao_s": 3682,
+  "entrada": "2026-12-04",
+  "fontes": [
+   "busca \"rag tutorial\""
+  ],
+  "id": "tJNroDId2Ks",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Bom ponto de partida para montar o primeiro RAG com um banco de dados de verdade.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Curso de RAG em uma hora que passa por banco de dados vetorial, Postgres e busca semântica.",
+  "titulo": "Learn RAG in 60 minutes (Full Course) - Vector DB, Postgres, Semantic Search and More!",
+  "titulo_pt": "RAG em 60 minutos: banco vetorial, Postgres e busca semântica",
+  "url": "https://youtu.be/tJNroDId2Ks",
+  "views": 19007
+ },
  "tPkrKJ923aU": {
   "area": "Engenharia e produtividade",
   "canal": "Owain Lewis",
@@ -1487,5 +1676,26 @@
   "titulo_pt": "REA: engenharia reversa de software com agentes de IA",
   "url": "https://youtu.be/xky0HQS6fu4",
   "views": 5734
+ },
+ "zGwX09sGVK8": {
+  "area": "Backend e APIs",
+  "canal": "dotnet",
+  "canal_id": "UCvtT19MZW8dq5Wwfu6B0oxw",
+  "duracao_s": 3042,
+  "entrada": "2026-12-04",
+  "fontes": [
+   "busca \"microsoft agent framework\""
+  ],
+  "id": "zGwX09sGVK8",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo prático de como organizar um backend .NET com IA usando o Aspire.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Constrói o backend de IA de um robô StackChan em .NET, orquestrado pelo .NET Aspire, e conecta esse backend ao dispositivo.",
+  "titulo": "New Year, New Bot - Build Its AI Brain with .NET and Aspire",
+  "titulo_pt": ".NET e Aspire como cérebro de IA de um robô",
+  "url": "https://youtu.be/zGwX09sGVK8",
+  "views": 3794
  }
 }

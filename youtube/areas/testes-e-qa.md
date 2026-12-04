@@ -1,6 +1,6 @@
 # 🎬 Testes e QA
 
-8 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+8 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
 
 ### [Agente de IA que escreve e testa código a partir de especificações](https://youtu.be/eboK7ZFFsyM)
 **AI with Lena Hall** · 11 min · 🇺🇸 inglês · intermediário · 2 mil views

@@ -4,6 +4,10 @@
    "busca": "awesome claude skills",
    "desde": "2026-12-02"
   },
+  "DeusData/codebase-memory-mcp": {
+   "busca": "codebase memory mcp",
+   "desde": "2026-12-04"
+  },
   "Egonex-AI/Understand-Anything": {
    "busca": "understand anything codebase",
    "desde": "2026-11-30"
@@ -31,6 +35,10 @@
   "Leonxlnx/taste-skill": {
    "busca": "taste skill claude",
    "desde": "2026-11-29"
+  },
+  "LibreChat-AI/LibreChat": {
+   "busca": "librechat",
+   "desde": "2026-12-04"
   },
   "Mintplex-Labs/anything-llm": {
    "busca": "anythingllm tutorial",
@@ -64,6 +72,10 @@
    "busca": "awesome design md",
    "desde": "2026-11-29"
   },
+  "abhigyanpatwari/GitNexus": {
+   "busca": "gitnexus",
+   "desde": "2026-12-04"
+  },
   "abi/screenshot-to-code": {
    "busca": "screenshot to code ai",
    "desde": "2026-12-01"
@@ -83,6 +95,10 @@
   "anthropics/claude-code": {
    "busca": "claude code tutorial",
    "desde": "2026-11-28"
+  },
+  "anthropics/claude-plugins-official": {
+   "busca": "claude code plugins marketplace",
+   "desde": "2026-12-04"
   },
   "anthropics/skills": {
    "busca": "anthropic agent skills",
@@ -132,6 +148,10 @@
    "busca": "pi coding agent",
    "desde": "2026-11-29"
   },
+  "exo-explore/exo": {
+   "busca": "exo ai cluster",
+   "desde": "2026-12-04"
+  },
   "farion1231/cc-switch": {
    "busca": "cc switch claude code",
    "desde": "2026-11-28"
@@ -164,6 +184,10 @@
    "busca": "hindsight agent memory",
    "desde": "2026-12-03"
   },
+  "ifixai-ai/iFixAi": {
+   "busca": "ifixai agent audit",
+   "desde": "2026-12-04"
+  },
   "infiniflow/ragflow": {
    "busca": "ragflow tutorial",
    "desde": "2026-11-30"
@@ -171,6 +195,10 @@
   "langchain-ai/langchain": {
    "busca": "langchain agents tutorial",
    "desde": "2026-11-28"
+  },
+  "langchain-ai/langgraph": {
+   "busca": "langgraph tutorial",
+   "desde": "2026-12-04"
   },
   "langflow-ai/langflow": {
    "busca": "langflow tutorial",
@@ -199,6 +227,10 @@
   "microsoft/markitdown": {
    "busca": "markitdown",
    "desde": "2026-11-27"
+  },
+  "milvus-io/milvus": {
+   "busca": "milvus vector database",
+   "desde": "2026-12-04"
   },
   "modelcontextprotocol/servers": {
    "busca": "mcp servers tutorial",
@@ -239,6 +271,10 @@
   "ollama/ollama": {
    "busca": "ollama local llm",
    "desde": "2026-11-28"
+  },
+  "oobabooga/textgen": {
+   "busca": "oobabooga webui",
+   "desde": "2026-12-04"
   },
   "open-webui/open-webui": {
    "busca": "open webui tutorial",
@@ -296,6 +332,10 @@
    "busca": "stably orca agents",
    "desde": "2026-11-29"
   },
+  "streamlit/streamlit": {
+   "busca": "streamlit tutorial",
+   "desde": "2026-12-04"
+  },
   "supabase/supabase": {
    "busca": "supabase tutorial",
    "desde": "2026-11-30"
@@ -352,6 +392,11 @@
   "microsoft/AI-For-Beginners",
   "shanraisshan/claude-code-best-practice",
   "scikit-learn/scikit-learn",
-  "keras-team/keras"
+  "keras-team/keras",
+  "jeecgboot/JeecgBoot",
+  "zhayujie/CowAgent",
+  "AstrBotDevs/AstrBot",
+  "luongnv89/claude-howto",
+  "zhaoxuya520/reverse-skill"
  ]
 }

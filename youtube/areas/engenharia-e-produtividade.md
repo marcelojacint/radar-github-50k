@@ -1,6 +1,39 @@
 # 🎬 Engenharia e produtividade
 
-27 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+30 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [OpenClaw com Hannes Rudolph no Open Source Friday](https://youtu.be/I6ceGEW5Gu0)
+**GitHub** · 1h03 · 🇺🇸 inglês · intermediário · 4 mil views
+
+No canal do GitHub, Hannes Rudolph fala sobre o OpenClaw, assistente de IA local e open source, e responde perguntas do público sobre assistentes de IA.
+
+**Por que assistir:** Boa fonte para entender o OpenClaw contado por quem trabalha no projeto.
+
+Repositório relacionado: [openclaw/openclaw](https://github.com/openclaw/openclaw)
+
+---
+
+### [DeepSeek Harness com OpenRouter: tutorial completo](https://youtu.be/b6iiw7qo5dk)
+**Tech2AI** · 18 min · 🇺🇸 inglês · iniciante · 826 views
+
+Tutorial que instala o DeepSeek Harness, agente de código no estilo do Claude Code, e o conecta a modelos gratuitos pelo OpenRouter.
+
+**Por que assistir:** Caminho rápido para testar um agente de código no terminal sem pagar assinatura.
+
+Repositório relacionado: [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
+
+---
+
+### [Aider, OpenCode, Goose e Cline: comparação de agentes de código open source](https://youtu.be/k4eC6zjBupw)
+**Full Stack** · 15 min · 🇺🇸 inglês · intermediário · 917 views
+
+Compara quatro agentes de código open source em sete rodadas, entre elas instalação, uso com modelos locais e gestão de contexto.
+
+**Por que assistir:** Ajuda a escolher um agente open source por critérios práticos, não só pela popularidade.
+
+Repositório relacionado: [anomalyco/opencode](https://github.com/anomalyco/opencode)
+
+---
 
 ### [Como ampliar a memória do Hermes Agent](https://youtu.be/55tlVUHNdFs)
 **Komputer Mechanic** · 31 min · 🇺🇸 inglês · intermediário · 8 mil views

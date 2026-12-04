@@ -1,6 +1,6 @@
 # 🎬 Frontend
 
-1 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+1 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
 
 ### [Modern Web Guidance no Claude Code: frontend melhor com o plugin do Chrome](https://youtu.be/uzf5HXtZUEc)
 **Better Stack** · 30/11/2026 · 🇺🇸 inglês · intermediário · 43 mil views

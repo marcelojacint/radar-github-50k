@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-9 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+10 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Arquitetura de backend: de um servidor a agentes de IA](https://youtu.be/_I07DBZNUNM)
+**Anton Putra** · 1h20 · 🇺🇸 inglês · intermediário · 9 mil views
+
+Explica a arquitetura de backend passo a passo: um único servidor cresce até virar um backend completo, e cada componente entra para resolver uma falha real, até chegar aos agentes de IA.
+
+**Por que assistir:** Mostra por que cada peça de um backend existe, o que ajuda a desenhar sistemas que vão receber agentes.
+
+---
 
 ### [Nem todo passo da automação precisa de um LLM](https://youtu.be/L7hEflQAQeg)
 **AI Engineer** · 02/12/2026 · 🇺🇸 inglês · avançado · 8 mil views

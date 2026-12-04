@@ -1,6 +1,17 @@
 # 🎬 DevOps e infraestrutura
 
-6 vídeo(s) · atualizado em 03/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+7 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Um LLM em 3 GPUs com vLLM e balanceador de carga em Python](https://youtu.be/sW6OhnnqKzA)
+**AI INFRA ACADEMY** · 8 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Sobe o mesmo modelo de linguagem em três GPUs como três servidores vLLM separados, coloca um balanceador de carga em Python na frente e testa o conjunto.
+
+**Por que assistir:** Exemplo direto de como escalar a inferência de um LLM próprio em produção sem depender de API externa.
+
+Repositório relacionado: [vllm-project/vllm](https://github.com/vllm-project/vllm)
+
+---
 
 ### [Gitea auto-hospedado com Claude Code via MCP](https://youtu.be/jHnQycWHW-s)
 **NetworkChuck** · 26 min · 🇺🇸 inglês · intermediário · 238 mil views
