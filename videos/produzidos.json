@@ -208,5 +208,19 @@
   "stats_em": "2026-12-04",
   "short_views": 0,
   "short_curtidas": 0
+ },
+ "anomalyco/opencode": {
+  "episodio": 9,
+  "repo": "anomalyco/opencode",
+  "arquivo": "videos/roteiros/009-opencode.json",
+  "status": "roteiro",
+  "data": "2026-12-05",
+  "titulo": "Alternativa ABERTA ao Claude Code, com 231 mil estrelas: o OpenCode",
+  "abertura": "Preso a uma única IA para programar?",
+  "capa": {
+   "linha1": "Escolha a IA e programe",
+   "linha2": "Alternativa ao Claude Code"
+  },
+  "short_titulo": "Uma tecla e o agente de IA para de mexer no seu código: o modo plan do OpenCode"
  }
 }

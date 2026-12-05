@@ -1,0 +1,357 @@
+{
+ "repo": "anomalyco/opencode",
+ "titulo_youtube": "Alternativa ABERTA ao Claude Code, com 231 mil estrelas: o OpenCode",
+ "descricao_youtube": "Cansou de ficar preso a uma única IA para programar? O OpenCode é um agente de código aberto com 231 mil estrelas no GitHub, uma alternativa ao Claude Code em que você escolhe o modelo, pago ou rodando no seu computador. Você vê o que é um agente de IA, os modos build e plan, como instalar e o cuidado com projetos de nome parecido que quase ninguém percebe.",
+ "tags": [
+  "OpenCode",
+  "Claude Code",
+  "agentes de IA",
+  "programar com IA",
+  "agente de código",
+  "alternativa ao Claude Code",
+  "inteligência artificial",
+  "código aberto",
+  "modelos locais",
+  "open source",
+  "IA para programadores"
+ ],
+ "capa": {
+  "linha1": "Escolha a IA e programe",
+  "linha2": "Alternativa ao Claude Code"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Preso a uma única IA para programar?",
+   "subtitulo": "Um agente de código aberto que funciona com modelos de vários fornecedores",
+   "falas": [
+    {
+     "texto": "Você paga uma IA para programar e fica preso a ela, mesmo quando aparece um modelo melhor ou mais barato?",
+     "falado": "Você paga uma I A para programar e fica preso a ela, mesmo quando aparece um modelo melhor ou mais barato?",
+     "mostra": null
+    },
+    {
+     "texto": "Hoje o assunto é o OpenCode, o número 9 entre os repositórios de IA mais estrelados do GitHub, com 231 mil estrelas.",
+     "falado": "Hoje o assunto é o Ôupen Côud, o número 9 entre os repositórios de I A mais estrelados do GitHub, com 231 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele é um agente de código aberto, uma alternativa ao Claude Code em que você escolhe qual IA vai trabalhar.",
+     "falado": "Ele é um agente de código aberto, uma alternativa ao Cláude Côud em que você escolhe qual I A vai trabalhar.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver como ele funciona, como instalar e, no final, um cuidado com o nome do projeto que quase ninguém percebe.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O que é um agente de código",
+   "texto": "Um assistente que lê o seu projeto, altera arquivos e roda comandos, usando a IA que você escolher.",
+   "falas": [
+    {
+     "texto": "Primeiro, o que é um agente de código. Pense num estagiário sentado no seu computador: ele lê os arquivos, propõe mudanças e executa comandos.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Esse estagiário precisa de um cérebro: o modelo de IA, como os da Anthropic, da OpenAI, do Google, ou um modelo rodando no seu próprio computador.",
+     "falado": "Esse estagiário precisa de um cérebro: o modelo de I A, como os da Ântropic, da Ôupen Ei Ai, do Google, ou um modelo rodando no seu próprio computador.",
+     "mostra": null
+    },
+    {
+     "texto": "No OpenCode, o corpo é sempre o mesmo e você troca o cérebro. E o código é aberto, com licença MIT: qualquer pessoa pode ler, usar e modificar.",
+     "falado": "No Ôupen Côud, o corpo é sempre o mesmo e você troca o cérebro. E o código é aberto, com licença M I T: qualquer pessoa pode ler, usar e modificar.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Preso a um fornecedor ou livre?",
+   "esquerda": {
+    "titulo": "Agente de uma empresa só",
+    "itens": [
+     "Feito para os modelos da própria empresa",
+     "Trocar de IA pode exigir trocar de ferramenta"
+    ]
+   },
+   "direita": {
+    "titulo": "OpenCode",
+    "itens": [
+     "Você escolhe o fornecedor do modelo",
+     "Modelo pago na nuvem ou local, no seu PC",
+     "O jeito de trabalhar continua o mesmo"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Muitos agentes de código são feitos por uma empresa para funcionar com os modelos dessa mesma empresa.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Se sair um modelo melhor ou mais barato em outro lugar, muitas vezes você precisa mudar de ferramenta.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "No OpenCode, você escolhe de qual fornecedor vem o modelo.",
+     "falado": "No Ôupen Côud, você escolhe de qual fornecedor vem o modelo.",
+     "mostra": 2
+    },
+    {
+     "texto": "Pode ser um modelo pago na nuvem ou um modelo local, que roda na sua própria máquina.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E o jeito de trabalhar continua igual. Você troca só a IA, sem ficar preso a ninguém.",
+     "falado": "E o jeito de trabalhar continua igual. Você troca só a I A, sem ficar preso a ninguém.",
+     "mostra": 4
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Dois agentes e uma tecla",
+   "itens": [
+    "build: o padrão, com acesso total para programar",
+    "plan: só leitura, para explorar e planejar",
+    "No plan, editar fica bloqueado e comando pede licença",
+    "A tecla Tab alterna entre os dois",
+    "@general: um subagente para buscas e tarefas longas"
+   ],
+   "falas": [
+    {
+     "texto": "O OpenCode já vem com dois agentes prontos.",
+     "falado": "O Ôupen Côud já vem com dois agentes prontos.",
+     "mostra": null
+    },
+    {
+     "texto": "O build é o padrão. Ele tem acesso total e faz o trabalho de desenvolvimento de verdade.",
+     "falado": "O bíld é o padrão. Ele tem acesso total e faz o trabalho de desenvolvimento de verdade.",
+     "mostra": 0
+    },
+    {
+     "texto": "O plan é o modo só leitura. Ele analisa e explora o código, ótimo para entender um projeto que você nunca viu.",
+     "falado": "O plén é o modo só leitura. Ele analisa e explora o código, ótimo para entender um projeto que você nunca viu.",
+     "mostra": 1
+    },
+    {
+     "texto": "No plan, editar arquivos fica bloqueado por padrão, e ele pede sua permissão antes de rodar comandos no terminal, aquela janela de texto onde se digitam ordens.",
+     "falado": "No plén, editar arquivos fica bloqueado por padrão, e ele pede sua permissão antes de rodar comandos no terminal, aquela janela de texto onde se digitam ordens.",
+     "mostra": 2
+    },
+    {
+     "texto": "Para trocar de um para o outro, é só apertar a tecla Tab.",
+     "falado": "Para trocar de um para o outro, é só apertar a tecla Tébi.",
+     "mostra": 3
+    },
+    {
+     "texto": "E tem o general, um subagente: um ajudante para buscas complexas e tarefas de vários passos. Você chama com arroba general.",
+     "falado": "E tem o djêneral, um subagente: um ajudante para buscas complexas e tarefas de vários passos. Você chama com arroba djêneral.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como instalar",
+   "linhas": [
+    "# YOLO: o script oficial, jeito mais rápido",
+    "$ curl -fsSL https://opencode.ai/v2/install | bash",
+    "# Ou por um gerenciador de pacotes",
+    "$ npm i -g @opencode/cli@latest",
+    "$ brew install anomalyco/tap/opencode-v2",
+    "# O script instala em $HOME/.opencode/bin",
+    "# Também há app para desktop, em beta"
+   ],
+   "falas": [
+    {
+     "texto": "Instalar é rápido. O caminho mais direto é um script oficial, que você roda no terminal com um único comando.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Se preferir, use um gerenciador de pacotes, como o npm, que vem com o Node JS, ou o Homebrew, no Mac e no Linux.",
+     "falado": "Se preferir, use um gerenciador de pacotes, como o N P M, que vem com o Nôude J S, ou o Rôum brú, no Mac e no Linux.",
+     "mostra": 4
+    },
+    {
+     "texto": "O script coloca o programa numa pasta chamada ponto opencode, dentro da sua pasta pessoal.",
+     "falado": "O script coloca o programa numa pasta chamada ponto ôupen côud, dentro da sua pasta pessoal.",
+     "mostra": 5
+    },
+    {
+     "texto": "E se você não curte terminal, existe um aplicativo para desktop, ainda em versão beta, para Mac, Windows e Linux.",
+     "falado": "E se você não curte terminal, existe um aplicativo para desktop, ainda em versão beta, para Mac, Uíndous e Linux.",
+     "mostra": 6
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha do OpenCode",
+   "falas": [
+    {
+     "texto": "Agora a ficha. São 231 mil estrelas e mais de 31 mil forks, que são cópias feitas para estudar ou modificar o projeto.",
+     "falado": "Agora a ficha. São 231 mil estrelas e mais de 31 mil fórks, que são cópias feitas para estudar ou modificar o projeto.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele é escrito em TypeScript, com licença MIT, que permite usar até em projeto comercial.",
+     "falado": "Ele é escrito em Táip Scrípt, com licença M I T, que permite usar até em projeto comercial.",
+     "mostra": null
+    },
+    {
+     "texto": "Foi criado em abril de 2025 e recebeu atualização ontem mesmo. Ou seja, está bem vivo.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Os cuidados antes de usar",
+   "itens": [
+    "Nem todo projeto com opencode no nome é oficial",
+    "O script YOLO roda código da internet direto",
+    "O build tem acesso total: comece pelo plan",
+    "O OpenCode é gratuito, mas o modelo pode custar"
+   ],
+   "falas": [
+    {
+     "texto": "Agora o cuidado que eu prometi. O sucesso fez surgir muitos projetos com opencode no nome, como opencode dashboard.",
+     "falado": "Agora o cuidado que eu prometi. O sucesso fez surgir muitos projetos com ôupen côud no nome, como ôupen côud dash bórd.",
+     "mostra": 0
+    },
+    {
+     "texto": "O time pede que eles avisem que não são oficiais. Então confira se o extra vem do repositório oficial.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Segundo: o README chama o script de YOLO, só se vive uma vez, porque ele roda código da internet sem você ler. Quer mais cuidado? Use o gerenciador de pacotes.",
+     "falado": "Segundo: o rídmi chama o script de iôlo, só se vive uma vez, porque ele roda código da internet sem você ler. Quer mais cuidado? Use o gerenciador de pacotes.",
+     "mostra": 1
+    },
+    {
+     "texto": "Terceiro: o build tem acesso total. Em projeto importante, comece pelo plan e use o Git para poder desfazer.",
+     "falado": "Terceiro: o bíld tem acesso total. Em projeto importante, comece pelo plén e use o Guit para poder desfazer.",
+     "mostra": 2
+    },
+    {
+     "texto": "E quarto: o OpenCode é gratuito, mas o modelo pode custar. Na nuvem, você paga pelo uso. Local, pede um computador forte.",
+     "falado": "E quarto: o Ôupen Côud é gratuito, mas o modelo pode custar. Na nuvem, você paga pelo uso. Local, pede um computador forte.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Agente de código aberto, licença MIT",
+    "Você escolhe o modelo: pago ou local",
+    "Dois modos, build e plan, trocados com Tab",
+    "Confira se extras com opencode no nome são oficiais"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o OpenCode é um agente de código aberto, com licença MIT.",
+     "falado": "Resumindo: o Ôupen Côud é um agente de código aberto, com licença M I T.",
+     "mostra": 0
+    },
+    {
+     "texto": "Você escolhe o modelo, pago ou local, sem trocar de ferramenta.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Tem dois modos, build e plan, e você alterna entre eles com a tecla Tab.",
+     "falado": "Tem dois modos, bíld e plén, e você alterna entre eles com a tecla Tébi.",
+     "mostra": 2
+    },
+    {
+     "texto": "E antes de instalar extras com opencode no nome, confira se são oficiais.",
+     "falado": "E antes de instalar extras com ôupen côud no nome, confira se são oficiais.",
+     "mostra": 3
+    },
+    {
+     "texto": "Agora me conta nos comentários: você programaria com uma IA rodando no seu computador ou prefere as da nuvem?",
+     "falado": "Agora me conta nos comentários: você programaria com uma I A rodando no seu computador ou prefere as da nuvem?",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã vem o Firecrawl, que deixa um agente de IA buscar na web e acessar mais de 550 fontes de dados por uma única API. Não perde. Até amanhã!",
+     "falado": "Amanhã vem o Fáier cról, que deixa um agente de I A buscar na web e acessar mais de 550 fontes de dados por uma única A P I. Não perde. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Uma tecla e o agente de IA para de mexer no seu código: o modo plan do OpenCode",
+  "gancho": "Uma tecla e a IA só olha, não mexe",
+  "itens": [
+   "build: edita e roda comandos",
+   "plan: só lê e pede licença",
+   "Tab alterna entre os dois"
+  ],
+  "falas": [
+   {
+    "texto": "Uma tecla e o seu agente de IA para de mexer no seu código.",
+    "falado": "Uma tecla e o seu agente de I A para de mexer no seu código.",
+    "mostra": null
+   },
+   {
+    "texto": "No OpenCode, agente de código aberto com 231 mil estrelas, o modo build é o padrão: ele edita arquivos e roda comandos.",
+    "falado": "No Ôupen Côud, agente de código aberto com 231 mil estrelas, o modo bíld é o padrão: ele edita arquivos e roda comandos.",
+    "mostra": null
+   },
+   {
+    "texto": "Já o modo plan só lê. Ele bloqueia edições e pede sua permissão antes de rodar qualquer comando.",
+    "falado": "Já o modo plén só lê. Ele bloqueia edições e pede sua permissão antes de rodar qualquer comando.",
+    "mostra": null
+   },
+   {
+    "texto": "Para alternar, é só apertar Tab. Ótimo para entender um projeto antes de deixar a IA mexer.",
+    "falado": "Para alternar, é só apertar Tébi. Ótimo para entender um projeto antes de deixar a I A mexer.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 9,
+ "rank": 9,
+ "total_fila": 375,
+ "dados": {
+  "nome": "anomalyco/opencode",
+  "descricao": "The open source coding agent.",
+  "estrelas": 230956,
+  "forks": 31556,
+  "linguagem": "TypeScript",
+  "licenca": "MIT",
+  "topicos": [],
+  "homepage": "https://opencode.ai",
+  "criado_em": "2025-04-30",
+  "ultimo_push": "2026-12-04",
+  "url": "https://github.com/anomalyco/opencode"
+ },
+ "proximo": "firecrawl/firecrawl",
+ "gerado_em": "2026-12-05",
+ "palavras": 707
+}
