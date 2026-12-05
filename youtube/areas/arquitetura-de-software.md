@@ -1,6 +1,6 @@
 # 🎬 Arquitetura de software
 
-10 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+12 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
 
 ### [Arquitetura de backend: de um servidor a agentes de IA](https://youtu.be/_I07DBZNUNM)
 **Anton Putra** · 1h20 · 🇺🇸 inglês · intermediário · 9 mil views
@@ -8,6 +8,24 @@
 Explica a arquitetura de backend passo a passo: um único servidor cresce até virar um backend completo, e cada componente entra para resolver uma falha real, até chegar aos agentes de IA.
 
 **Por que assistir:** Mostra por que cada peça de um backend existe, o que ajuda a desenhar sistemas que vão receber agentes.
+
+---
+
+### [Um harness de agente de código a partir de um loop vazio — Tejas Kumar (IBM)](https://youtu.be/hUCn9ZnXujQ)
+**AI Engineer** · 03/12/2026 · 🇺🇸 inglês · avançado · 30 mil views
+
+Tejas Kumar parte de um loop vazio e monta, passo a passo, o harness de um agente de código: leitura de arquivos, ferramentas, permissões, orçamento de uso, gestão de contexto e fases de tarefa. Depois roda a mesma estrutura com um modelo IBM Granite local e ferramentas de navegador.
+
+**Por que assistir:** Ajuda a separar o que é reutilizável numa plataforma de agentes do que pertence à sua própria aplicação.
+
+---
+
+### [Design de sistemas: as ideias de Designing Data-Intensive Applications em 11 lições](https://youtu.be/v3yiCJl77U8)
+**Eric Tech** · 03/12/2026 · 🇺🇸 inglês · intermediário · 15 mil views
+
+Eric resume as grandes ideias do livro Designing Data-Intensive Applications, de Martin Kleppmann, em 11 lições curtas, a começar pelo diagrama que todo sistema compartilha.
+
+**Por que assistir:** Revisão rápida dos fundamentos de design de sistemas, a parte das decisões que continua sendo sua mesmo com a IA escrevendo o código.
 
 ---
 

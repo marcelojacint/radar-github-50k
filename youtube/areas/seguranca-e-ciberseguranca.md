@@ -1,6 +1,6 @@
 # 🎬 Segurança e cibersegurança
 
-4 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+4 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
 
 ### [Strix: pentest autônomo com IA open source na prática](https://youtu.be/dYtydVLu3fw)
 **Cybersegurançanapratica** · 21 min · 🇧🇷 português · intermediário · 10 mil views

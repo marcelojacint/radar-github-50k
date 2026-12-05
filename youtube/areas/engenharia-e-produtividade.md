@@ -1,6 +1,50 @@
 # 🎬 Engenharia e produtividade
 
-30 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+35 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [OpenSpec na prática: planejar, validar e arquivar mudanças feitas com IA](https://youtu.be/aIVP6vIKU3U)
+**Alex Hitt** · 22 min · 🇺🇸 inglês · iniciante · 364 views
+
+Tutorial do OpenSpec, da Fission-AI, que adiciona uma camada leve de especificações em Markdown para planejar, validar e arquivar as mudanças de código feitas com assistentes de IA.
+
+**Por que assistir:** Bom ponto de partida para adotar desenvolvimento guiado por especificação com agentes de código usando só arquivos Markdown.
+
+Repositório relacionado: [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)
+
+---
+
+### [Oh My OpenAgent: harness aberto de agentes com vários modelos](https://youtu.be/cSM0yWfrSYk)
+**AI Stack Engineer** · 13 min · 🇺🇸 inglês · intermediário · 6 mil views
+
+Apresenta o OmO (Oh My OpenAgent), harness aberto de agentes de código que roda com um único comando omo e transforma uma tarefa descrita em linguagem simples em trabalho pronto, combinando vários modelos.
+
+**Por que assistir:** Visão rápida de um projeto do radar para quem quer testar um harness aberto que trabalha com vários modelos.
+
+Repositório relacionado: [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)
+
+---
+
+### [Como funcionam os agentes de código: SWE-agent e Claude Code (Stanford CS329Z)](https://youtu.be/kx6314HoVPI)
+**Stanford Online** · 1h23 · 🇺🇸 inglês · avançado · 33 mil views
+
+Aula 15 do curso CS329Z de Stanford, com John Yang, um dos autores do SWE-agent, sobre como funcionam por dentro agentes de código como o SWE-agent e o Claude Code.
+
+**Por que assistir:** Base conceitual sólida para entender o que acontece dentro dos agentes de código usados no dia a dia.
+
+Repositório relacionado: [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent)
+
+---
+
+### [Modelos gratuitos no OpenCode: um sistema inteiro sem pagar nada](https://youtu.be/xwVZkI4fp6o)
+**Matheus Battisti - Hora de Codar** · 04/12/2026 · 🇧🇷 português · iniciante · 364 views
+
+Matheus instala o OpenCode, encontra os modelos gratuitos no seletor e usa o DeepSeek Flash para criar um sistema de reservas de restaurante; depois troca de modelo para incluir lista de espera e conecta o OpenRouter para começar a página do cliente com o Nemotron gratuito.
+
+**Por que assistir:** Mostra em português como usar um agente de código open source do radar sem custo, lembrando que a lista de modelos gratuitos muda com o tempo.
+
+Repositório relacionado: [anomalyco/opencode](https://github.com/anomalyco/opencode)
+
+---
 
 ### [OpenClaw com Hannes Rudolph no Open Source Friday](https://youtu.be/I6ceGEW5Gu0)
 **GitHub** · 1h03 · 🇺🇸 inglês · intermediário · 4 mil views
@@ -32,6 +76,15 @@ Compara quatro agentes de código open source em sete rodadas, entre elas instal
 **Por que assistir:** Ajuda a escolher um agente open source por critérios práticos, não só pela popularidade.
 
 Repositório relacionado: [anomalyco/opencode](https://github.com/anomalyco/opencode)
+
+---
+
+### [Reescrever só a função mais lenta em Rust com Claude Code ou Codex (fast-anything)](https://youtu.be/CsTjmsACj7M)
+**Better Stack** · 03/12/2026 · 🇺🇸 inglês · intermediário · 30 mil views
+
+Apresenta o fast-anything, que faz o perfil da aplicação, pede ao Claude Code ou ao Codex para portar para Rust apenas a função mais lenta e confere se todas as respostas continuam iguais. Um script Python caiu de 4,91 s para 42 ms.
+
+**Por que assistir:** Alternativa concreta a reescrever o app inteiro: otimizar só o gargalo, com verificação de que o comportamento não mudou.
 
 ---
 

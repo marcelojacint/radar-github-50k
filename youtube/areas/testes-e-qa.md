@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-8 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+9 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Como revisar código escrito por IA sem ler cada linha](https://youtu.be/p14xi3Ea3rA)
+**Rob Conery** · 17 min · 🇺🇸 inglês · intermediário · 336 views
+
+Rob Conery parte de um pull request de 12.272 linhas que um agente gerou durante a noite para o app Flatbed e discute como revisar código escrito por IA sem ler linha por linha.
+
+**Por que assistir:** Trata de um problema real de quem já usa agentes: PRs grandes demais para a revisão tradicional.
+
+---
 
 ### [Agente de IA que escreve e testa código a partir de especificações](https://youtu.be/eboK7ZFFsyM)
 **AI with Lena Hall** · 11 min · 🇺🇸 inglês · intermediário · 2 mil views

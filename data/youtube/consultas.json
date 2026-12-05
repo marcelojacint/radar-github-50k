@@ -1,5 +1,13 @@
 {
  "repos": {
+  "BerriAI/litellm": {
+   "busca": "litellm tutorial",
+   "desde": "2026-12-05"
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+   "busca": "chrome devtools mcp",
+   "desde": "2026-12-05"
+  },
   "ComposioHQ/awesome-claude-skills": {
    "busca": "awesome claude skills",
    "desde": "2026-12-02"
@@ -39,6 +47,10 @@
   "LibreChat-AI/LibreChat": {
    "busca": "librechat",
    "desde": "2026-12-04"
+  },
+  "MemPalace/mempalace": {
+   "busca": "mempalace ai memory",
+   "desde": "2026-12-05"
   },
   "Mintplex-Labs/anything-llm": {
    "busca": "anythingllm tutorial",
@@ -88,6 +100,10 @@
    "busca": "everything claude code",
    "desde": "2026-11-27"
   },
+  "andrewyng/openworker": {
+   "busca": "openworker andrew ng",
+   "desde": "2026-12-05"
+  },
   "anomalyco/opencode": {
    "busca": "opencode ai",
    "desde": "2026-11-27"
@@ -132,6 +148,14 @@
    "busca": "codegraph claude code",
    "desde": "2026-12-02"
   },
+  "crewAIInc/crewAI": {
+   "busca": "crewai tutorial",
+   "desde": "2026-12-05"
+  },
+  "cursor/plugins": {
+   "busca": "cursor plugins tutorial",
+   "desde": "2026-12-05"
+  },
   "dair-ai/Prompt-Engineering-Guide": {
    "busca": "dair-ai prompt engineering guide",
    "desde": "2026-12-02"
@@ -147,6 +171,10 @@
   "earendil-works/pi": {
    "busca": "pi coding agent",
    "desde": "2026-11-29"
+  },
+  "emilkowalski/skills": {
+   "busca": "emil kowalski design skills",
+   "desde": "2026-12-05"
   },
   "exo-explore/exo": {
    "busca": "exo ai cluster",
@@ -212,6 +240,10 @@
    "busca": "matt pocock skills",
    "desde": "2026-11-27"
   },
+  "meilisearch/meilisearch": {
+   "busca": "meilisearch tutorial",
+   "desde": "2026-12-05"
+  },
   "mem0ai/mem0": {
    "busca": "mem0 memory agents",
    "desde": "2026-12-03"
@@ -276,6 +308,10 @@
    "busca": "oobabooga webui",
    "desde": "2026-12-04"
   },
+  "open-jarvis/OpenJarvis": {
+   "busca": "OpenJarvis Stanford",
+   "desde": "2026-12-05"
+  },
   "open-webui/open-webui": {
    "busca": "open webui tutorial",
    "desde": "2026-11-28"
@@ -299,6 +335,10 @@
   "paperclipai/paperclip": {
    "busca": "paperclip ai agents",
    "desde": "2026-11-29"
+  },
+  "pathwaycom/pathway": {
+   "busca": "pathway streaming rag",
+   "desde": "2026-12-05"
   },
   "pbakaus/impeccable": {
    "busca": "impeccable design skill",
@@ -364,6 +404,10 @@
    "busca": "vllm tutorial",
    "desde": "2026-11-30"
   },
+  "wanshuiyin/Auto-claude-code-research-in-sleep": {
+   "busca": "auto research in sleep",
+   "desde": "2026-12-05"
+  },
   "warpdotdev/warp": {
    "busca": "warp terminal agents",
    "desde": "2026-12-03"
@@ -397,6 +441,10 @@
   "zhayujie/CowAgent",
   "AstrBotDevs/AstrBot",
   "luongnv89/claude-howto",
-  "zhaoxuya520/reverse-skill"
+  "zhaoxuya520/reverse-skill",
+  "experientiallabs/experiential",
+  "ayghri/i-have-adhd",
+  "ultralytics/ultralytics",
+  "karpathy/nanochat"
  ]
 }

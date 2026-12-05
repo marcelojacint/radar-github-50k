@@ -1,6 +1,15 @@
 # 🎬 Banco de dados e dados
 
-6 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+7 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [Branches no Aurora: agentes testando mudanças de banco com dados reais](https://youtu.be/HxUZeO0eTnk)
+**AWS Developers** · 9 min · 🇺🇸 inglês · intermediário · 6 mil views
+
+O canal de desenvolvedores da AWS mostra os novos branches de banco do Aurora e deixa agentes de IA testarem mudanças de banco em dados reais, longe da produção.
+
+**Por que assistir:** Mostra um padrão útil para deixar agentes mexerem no banco com segurança: trabalhar num branch do banco, não na produção.
+
+---
 
 ### [RAG em 60 minutos: banco vetorial, Postgres e busca semântica](https://youtu.be/tJNroDId2Ks)
 **RoadsideCoder** · 1h01 · 🇺🇸 inglês · iniciante · 19 mil views

@@ -105,6 +105,28 @@
   "url": "https://youtu.be/1IxyDY94vLE",
   "views": 60440
  },
+ "1LnpBJ6TLLc": {
+  "area": "Backend e APIs",
+  "canal": "Java",
+  "canal_id": "UCmRtPmgnQ04CMUpSUqPfhxQ",
+  "duracao_s": 2889,
+  "entrada": "2026-12-05",
+  "fontes": [
+   "busca \"mcp server tutorial\"",
+   "busca \"mcp servidor tutorial\""
+  ],
+  "id": "1LnpBJ6TLLc",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Guia direto para quem trabalha com Java e precisa expor sistemas a agentes de IA com segurança.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Sessão do canal oficial do Java que apresenta os blocos básicos do MCP e mostra como construir, proteger e testar servidores MCP.",
+  "titulo": "Building and Securing MCP Servers for Java Developers",
+  "titulo_pt": "Como criar e proteger servidores MCP em Java",
+  "url": "https://youtu.be/1LnpBJ6TLLc",
+  "views": 5198
+ },
  "1WPump3Eob8": {
   "area": "Engenharia e produtividade",
   "canal": "Eric Tech",
@@ -505,6 +527,27 @@
   "url": "https://youtu.be/CPFzXqnxIfk",
   "views": 164
  },
+ "CsTjmsACj7M": {
+  "area": "Engenharia e produtividade",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2026-12-05",
+  "fontes": [
+   "canal Better Stack"
+  ],
+  "id": "CsTjmsACj7M",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Alternativa concreta a reescrever o app inteiro: otimizar só o gargalo, com verificação de que o comportamento não mudou.",
+  "publicado": "2026-12-03",
+  "repo": "",
+  "resumo": "Apresenta o fast-anything, que faz o perfil da aplicação, pede ao Claude Code ou ao Codex para portar para Rust apenas a função mais lenta e confere se todas as respostas continuam iguais. Um script Python caiu de 4,91 s para 42 ms.",
+  "titulo": "Writing Just One Function In Rust (Huge Performance Gains)",
+  "titulo_pt": "Reescrever só a função mais lenta em Rust com Claude Code ou Codex (fast-anything)",
+  "url": "https://youtu.be/CsTjmsACj7M",
+  "views": 30157
+ },
  "D5bQKp5_7Tc": {
   "area": "Design e UI/UX",
   "canal": "Eric Tech",
@@ -609,6 +652,27 @@
   "titulo_pt": "Temporal: execução durável para código que sobrevive a falhas",
   "url": "https://youtu.be/FwcvrWEldKI",
   "views": 38289
+ },
+ "HxUZeO0eTnk": {
+  "area": "Banco de dados e dados",
+  "canal": "AWS Developers",
+  "canal_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
+  "duracao_s": 544,
+  "entrada": "2026-12-05",
+  "fontes": [
+   "busca \"ai sql database agent\""
+  ],
+  "id": "HxUZeO0eTnk",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra um padrão útil para deixar agentes mexerem no banco com segurança: trabalhar num branch do banco, não na produção.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "O canal de desenvolvedores da AWS mostra os novos branches de banco do Aurora e deixa agentes de IA testarem mudanças de banco em dados reais, longe da produção.",
+  "titulo": "Aurora Databases Now Has Branches, So We Let Agents Try It Out",
+  "titulo_pt": "Branches no Aurora: agentes testando mudanças de banco com dados reais",
+  "url": "https://youtu.be/HxUZeO0eTnk",
+  "views": 6420
  },
  "I2uKGtp57r8": {
   "area": "Engenharia e produtividade",
@@ -1165,6 +1229,27 @@
   "url": "https://youtu.be/_slIAc-CU60",
   "views": 15566
  },
+ "aIVP6vIKU3U": {
+  "area": "Engenharia e produtividade",
+  "canal": "Alex Hitt",
+  "canal_id": "UCKhKnxp8JhHu1FsbyZYxqwg",
+  "duracao_s": 1297,
+  "entrada": "2026-12-05",
+  "fontes": [
+   "busca \"openspec spec driven development\" (repo Fission-AI/OpenSpec)"
+  ],
+  "id": "aIVP6vIKU3U",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Bom ponto de partida para adotar desenvolvimento guiado por especificação com agentes de código usando só arquivos Markdown.",
+  "publicado": null,
+  "repo": "Fission-AI/OpenSpec",
+  "resumo": "Tutorial do OpenSpec, da Fission-AI, que adiciona uma camada leve de especificações em Markdown para planejar, validar e arquivar as mudanças de código feitas com assistentes de IA.",
+  "titulo": "OpenSpec GitHub Tutorial: Plan, Validate, and Archive AI-Assisted Code Changes",
+  "titulo_pt": "OpenSpec na prática: planejar, validar e arquivar mudanças feitas com IA",
+  "url": "https://youtu.be/aIVP6vIKU3U",
+  "views": 364
+ },
  "b6iiw7qo5dk": {
   "area": "Engenharia e produtividade",
   "canal": "Tech2AI",
@@ -1185,6 +1270,27 @@
   "titulo_pt": "DeepSeek Harness com OpenRouter: tutorial completo",
   "url": "https://youtu.be/b6iiw7qo5dk",
   "views": 826
+ },
+ "cSM0yWfrSYk": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": 752,
+  "entrada": "2026-12-05",
+  "fontes": [
+   "busca \"oh my opencode\" (repo code-yeongyu/oh-my-openagent)"
+  ],
+  "id": "cSM0yWfrSYk",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Visão rápida de um projeto do radar para quem quer testar um harness aberto que trabalha com vários modelos.",
+  "publicado": null,
+  "repo": "code-yeongyu/oh-my-openagent",
+  "resumo": "Apresenta o OmO (Oh My OpenAgent), harness aberto de agentes de código que roda com um único comando omo e transforma uma tarefa descrita em linguagem simples em trabalho pronto, combinando vários modelos.",
+  "titulo": "Oh My OpenAgent: Open Multi-Model Agent Harness for Developers",
+  "titulo_pt": "Oh My OpenAgent: harness aberto de agentes com vários modelos",
+  "url": "https://youtu.be/cSM0yWfrSYk",
+  "views": 6085
  },
  "dYtydVLu3fw": {
   "area": "Segurança e cibersegurança",
@@ -1316,6 +1422,27 @@
   "url": "https://youtu.be/hAHdf8aN4Yw",
   "views": 1515
  },
+ "hUCn9ZnXujQ": {
+  "area": "Arquitetura de software",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-05",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "hUCn9ZnXujQ",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ajuda a separar o que é reutilizável numa plataforma de agentes do que pertence à sua própria aplicação.",
+  "publicado": "2026-12-03",
+  "repo": "",
+  "resumo": "Tejas Kumar parte de um loop vazio e monta, passo a passo, o harness de um agente de código: leitura de arquivos, ferramentas, permissões, orçamento de uso, gestão de contexto e fases de tarefa. Depois roda a mesma estrutura com um modelo IBM Granite local e ferramentas de navegador.",
+  "titulo": "Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM",
+  "titulo_pt": "Um harness de agente de código a partir de um loop vazio — Tejas Kumar (IBM)",
+  "url": "https://youtu.be/hUCn9ZnXujQ",
+  "views": 29804
+ },
  "jHnQycWHW-s": {
   "area": "DevOps e infraestrutura",
   "canal": "NetworkChuck",
@@ -1378,6 +1505,28 @@
   "titulo_pt": "Como engenheiros experientes constroem agentes de IA (guia completo)",
   "url": "https://youtu.be/kuGrQJUKnY8",
   "views": 38656
+ },
+ "kx6314HoVPI": {
+  "area": "Engenharia e produtividade",
+  "canal": "Stanford Online",
+  "canal_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
+  "duracao_s": 4951,
+  "entrada": "2026-12-05",
+  "fontes": [
+   "busca \"ai coding agent\"",
+   "busca \"ai software architecture\""
+  ],
+  "id": "kx6314HoVPI",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Base conceitual sólida para entender o que acontece dentro dos agentes de código usados no dia a dia.",
+  "publicado": null,
+  "repo": "SWE-agent/SWE-agent",
+  "resumo": "Aula 15 do curso CS329Z de Stanford, com John Yang, um dos autores do SWE-agent, sobre como funcionam por dentro agentes de código como o SWE-agent e o Claude Code.",
+  "titulo": "How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang",
+  "titulo_pt": "Como funcionam os agentes de código: SWE-agent e Claude Code (Stanford CS329Z)",
+  "url": "https://youtu.be/kx6314HoVPI",
+  "views": 32804
  },
  "lpfenT47boI": {
   "area": "Arquitetura de software",
@@ -1444,6 +1593,27 @@
   "titulo_pt": "Troquei minha classe Result por uma linha de C# 15",
   "url": "https://youtu.be/n_jqdTLrMFA",
   "views": 55654
+ },
+ "p14xi3Ea3rA": {
+  "area": "Testes e QA",
+  "canal": "Rob Conery",
+  "canal_id": "UCA-CCez65cHpryYdqy7s_5Q",
+  "duracao_s": 1008,
+  "entrada": "2026-12-05",
+  "fontes": [
+   "busca \"ai code review\""
+  ],
+  "id": "p14xi3Ea3rA",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Trata de um problema real de quem já usa agentes: PRs grandes demais para a revisão tradicional.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Rob Conery parte de um pull request de 12.272 linhas que um agente gerou durante a noite para o app Flatbed e discute como revisar código escrito por IA sem ler linha por linha.",
+  "titulo": "How to Review AI-Written Code Without Reading Every Line",
+  "titulo_pt": "Como revisar código escrito por IA sem ler cada linha",
+  "url": "https://youtu.be/p14xi3Ea3rA",
+  "views": 336
  },
  "quH2_AX1wDs": {
   "area": "Engenharia e produtividade",
@@ -1614,6 +1784,27 @@
   "url": "https://youtu.be/uzf5HXtZUEc",
   "views": 42731
  },
+ "v3yiCJl77U8": {
+  "area": "Arquitetura de software",
+  "canal": "Eric Tech",
+  "canal_id": "UCOXRjenlq9PmlTqd_JhAbMQ",
+  "duracao_s": null,
+  "entrada": "2026-12-05",
+  "fontes": [
+   "canal Eric Tech"
+  ],
+  "id": "v3yiCJl77U8",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Revisão rápida dos fundamentos de design de sistemas, a parte das decisões que continua sendo sua mesmo com a IA escrevendo o código.",
+  "publicado": "2026-12-03",
+  "repo": "",
+  "resumo": "Eric resume as grandes ideias do livro Designing Data-Intensive Applications, de Martin Kleppmann, em 11 lições curtas, a começar pelo diagrama que todo sistema compartilha.",
+  "titulo": "Give Me 16 Minutes, I'll Give You 1000+ Hours of System Design Knowledge",
+  "titulo_pt": "Design de sistemas: as ideias de Designing Data-Intensive Applications em 11 lições",
+  "url": "https://youtu.be/v3yiCJl77U8",
+  "views": 14673
+ },
  "vbQeG1-kQcM": {
   "area": "Backend e APIs",
   "canal": "kintu",
@@ -1676,6 +1867,27 @@
   "titulo_pt": "REA: engenharia reversa de software com agentes de IA",
   "url": "https://youtu.be/xky0HQS6fu4",
   "views": 5734
+ },
+ "xwVZkI4fp6o": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-05",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "xwVZkI4fp6o",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra em português como usar um agente de código open source do radar sem custo, lembrando que a lista de modelos gratuitos muda com o tempo.",
+  "publicado": "2026-12-04",
+  "repo": "anomalyco/opencode",
+  "resumo": "Matheus instala o OpenCode, encontra os modelos gratuitos no seletor e usa o DeepSeek Flash para criar um sistema de reservas de restaurante; depois troca de modelo para incluir lista de espera e conecta o OpenRouter para começar a página do cliente com o Nemotron gratuito.",
+  "titulo": "10 IAs de GRAÇA escondidas no OpenCode: criei um sistema INTEIRO sem pagar NADA (testei todas)",
+  "titulo_pt": "Modelos gratuitos no OpenCode: um sistema inteiro sem pagar nada",
+  "url": "https://youtu.be/xwVZkI4fp6o",
+  "views": 364
  },
  "zGwX09sGVK8": {
   "area": "Backend e APIs",

@@ -1,6 +1,15 @@
 # 🎬 Backend e APIs
 
-10 vídeo(s) · atualizado em 04/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+11 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Como criar e proteger servidores MCP em Java](https://youtu.be/1LnpBJ6TLLc)
+**Java** · 48 min · 🇺🇸 inglês · intermediário · 5 mil views
+
+Sessão do canal oficial do Java que apresenta os blocos básicos do MCP e mostra como construir, proteger e testar servidores MCP.
+
+**Por que assistir:** Guia direto para quem trabalha com Java e precisa expor sistemas a agentes de IA com segurança.
+
+---
 
 ### [Servidores MCP para iniciantes, com um servidor feito do zero em Python](https://youtu.be/hAHdf8aN4Yw)
 **Internet Made Coder** · 13 min · 🇺🇸 inglês · iniciante · 2 mil views
