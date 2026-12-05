@@ -19,7 +19,7 @@
   "capa_ok": true,
   "views": 11,
   "curtidas": 2,
-  "stats_em": "2026-12-04"
+  "stats_em": "2026-12-05"
  },
  "openclaw/openclaw": {
   "episodio": 2,
@@ -41,7 +41,7 @@
   "publicado_em": "2026-11-28T11:11:50-03:00",
   "views": 13,
   "curtidas": 1,
-  "stats_em": "2026-12-04"
+  "stats_em": "2026-12-05"
  },
  "mattpocock/skills": {
   "episodio": 3,
@@ -62,7 +62,7 @@
   "capa_ok": true,
   "views": 9,
   "curtidas": 2,
-  "stats_em": "2026-12-04"
+  "stats_em": "2026-12-05"
  },
  "obra/superpowers": {
   "episodio": 4,
@@ -81,9 +81,9 @@
   "agendado_para": "2026-11-30T06:00:00-03:00",
   "postado_em": "2026-11-30",
   "capa_ok": true,
-  "views": 1,
+  "views": 3,
   "curtidas": 1,
-  "stats_em": "2026-12-04"
+  "stats_em": "2026-12-05"
  },
  "affaan-m/ECC": {
   "episodio": 5,
@@ -106,11 +106,11 @@
   "short_pronto": true,
   "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-04",
+  "stats_em": "2026-12-05",
   "short_youtube_id": "iPIC01v5GKk",
   "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
   "short_agendado_para": "2026-12-01T18:00:00-03:00",
-  "short_views": 249,
+  "short_views": 265,
   "short_curtidas": 4
  },
  "deepseek-ai/deepseek-harness": {
@@ -141,8 +141,8 @@
   "short_agendado_para": "2026-12-02T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-04",
-  "short_views": 60,
+  "stats_em": "2026-12-05",
+  "short_views": 61,
   "short_curtidas": 1
  },
  "NousResearch/hermes-agent": {
@@ -173,9 +173,9 @@
   "short_agendado_para": "2026-12-03T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-04",
-  "short_views": 31,
-  "short_curtidas": 1
+  "stats_em": "2026-12-05",
+  "short_views": 81,
+  "short_curtidas": 2
  },
  "multica-ai/andrej-karpathy-skills": {
   "episodio": 8,
@@ -203,17 +203,17 @@
   "short_youtube_id": "QobqoE5dhSA",
   "short_youtube": "https://youtube.com/shorts/QobqoE5dhSA",
   "short_agendado_para": "2026-12-04T18:00:00-03:00",
-  "views": 3,
+  "views": 11,
   "curtidas": 0,
-  "stats_em": "2026-12-04",
-  "short_views": 0,
-  "short_curtidas": 0
+  "stats_em": "2026-12-05",
+  "short_views": 64,
+  "short_curtidas": 1
  },
  "anomalyco/opencode": {
   "episodio": 9,
   "repo": "anomalyco/opencode",
   "arquivo": "videos/roteiros/009-opencode.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-05",
   "titulo": "Alternativa ABERTA ao Claude Code, com 231 mil estrelas: o OpenCode",
   "abertura": "Preso a uma única IA para programar?",
@@ -221,6 +221,19 @@
    "linha1": "Escolha a IA e programe",
    "linha2": "Alternativa ao Claude Code"
   },
-  "short_titulo": "Uma tecla e o agente de IA para de mexer no seu código: o modo plan do OpenCode"
+  "short_titulo": "Uma tecla e o agente de IA para de mexer no seu código: o modo plan do OpenCode #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-009",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/13",
+  "duracao": 268.9,
+  "renderizado_em": "2026-12-05",
+  "short_pronto": true,
+  "youtube_id": "Nkm4AN6WIBQ",
+  "youtube": "https://youtu.be/Nkm4AN6WIBQ",
+  "agendado_para": "2026-12-05T06:00:00-03:00",
+  "postado_em": "2026-12-05",
+  "capa_ok": true,
+  "short_youtube_id": "6okryI-oveI",
+  "short_youtube": "https://youtube.com/shorts/6okryI-oveI",
+  "short_agendado_para": "2026-12-05T18:00:00-03:00"
  }
 }
