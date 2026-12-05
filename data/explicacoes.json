@@ -14665,6 +14665,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "3319040": {
+  "categoria": "Outros",
+  "categoria_geral": "Outros",
+  "foco": false,
+  "gerado_em": "2026-12-05",
+  "gerado_por": "regras",
+  "maturidade": "Sem commits há 3 anos — verifique se ainda é mantido.",
+  "por_que_importa": "",
+  "resumo": "Código-fonte original do jogo DOOM (1993), liberado pela id Software para estudo e ports.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "332357698": {
   "categoria": "Outros",
   "categoria_geral": "Backend e APIs",

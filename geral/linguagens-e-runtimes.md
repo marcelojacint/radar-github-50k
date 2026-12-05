@@ -1,16 +1,16 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 04/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 05/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [golang/go](https://github.com/golang/go) | 139,8 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,6 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [golang/go](https://github.com/golang/go) | 139,5 mil | Go | A linguagem de programação Go. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,3 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
 | [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
-| [python/cpython](https://github.com/python/cpython) | 78,3 mil | Python | A linguagem de programação Python (CPython). |
+| [python/cpython](https://github.com/python/cpython) | 77,9 mil | Python | A linguagem de programação Python (CPython). |
 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,7 mil | Swift | A linguagem de programação Swift. |
-| [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 67,1 mil | Python | Coleção de acessos a modelos de linguagem sem custo, por meio de provedores de terceiros. |
+| [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 67,2 mil | Python | Coleção de acessos a modelos de linguagem sem custo, por meio de provedores de terceiros. |
 | [FuelLabs/sway](https://github.com/FuelLabs/sway) | 61,3 mil | Rust | Linguagem para escrever contratos inteligentes confiáveis e eficientes. |
 | [typst/typst](https://github.com/typst/typst) | 57,7 mil | Rust | Typst: sistema de composição de documentos baseado em marcação, poderoso e fácil de aprender. |
 | [JetBrains/kotlin](https://github.com/JetBrains/kotlin) | 53,8 mil | Kotlin | A linguagem de programação Kotlin. |
@@ -34,15 +34,15 @@ Atualizado em 04/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [emscripten-core/emscripten](https://github.com/emscripten-core/emscripten) | 27,8 mil | C++ | Compilador de LLVM para WebAssembly. |
 | [libuv/libuv](https://github.com/libuv/libuv) | 27,4 mil | C | Biblioteca multiplataforma de E/S assíncrona. |
 | [jashkenas/underscore](https://github.com/jashkenas/underscore) | 27,3 mil | JavaScript | Cinto de utilidades para JavaScript. |
-| [ai/nanoid](https://github.com/ai/nanoid) | 27,2 mil | JavaScript | Gerador minúsculo, seguro e amigável a URLs de IDs únicos para JavaScript. |
-| [elixir-lang/elixir](https://github.com/elixir-lang/elixir) | 26,8 mil | Elixir | Linguagem de programação Elixir. |
+| [ai/nanoid](https://github.com/ai/nanoid) | 27,1 mil | JavaScript | Gerador minúsculo, seguro e amigável a URLs de IDs únicos para JavaScript. |
+| [elixir-lang/elixir](https://github.com/elixir-lang/elixir) | 26,9 mil | Elixir | Linguagem de programação Elixir. |
 | [google/flatbuffers](https://github.com/google/flatbuffers) | 26,7 mil | C++ | Biblioteca de serialização eficiente em memória. |
 | [bendlang/bend](https://github.com/bendlang/bend) | 26,2 mil | TypeScript | Bend 2: linguagem rápida que bloqueia erros de IA por meio de provas formais. |
 | [fmtlib/fmt](https://github.com/fmtlib/fmt) | 26 mil | C++ | Biblioteca moderna de formatação de texto para C++. |
 | [argotorg/solidity](https://github.com/argotorg/solidity) | 25,8 mil | C++ | Solidity, a linguagem de programação de contratos inteligentes. |
 | [zloirock/core-js](https://github.com/zloirock/core-js) | 25,5 mil | JavaScript | Biblioteca padrão modular de polyfills para JavaScript. |
 | [v8/v8](https://github.com/v8/v8) | 25,4 mil | C++ | Espelho oficial do repositório do V8, motor JavaScript do Chrome. |
-| [ramda/ramda](https://github.com/ramda/ramda) | 24,1 mil | JavaScript | Ramda: biblioteca de programação funcional prática em JavaScript. |
+| [ramda/ramda](https://github.com/ramda/ramda) | 24 mil | JavaScript | Ramda: biblioteca de programação funcional prática em JavaScript. |
 | [ruby/ruby](https://github.com/ruby/ruby) | 23,9 mil | Ruby | Ruby: a linguagem de programação. |
 | [openjdk/jdk](https://github.com/openjdk/jdk) | 23,6 mil | Java | Desenvolvimento principal do JDK (OpenJDK). |
 | [RustPython/RustPython](https://github.com/RustPython/RustPython) | 22,5 mil | Rust | RustPython: interpretador Python escrito em Rust. |
