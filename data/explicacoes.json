@@ -6060,6 +6060,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "131449222": {
+  "categoria": "Outros",
+  "categoria_geral": "Mobile e Desktop",
+  "foco": false,
+  "gerado_em": "2026-12-06",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Moonlight: cliente de streaming de jogos (GameStream) para PC com Windows, macOS, Linux e Steam Link.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "131582572": {
   "categoria": "Conhecimento do código e diagramas",
   "categoria_geral": "Aprendizado e listas de recursos",
@@ -6944,6 +6956,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Projeto do Google Research ainda sem descrição no GitHub.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "1409246014": {
+  "categoria": "MCP, ferramentas e integrações",
+  "categoria_geral": "Mobile e Desktop",
+  "foco": false,
+  "gerado_em": "2026-12-06",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "SolidCraft: aplicativo de CAD 3D paramétrico open source escrito em Rust, com versões desktop e web e automação via MCP.",
   "segmentos": [],
   "traduzido": true
  },
@@ -12975,6 +12999,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Lista curada de perfis do GitHub com READMEs criativos.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "279759605": {
+  "categoria": "Outros",
+  "categoria_geral": "Ferramentas de desenvolvimento",
+  "foco": false,
+  "gerado_em": "2026-12-06",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Telescope: plugin do Neovim, todo em Lua, para buscar, filtrar, pré-visualizar e selecionar arquivos, textos e outros itens.",
   "segmentos": [],
   "traduzido": true
  },

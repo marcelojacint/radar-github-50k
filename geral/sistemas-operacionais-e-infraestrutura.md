@@ -1,16 +1,16 @@
 # Sistemas operacionais e infraestrutura — repositórios com 20 mil+ estrelas
 
-Atualizado em 05/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 06/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [torvalds/linux](https://github.com/torvalds/linux) | 257,2 mil | C | Código-fonte do kernel do Linux. |
-| [omacom/omarchy](https://github.com/omacom/omarchy) | 48,1 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
+| [torvalds/linux](https://github.com/torvalds/linux) | 257,3 mil | C | Código-fonte do kernel do Linux. |
+| [omacom/omarchy](https://github.com/omacom/omarchy) | 48,2 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
 | [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 40,9 mil | C++ | Compositor Wayland com janelas lado a lado, dinâmico e muito personalizável. |
-| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40,3 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40,4 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
 | [pbatard/rufus](https://github.com/pbatard/rufus) | 38,6 mil | C | Utilitário confiável para formatar pendrives e criar mídias de boot. |
 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) | 38,4 mil | Rust | MicroVMs seguras e rápidas para computação serverless. |
-| [aristocratos/btop](https://github.com/aristocratos/btop) | 35,6 mil | C++ | Monitor de recursos do sistema no terminal. |
+| [aristocratos/btop](https://github.com/aristocratos/btop) | 35,7 mil | C++ | Monitor de recursos do sistema no terminal. |
 | [microsoft/WSL](https://github.com/microsoft/WSL) | 34,6 mil | C++ | Subsistema do Windows para Linux (WSL). |
 | [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 34,5 mil | C | Melhora o ambiente de trabalho do Windows. |
 | [SerenityOS/serenity](https://github.com/SerenityOS/serenity) | 34,1 mil | C++ | Sistema operacional Serenity. |
@@ -28,7 +28,7 @@ Atualizado em 05/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOG
 | [ipfs/ipfs](https://github.com/ipfs/ipfs) | 23,1 mil |  | IPFS: protocolo de hipermídia ponto a ponto. |
 | [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) | 22,8 mil | C# | Tiny11 Builder: cria imagens menores e personalizadas do Windows 11. |
 | [iovisor/bcc](https://github.com/iovisor/bcc) | 22,8 mil | C | BCC: ferramentas baseadas em BPF para análise de I/O, rede e monitoramento no Linux. |
-| [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22,4 mil | PowerShell | Atlas: modificação leve e aberta do Windows para melhorar desempenho, privacidade e usabilidade. |
+| [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22,5 mil | PowerShell | Atlas: modificação leve e aberta do Windows para melhorar desempenho, privacidade e usabilidade. |
 | [dockur/macos](https://github.com/dockur/macos) | 21,8 mil | Shell | macOS rodando dentro de um contêiner Docker. |
 | [Chuyu-Team/Dism-Multi-language](https://github.com/Chuyu-Team/Dism-Multi-language) | 20,9 mil | HTML | Dism++: suporte multilíngue e relatórios de bugs da ferramenta de manutenção do Windows. |
 | [BluePointLilac/ContextMenuManager](https://github.com/BluePointLilac/ContextMenuManager) | 20,5 mil | C# | Gerenciador do menu de contexto (botão direito) do Windows. ⚠️ |

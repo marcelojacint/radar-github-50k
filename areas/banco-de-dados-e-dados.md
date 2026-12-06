@@ -1,6 +1,6 @@
 # Banco de dados e dados — IA aplicada (repositórios 20 mil+ estrelas)
 
-Atualizado em 05/12/2026 · 20 de relevância alta · 54 de relevância média · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 06/12/2026 · 20 de relevância alta · 54 de relevância média · [voltar ao catálogo](../CATALOGO.md)
 
 ## Relevância alta
 
@@ -31,17 +31,17 @@ Atualizado em 05/12/2026 · 20 de relevância alta · 54 de relevância média �
 
 | Repositório | ⭐ | Categoria | Como usar nesta área |
 |---|---|---|---|
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 217 mil | MCP, ferramentas e integrações | Coletar e normalizar dados da web para análises |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,1 mil | Plataformas de IA e automação | Sincronizar e transformar dados entre bancos e planilhas |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 199,8 mil | RAG e processamento de documentos | Padronizar documentos para indexação em RAG |
-| [huggingface/transformers](https://github.com/huggingface/transformers) | 169,6 mil | Treino e frameworks de ML | Gerar embeddings para busca semântica |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 157,2 mil | Conhecimento do código e diagramas | Relacionar esquemas SQL com o código que os usa |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 98,8 mil | Aprendizado de IA | Achar MCPs de bancos de dados para consultas assistidas |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 217,4 mil | MCP, ferramentas e integrações | Coletar e normalizar dados da web para análises |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,2 mil | Plataformas de IA e automação | Sincronizar e transformar dados entre bancos e planilhas |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 200 mil | RAG e processamento de documentos | Padronizar documentos para indexação em RAG |
+| [huggingface/transformers](https://github.com/huggingface/transformers) | 169,7 mil | Treino e frameworks de ML | Gerar embeddings para busca semântica |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 157,5 mil | Conhecimento do código e diagramas | Relacionar esquemas SQL com o código que os usa |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 98,9 mil | Aprendizado de IA | Achar MCPs de bancos de dados para consultas assistidas |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,2 mil | RAG e processamento de documentos | Estruturar documentos complexos para consulta |
-| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 93,8 mil | RAG e processamento de documentos | Digitalizar documentos em papel para o banco de dados |
+| [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 93,9 mil | RAG e processamento de documentos | Digitalizar documentos em papel para o banco de dados |
 | [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 92,6 mil | Aprendizado de IA | Aprender a criar modelos simples com dados do negócio |
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 92,5 mil | MCP, ferramentas e integrações | Dar ao agente acesso controlado a um banco de dados via MCP |
-| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 88,5 mil | MCP, ferramentas e integrações | Extrair dados estruturados de páginas para alimentar o banco |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 92,6 mil | MCP, ferramentas e integrações | Dar ao agente acesso controlado a um banco de dados via MCP |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 88,6 mil | MCP, ferramentas e integrações | Extrair dados estruturados de páginas para alimentar o banco |
 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 84,8 mil | RAG e processamento de documentos | Extrair tabelas de documentos para o banco |
 | [docling-project/docling](https://github.com/docling-project/docling) | 71,5 mil | RAG e processamento de documentos | Transformar documentos em dados estruturados |
 | [mem0ai/mem0](https://github.com/mem0ai/mem0) | 70,1 mil | Memória, contexto e economia de tokens | Persistir contexto de usuários de forma organizada |
@@ -51,21 +51,21 @@ Atualizado em 05/12/2026 · 20 de relevância alta · 54 de relevância média �
 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | 58,9 mil | Plataformas de IA e automação | Gerenciar coleções de dados com permissões prontas |
 | [pathwaycom/serviette](https://github.com/pathwaycom/serviette) | 58,6 mil | RAG e processamento de documentos | Testar diferentes bancos vetoriais sem reescrever código |
 | [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | 57,7 mil | RAG e processamento de documentos | Consultar o banco em linguagem natural (texto para SQL) |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,1 mil | RAG e processamento de documentos | Indexar fontes de dados variadas para consulta por IA |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,2 mil | RAG e processamento de documentos | Indexar fontes de dados variadas para consulta por IA |
 | [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46,6 mil | Design e interfaces com IA | Criar painéis internos de análise sobre bancos e planilhas |
 | [ray-project/ray](https://github.com/ray-project/ray) | 44,5 mil | Treino e frameworks de ML | Processar grandes volumes de dados em paralelo antes de treinar ou indexar |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,2 mil | Memória, contexto e economia de tokens | Substituir a combinação de banco vetorial e armazenamento de memória por um serviço só |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,3 mil | Memória, contexto e economia de tokens | Substituir a combinação de banco vetorial e armazenamento de memória por um serviço só |
 | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41,4 mil | Plataformas de IA e automação | Conectar painéis e formulários direto a bancos e APIs existentes |
 | [datalab-to/marker](https://github.com/datalab-to/marker) | 41,2 mil | RAG e processamento de documentos | Converter acervos de PDFs em Markdown estruturado antes de indexar para RAG |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | 41 mil | RAG e processamento de documentos | Montar um índice com grafo de conhecimento sobre a documentação interna |
 | [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | 40,9 mil | RAG e processamento de documentos | Indexar documentos longos pela estrutura de seções em vez de embeddings |
 | [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) | 39,7 mil | RAG e processamento de documentos | Ingerir e indexar fontes de conteúdo contínuas com busca híbrida |
 | [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | 38,9 mil | RAG e processamento de documentos | Transformar a documentação interna em base consultável por RAG |
-| [microsoft/graphrag](https://github.com/microsoft/graphrag) | 36,8 mil | RAG e processamento de documentos | Construir um grafo de conhecimento a partir de documentos para consultas globais |
+| [microsoft/graphrag](https://github.com/microsoft/graphrag) | 36,9 mil | RAG e processamento de documentos | Construir um grafo de conhecimento a partir de documentos para consultas globais |
 | [ocrmypdf/OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) | 35,5 mil | RAG e processamento de documentos | Tornar PDFs escaneados pesquisáveis antes de indexá-los |
 | [explosion/spaCy](https://github.com/explosion/spaCy) | 34,1 mil | Treino e frameworks de ML | Pré-processar textos antes de indexar ou analisar |
-| [topoteretes/cognee](https://github.com/topoteretes/cognee) | 33,8 mil | Memória, contexto e economia de tokens | Ingerir documentos e dados da empresa num grafo de conhecimento consultável por agentes |
-| [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | 33,1 mil | RAG e processamento de documentos | Converter PDFs longos e digitalizados em texto estruturado para indexar em pipelines de RAG |
+| [topoteretes/cognee](https://github.com/topoteretes/cognee) | 33,9 mil | Memória, contexto e economia de tokens | Ingerir documentos e dados da empresa num grafo de conhecimento consultável por agentes |
+| [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | 33,2 mil | RAG e processamento de documentos | Converter PDFs longos e digitalizados em texto estruturado para indexar em pipelines de RAG |
 | [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | 33,1 mil | RAG e processamento de documentos | Extrair dados estruturados de sites para alimentar bases ou pipelines de RAG |
 | [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) | 32,1 mil | Memória, contexto e economia de tokens | Centralizar documentos e notas indexados para recuperação semântica |
 | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,4 mil | Memória, contexto e economia de tokens | Organizar documentos e código como memória governada e consultável por agentes |
@@ -77,10 +77,10 @@ Atualizado em 05/12/2026 · 20 de relevância alta · 54 de relevância média �
 | [typesense/typesense](https://github.com/typesense/typesense) | 27,2 mil | RAG e processamento de documentos | Indexar embeddings para busca híbrida em RAG |
 | [Cinnamon/kotaemon](https://github.com/Cinnamon/kotaemon) | 25,9 mil | RAG e processamento de documentos | Montar uma base de consulta sobre documentação interna com respostas que citam a fonte |
 | [shap/shap](https://github.com/shap/shap) | 25,9 mil | Treino e frameworks de ML | Explicar a importância de cada variável em modelos de classificação e regressão sobre dados tabulares |
-| [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | 25,4 mil | RAG e processamento de documentos | Indexar manuais e relatórios com tabelas e imagens para consulta por agentes |
+| [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything) | 25,5 mil | RAG e processamento de documentos | Indexar manuais e relatórios com tabelas e imagens para consulta por agentes |
 | [nocobase/nocobase](https://github.com/nocobase/nocobase) | 25,1 mil | Plataformas de IA e automação | Modelar tabelas e relacionamentos visualmente sobre bancos existentes |
+| [xerj-org/xerj](https://github.com/xerj-org/xerj) | 25 mil | MCP, ferramentas e integrações | Usar como índice híbrido de logs e documentos com API compatível com Elasticsearch |
 | [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) | 24,2 mil | RAG e processamento de documentos | Converter PDFs e imagens de documentos em texto estruturado para pipelines de RAG |
-| [xerj-org/xerj](https://github.com/xerj-org/xerj) | 23,1 mil | MCP, ferramentas e integrações | Usar como índice híbrido de logs e documentos com API compatível com Elasticsearch |
 | [BuilderIO/gpt-crawler](https://github.com/BuilderIO/gpt-crawler) | 22,4 mil | RAG e processamento de documentos | Extrair o conteúdo da documentação do produto para indexar num assistente |
 | [recommenders-team/recommenders](https://github.com/recommenders-team/recommenders) | 22 mil | Treino e frameworks de ML | Comparar algoritmos de recomendação sobre os dados de interação do produto |
 | [datalab-to/surya](https://github.com/datalab-to/surya) | 21,7 mil | RAG e processamento de documentos | Converter documentos escaneados em texto estruturado antes de indexar |
