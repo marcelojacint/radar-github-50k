@@ -238,5 +238,19 @@
   "views": 2,
   "curtidas": 0,
   "stats_em": "2026-12-05"
+ },
+ "firecrawl/firecrawl": {
+  "episodio": 10,
+  "repo": "firecrawl/firecrawl",
+  "arquivo": "videos/roteiros/010-firecrawl.json",
+  "status": "roteiro",
+  "data": "2026-12-06",
+  "titulo": "Um comando e QUALQUER site vira texto limpo para a sua IA (Firecrawl)",
+  "abertura": "Sua IA travou ao ler um site?",
+  "capa": {
+   "linha1": "Sua IA lê qualquer site",
+   "linha2": "Um comando, sem cadastro"
+  },
+  "short_titulo": "Sua IA não consegue ler um site? Teste o Firecrawl, com 217 mil estrelas"
  }
 }

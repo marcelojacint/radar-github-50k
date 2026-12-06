@@ -1,0 +1,409 @@
+{
+ "repo": "firecrawl/firecrawl",
+ "titulo_youtube": "Um comando e QUALQUER site vira texto limpo para a sua IA (Firecrawl)",
+ "descricao_youtube": "Já pediu para a IA ler um site e ela não conseguiu, ou devolveu um monte de bagunça? O Firecrawl, com quase 217 mil estrelas no GitHub, transforma páginas da web em texto limpo e dados organizados para agentes de IA, e também funciona como servidor MCP no Claude Code e em outras ferramentas. Você vê o que ele faz, o comando para testar sem cadastro, as versões local e na nuvem e os cuidados com licença, créditos e regras dos sites.",
+ "tags": [
+  "Firecrawl",
+  "agentes de IA",
+  "Claude Code",
+  "web scraping",
+  "raspagem de dados",
+  "MCP",
+  "inteligência artificial",
+  "RAG",
+  "Markdown",
+  "automação",
+  "programar com IA"
+ ],
+ "capa": {
+  "linha1": "Sua IA lê qualquer site",
+  "linha2": "Um comando, sem cadastro"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Sua IA travou ao ler um site?",
+   "subtitulo": "O Firecrawl transforma páginas da internet em texto limpo para agentes de IA",
+   "falas": [
+    {
+     "texto": "Você pede para a IA ler um site e ela volta dizendo que não conseguiu, ou devolve um monte de bagunça?",
+     "falado": "Você pede para a I A ler um site e ela volta dizendo que não conseguiu, ou devolve um monte de bagunça?",
+     "mostra": null
+    },
+    {
+     "texto": "Hoje o assunto é o Firecrawl, o número 10 entre os repositórios de IA mais estrelados do GitHub, com quase 217 mil estrelas.",
+     "falado": "Hoje o assunto é o Fáier Cról, o número 10 entre os repositórios de I A mais estrelados do GitHub, com quase 217 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele transforma páginas da internet em texto limpo, pronto para a sua IA usar.",
+     "falado": "Ele transforma páginas da internet em texto limpo, pronto para a sua I A usar.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que ele faz, como testar sem cadastro e, no final, o detalhe da licença que pode complicar o uso numa empresa.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "O que a IA recebe de um site",
+   "esquerda": {
+    "titulo": "Página crua",
+    "itens": [
+     "Código, menus, anúncios e scripts misturados",
+     "Muito texto inútil que a IA gasta para ler"
+    ]
+   },
+   "direita": {
+    "titulo": "Com o Firecrawl",
+    "itens": [
+     "Texto limpo em Markdown ou dados em JSON",
+     "Funciona em sites cheios de JavaScript, diz o projeto"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Por trás de cada página tem muito mais do que o texto: código, menus, anúncios e scripts, tudo misturado.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "E a IA paga por cada pedacinho de texto que lê. Esses pedacinhos se chamam tokens, então bagunça custa caro.",
+     "falado": "E a I A paga por cada pedacinho de texto que lê. Esses pedacinhos se chamam tokens, então bagunça custa caro.",
+     "mostra": 1
+    },
+    {
+     "texto": "O Firecrawl faz a faxina: entrega Markdown, que é texto com títulos e listas, como um caderno organizado, ou JSON, dados em formato de ficha.",
+     "falado": "O Fáier Cról faz a faxina: entrega Márcdáun, que é texto com títulos e listas, como um caderno organizado, ou Djêison, dados em formato de ficha.",
+     "mostra": 2
+    },
+    {
+     "texto": "E, segundo o projeto, funciona até em sites cheios de JavaScript, aqueles que montam a página enquanto você olha.",
+     "falado": "E, segundo o projeto, funciona até em sites cheios de Djava Iscripti, aqueles que montam a página enquanto você olha.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Em uma frase",
+   "texto": "O Firecrawl é a ponte entre o seu agente de IA e a internet: ele busca, lê e organiza páginas por você.",
+   "falas": [
+    {
+     "texto": "Em uma frase: o Firecrawl é a ponte entre o seu agente de IA e a internet.",
+     "falado": "Em uma frase: o Fáier Cról é a ponte entre o seu agente de I A e a internet.",
+     "mostra": null
+    },
+    {
+     "texto": "Agente é uma IA que não só conversa, mas executa tarefas em etapas, como pesquisar e abrir páginas.",
+     "falado": "Agente é uma I A que não só conversa, mas executa tarefas em etapas, como pesquisar e abrir páginas.",
+     "mostra": null
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que ele sabe fazer",
+   "itens": [
+    "Scrape: transforma uma página em texto limpo ou dados",
+    "Search: busca na web e já traz o conteúdo dos resultados",
+    "Crawl e Map: percorrem um site inteiro",
+    "Interact: clica e navega na página a partir de um pedido",
+    "Agent: você descreve o que quer e ele procura sozinho"
+   ],
+   "falas": [
+    {
+     "texto": "O Scrape é o coração: você passa um endereço e recebe a página em texto limpo ou em dados.",
+     "falado": "O Isquêipe é o coração: você passa um endereço e recebe a página em texto limpo ou em dados.",
+     "mostra": 0
+    },
+    {
+     "texto": "O Search busca na web e já traz o conteúdo dos resultados, não só os links.",
+     "falado": "O Sârtch busca na web e já traz o conteúdo dos resultados, não só os links.",
+     "mostra": 1
+    },
+    {
+     "texto": "O Crawl e o Map percorrem um site inteiro, seguindo os links página por página.",
+     "falado": "O Cról e o Mép percorrem um site inteiro, seguindo os links página por página.",
+     "mostra": 2
+    },
+    {
+     "texto": "O Interact obedece pedidos em texto, como pesquisar um produto e clicar no resultado.",
+     "falado": "O Interéct obedece pedidos em texto, como pesquisar um produto e clicar no resultado.",
+     "mostra": 3
+    },
+    {
+     "texto": "E no Agent você descreve o que precisa, tipo os preços de um aplicativo, e ele procura e traz a resposta com as fontes.",
+     "falado": "E no Êidjent você descreve o que precisa, tipo os preços de um aplicativo, e ele procura e traz a resposta com as fontes.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como testar agora",
+   "linhas": [
+    "# Testar sem cadastro e sem chave de API",
+    "$ npx -y firecrawl-cli@latest scrape https://firecrawl.dev",
+    "# Pegar só o conteúdo principal da página",
+    "$ firecrawl https://firecrawl.dev --only-main-content",
+    "# Buscar na web e trazer o conteúdo dos resultados",
+    "$ firecrawl search \"firecrawl\" --limit 5"
+   ],
+   "falas": [
+    {
+     "texto": "Para testar, o projeto sugere um comando sem cadastro e sem chave de API, que é a senha que um programa usa para falar com outro.",
+     "falado": "Para testar, o projeto sugere um comando sem cadastro e sem chave de A P I, que é a senha que um programa usa para falar com outro.",
+     "mostra": 0
+    },
+    {
+     "texto": "Esse npx baixa e roda a ferramenta na hora, sem instalar de vez. Você só precisa ter o Node.js no computador.",
+     "falado": "Esse N P X baixa e roda a ferramenta na hora, sem instalar de vez. Você só precisa ter o Nôde J S no computador.",
+     "mostra": 1
+    },
+    {
+     "texto": "Dá para pedir só o conteúdo principal da página, ou fazer uma busca na web limitada a cinco resultados.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "No seu computador ou na nuvem?",
+   "esquerda": {
+    "titulo": "Firecrawl Local",
+    "itens": [
+     "Um único programa no seu computador",
+     "Texto limpo e um servidor MCP para o agente"
+    ]
+   },
+   "direita": {
+    "titulo": "Firecrawl Cloud",
+    "itens": [
+     "Nada para instalar, e com Search, Agent e Alexandria",
+     "Modo sem chave: 1.000 créditos grátis por mês"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Existem três jeitos de usar. O Firecrawl Local é um único programa que roda no seu computador.",
+     "falado": "Existem três jeitos de usar. O Fáier Cról Local é um único programa que roda no seu computador.",
+     "mostra": 0
+    },
+    {
+     "texto": "Ele vira um servidor MCP. Pense no MCP como uma tomada universal, um padrão para ligar ferramentas em IAs como o Claude.",
+     "falado": "Ele vira um servidor M C P. Pense no M C P como uma tomada universal, um padrão para ligar ferramentas em I As como o Cláude.",
+     "mostra": 1
+    },
+    {
+     "texto": "O Firecrawl Cloud fica na nuvem da empresa e traz a busca, o Agent e a Alexandria, uma biblioteca de fontes como documentos de empresas e artigos científicos.",
+     "falado": "O Fáier Cról Cláud fica na nuvem da empresa e traz a busca, o Êidjent e a Alexandria, uma biblioteca de fontes como documentos de empresas e artigos científicos.",
+     "mostra": 2
+    },
+    {
+     "texto": "Ela tem um modo sem chave, com mil créditos grátis por mês. O terceiro jeito é hospedar o servidor completo por conta própria.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Para quem serve",
+   "itens": [
+    "Quem usa Claude Code e quer que o agente leia sites",
+    "Quem monta assistentes que respondem com base em sites",
+    "Quem coleta dados da web ou automatiza pesquisas"
+   ],
+   "falas": [
+    {
+     "texto": "Serve para quem usa o Claude Code ou outro agente e quer que ele leia páginas da web.",
+     "falado": "Serve para quem usa o Cláude Côud ou outro agente e quer que ele leia páginas da web.",
+     "mostra": 0
+    },
+    {
+     "texto": "Para quem monta um assistente que consulta sites antes de responder, como quem confere a apostila antes da prova.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "E para quem coleta dados da web, como preços e notícias, ou cria automações de pesquisa.",
+     "falado": "",
+     "mostra": 2
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha e a licença",
+   "falas": [
+    {
+     "texto": "Na ficha: o projeto é de abril de 2024 e teve atualização ontem mesmo. Está bem ativo.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E aqui está o detalhe que eu prometi: a licença é a AGPL.",
+     "falado": "E aqui está o detalhe que eu prometi: a licença é a A G P L.",
+     "mostra": null
+    },
+    {
+     "texto": "Você pode usar e modificar. Mas, se alterar o servidor e oferecer como serviço pela internet, precisa publicar o código dessas mudanças.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Para testar, isso pesa pouco. Mas numa empresa que quer colocar o Firecrawl num produto, fale com o jurídico antes.",
+     "falado": "Para testar, isso pesa pouco. Mas numa empresa que quer colocar o Fáier Cról num produto, fale com o jurídico antes.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Outros cuidados",
+   "itens": [
+    "Na nuvem, tudo gasta créditos: confira o preço antes",
+    "Ler um site não dá direito de usar tudo dele",
+    "Busca, Agent e Alexandria são só da versão na nuvem"
+   ],
+   "falas": [
+    {
+     "texto": "Na nuvem, tudo gasta créditos. Os grátis servem para testar, mas confira o preço antes de um projeto grande.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Conseguir ler um site não quer dizer que você pode usar tudo dele. Respeite os termos de uso e a LGPD, a lei de dados pessoais.",
+     "falado": "Conseguir ler um site não quer dizer que você pode usar tudo dele. Respeite os termos de uso e a L G P D, a lei de dados pessoais.",
+     "mostra": 1
+    },
+    {
+     "texto": "E a busca, o Agent e a Alexandria ficam só na nuvem. A versão Local é mais enxuta.",
+     "falado": "E a busca, o Êidjent e a Alexandria ficam só na nuvem. A versão Local é mais enxuta.",
+     "mostra": 2
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumo",
+   "itens": [
+    "Transforma sites em texto limpo para a IA",
+    "Dá para testar com um comando, sem cadastro",
+    "Atenção à licença AGPL e aos créditos"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Firecrawl transforma sites em texto limpo para a sua IA.",
+     "falado": "Resumindo: o Fáier Cról transforma sites em texto limpo para a sua I A.",
+     "mostra": 0
+    },
+    {
+     "texto": "Dá para testar com um comando, sem cadastro.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "E fique de olho na licença e nos créditos.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Me conta nos comentários: qual site você queria que a sua IA conseguisse ler?",
+     "falado": "Me conta nos comentários: qual site você queria que a sua I A conseguisse ler?",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã é a vez do n8n, que monta automações com IA arrastando blocos, com mais de 400 integrações. Vale voltar. Até amanhã!",
+     "falado": "Amanhã é a vez do êne oito êne, que monta automações com I A arrastando blocos, com mais de 400 integrações. Vale voltar. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Sua IA não consegue ler um site? Teste o Firecrawl, com 217 mil estrelas",
+  "gancho": "Sua IA não consegue ler esse site?",
+  "itens": [
+   "Um comando, sem cadastro",
+   "Volta o texto limpo da página",
+   "Também vira um servidor MCP"
+  ],
+  "falas": [
+   {
+    "texto": "Sua IA trava quando você pede para ela ler um site?",
+    "falado": "Sua I A trava quando você pede para ela ler um site?",
+    "mostra": null
+   },
+   {
+    "texto": "O Firecrawl, com quase 217 mil estrelas no GitHub, deixa testar isso com um comando só, sem cadastro e sem chave.",
+    "falado": "O Fáier Cról, com quase 217 mil estrelas no GitHub, deixa testar isso com um comando só, sem cadastro e sem chave.",
+    "mostra": null
+   },
+   {
+    "texto": "Você passa o endereço e ele devolve o conteúdo da página em texto limpo, num formato que a IA lê gastando menos.",
+    "falado": "Você passa o endereço e ele devolve o conteúdo da página em texto limpo, num formato que a I A lê gastando menos.",
+    "mostra": null
+   },
+   {
+    "texto": "E ele também vira um servidor MCP, um adaptador que deixa agentes como o Claude Code lerem sites sozinhos.",
+    "falado": "E ele também vira um servidor M C P, um adaptador que deixa agentes como o Cláude Côud lerem sites sozinhos.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com os cuidados de licença e de custo, já está no canal. Segue o canal, porque todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 10,
+ "rank": 10,
+ "total_fila": 375,
+ "dados": {
+  "nome": "firecrawl/firecrawl",
+  "descricao": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "estrelas": 216958,
+  "forks": 11630,
+  "linguagem": "TypeScript",
+  "licenca": "AGPL-3.0",
+  "topicos": [
+   "ai",
+   "ai-agents",
+   "ai-crawler",
+   "ai-scraping",
+   "ai-search",
+   "crawler",
+   "data-extraction",
+   "html-to-markdown",
+   "llm",
+   "markdown",
+   "scraper",
+   "scraping",
+   "web-crawler",
+   "web-data",
+   "web-data-extraction",
+   "web-scraper",
+   "web-scraping",
+   "web-search",
+   "webscraping"
+  ],
+  "homepage": "https://firecrawl.dev",
+  "criado_em": "2024-04-15",
+  "ultimo_push": "2026-12-05",
+  "url": "https://github.com/firecrawl/firecrawl"
+ },
+ "proximo": "n8n-io/n8n",
+ "gerado_em": "2026-12-06",
+ "palavras": 715
+}
