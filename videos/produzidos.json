@@ -19,7 +19,7 @@
   "capa_ok": true,
   "views": 11,
   "curtidas": 2,
-  "stats_em": "2026-12-05"
+  "stats_em": "2026-12-06"
  },
  "openclaw/openclaw": {
   "episodio": 2,
@@ -41,7 +41,7 @@
   "publicado_em": "2026-11-28T11:11:50-03:00",
   "views": 13,
   "curtidas": 1,
-  "stats_em": "2026-12-05"
+  "stats_em": "2026-12-06"
  },
  "mattpocock/skills": {
   "episodio": 3,
@@ -62,7 +62,7 @@
   "capa_ok": true,
   "views": 9,
   "curtidas": 2,
-  "stats_em": "2026-12-05"
+  "stats_em": "2026-12-06"
  },
  "obra/superpowers": {
   "episodio": 4,
@@ -83,7 +83,7 @@
   "capa_ok": true,
   "views": 3,
   "curtidas": 1,
-  "stats_em": "2026-12-05"
+  "stats_em": "2026-12-06"
  },
  "affaan-m/ECC": {
   "episodio": 5,
@@ -106,7 +106,7 @@
   "short_pronto": true,
   "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-05",
+  "stats_em": "2026-12-06",
   "short_youtube_id": "iPIC01v5GKk",
   "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
   "short_agendado_para": "2026-12-01T18:00:00-03:00",
@@ -141,8 +141,8 @@
   "short_agendado_para": "2026-12-02T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-05",
-  "short_views": 61,
+  "stats_em": "2026-12-06",
+  "short_views": 62,
   "short_curtidas": 1
  },
  "NousResearch/hermes-agent": {
@@ -171,10 +171,10 @@
   "short_youtube_id": "x_1dcLocC-U",
   "short_youtube": "https://youtube.com/shorts/x_1dcLocC-U",
   "short_agendado_para": "2026-12-03T18:00:00-03:00",
-  "views": 1,
+  "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-05",
-  "short_views": 89,
+  "stats_em": "2026-12-06",
+  "short_views": 91,
   "short_curtidas": 2
  },
  "multica-ai/andrej-karpathy-skills": {
@@ -205,8 +205,8 @@
   "short_agendado_para": "2026-12-04T18:00:00-03:00",
   "views": 12,
   "curtidas": 0,
-  "stats_em": "2026-12-05",
-  "short_views": 156,
+  "stats_em": "2026-12-06",
+  "short_views": 191,
   "short_curtidas": 4
  },
  "anomalyco/opencode": {
@@ -237,13 +237,15 @@
   "short_agendado_para": "2026-12-05T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-05"
+  "stats_em": "2026-12-06",
+  "short_views": 21,
+  "short_curtidas": 0
  },
  "firecrawl/firecrawl": {
   "episodio": 10,
   "repo": "firecrawl/firecrawl",
   "arquivo": "videos/roteiros/010-firecrawl.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-06",
   "titulo": "Um comando e QUALQUER site vira texto limpo para a sua IA (Firecrawl)",
   "abertura": "Sua IA travou ao ler um site?",
@@ -251,6 +253,19 @@
    "linha1": "Sua IA lê qualquer site",
    "linha2": "Um comando, sem cadastro"
   },
-  "short_titulo": "Sua IA não consegue ler um site? Teste o Firecrawl, com 217 mil estrelas"
+  "short_titulo": "Sua IA não consegue ler um site? Teste o Firecrawl, com 217 mil estrelas #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-010",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/14",
+  "duracao": 263.9,
+  "renderizado_em": "2026-12-06",
+  "short_pronto": true,
+  "youtube_id": "mVwtIQOCFXI",
+  "youtube": "https://youtu.be/mVwtIQOCFXI",
+  "agendado_para": "2026-12-06T06:00:00-03:00",
+  "postado_em": "2026-12-06",
+  "capa_ok": true,
+  "short_youtube_id": "Bk3AbGWh7yc",
+  "short_youtube": "https://youtube.com/shorts/Bk3AbGWh7yc",
+  "short_agendado_para": "2026-12-06T18:00:00-03:00"
  }
 }
