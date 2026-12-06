@@ -1,6 +1,15 @@
 # 🎬 Engenharia e produtividade
 
-35 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+38 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [fast-anything: o Claude Code reescreve em Rust só as funções lentas](https://youtu.be/8vDXQzRgLkE)
+**Matheus Battisti - Hora de Codar** · 05/12/2026 · 🇧🇷 português · intermediário · 248 views
+
+Mostra uma ferramenta open source que encontra as funções que deixam o app lento e pede ao Claude Code para reescrevê-las em Rust, conferindo que o resultado continua igual ao original. O teste é feito num site que transforma foto em pintura, com medição de antes e depois.
+
+**Por que assistir:** Exemplo em português de otimização de desempenho guiada por medição, com verificação de equivalência.
+
+---
 
 ### [OpenSpec na prática: planejar, validar e arquivar mudanças feitas com IA](https://youtu.be/aIVP6vIKU3U)
 **Alex Hitt** · 22 min · 🇺🇸 inglês · iniciante · 364 views
@@ -76,6 +85,17 @@ Compara quatro agentes de código open source em sete rodadas, entre elas instal
 **Por que assistir:** Ajuda a escolher um agente open source por critérios práticos, não só pela popularidade.
 
 Repositório relacionado: [anomalyco/opencode](https://github.com/anomalyco/opencode)
+
+---
+
+### [Caveman V5: sessões de agente de código mais baratas](https://youtu.be/HxVKYldvP9M)
+**AI Stack Engineer** · 03/12/2026 · 🇺🇸 inglês · intermediário · 837 views
+
+Apresenta o Caveman, skill e proxy local para Claude Code, Codex, Gemini CLI e OpenCode que encurta respostas e comprime logs, saídas de teste, JSON e páginas antes de o modelo ler. O que é removido fica salvo em disco para o agente recuperar.
+
+**Por que assistir:** Mostra um jeito concreto de reduzir o gasto de tokens dos agentes sem perder informação.
+
+Repositório relacionado: [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
 
 ---
 
@@ -163,6 +183,17 @@ Repositório relacionado: [rtk-ai/rtk](https://github.com/rtk-ai/rtk)
 Testa o Claude Ship, recurso do Claude Code que abre pull requests e revisa código sozinho, num projeto de encurtador de links.
 
 **Por que assistir:** Mostra em português como o fluxo /ship se comporta num projeto real antes de você adotá-lo.
+
+---
+
+### [BMad Method v7: novos agentes, árvore de tickets e guia de atualização](https://youtu.be/UOYDJbNErvY)
+**AI Stack Engineer** · 30/11/2026 · 🇺🇸 inglês · intermediário · 2 mil views
+
+Mostra as novidades da versão 7 do BMad Method, framework open source de desenvolvimento guiado por especificação com agentes especialistas de análise, produto, UX, arquitetura e desenvolvimento. Cobre o novo instalador, a árvore de tickets e como atualizar.
+
+**Por que assistir:** Ajuda a registrar decisões antes de o agente de código começar a escrever, com um método aberto e em evolução.
+
+Repositório relacionado: [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
 
 ---
 

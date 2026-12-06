@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-12 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+13 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Multiagente ou agente único: qual escolher](https://youtu.be/VL5UchzbXyA)
+**Sandeco** · 21 min · 🇧🇷 português · intermediário · 9 mil views
+
+Discute a arquitetura de agentes e compara sistemas com vários agentes e com um único agente para times de engenharia e desenvolvimento.
+
+**Por que assistir:** Ajuda a decidir, em português, quando vale a complexidade de vários agentes.
+
+---
 
 ### [Arquitetura de backend: de um servidor a agentes de IA](https://youtu.be/_I07DBZNUNM)
 **Anton Putra** · 1h20 · 🇺🇸 inglês · intermediário · 9 mil views

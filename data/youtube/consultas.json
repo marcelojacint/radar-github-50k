@@ -28,6 +28,10 @@
    "busca": "metagpt multi agent",
    "desde": "2026-12-03"
   },
+  "FoundationAgents/OpenManus": {
+   "busca": "openmanus tutorial",
+   "desde": "2026-12-06"
+  },
   "Graphify-Labs/graphify": {
    "busca": "graphify claude code",
    "desde": "2026-11-28"
@@ -84,6 +88,10 @@
    "busca": "awesome design md",
    "desde": "2026-11-29"
   },
+  "aaif-goose/goose": {
+   "busca": "goose ai agent",
+   "desde": "2026-12-06"
+  },
   "abhigyanpatwari/GitNexus": {
    "busca": "gitnexus",
    "desde": "2026-12-04"
@@ -100,6 +108,10 @@
    "busca": "everything claude code",
    "desde": "2026-11-27"
   },
+  "alibaba/open-code-review": {
+   "busca": "alibaba open code review",
+   "desde": "2026-12-06"
+  },
   "andrewyng/openworker": {
    "busca": "openworker andrew ng",
    "desde": "2026-12-05"
@@ -112,6 +124,10 @@
    "busca": "claude code tutorial",
    "desde": "2026-11-28"
   },
+  "anthropics/claude-cookbooks": {
+   "busca": "claude cookbook anthropic",
+   "desde": "2026-12-06"
+  },
   "anthropics/claude-plugins-official": {
    "busca": "claude code plugins marketplace",
    "desde": "2026-12-04"
@@ -119,6 +135,14 @@
   "anthropics/skills": {
    "busca": "anthropic agent skills",
    "desde": "2026-11-27"
+  },
+  "appwrite/appwrite": {
+   "busca": "appwrite tutorial",
+   "desde": "2026-12-06"
+  },
+  "bmad-code-org/BMAD-METHOD": {
+   "busca": "bmad method",
+   "desde": "2026-12-06"
   },
   "browser-use/browser-use": {
    "busca": "browser use agent",
@@ -208,6 +232,10 @@
    "busca": "headroom context compression",
    "desde": "2026-12-01"
   },
+  "herdrdev/herdr": {
+   "busca": "herdr coding agents",
+   "desde": "2026-12-06"
+  },
   "hindsightai/hindsight": {
    "busca": "hindsight agent memory",
    "desde": "2026-12-03"
@@ -280,6 +308,10 @@
    "busca": "karpathy claude.md",
    "desde": "2026-11-27"
   },
+  "multica-ai/multica": {
+   "busca": "multica agents",
+   "desde": "2026-12-06"
+  },
   "n8n-io/n8n": {
    "busca": "n8n ai agent",
    "desde": "2026-11-27"
@@ -340,6 +372,10 @@
    "busca": "pathway streaming rag",
    "desde": "2026-12-05"
   },
+  "pathwaycom/serviette": {
+   "busca": "pathway serviette rag",
+   "desde": "2026-12-06"
+  },
   "pbakaus/impeccable": {
    "busca": "impeccable design skill",
    "desde": "2026-11-29"
@@ -359,6 +395,10 @@
   "rtk-ai/rtk": {
    "busca": "rtk tokens claude code",
    "desde": "2026-12-01"
+  },
+  "run-llama/llama_index": {
+   "busca": "llamaindex tutorial",
+   "desde": "2026-12-06"
   },
   "ruvnet/ruflo": {
    "busca": "ruflo ruvnet",
@@ -400,6 +440,10 @@
    "busca": "strix ai pentest",
    "desde": "2026-12-02"
   },
+  "vercel-labs/agent-browser": {
+   "busca": "vercel agent browser",
+   "desde": "2026-12-06"
+  },
   "vllm-project/vllm": {
    "busca": "vllm tutorial",
    "desde": "2026-11-30"
@@ -411,6 +455,10 @@
   "warpdotdev/warp": {
    "busca": "warp terminal agents",
    "desde": "2026-12-03"
+  },
+  "zylon-ai/private-gpt": {
+   "busca": "privategpt tutorial",
+   "desde": "2026-12-06"
   }
  },
  "sem_busca": [
@@ -445,6 +493,9 @@
   "experientiallabs/experiential",
   "ayghri/i-have-adhd",
   "ultralytics/ultralytics",
-  "karpathy/nanochat"
+  "karpathy/nanochat",
+  "hesreallyhim/awesome-claude-code",
+  "ggml-org/whisper.cpp",
+  "VoltAgent/awesome-openclaw-skills"
  ]
 }

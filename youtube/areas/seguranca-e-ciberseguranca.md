@@ -1,6 +1,15 @@
 # 🎬 Segurança e cibersegurança
 
-4 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+5 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [BLA: protegendo apps contra engenharia reversa feita por agentes de IA](https://youtu.be/2dT6H0qyCk4)
+**Better Stack** · 05/12/2026 · 🇺🇸 inglês · intermediário · 19 mil views
+
+Um agente de IA quebra a chave de licença de um app Electron em menos de dois minutos; depois o mesmo app é protegido com o BLA, ferramenta open source que esconde a lógica com iscas, dados falsos e código embaralhado, e o ataque é repetido para medir o custo extra.
+
+**Por que assistir:** Mostra um risco novo de segurança para software distribuído e uma defesa testada na prática.
+
+---
 
 ### [Strix: pentest autônomo com IA open source na prática](https://youtu.be/dYtydVLu3fw)
 **Cybersegurançanapratica** · 21 min · 🇧🇷 português · intermediário · 10 mil views

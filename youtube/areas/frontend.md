@@ -1,6 +1,28 @@
 # 🎬 Frontend
 
-1 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+3 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [Chrome DevTools MCP: agentes de IA depurando aplicações web](https://youtu.be/pQsPvq-UEGk)
+**Java Techie** · 13 min · 🇺🇸 inglês · intermediário · 11 mil views
+
+Mostra o Chrome DevTools MCP, servidor MCP que dá ao agente de IA acesso às ferramentas de desenvolvedor do Chrome para depurar aplicações web.
+
+**Por que assistir:** Ajuda a ligar o agente de código ao navegador para investigar erros reais de frontend.
+
+Repositório relacionado: [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+
+---
+
+### [Modern Web Guidance: skills do Chrome para agentes escreverem web moderna](https://youtu.be/XqJSPT6vBmE)
+**AI Stack Engineer** · 04/12/2026 · 🇺🇸 inglês · intermediário · 721 views
+
+Apresenta o Modern Web Guidance, conjunto open source de skills do time do Chrome, com apoio de Edge, Firefox e MDN, que orienta Claude Code, Codex, Cursor e Copilot sobre HTML, CSS e JavaScript modernos, com dados de compatibilidade do Baseline.
+
+**Por que assistir:** Mostra como melhorar o código de frontend gerado por agentes com orientação dos próprios fabricantes de navegadores.
+
+Repositório relacionado: [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)
+
+---
 
 ### [Modern Web Guidance no Claude Code: frontend melhor com o plugin do Chrome](https://youtu.be/uzf5HXtZUEc)
 **Better Stack** · 30/11/2026 · 🇺🇸 inglês · intermediário · 43 mil views

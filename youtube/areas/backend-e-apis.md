@@ -1,6 +1,17 @@
 # 🎬 Backend e APIs
 
-11 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+12 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Criando um servidor MCP em Python com FastMCP](https://youtu.be/armUKCS14DY)
+**Balaji Chippada** · 49 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Tutorial que cria um servidor MCP do zero em Python com FastMCP: configuração com uv, a primeira ferramenta, JSON-RPC bruto sobre STDIO e testes com o MCP Inspector.
+
+**Por que assistir:** Passo a passo prático para entender o protocolo por baixo e publicar suas próprias ferramentas para agentes.
+
+Repositório relacionado: [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp)
+
+---
 
 ### [Como criar e proteger servidores MCP em Java](https://youtu.be/1LnpBJ6TLLc)
 **Java** · 48 min · 🇺🇸 inglês · intermediário · 5 mil views

@@ -1,6 +1,6 @@
 # 🎬 DevOps e infraestrutura
 
-7 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+7 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
 
 ### [Um LLM em 3 GPUs com vLLM e balanceador de carga em Python](https://youtu.be/sW6OhnnqKzA)
 **AI INFRA ACADEMY** · 8 min · 🇺🇸 inglês · intermediário · 2 mil views

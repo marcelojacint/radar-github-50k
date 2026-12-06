@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**90 vídeos** no catálogo · atualizado em 05/12/2026 · 27 canais seguidos
+**100 vídeos** no catálogo · atualizado em 06/12/2026 · 28 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 12 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 35 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 13 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 38 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 4 vídeo(s)
-- [Frontend](areas/frontend.md) — 1 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 11 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 7 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 4 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 9 vídeo(s)
+- [Frontend](areas/frontend.md) — 3 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 12 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 8 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 5 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 10 vídeo(s)
 - [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 7 vídeo(s)
 
 ## Últimos que entraram
+
+### [Multiagente ou agente único: qual escolher](https://youtu.be/VL5UchzbXyA)
+**Sandeco** · 21 min · 🇧🇷 português · intermediário · 9 mil views
+
+Discute a arquitetura de agentes e compara sistemas com vários agentes e com um único agente para times de engenharia e desenvolvimento.
+
+**Por que assistir:** Ajuda a decidir, em português, quando vale a complexidade de vários agentes.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Criando um servidor MCP em Python com FastMCP](https://youtu.be/armUKCS14DY)
+**Balaji Chippada** · 49 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Tutorial que cria um servidor MCP do zero em Python com FastMCP: configuração com uv, a primeira ferramenta, JSON-RPC bruto sobre STDIO e testes com o MCP Inspector.
+
+**Por que assistir:** Passo a passo prático para entender o protocolo por baixo e publicar suas próprias ferramentas para agentes.
+
+Repositório relacionado: [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) · Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Chrome DevTools MCP: agentes de IA depurando aplicações web](https://youtu.be/pQsPvq-UEGk)
+**Java Techie** · 13 min · 🇺🇸 inglês · intermediário · 11 mil views
+
+Mostra o Chrome DevTools MCP, servidor MCP que dá ao agente de IA acesso às ferramentas de desenvolvedor do Chrome para depurar aplicações web.
+
+**Por que assistir:** Ajuda a ligar o agente de código ao navegador para investigar erros reais de frontend.
+
+Repositório relacionado: [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) · Área: [Frontend](areas/frontend.md)
+
+---
+
+### [BLA: protegendo apps contra engenharia reversa feita por agentes de IA](https://youtu.be/2dT6H0qyCk4)
+**Better Stack** · 05/12/2026 · 🇺🇸 inglês · intermediário · 19 mil views
+
+Um agente de IA quebra a chave de licença de um app Electron em menos de dois minutos; depois o mesmo app é protegido com o BLA, ferramenta open source que esconde a lógica com iscas, dados falsos e código embaralhado, e o ataque é repetido para medir o custo extra.
+
+**Por que assistir:** Mostra um risco novo de segurança para software distribuído e uma defesa testada na prática.
+
+Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [fast-anything: o Claude Code reescreve em Rust só as funções lentas](https://youtu.be/8vDXQzRgLkE)
+**Matheus Battisti - Hora de Codar** · 05/12/2026 · 🇧🇷 português · intermediário · 248 views
+
+Mostra uma ferramenta open source que encontra as funções que deixam o app lento e pede ao Claude Code para reescrevê-las em Rust, conferindo que o resultado continua igual ao original. O teste é feito num site que transforma foto em pintura, com medição de antes e depois.
+
+**Por que assistir:** Exemplo em português de otimização de desempenho guiada por medição, com verificação de equivalência.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [O time de dados agora fornece contexto para a IA — George Fraser (Fivetran)](https://youtu.be/jluFLznjXSo)
+**AI Engineer** · 05/12/2026 · 🇺🇸 inglês · intermediário · 10 mil views
+
+George Fraser defende que o time de dados entregue contexto de negócio aos agentes pelo data warehouse e pelos modelos dbt que já mantém. Apresenta o esquema AGENTS para metadados do banco e demonstra um analista de F1 que combina consultas estruturadas com busca vetorial em transcrições.
+
+**Por que assistir:** Mostra como preparar o banco de dados para agentes que escrevem SQL sem inventar o significado dos dados.
+
+Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Modern Web Guidance: skills do Chrome para agentes escreverem web moderna](https://youtu.be/XqJSPT6vBmE)
+**AI Stack Engineer** · 04/12/2026 · 🇺🇸 inglês · intermediário · 721 views
+
+Apresenta o Modern Web Guidance, conjunto open source de skills do time do Chrome, com apoio de Edge, Firefox e MDN, que orienta Claude Code, Codex, Cursor e Copilot sobre HTML, CSS e JavaScript modernos, com dados de compatibilidade do Baseline.
+
+**Por que assistir:** Mostra como melhorar o código de frontend gerado por agentes com orientação dos próprios fabricantes de navegadores.
+
+Repositório relacionado: [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) · Área: [Frontend](areas/frontend.md)
+
+---
+
+### [Caveman V5: sessões de agente de código mais baratas](https://youtu.be/HxVKYldvP9M)
+**AI Stack Engineer** · 03/12/2026 · 🇺🇸 inglês · intermediário · 837 views
+
+Apresenta o Caveman, skill e proxy local para Claude Code, Codex, Gemini CLI e OpenCode que encurta respostas e comprime logs, saídas de teste, JSON e páginas antes de o modelo ler. O que é removido fica salvo em disco para o agente recuperar.
+
+**Por que assistir:** Mostra um jeito concreto de reduzir o gasto de tokens dos agentes sem perder informação.
+
+Repositório relacionado: [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [BMad Method v7: novos agentes, árvore de tickets e guia de atualização](https://youtu.be/UOYDJbNErvY)
+**AI Stack Engineer** · 30/11/2026 · 🇺🇸 inglês · intermediário · 2 mil views
+
+Mostra as novidades da versão 7 do BMad Method, framework open source de desenvolvimento guiado por especificação com agentes especialistas de análise, produto, UX, arquitetura e desenvolvimento. Cobre o novo instalador, a árvore de tickets e como atualizar.
+
+**Por que assistir:** Ajuda a registrar decisões antes de o agente de código começar a escrever, com um método aberto e em evolução.
+
+Repositório relacionado: [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [LLM como juiz: como avaliar agentes de IA (Stanford CS329Z)](https://youtu.be/J61-q-mk9y0)
+**Stanford Online** · 28/11/2026 · 🇺🇸 inglês · avançado · 33 mil views
+
+Aula de John Yang sobre os três tipos de avaliadores, como escrever prompts de juiz, vieses conhecidos de LLMs juízes, avaliação pareada e pontual e como medir não determinismo com pass@k e pass^k.
+
+**Por que assistir:** Base sólida para montar testes confiáveis de agentes e LLMs em produção.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
 
 ### [Como criar e proteger servidores MCP em Java](https://youtu.be/1LnpBJ6TLLc)
 **Java** · 48 min · 🇺🇸 inglês · intermediário · 5 mil views
@@ -237,116 +347,6 @@ Constrói o backend de IA de um robô StackChan em .NET, orquestrado pelo .NET A
 **Por que assistir:** Exemplo prático de como organizar um backend .NET com IA usando o Aspire.
 
 Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Como ampliar a memória do Hermes Agent](https://youtu.be/55tlVUHNdFs)
-**Komputer Mechanic** · 31 min · 🇺🇸 inglês · intermediário · 8 mil views
-
-Mostra como melhorar a memória do Hermes Agent usando os provedores de memória descritos na documentação oficial do projeto.
-
-**Por que assistir:** Ajuda a entender as opções de memória do Hermes Agent antes de escolher uma para o seu uso.
-
-Repositório relacionado: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [De pastas de arquivos a um banco de dados para agentes](https://youtu.be/EQHbmhPT4oY)
-**AI Engineer** · 03/12/2026 · 🇺🇸 inglês · avançado · 4 mil views
-
-Joe Zein explica o trabalho de engenharia para transformar décadas de pastas de documentos em uma base útil para agentes: deduplicação, parsing de documentos, extração tipada e resolução de entidades. Mostra por que o sistema de registro fica no Postgres, onde entram cálculos em grafo e como ferramentas MCP com escopo e revisão humana mantêm o conhecimento confiável.
-
-**Por que assistir:** Caso real de como preparar dados de empresa para RAG e MCP indo muito além de ligar um conector.
-
-Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [RAG avançado: da busca híbrida ao reranking](https://youtu.be/UrqpEhTr8Ow)
-**NeuralNine** · 41 min · 🇺🇸 inglês · intermediário · 4 mil views
-
-Curso rápido de RAG avançado que vai da busca híbrida até o reranking dos resultados recuperados.
-
-**Por que assistir:** Bom próximo passo para quem já tem um RAG básico e quer melhorar a qualidade do que é recuperado.
-
-Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [Vibe coding, especificação e TDD com IA no mesmo problema](https://youtu.be/_rgh-bOfmV8)
-**The Desi Architect** · 11 min · 🇺🇸 inglês · intermediário · 3 mil views
-
-Compara vibe coding, desenvolvimento guiado por especificação (spec-driven) e TDD assistido por IA resolvendo o mesmo problema real de backend: uma API de reembolso parcial.
-
-**Por que assistir:** Mostra lado a lado as diferenças entre as três abordagens para escolher qual usar em código de produção.
-
-Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Agente de IA que escreve e testa código a partir de especificações](https://youtu.be/eboK7ZFFsyM)
-**AI with Lena Hall** · 11 min · 🇺🇸 inglês · intermediário · 2 mil views
-
-Lena Hall constrói um agente que transforma especificações de produto em código testado e funcionando, e discute como pessoas e agentes colaboram nesse fluxo.
-
-**Por que assistir:** Bom exemplo de como amarrar especificação, geração de código e testes automatizados em um mesmo agente.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Como engenheiros experientes constroem agentes de IA (guia completo)](https://youtu.be/kuGrQJUKnY8)
-**Codesistency** · 1h44 · 🇺🇸 inglês · intermediário · 39 mil views
-
-Tutorial longo, de quase duas horas, sobre como construir agentes de IA, com o código-fonte do projeto disponível.
-
-**Por que assistir:** Bom para quem quer acompanhar a construção de um agente de ponta a ponta com o código em mãos.
-
-Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Como revisar código gerado por IA em uma fábrica de software](https://youtu.be/tPkrKJ923aU)
-**Owain Lewis** · 17 min · 🇺🇸 inglês · intermediário · 6 mil views
-
-Owain Lewis, com 20 anos de desenvolvimento, mostra como revisa o código produzido por agentes de IA dentro de um fluxo de fábrica de software.
-
-**Por que assistir:** Útil para quem já gera muito código com agentes e precisa de uma forma de revisão que acompanhe esse volume.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Nem todo passo da automação precisa de um LLM](https://youtu.be/L7hEflQAQeg)
-**AI Engineer** · 02/12/2026 · 🇺🇸 inglês · avançado · 8 mil views
-
-Chibi Vikram e Kevin Bernstein mostram como a UiPath combina fluxos determinísticos, decisões rápidas e raciocínio de agentes no Maestro Flow, a partir de uma investigação de fraude ao vivo. Depois mostram experimentos de busca guiada por avaliação, com reranking em torneio e classificação de e-mails, para achar arquiteturas que concentram o raciocínio caro onde ele vale a pena.
-
-**Por que assistir:** Ajuda a decidir onde usar LLM e onde usar lógica determinística ao desenhar sistemas com agentes.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Fechando o ciclo dos agentes de código — Kent C. Dodds](https://youtu.be/Zo4hSRXD1Ww)
-**AI Engineer** · 02/12/2026 · 🇺🇸 inglês · avançado · 17 mil views
-
-Kent C. Dodds mostra como mantém uma base de 1,5 milhão de linhas com agentes de código, guiados por um mapa de primitivas reutilizáveis, registros de decisão de arquitetura (ADRs) e um AGENTS.md curto. Contratos de pull request, verificações determinísticas de entrega, feature flags, backups testados e feedback de produção fecham o ciclo.
-
-**Por que assistir:** Mostra um fluxo completo e verificável para usar agentes em um código grande sem perder o controle sobre intenção e qualidade.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Modelo gratuito de 6 GB no PC com OpenCode: Bonsai 2.5 contra Claude Haiku](https://youtu.be/quH2_AX1wDs)
-**Matheus Battisti - Hora de Codar** · 02/12/2026 · 🇧🇷 português · iniciante · 13 mil views
-
-Mostra como rodar o Bonsai 2.5, modelo aberto de 6 GB, e programar com ele pelo OpenCode, criando um Pomodoro ao vivo com teste e correção de bugs. Depois compara com o Claude Haiku em três projetos com os mesmos pedidos, medindo tempo e número de pedidos.
-
-**Por que assistir:** Ajuda a avaliar se um modelo local e gratuito já dá conta de projetos reais antes de pagar por API.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
 
 ---
 

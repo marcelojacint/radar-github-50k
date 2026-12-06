@@ -1,6 +1,15 @@
 # 🎬 Banco de dados e dados
 
-7 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+8 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [O time de dados agora fornece contexto para a IA — George Fraser (Fivetran)](https://youtu.be/jluFLznjXSo)
+**AI Engineer** · 05/12/2026 · 🇺🇸 inglês · intermediário · 10 mil views
+
+George Fraser defende que o time de dados entregue contexto de negócio aos agentes pelo data warehouse e pelos modelos dbt que já mantém. Apresenta o esquema AGENTS para metadados do banco e demonstra um analista de F1 que combina consultas estruturadas com busca vetorial em transcrições.
+
+**Por que assistir:** Mostra como preparar o banco de dados para agentes que escrevem SQL sem inventar o significado dos dados.
+
+---
 
 ### [Branches no Aurora: agentes testando mudanças de banco com dados reais](https://youtu.be/HxUZeO0eTnk)
 **AWS Developers** · 9 min · 🇺🇸 inglês · intermediário · 6 mil views

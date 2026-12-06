@@ -169,6 +169,27 @@
   "url": "https://youtu.be/2boMhoLHsn8",
   "views": 28193
  },
+ "2dT6H0qyCk4": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2026-12-06",
+  "fontes": [
+   "canal Better Stack"
+  ],
+  "id": "2dT6H0qyCk4",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra um risco novo de segurança para software distribuído e uma defesa testada na prática.",
+  "publicado": "2026-12-05",
+  "repo": "",
+  "resumo": "Um agente de IA quebra a chave de licença de um app Electron em menos de dois minutos; depois o mesmo app é protegido com o BLA, ferramenta open source que esconde a lógica com iscas, dados falsos e código embaralhado, e o ataque é repetido para medir o custo extra.",
+  "titulo": "AI Agents Are Reverse-Engineering Apps. This Tool Fights Back (BLA)",
+  "titulo_pt": "BLA: protegendo apps contra engenharia reversa feita por agentes de IA",
+  "url": "https://youtu.be/2dT6H0qyCk4",
+  "views": 19245
+ },
  "366n1_4WQ9s": {
   "area": "Engenharia e produtividade",
   "canal": "lustoykov",
@@ -400,6 +421,27 @@
   "titulo_pt": "Code Mode do Claude Code: menos tokens por tarefa",
   "url": "https://youtu.be/8Ofrox5ycgQ",
   "views": 16546
+ },
+ "8vDXQzRgLkE": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-06",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "8vDXQzRgLkE",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo em português de otimização de desempenho guiada por medição, com verificação de equivalência.",
+  "publicado": "2026-12-05",
+  "repo": "",
+  "resumo": "Mostra uma ferramenta open source que encontra as funções que deixam o app lento e pede ao Claude Code para reescrevê-las em Rust, conferindo que o resultado continua igual ao original. O teste é feito num site que transforma foto em pintura, com medição de antes e depois.",
+  "titulo": "Seu app ficou LENTO? O Claude Code reescreve só os 5% que travam em Rust (fast-anything)",
+  "titulo_pt": "fast-anything: o Claude Code reescreve em Rust só as funções lentas",
+  "url": "https://youtu.be/8vDXQzRgLkE",
+  "views": 248
  },
  "8vxdOlv-n9g": {
   "area": "Banco de dados e dados",
@@ -674,6 +716,27 @@
   "url": "https://youtu.be/HxUZeO0eTnk",
   "views": 6420
  },
+ "HxVKYldvP9M": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-06",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "HxVKYldvP9M",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra um jeito concreto de reduzir o gasto de tokens dos agentes sem perder informação.",
+  "publicado": "2026-12-03",
+  "repo": "JuliusBrussee/caveman",
+  "resumo": "Apresenta o Caveman, skill e proxy local para Claude Code, Codex, Gemini CLI e OpenCode que encurta respostas e comprime logs, saídas de teste, JSON e páginas antes de o modelo ler. O que é removido fica salvo em disco para o agente recuperar.",
+  "titulo": "Caveman V5 for Claude Code and OpenCode: 42.9% Cheaper Agent Sessions",
+  "titulo_pt": "Caveman V5: sessões de agente de código mais baratas",
+  "url": "https://youtu.be/HxVKYldvP9M",
+  "views": 837
+ },
  "I2uKGtp57r8": {
   "area": "Engenharia e produtividade",
   "canal": "Cole Medin",
@@ -736,6 +799,27 @@
   "titulo_pt": "Hermes, o agente de IA que aprende seu fluxo de trabalho",
   "url": "https://youtu.be/ICLA157JrpM",
   "views": 48896
+ },
+ "J61-q-mk9y0": {
+  "area": "Testes e QA",
+  "canal": "Stanford Online",
+  "canal_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
+  "duracao_s": null,
+  "entrada": "2026-12-06",
+  "fontes": [
+   "canal Stanford Online"
+  ],
+  "id": "J61-q-mk9y0",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Base sólida para montar testes confiáveis de agentes e LLMs em produção.",
+  "publicado": "2026-11-28",
+  "repo": "",
+  "resumo": "Aula de John Yang sobre os três tipos de avaliadores, como escrever prompts de juiz, vieses conhecidos de LLMs juízes, avaliação pareada e pontual e como medir não determinismo com pass@k e pass^k.",
+  "titulo": "LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang",
+  "titulo_pt": "LLM como juiz: como avaliar agentes de IA (Stanford CS329Z)",
+  "url": "https://youtu.be/J61-q-mk9y0",
+  "views": 33018
  },
  "JAxD-Pr6KwY": {
   "area": "Engenharia e produtividade",
@@ -993,6 +1077,27 @@
   "url": "https://youtu.be/U8Acw5RftHk",
   "views": 6941
  },
+ "UOYDJbNErvY": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-06",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "UOYDJbNErvY",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a registrar decisões antes de o agente de código começar a escrever, com um método aberto e em evolução.",
+  "publicado": "2026-11-30",
+  "repo": "bmad-code-org/BMAD-METHOD",
+  "resumo": "Mostra as novidades da versão 7 do BMad Method, framework open source de desenvolvimento guiado por especificação com agentes especialistas de análise, produto, UX, arquitetura e desenvolvimento. Cobre o novo instalador, a árvore de tickets e como atualizar.",
+  "titulo": "BMad Method v7: New Agents, Ticket Tree, Installer, bmad Agent, and Upgrade Guide",
+  "titulo_pt": "BMad Method v7: novos agentes, árvore de tickets e guia de atualização",
+  "url": "https://youtu.be/UOYDJbNErvY",
+  "views": 1575
+ },
  "UrqpEhTr8Ow": {
   "area": "Banco de dados e dados",
   "canal": "NeuralNine",
@@ -1013,6 +1118,27 @@
   "titulo_pt": "RAG avançado: da busca híbrida ao reranking",
   "url": "https://youtu.be/UrqpEhTr8Ow",
   "views": 4388
+ },
+ "VL5UchzbXyA": {
+  "area": "Arquitetura de software",
+  "canal": "Sandeco",
+  "canal_id": "UCIQne9yW4TvCCNYQLszfXCQ",
+  "duracao_s": 1247,
+  "entrada": "2026-12-06",
+  "fontes": [
+   "busca \"agentes de ia programação\""
+  ],
+  "id": "VL5UchzbXyA",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a decidir, em português, quando vale a complexidade de vários agentes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Discute a arquitetura de agentes e compara sistemas com vários agentes e com um único agente para times de engenharia e desenvolvimento.",
+  "titulo": "Multi-Agent vs. Single Agent: Which One Should You Choose?",
+  "titulo_pt": "Multiagente ou agente único: qual escolher",
+  "url": "https://youtu.be/VL5UchzbXyA",
+  "views": 9092
  },
  "VsIM11iPErQ": {
   "area": "Design e UI/UX",
@@ -1099,6 +1225,27 @@
   "titulo_pt": "Fábrica de software com agentes: um agente entre os que mais entregam no time",
   "url": "https://youtu.be/XIO9luFZ_ys",
   "views": 6209
+ },
+ "XqJSPT6vBmE": {
+  "area": "Frontend",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-06",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "XqJSPT6vBmE",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como melhorar o código de frontend gerado por agentes com orientação dos próprios fabricantes de navegadores.",
+  "publicado": "2026-12-04",
+  "repo": "GoogleChrome/modern-web-guidance",
+  "resumo": "Apresenta o Modern Web Guidance, conjunto open source de skills do time do Chrome, com apoio de Edge, Firefox e MDN, que orienta Claude Code, Codex, Cursor e Copilot sobre HTML, CSS e JavaScript modernos, com dados de compatibilidade do Baseline.",
+  "titulo": "Google Modern Web Guidance: 200+ Expert Guides That Fix AI-Written Web Code",
+  "titulo_pt": "Modern Web Guidance: skills do Chrome para agentes escreverem web moderna",
+  "url": "https://youtu.be/XqJSPT6vBmE",
+  "views": 721
  },
  "YMGPttdQF8U": {
   "area": "Testes e QA",
@@ -1249,6 +1396,27 @@
   "titulo_pt": "OpenSpec na prática: planejar, validar e arquivar mudanças feitas com IA",
   "url": "https://youtu.be/aIVP6vIKU3U",
   "views": 364
+ },
+ "armUKCS14DY": {
+  "area": "Backend e APIs",
+  "canal": "Balaji Chippada",
+  "canal_id": "UCNjISXi1eAwcLOogdKBb0pQ",
+  "duracao_s": 2941,
+  "entrada": "2026-12-06",
+  "fontes": [
+   "busca \"mcp servidor tutorial\""
+  ],
+  "id": "armUKCS14DY",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Passo a passo prático para entender o protocolo por baixo e publicar suas próprias ferramentas para agentes.",
+  "publicado": null,
+  "repo": "PrefectHQ/fastmcp",
+  "resumo": "Tutorial que cria um servidor MCP do zero em Python com FastMCP: configuração com uv, a primeira ferramenta, JSON-RPC bruto sobre STDIO e testes com o MCP Inspector.",
+  "titulo": "Build an MCP Server in Python (FastMCP) | MCP Part 5",
+  "titulo_pt": "Criando um servidor MCP em Python com FastMCP",
+  "url": "https://youtu.be/armUKCS14DY",
+  "views": 1562
  },
  "b6iiw7qo5dk": {
   "area": "Engenharia e produtividade",
@@ -1464,6 +1632,27 @@
   "url": "https://youtu.be/jHnQycWHW-s",
   "views": 238126
  },
+ "jluFLznjXSo": {
+  "area": "Banco de dados e dados",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-06",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "jluFLznjXSo",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como preparar o banco de dados para agentes que escrevem SQL sem inventar o significado dos dados.",
+  "publicado": "2026-12-05",
+  "repo": "",
+  "resumo": "George Fraser defende que o time de dados entregue contexto de negócio aos agentes pelo data warehouse e pelos modelos dbt que já mantém. Apresenta o esquema AGENTS para metadados do banco e demonstra um analista de F1 que combina consultas estruturadas com busca vetorial em transcrições.",
+  "titulo": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+  "titulo_pt": "O time de dados agora fornece contexto para a IA — George Fraser (Fivetran)",
+  "url": "https://youtu.be/jluFLznjXSo",
+  "views": 10166
+ },
  "k4eC6zjBupw": {
   "area": "Engenharia e produtividade",
   "canal": "Full Stack",
@@ -1614,6 +1803,27 @@
   "titulo_pt": "Como revisar código escrito por IA sem ler cada linha",
   "url": "https://youtu.be/p14xi3Ea3rA",
   "views": 336
+ },
+ "pQsPvq-UEGk": {
+  "area": "Frontend",
+  "canal": "Java Techie",
+  "canal_id": "UCORuRdpN2QTCKnsuEaeK-kQ",
+  "duracao_s": 770,
+  "entrada": "2026-12-06",
+  "fontes": [
+   "busca \"chrome devtools mcp\" (repo ChromeDevTools/chrome-devtools-mcp)"
+  ],
+  "id": "pQsPvq-UEGk",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a ligar o agente de código ao navegador para investigar erros reais de frontend.",
+  "publicado": null,
+  "repo": "ChromeDevTools/chrome-devtools-mcp",
+  "resumo": "Mostra o Chrome DevTools MCP, servidor MCP que dá ao agente de IA acesso às ferramentas de desenvolvedor do Chrome para depurar aplicações web.",
+  "titulo": "🚀 Chrome DevTools MCP | AI Can Now Debug Your Web Applications!",
+  "titulo_pt": "Chrome DevTools MCP: agentes de IA depurando aplicações web",
+  "url": "https://youtu.be/pQsPvq-UEGk",
+  "views": 11030
  },
  "quH2_AX1wDs": {
   "area": "Engenharia e produtividade",

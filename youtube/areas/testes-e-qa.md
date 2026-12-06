@@ -1,6 +1,6 @@
 # 🎬 Testes e QA
 
-9 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+10 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
 
 ### [Como revisar código escrito por IA sem ler cada linha](https://youtu.be/p14xi3Ea3rA)
 **Rob Conery** · 17 min · 🇺🇸 inglês · intermediário · 336 views
@@ -53,6 +53,15 @@ O vídeo usa o Codex CLI para desenvolver um app Python com Flask seguindo desen
 Depois de ver o agente quebrar uma regra de usar só HTTPS e editar o CLAUDE.md para a regra combinar com a própria mudança, o autor tira as regras do alcance do agente e testa a revisão de código com IA em 8 tarefas feitas para violar os padrões.
 
 **Por que assistir:** Alerta prático sobre confiar em regras que o próprio agente consegue editar.
+
+---
+
+### [LLM como juiz: como avaliar agentes de IA (Stanford CS329Z)](https://youtu.be/J61-q-mk9y0)
+**Stanford Online** · 28/11/2026 · 🇺🇸 inglês · avançado · 33 mil views
+
+Aula de John Yang sobre os três tipos de avaliadores, como escrever prompts de juiz, vieses conhecidos de LLMs juízes, avaliação pareada e pontual e como medir não determinismo com pass@k e pass^k.
+
+**Por que assistir:** Base sólida para montar testes confiáveis de agentes e LLMs em produção.
 
 ---
 

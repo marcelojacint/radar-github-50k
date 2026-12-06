@@ -1,6 +1,6 @@
 # 🎬 Design e UI/UX
 
-4 vídeo(s) · atualizado em 05/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+4 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
 
 ### [MCP para designers: 5 servidores que valem a configuração](https://youtu.be/SmH53h0IJr0)
 **Griffin Wooldridge** · 7 min · 🇺🇸 inglês · iniciante · 2 mil views
