@@ -17,7 +17,7 @@
   "postado_em": "2026-11-27",
   "publicado_em": "2026-11-27T13:10:00-03:00",
   "capa_ok": true,
-  "views": 11,
+  "views": 13,
   "curtidas": 2,
   "stats_em": "2026-12-06"
  },
@@ -110,7 +110,7 @@
   "short_youtube_id": "iPIC01v5GKk",
   "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
   "short_agendado_para": "2026-12-01T18:00:00-03:00",
-  "short_views": 272,
+  "short_views": 273,
   "short_curtidas": 4
  },
  "deepseek-ai/deepseek-harness": {
@@ -139,7 +139,7 @@
   "short_youtube_id": "3YqWQ4sIg2I",
   "short_youtube": "https://youtube.com/shorts/3YqWQ4sIg2I",
   "short_agendado_para": "2026-12-02T18:00:00-03:00",
-  "views": 2,
+  "views": 3,
   "curtidas": 0,
   "stats_em": "2026-12-06",
   "short_views": 62,
@@ -174,7 +174,7 @@
   "views": 2,
   "curtidas": 0,
   "stats_em": "2026-12-06",
-  "short_views": 91,
+  "short_views": 93,
   "short_curtidas": 2
  },
  "multica-ai/andrej-karpathy-skills": {
@@ -206,7 +206,7 @@
   "views": 12,
   "curtidas": 0,
   "stats_em": "2026-12-06",
-  "short_views": 191,
+  "short_views": 221,
   "short_curtidas": 4
  },
  "anomalyco/opencode": {
@@ -238,8 +238,8 @@
   "views": 2,
   "curtidas": 0,
   "stats_em": "2026-12-06",
-  "short_views": 21,
-  "short_curtidas": 0
+  "short_views": 40,
+  "short_curtidas": 1
  },
  "firecrawl/firecrawl": {
   "episodio": 10,
@@ -266,6 +266,9 @@
   "capa_ok": true,
   "short_youtube_id": "Bk3AbGWh7yc",
   "short_youtube": "https://youtube.com/shorts/Bk3AbGWh7yc",
-  "short_agendado_para": "2026-12-06T18:00:00-03:00"
+  "short_agendado_para": "2026-12-06T18:00:00-03:00",
+  "views": 1,
+  "curtidas": 0,
+  "stats_em": "2026-12-06"
  }
 }
