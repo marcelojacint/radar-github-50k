@@ -270,5 +270,19 @@
   "views": 1,
   "curtidas": 0,
   "stats_em": "2026-12-06"
+ },
+ "n8n-io/n8n": {
+  "episodio": 11,
+  "repo": "n8n-io/n8n",
+  "arquivo": "videos/roteiros/011-n8n.json",
+  "status": "roteiro",
+  "data": "2026-12-07",
+  "titulo": "Agentes de IA arrastando BLOCOS: por que o n8n tem 213 mil estrelas",
+  "abertura": "Cansado de copiar e colar entre apps?",
+  "capa": {
+   "linha1": "Pare de copiar e colar",
+   "linha2": "Automação com IA no n8n"
+  },
+  "short_titulo": "Sua IA separando os e-mails URGENTES, sem programar? Dá para montar no n8n"
  }
 }

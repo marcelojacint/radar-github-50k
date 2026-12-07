@@ -1,0 +1,432 @@
+{
+ "repo": "n8n-io/n8n",
+ "titulo_youtube": "Agentes de IA arrastando BLOCOS: por que o n8n tem 213 mil estrelas",
+ "descricao_youtube": "Você perde tempo copiando dados entre e-mail, planilha e WhatsApp? O n8n, com 213 mil estrelas no GitHub, monta automações e agentes de IA ligando blocos, e aqui você vê como ele funciona, como conectar ao Claude via MCP e como testar no seu computador. No final, o detalhe da licença que quase ninguém comenta antes de usar o n8n num negócio.",
+ "tags": [
+  "n8n",
+  "automação com IA",
+  "agentes de IA",
+  "automação sem código",
+  "Claude",
+  "MCP",
+  "inteligência artificial",
+  "workflow",
+  "low-code",
+  "integrações",
+  "self-hosted",
+  "produtividade com IA"
+ ],
+ "capa": {
+  "linha1": "Pare de copiar e colar",
+  "linha2": "Automação com IA no n8n"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Cansado de copiar e colar entre apps?",
+   "subtitulo": "Automações e agentes de IA montados com blocos, no seu servidor ou na nuvem",
+   "falas": [
+    {
+     "texto": "Quanto tempo você perde copiando dados de um app e colando em outro? E-mail, planilha, WhatsApp, o sistema da empresa.",
+     "falado": "Quanto tempo você perde copiando dados de um app e colando em outro? E-mail, planilha, uótsap, o sistema da empresa.",
+     "mostra": null
+    },
+    {
+     "texto": "Hoje é o n8n, o número 11 entre os repositórios de IA mais estrelados do GitHub, com 213 mil estrelas.",
+     "falado": "Hoje é o ene oito ene, o número 11 entre os repositórios de I A mais estrelados do GitHub, com 213 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele liga seus apps com blocos e põe uma IA no meio para ler, resumir e decidir.",
+     "falado": "Ele liga seus apps com blocos e põe uma I A no meio para ler, resumir e decidir.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver como funciona, como ligar no Claude e, no final, o detalhe da licença que quase ninguém comenta.",
+     "falado": "Você vai ver como funciona, como ligar no Cláude e, no final, o detalhe da licença que quase ninguém comenta.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Um fluxo, bloco por bloco",
+   "itens": [
+    "Gatilho: chegou um e-mail de cliente",
+    "IA: lê, resume e diz se é urgente",
+    "Ação: anota o resumo numa planilha",
+    "Ação: se for urgente, avisa a equipe no chat"
+   ],
+   "falas": [
+    {
+     "texto": "Cada bloco, que o n8n chama de nó, faz uma tarefa, e você liga um no outro.",
+     "falado": "Cada bloco, que o ene oito ene chama de nó, faz uma tarefa, e você liga um no outro.",
+     "mostra": null
+    },
+    {
+     "texto": "Primeiro, o gatilho, que dá a partida: chegou um e-mail de cliente.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Depois, um bloco de IA lê a mensagem, resume em duas linhas e diz se é urgente.",
+     "falado": "Depois, um bloco de I A lê a mensagem, resume em duas linhas e diz se é urgente.",
+     "mostra": 1
+    },
+    {
+     "texto": "Em seguida, o resumo vai para uma planilha.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Se for urgente, a equipe recebe um aviso no chat. Tudo sozinho, a cada e-mail.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Fluxo ou agente?",
+   "texto": "Fluxo segue uma receita fixa. Agente recebe um objetivo e decide os passos. No n8n, dá para misturar os dois.",
+   "falas": [
+    {
+     "texto": "Esse exemplo é um fluxo: uma receita fixa, sempre os mesmos passos.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Um agente de IA é diferente: é como um estagiário com ferramentas. Você dá o objetivo e ele decide o que usar.",
+     "falado": "Um agente de I A é diferente: é como um estagiário com ferramentas. Você dá o objetivo e ele decide o que usar.",
+     "mostra": null
+    },
+    {
+     "texto": "O n8n tem um bloco de agente pronto: você escolhe o modelo, como o Claude ou o GPT, e as ferramentas que ele pode usar.",
+     "falado": "O ene oito ene tem um bloco de agente pronto: você escolhe o modelo, como o Cláude ou o G P T, e as ferramentas que ele pode usar.",
+     "mostra": null
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "O n8n e o Claude, via MCP",
+   "esquerda": {
+    "titulo": "O n8n usa ferramentas",
+    "itens": [
+     "O agente do n8n se conecta a servidores MCP e usa o que eles oferecem"
+    ]
+   },
+   "direita": {
+    "titulo": "O n8n vira ferramenta",
+    "itens": [
+     "Um fluxo seu vira uma ferramenta que o Claude pode chamar"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Quem usa o Claude vai gostar desta: o n8n fala MCP, que é como uma tomada padrão entre IAs e ferramentas.",
+     "falado": "Quem usa o Cláude vai gostar desta: o ene oito ene fala M C P, que é como uma tomada padrão entre I As e ferramentas.",
+     "mostra": null
+    },
+    {
+     "texto": "Num sentido, o agente do n8n se conecta a servidores MCP e usa as ferramentas que eles oferecem.",
+     "falado": "Num sentido, o agente do ene oito ene se conecta a servidores M C P e usa as ferramentas que eles oferecem.",
+     "mostra": 0
+    },
+    {
+     "texto": "No outro, é o contrário: um fluxo que você montou vira uma ferramenta que o Claude pode chamar, como consultar um pedido.",
+     "falado": "No outro, é o contrário: um fluxo que você montou vira uma ferramenta que o Cláude pode chamar, como consultar um pedido.",
+     "mostra": 1
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Por que tanta gente adotou",
+   "itens": [
+    "Mais de 1.500 integrações e mais de 9 mil fluxos prontos",
+    "Troca o modelo de IA sem refazer o fluxo",
+    "Código quando precisar: JavaScript e Python",
+    "Roda no seu servidor ou na nuvem oficial",
+    "Aprovação humana antes da IA agir"
+   ],
+   "falas": [
+    {
+     "texto": "Por que tanta gente adotou? São mais de 1.500 integrações e mais de 9 mil fluxos prontos, segundo o projeto.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Você troca o modelo de IA sem refazer o fluxo.",
+     "falado": "Você troca o modelo de I A sem refazer o fluxo.",
+     "mostra": 1
+    },
+    {
+     "texto": "Escreve código em JavaScript ou Python quando os blocos não bastam.",
+     "falado": "Escreve código em Java Script ou Páiton quando os blocos não bastam.",
+     "mostra": 2
+    },
+    {
+     "texto": "Roda no seu servidor ou na nuvem oficial.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E pode exigir aprovação humana antes de a IA agir.",
+     "falado": "E pode exigir aprovação humana antes de a I A agir.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Teste no seu computador",
+   "linhas": [
+    "# Precisa do Docker instalado",
+    "$ curl -fsSL https://get.n8n.io | sh",
+    "# Ou, passo a passo:",
+    "$ docker volume create n8n_data",
+    "$ docker run -it --rm --name n8n -p 5678:5678 \\",
+    "    -v n8n_data:/home/node/.n8n \\",
+    "    docker.n8n.io/n8nio/n8n",
+    "# Depois abra http://localhost:5678"
+   ],
+   "falas": [
+    {
+     "texto": "Para testar, você precisa do Docker, uma espécie de caixa que já traz tudo pronto para o programa rodar.",
+     "falado": "Para testar, você precisa do Dóquer, uma espécie de caixa que já traz tudo pronto para o programa rodar.",
+     "mostra": 0
+    },
+    {
+     "texto": "O jeito mais rápido é este comando, da página oficial do projeto.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Prefere ver cada passo? O primeiro comando cria um espaço para guardar seus fluxos.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "O segundo baixa e liga o n8n, guardando tudo nesse espaço.",
+     "falado": "O segundo baixa e liga o ene oito ene, guardando tudo nesse espaço.",
+     "mostra": 6
+    },
+    {
+     "texto": "Depois, abra o navegador em localhost, porta 5678, e comece a montar.",
+     "falado": "Depois, abra o navegador em lôcal rôst, porta cinco seis sete oito, e comece a montar.",
+     "mostra": 7
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Os cuidados de verdade",
+   "itens": [
+    "No seu servidor, atualização e backup são com você",
+    "Na internet: senha forte e versão sempre em dia",
+    "Cada etapa de IA gasta créditos da API do modelo",
+    "A nuvem oficial é paga",
+    "IA erra: teste antes de deixar agir sozinha"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, os cuidados de verdade.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "No seu servidor, atualizar, fazer backup e proteger tudo é com você.",
+     "falado": "No seu servidor, atualizar, fazer békap e proteger tudo é com você.",
+     "mostra": 0
+    },
+    {
+     "texto": "Se deixar o n8n aberto na internet, use senha forte e versão em dia: ele guarda as chaves dos apps que você conectou.",
+     "falado": "Se deixar o ene oito ene aberto na internet, use senha forte e versão em dia: ele guarda as chaves dos apps que você conectou.",
+     "mostra": 1
+    },
+    {
+     "texto": "Cada etapa com IA usa a API do modelo: cada resumo entra na sua conta com a OpenAI, a Anthropic ou outra.",
+     "falado": "Cada etapa com I A usa a A P I do modelo: cada resumo entra na sua conta com a Ôupen Ei Ai, a Ântrópic ou outra.",
+     "mostra": 2
+    },
+    {
+     "texto": "Não quer cuidar de servidor? Existe a nuvem oficial, mas ela é paga.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E IA erra: teste com dados de mentira antes de deixar a automação agir sozinha.",
+     "falado": "E I A erra: teste com dados de mentira antes de deixar a automação agir sozinha.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O cuidado que quase ninguém comenta",
+   "texto": "O n8n não é código aberto tradicional: é fair-code. O código fica à vista, mas o uso comercial tem limites.",
+   "falas": [
+    {
+     "texto": "Agora, a promessa do começo: muita gente chama o n8n de código aberto, mas ele se define como fair-code.",
+     "falado": "Agora, a promessa do começo: muita gente chama o ene oito ene de código aberto, mas ele se define como fér côud.",
+     "mostra": null
+    },
+    {
+     "texto": "O código está à vista e você pode instalar onde quiser. Usar na sua empresa ou em projetos pessoais, tudo bem.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Mas o uso comercial tem limites: revender o próprio n8n como serviço, por exemplo, não está liberado. E alguns recursos exigem uma licença empresarial, paga.",
+     "falado": "Mas o uso comercial tem limites: revender o próprio ene oito ene como serviço, por exemplo, não está liberado. E alguns recursos exigem uma licença empresarial, paga.",
+     "mostra": null
+    },
+    {
+     "texto": "Vai montar um negócio em cima dele? Leia a licença antes.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha do n8n",
+   "falas": [
+    {
+     "texto": "Na ficha: o n8n existe desde 2019, é feito em TypeScript e tem mais de 61 mil forks, as cópias feitas por outras pessoas.",
+     "falado": "Na ficha: o ene oito ene existe desde 2019, é feito em Táip Scrípt e tem mais de 61 mil fórks, as cópias feitas por outras pessoas.",
+     "mostra": null
+    },
+    {
+     "texto": "E segue bem vivo: recebeu código novo um dia antes deste vídeo.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Curiosidade: n8n abrevia nodemation, de nó com automação: são oito letras entre o primeiro e o último n.",
+     "falado": "Curiosidade: ene oito ene abrevia nôudmêichon, de nó com automação: são oito letras entre o primeiro e o último ene.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "O que levar deste vídeo",
+   "itens": [
+    "Automação com IA montada com blocos",
+    "Fluxos fixos e agentes no mesmo lugar",
+    "Conversa com o Claude via MCP",
+    "Fair-code: leia a licença antes de vender"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o n8n liga seus apps com blocos e põe IA no meio do caminho.",
+     "falado": "Resumindo: o ene oito ene liga seus apps com blocos e põe I A no meio do caminho.",
+     "mostra": 0
+    },
+    {
+     "texto": "Faz fluxos fixos e agentes, e conversa com o Claude pelo MCP, nos dois sentidos.",
+     "falado": "Faz fluxos fixos e agentes, e conversa com o Cláude pelo M C P, nos dois sentidos.",
+     "mostra": 2
+    },
+    {
+     "texto": "E é fair-code: leia a licença antes de virar negócio.",
+     "falado": "E é fér côud: leia a licença antes de virar negócio.",
+     "mostra": 3
+    },
+    {
+     "texto": "Me conta nos comentários: que tarefa chata você entregaria para uma automação dessas?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã vem o ponytail, que faz o agente de IA pensar como o dev sênior mais preguiçoso da sala. Vale voltar. Até amanhã!",
+     "falado": "Amanhã vem o pôni têil, que faz o agente de I A pensar como o dev sênior mais preguiçoso da sala. Vale voltar. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Sua IA separando os e-mails URGENTES, sem programar? Dá para montar no n8n",
+  "gancho": "A IA lê o e-mail e avisa se é urgente",
+  "itens": [
+   "Chegou e-mail: o fluxo começa sozinho",
+   "A IA resume e diz se é urgente",
+   "Urgente? A equipe é avisada no chat"
+  ],
+  "falas": [
+   {
+    "texto": "E se a IA lesse seus e-mails e só te chamasse quando fosse urgente?",
+    "falado": "E se a I A lesse seus e-mails e só te chamasse quando fosse urgente?",
+    "mostra": null
+   },
+   {
+    "texto": "Dá para montar isso no n8n, com 213 mil estrelas no GitHub, ligando blocos. O primeiro espera chegar um e-mail.",
+    "falado": "Dá para montar isso no ene oito ene, com 213 mil estrelas no GitHub, ligando blocos. O primeiro espera chegar um e-mail.",
+    "mostra": null
+   },
+   {
+    "texto": "O segundo entrega a mensagem para uma IA, que resume em duas linhas e diz se é urgente.",
+    "falado": "O segundo entrega a mensagem para uma I A, que resume em duas linhas e diz se é urgente.",
+    "mostra": null
+   },
+   {
+    "texto": "O terceiro avisa sua equipe no chat. Tudo sem escrever código, no seu servidor ou na nuvem.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com instalação e cuidados, já está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 11,
+ "rank": 11,
+ "total_fila": 375,
+ "dados": {
+  "nome": "n8n-io/n8n",
+  "descricao": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+  "estrelas": 213240,
+  "forks": 61757,
+  "linguagem": "TypeScript",
+  "licenca": "outra",
+  "topicos": [
+   "ai",
+   "apis",
+   "automation",
+   "cli",
+   "data-flow",
+   "development",
+   "integration-framework",
+   "integrations",
+   "ipaas",
+   "low-code",
+   "low-code-platform",
+   "mcp",
+   "mcp-client",
+   "mcp-server",
+   "n8n",
+   "no-code",
+   "self-hosted",
+   "typescript",
+   "workflow",
+   "workflow-automation"
+  ],
+  "homepage": "https://n8n.io",
+  "criado_em": "2019-06-22",
+  "ultimo_push": "2026-12-06",
+  "url": "https://github.com/n8n-io/n8n"
+ },
+ "proximo": "DietrichGebert/ponytail",
+ "gerado_em": "2026-12-07",
+ "palavras": 706
+}
