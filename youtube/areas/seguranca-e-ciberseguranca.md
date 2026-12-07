@@ -1,6 +1,15 @@
 # 🎬 Segurança e cibersegurança
 
-5 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+6 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Web agêntica: como proteger o WebMCP](https://youtu.be/2qkPF8EAMgo)
+**Chrome for Developers** · 11 min · 🇺🇸 inglês · intermediário · 788 views
+
+Sessão do time do Chrome sobre a arquitetura de segurança do WebMCP e dos agentes que rodam no navegador, explorando o modelo de ameaças que surge com eles.
+
+**Por que assistir:** Ajuda quem vai expor ferramentas do site para agentes a pensar nos riscos desde o começo.
+
+---
 
 ### [BLA: protegendo apps contra engenharia reversa feita por agentes de IA](https://youtu.be/2dT6H0qyCk4)
 **Better Stack** · 05/12/2026 · 🇺🇸 inglês · intermediário · 19 mil views

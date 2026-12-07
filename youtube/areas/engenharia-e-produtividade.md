@@ -1,6 +1,17 @@
 # 🎬 Engenharia e produtividade
 
-38 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+39 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Goose: agente de código open source em Rust](https://youtu.be/5W7cqjtm-9Q)
+**Repo_AI_Review** · 10 min · 🇺🇸 inglês · iniciante · 161 views
+
+Apresenta o Goose, agente de código em Rust com cerca de 57 mil estrelas, destacando a inferência local dentro do próprio processo, sem servidor de LLM separado, e o suporte a mais de 85 provedores de IA, além de uma ressalva.
+
+**Por que assistir:** Visão rápida de um agente de código open source que roda modelos locais sem infraestrutura extra.
+
+Repositório relacionado: [aaif-goose/goose](https://github.com/aaif-goose/goose)
+
+---
 
 ### [fast-anything: o Claude Code reescreve em Rust só as funções lentas](https://youtu.be/8vDXQzRgLkE)
 **Matheus Battisti - Hora de Codar** · 05/12/2026 · 🇧🇷 português · intermediário · 248 views

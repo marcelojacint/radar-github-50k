@@ -1,6 +1,6 @@
 # 🎬 Banco de dados e dados
 
-8 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+8 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
 
 ### [O time de dados agora fornece contexto para a IA — George Fraser (Fivetran)](https://youtu.be/jluFLznjXSo)
 **AI Engineer** · 05/12/2026 · 🇺🇸 inglês · intermediário · 10 mil views

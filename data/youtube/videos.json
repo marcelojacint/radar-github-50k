@@ -148,6 +148,27 @@
   "url": "https://youtu.be/1WPump3Eob8",
   "views": 3639
  },
+ "2TwuLCiaczA": {
+  "area": "Arquitetura de software",
+  "canal": "Java Techie",
+  "canal_id": "UCORuRdpN2QTCKnsuEaeK-kQ",
+  "duracao_s": null,
+  "entrada": "2026-12-07",
+  "fontes": [
+   "canal Java Techie"
+  ],
+  "id": "2TwuLCiaczA",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Acelera a documentação de system design sem desenhar e ligar cada componente à mão.",
+  "publicado": "2026-12-05",
+  "repo": "",
+  "resumo": "Usa o Draw.io MCP com o Claude Desktop para criar diagramas de arquitetura, de sequência e de banco de dados a partir de prompts em linguagem natural, gerando diagramas editáveis direto no Draw.io.",
+  "titulo": "🚀 AI System Design Made Easy | Draw.io MCP in Action",
+  "titulo_pt": "Draw.io MCP: diagramas de arquitetura gerados com IA",
+  "url": "https://youtu.be/2TwuLCiaczA",
+  "views": 4975
+ },
  "2boMhoLHsn8": {
   "area": "Backend e APIs",
   "canal": "Matheus Battisti - Hora de Codar",
@@ -189,6 +210,27 @@
   "titulo_pt": "BLA: protegendo apps contra engenharia reversa feita por agentes de IA",
   "url": "https://youtu.be/2dT6H0qyCk4",
   "views": 19245
+ },
+ "2qkPF8EAMgo": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Chrome for Developers",
+  "canal_id": "UCnUYZLuoy1rq1aVMwx4aTzw",
+  "duracao_s": 680,
+  "entrada": "2026-12-07",
+  "fontes": [
+   "busca \"chrome devtools mcp\" (repo ChromeDevTools/chrome-devtools-mcp)"
+  ],
+  "id": "2qkPF8EAMgo",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda quem vai expor ferramentas do site para agentes a pensar nos riscos desde o começo.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Sessão do time do Chrome sobre a arquitetura de segurança do WebMCP e dos agentes que rodam no navegador, explorando o modelo de ameaças que surge com eles.",
+  "titulo": "The agentic web: Securing WebMCP",
+  "titulo_pt": "Web agêntica: como proteger o WebMCP",
+  "url": "https://youtu.be/2qkPF8EAMgo",
+  "views": 788
  },
  "366n1_4WQ9s": {
   "area": "Engenharia e produtividade",
@@ -252,6 +294,27 @@
   "titulo_pt": "Como ampliar a memória do Hermes Agent",
   "url": "https://youtu.be/55tlVUHNdFs",
   "views": 8177
+ },
+ "5W7cqjtm-9Q": {
+  "area": "Engenharia e produtividade",
+  "canal": "Repo_AI_Review",
+  "canal_id": "UCnPs7o5pAnM18rJU8jVffSg",
+  "duracao_s": 574,
+  "entrada": "2026-12-07",
+  "fontes": [
+   "busca \"goose ai agent\" (repo aaif-goose/goose)"
+  ],
+  "id": "5W7cqjtm-9Q",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Visão rápida de um agente de código open source que roda modelos locais sem infraestrutura extra.",
+  "publicado": null,
+  "repo": "aaif-goose/goose",
+  "resumo": "Apresenta o Goose, agente de código em Rust com cerca de 57 mil estrelas, destacando a inferência local dentro do próprio processo, sem servidor de LLM separado, e o suporte a mais de 85 provedores de IA, além de uma ressalva.",
+  "titulo": "Goose: 57K Stars Insane Rust AI Coding Agent [2026]",
+  "titulo_pt": "Goose: agente de código open source em Rust",
+  "url": "https://youtu.be/5W7cqjtm-9Q",
+  "views": 161
  },
  "5hhlNHRVxB4": {
   "area": "Banco de dados e dados",
@@ -948,6 +1011,27 @@
   "url": "https://youtu.be/MsIAIIO_5GU",
   "views": 27145
  },
+ "NXzfIRNUa3I": {
+  "area": "Frontend",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-07",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "NXzfIRNUa3I",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra em português, na prática, quanto o pacote melhora o frontend gerado por agentes de código.",
+  "publicado": "2026-12-06",
+  "repo": "GoogleChrome/modern-web-guidance",
+  "resumo": "Faz o mesmo pedido no Claude Code com e sem o Modern Web Guidance, compara os dois sites num placar, mostra a instalação para o Claude Code e outros agentes e usa o pacote para modernizar um sistema que já existia.",
+  "titulo": "O Google MUDOU o jeito de criar sites com IA (Modern Web Guidance)",
+  "titulo_pt": "Modern Web Guidance: o pacote do Google que orienta agentes a usar a web moderna",
+  "url": "https://youtu.be/NXzfIRNUa3I",
+  "views": 1379
+ },
  "QCR7WXzQRN0": {
   "area": "Testes e QA",
   "canal": "Java Techie",
@@ -969,6 +1053,27 @@
   "titulo_pt": "Playwright MCP explicado: automatize o navegador com IA",
   "url": "https://youtu.be/QCR7WXzQRN0",
   "views": 12193
+ },
+ "QMtY2ZVLyUY": {
+  "area": "Arquitetura de software",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-07",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "QMtY2ZVLyUY",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ajuda a entender onde agentes se perdem em tarefas longas e como verificação, feedback e traces de produção moldam o harness.",
+  "publicado": "2026-12-05",
+  "repo": "",
+  "resumo": "Yacine Mahdid mapeia oito padrões de agentes em gestão de contexto, memória, ferramentas de código, sandboxes e orquestração, e liga a pesquisa a casos industriais como orçamentos, dados de manufatura e edição de vídeo.",
+  "titulo": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
+  "titulo_pt": "Formatos de agentes: de tarefas longas a sistemas abertos",
+  "url": "https://youtu.be/QMtY2ZVLyUY",
+  "views": 15608
  },
  "Sj6tz0lZNm8": {
   "area": "Arquitetura de software",
@@ -1013,6 +1118,27 @@
   "titulo_pt": "MCP para designers: 5 servidores que valem a configuração",
   "url": "https://youtu.be/SmH53h0IJr0",
   "views": 1523
+ },
+ "TmtNq5pELvk": {
+  "area": "Backend e APIs",
+  "canal": "IBM Technology",
+  "canal_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+  "duracao_s": 444,
+  "entrada": "2026-12-07",
+  "fontes": [
+   "busca \"ai coding agent\""
+  ],
+  "id": "TmtNq5pELvk",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Explicação curta para quem quer cortar custo e latência de LLMs escolhendo o modelo pelo tipo de tarefa.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Explica o roteamento semântico, que escolhe o modelo para cada pedido levando em conta raciocínio, segurança e respostas em cache, e acompanha esse roteamento dentro de um agente de código.",
+  "titulo": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+  "titulo_pt": "Roteamento semântico: escolhendo o modelo certo para cada pedido do agente",
+  "url": "https://youtu.be/TmtNq5pELvk",
+  "views": 18738
  },
  "Tujwm2CRCd0": {
   "area": "Arquitetura de software",
@@ -1118,6 +1244,27 @@
   "titulo_pt": "RAG avançado: da busca híbrida ao reranking",
   "url": "https://youtu.be/UrqpEhTr8Ow",
   "views": 4388
+ },
+ "V549brOY5ow": {
+  "area": "Testes e QA",
+  "canal": "Warp",
+  "canal_id": "UCKONdcQCTP3aozARj1ntKhw",
+  "duracao_s": 3354,
+  "entrada": "2026-12-07",
+  "fontes": [
+   "busca \"warp terminal agents\" (repo warpdotdev/warp)"
+  ],
+  "id": "V549brOY5ow",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Apresenta uma forma mais rigorosa de validar código gerado por IA, além dos testes tradicionais.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Sessão de quase uma hora no canal da Warp que explica como combinar verificação formal com agentes de código, aproveitando a paciência dos agentes para encontrar bugs.",
+  "titulo": "Formal verification for coding agents, explained",
+  "titulo_pt": "Verificação formal para agentes de código",
+  "url": "https://youtu.be/V549brOY5ow",
+  "views": 7450
  },
  "VL5UchzbXyA": {
   "area": "Arquitetura de software",
@@ -1375,6 +1522,27 @@
   "titulo_pt": "songe: o agente de código aprende com as suas correções",
   "url": "https://youtu.be/_slIAc-CU60",
   "views": 15566
+ },
+ "a6PmeNeV3xU": {
+  "area": "Backend e APIs",
+  "canal": "Rasmus Wulff Jensen",
+  "canal_id": "UClmT_VztthYxP4MaD2fpHLw",
+  "duracao_s": 1878,
+  "entrada": "2026-12-07",
+  "fontes": [
+   "busca \"microsoft agent framework\""
+  ],
+  "id": "a6PmeNeV3xU",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Poupa tempo de quem vai montar agentes em .NET e não sabe por onde começar entre tantos pacotes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Percorre todos os pacotes NuGet do Microsoft Agent Framework e explica o que cada um faz e quais um projeto C# precisa, começando pelo núcleo.",
+  "titulo": "A walkthrough of the all MAF NuGet Packages (what to use when)",
+  "titulo_pt": "Microsoft Agent Framework: qual pacote NuGet usar em cada caso",
+  "url": "https://youtu.be/a6PmeNeV3xU",
+  "views": 539
  },
  "aIVP6vIKU3U": {
   "area": "Engenharia e produtividade",
@@ -1717,6 +1885,27 @@
   "url": "https://youtu.be/kx6314HoVPI",
   "views": 32804
  },
+ "lOqIh3iZy6U": {
+  "area": "DevOps e infraestrutura",
+  "canal": "NetworkChuck",
+  "canal_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+  "duracao_s": null,
+  "entrada": "2026-12-07",
+  "fontes": [
+   "canal NetworkChuck"
+  ],
+  "id": "lOqIh3iZy6U",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra um jeito simples de dar autonomia a agentes de código sem expor a sua máquina.",
+  "publicado": "2026-12-05",
+  "repo": "",
+  "resumo": "Instala o Docker Sandboxes, cria a primeira sandbox com o Claude Code rodando dentro e explica por que o Docker escolheu uma máquina virtual em vez de um contêiner: cada sandbox tem kernel, sistema de arquivos e Docker próprios.",
+  "titulo": "Docker made a VM?? (Docker Sandboxes)",
+  "titulo_pt": "Docker Sandboxes: uma microVM isolada para o seu agente de IA",
+  "url": "https://youtu.be/lOqIh3iZy6U",
+  "views": 214145
+ },
  "lpfenT47boI": {
   "area": "Arquitetura de software",
   "canal": "LangChain",
@@ -1971,6 +2160,27 @@
   "titulo_pt": "Como revisar código gerado por IA em uma fábrica de software",
   "url": "https://youtu.be/tPkrKJ923aU",
   "views": 5763
+ },
+ "u9r8tN5r5WQ": {
+  "area": "Arquitetura de software",
+  "canal": "Philipp Lackner",
+  "canal_id": "UCKNTZMRHPLXfqlbdOI7mCkg",
+  "duracao_s": 4589,
+  "entrada": "2026-12-07",
+  "fontes": [
+   "busca \"spec driven development ai\""
+  ],
+  "id": "u9r8tN5r5WQ",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra, num projeto acompanhado do começo à entrega, como conceitos de arquitetura ajudam a guiar agentes de código.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Terceiro episódio da série em que Philipp Lackner desenvolve e publica um app, agora defendendo o Domain-Driven Design como a peça que falta no fluxo de trabalho com IA.",
+  "titulo": "Why DDD is the missing piece in your AI workflow - Watch me ship an app #3",
+  "titulo_pt": "DDD como a peça que falta no fluxo de trabalho com IA",
+  "url": "https://youtu.be/u9r8tN5r5WQ",
+  "views": 1649
  },
  "uzf5HXtZUEc": {
   "area": "Frontend",

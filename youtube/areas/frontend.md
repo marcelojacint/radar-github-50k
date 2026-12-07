@@ -1,6 +1,17 @@
 # 🎬 Frontend
 
-3 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+4 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [Modern Web Guidance: o pacote do Google que orienta agentes a usar a web moderna](https://youtu.be/NXzfIRNUa3I)
+**Matheus Battisti - Hora de Codar** · 06/12/2026 · 🇧🇷 português · intermediário · 1 mil views
+
+Faz o mesmo pedido no Claude Code com e sem o Modern Web Guidance, compara os dois sites num placar, mostra a instalação para o Claude Code e outros agentes e usa o pacote para modernizar um sistema que já existia.
+
+**Por que assistir:** Mostra em português, na prática, quanto o pacote melhora o frontend gerado por agentes de código.
+
+Repositório relacionado: [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)
+
+---
 
 ### [Chrome DevTools MCP: agentes de IA depurando aplicações web](https://youtu.be/pQsPvq-UEGk)
 **Java Techie** · 13 min · 🇺🇸 inglês · intermediário · 11 mil views

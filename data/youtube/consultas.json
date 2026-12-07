@@ -1,5 +1,9 @@
 {
  "repos": {
+  "Aider-AI/aider": {
+   "busca": "aider ai coding",
+   "desde": "2026-12-07"
+  },
   "BerriAI/litellm": {
    "busca": "litellm tutorial",
    "desde": "2026-12-05"
@@ -32,6 +36,10 @@
    "busca": "openmanus tutorial",
    "desde": "2026-12-06"
   },
+  "GokuMohandas/Made-With-ML": {
+   "busca": "Made With ML",
+   "desde": "2026-12-07"
+  },
   "Graphify-Labs/graphify": {
    "busca": "graphify claude code",
    "desde": "2026-11-28"
@@ -40,9 +48,21 @@
    "busca": "cli anything hkuds",
    "desde": "2026-12-03"
   },
+  "HKUDS/nanobot": {
+   "busca": "HKUDS nanobot agent",
+   "desde": "2026-12-07"
+  },
   "JuliusBrussee/caveman": {
    "busca": "caveman claude code",
    "desde": "2026-11-29"
+  },
+  "KeygraphHQ/shannon": {
+   "busca": "shannon ai pentester",
+   "desde": "2026-12-07"
+  },
+  "Kong/kong": {
+   "busca": "kong ai gateway",
+   "desde": "2026-12-07"
   },
   "Leonxlnx/taste-skill": {
    "busca": "taste skill claude",
@@ -76,6 +96,10 @@
    "busca": "paddleocr tutorial",
    "desde": "2026-11-30"
   },
+  "QuantumNous/new-api": {
+   "busca": "new-api QuantumNous gateway",
+   "desde": "2026-12-07"
+  },
   "Shubhamsaboo/awesome-llm-apps": {
    "busca": "awesome llm apps",
    "desde": "2026-11-29"
@@ -107,6 +131,10 @@
   "affaan-m/ECC": {
    "busca": "everything claude code",
    "desde": "2026-11-27"
+  },
+  "agno-agi/agno": {
+   "busca": "agno agents tutorial",
+   "desde": "2026-12-07"
   },
   "alibaba/open-code-review": {
    "busca": "alibaba open code review",
@@ -184,6 +212,10 @@
    "busca": "dair-ai prompt engineering guide",
    "desde": "2026-12-02"
   },
+  "danielmiessler/Fabric": {
+   "busca": "fabric daniel miessler",
+   "desde": "2026-12-07"
+  },
   "deepseek-ai/deepseek-harness": {
    "busca": "deepseek harness",
    "desde": "2026-11-27"
@@ -228,6 +260,10 @@
    "busca": "gemini cli",
    "desde": "2026-11-30"
   },
+  "gradio-app/gradio": {
+   "busca": "gradio tutorial",
+   "desde": "2026-12-07"
+  },
   "headroomlabs-ai/headroom": {
    "busca": "headroom context compression",
    "desde": "2026-12-01"
@@ -263,6 +299,10 @@
   "langgenius/dify": {
    "busca": "dify ai tutorial",
    "desde": "2026-11-28"
+  },
+  "lyogavin/airllm": {
+   "busca": "AirLLM tutorial",
+   "desde": "2026-12-07"
   },
   "mattpocock/skills": {
    "busca": "matt pocock skills",
@@ -303,6 +343,10 @@
   "msitarzewski/agency-agents": {
    "busca": "agency agents claude code",
    "desde": "2026-11-28"
+  },
+  "mudler/LocalAI": {
+   "busca": "LocalAI tutorial",
+   "desde": "2026-12-07"
   },
   "multica-ai/andrej-karpathy-skills": {
    "busca": "karpathy claude.md",
@@ -408,6 +452,10 @@
    "busca": "build claude code from scratch",
    "desde": "2026-12-01"
   },
+  "sickn33/agentic-awesome-skills": {
+   "busca": "agentic awesome skills",
+   "desde": "2026-12-07"
+  },
   "stablyai/orca": {
    "busca": "stably orca agents",
    "desde": "2026-11-29"
@@ -456,6 +504,10 @@
    "busca": "warp terminal agents",
    "desde": "2026-12-03"
   },
+  "wshobson/agents": {
+   "busca": "wshobson agents claude code",
+   "desde": "2026-12-07"
+  },
   "zylon-ai/private-gpt": {
    "busca": "privategpt tutorial",
    "desde": "2026-12-06"
@@ -496,6 +548,8 @@
   "karpathy/nanochat",
   "hesreallyhim/awesome-claude-code",
   "ggml-org/whisper.cpp",
-  "VoltAgent/awesome-openclaw-skills"
+  "VoltAgent/awesome-openclaw-skills",
+  "ray-project/ray",
+  "deepspeedai/DeepSpeed"
  ]
 }

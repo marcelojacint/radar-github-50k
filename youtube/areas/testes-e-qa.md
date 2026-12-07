@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-10 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+11 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Verificação formal para agentes de código](https://youtu.be/V549brOY5ow)
+**Warp** · 56 min · 🇺🇸 inglês · avançado · 7 mil views
+
+Sessão de quase uma hora no canal da Warp que explica como combinar verificação formal com agentes de código, aproveitando a paciência dos agentes para encontrar bugs.
+
+**Por que assistir:** Apresenta uma forma mais rigorosa de validar código gerado por IA, além dos testes tradicionais.
+
+---
 
 ### [Como revisar código escrito por IA sem ler cada linha](https://youtu.be/p14xi3Ea3rA)
 **Rob Conery** · 17 min · 🇺🇸 inglês · intermediário · 336 views

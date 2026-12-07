@@ -1,6 +1,24 @@
 # 🎬 Backend e APIs
 
-12 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+14 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Roteamento semântico: escolhendo o modelo certo para cada pedido do agente](https://youtu.be/TmtNq5pELvk)
+**IBM Technology** · 7 min · 🇺🇸 inglês · iniciante · 19 mil views
+
+Explica o roteamento semântico, que escolhe o modelo para cada pedido levando em conta raciocínio, segurança e respostas em cache, e acompanha esse roteamento dentro de um agente de código.
+
+**Por que assistir:** Explicação curta para quem quer cortar custo e latência de LLMs escolhendo o modelo pelo tipo de tarefa.
+
+---
+
+### [Microsoft Agent Framework: qual pacote NuGet usar em cada caso](https://youtu.be/a6PmeNeV3xU)
+**Rasmus Wulff Jensen** · 31 min · 🇺🇸 inglês · intermediário · 539 views
+
+Percorre todos os pacotes NuGet do Microsoft Agent Framework e explica o que cada um faz e quais um projeto C# precisa, começando pelo núcleo.
+
+**Por que assistir:** Poupa tempo de quem vai montar agentes em .NET e não sabe por onde começar entre tantos pacotes.
+
+---
 
 ### [Criando um servidor MCP em Python com FastMCP](https://youtu.be/armUKCS14DY)
 **Balaji Chippada** · 49 min · 🇺🇸 inglês · intermediário · 2 mil views

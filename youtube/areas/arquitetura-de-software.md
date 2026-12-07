@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-13 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+16 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [DDD como a peça que falta no fluxo de trabalho com IA](https://youtu.be/u9r8tN5r5WQ)
+**Philipp Lackner** · 1h16 · 🇺🇸 inglês · intermediário · 2 mil views
+
+Terceiro episódio da série em que Philipp Lackner desenvolve e publica um app, agora defendendo o Domain-Driven Design como a peça que falta no fluxo de trabalho com IA.
+
+**Por que assistir:** Mostra, num projeto acompanhado do começo à entrega, como conceitos de arquitetura ajudam a guiar agentes de código.
+
+---
 
 ### [Multiagente ou agente único: qual escolher](https://youtu.be/VL5UchzbXyA)
 **Sandeco** · 21 min · 🇧🇷 português · intermediário · 9 mil views
@@ -8,6 +17,24 @@
 Discute a arquitetura de agentes e compara sistemas com vários agentes e com um único agente para times de engenharia e desenvolvimento.
 
 **Por que assistir:** Ajuda a decidir, em português, quando vale a complexidade de vários agentes.
+
+---
+
+### [Draw.io MCP: diagramas de arquitetura gerados com IA](https://youtu.be/2TwuLCiaczA)
+**Java Techie** · 05/12/2026 · 🇺🇸 inglês · iniciante · 5 mil views
+
+Usa o Draw.io MCP com o Claude Desktop para criar diagramas de arquitetura, de sequência e de banco de dados a partir de prompts em linguagem natural, gerando diagramas editáveis direto no Draw.io.
+
+**Por que assistir:** Acelera a documentação de system design sem desenhar e ligar cada componente à mão.
+
+---
+
+### [Formatos de agentes: de tarefas longas a sistemas abertos](https://youtu.be/QMtY2ZVLyUY)
+**AI Engineer** · 05/12/2026 · 🇺🇸 inglês · avançado · 16 mil views
+
+Yacine Mahdid mapeia oito padrões de agentes em gestão de contexto, memória, ferramentas de código, sandboxes e orquestração, e liga a pesquisa a casos industriais como orçamentos, dados de manufatura e edição de vídeo.
+
+**Por que assistir:** Ajuda a entender onde agentes se perdem em tarefas longas e como verificação, feedback e traces de produção moldam o harness.
 
 ---
 

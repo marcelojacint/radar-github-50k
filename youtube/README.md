@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**100 vídeos** no catálogo · atualizado em 06/12/2026 · 28 canais seguidos
+**110 vídeos** no catálogo · atualizado em 07/12/2026 · 30 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 13 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 38 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 16 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 39 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 4 vídeo(s)
-- [Frontend](areas/frontend.md) — 3 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 12 vídeo(s)
+- [Frontend](areas/frontend.md) — 4 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 14 vídeo(s)
 - [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 8 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 5 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 10 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 7 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 6 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 11 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 8 vídeo(s)
 
 ## Últimos que entraram
+
+### [Web agêntica: como proteger o WebMCP](https://youtu.be/2qkPF8EAMgo)
+**Chrome for Developers** · 11 min · 🇺🇸 inglês · intermediário · 788 views
+
+Sessão do time do Chrome sobre a arquitetura de segurança do WebMCP e dos agentes que rodam no navegador, explorando o modelo de ameaças que surge com eles.
+
+**Por que assistir:** Ajuda quem vai expor ferramentas do site para agentes a pensar nos riscos desde o começo.
+
+Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [Goose: agente de código open source em Rust](https://youtu.be/5W7cqjtm-9Q)
+**Repo_AI_Review** · 10 min · 🇺🇸 inglês · iniciante · 161 views
+
+Apresenta o Goose, agente de código em Rust com cerca de 57 mil estrelas, destacando a inferência local dentro do próprio processo, sem servidor de LLM separado, e o suporte a mais de 85 provedores de IA, além de uma ressalva.
+
+**Por que assistir:** Visão rápida de um agente de código open source que roda modelos locais sem infraestrutura extra.
+
+Repositório relacionado: [aaif-goose/goose](https://github.com/aaif-goose/goose) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Roteamento semântico: escolhendo o modelo certo para cada pedido do agente](https://youtu.be/TmtNq5pELvk)
+**IBM Technology** · 7 min · 🇺🇸 inglês · iniciante · 19 mil views
+
+Explica o roteamento semântico, que escolhe o modelo para cada pedido levando em conta raciocínio, segurança e respostas em cache, e acompanha esse roteamento dentro de um agente de código.
+
+**Por que assistir:** Explicação curta para quem quer cortar custo e latência de LLMs escolhendo o modelo pelo tipo de tarefa.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Verificação formal para agentes de código](https://youtu.be/V549brOY5ow)
+**Warp** · 56 min · 🇺🇸 inglês · avançado · 7 mil views
+
+Sessão de quase uma hora no canal da Warp que explica como combinar verificação formal com agentes de código, aproveitando a paciência dos agentes para encontrar bugs.
+
+**Por que assistir:** Apresenta uma forma mais rigorosa de validar código gerado por IA, além dos testes tradicionais.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Microsoft Agent Framework: qual pacote NuGet usar em cada caso](https://youtu.be/a6PmeNeV3xU)
+**Rasmus Wulff Jensen** · 31 min · 🇺🇸 inglês · intermediário · 539 views
+
+Percorre todos os pacotes NuGet do Microsoft Agent Framework e explica o que cada um faz e quais um projeto C# precisa, começando pelo núcleo.
+
+**Por que assistir:** Poupa tempo de quem vai montar agentes em .NET e não sabe por onde começar entre tantos pacotes.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [DDD como a peça que falta no fluxo de trabalho com IA](https://youtu.be/u9r8tN5r5WQ)
+**Philipp Lackner** · 1h16 · 🇺🇸 inglês · intermediário · 2 mil views
+
+Terceiro episódio da série em que Philipp Lackner desenvolve e publica um app, agora defendendo o Domain-Driven Design como a peça que falta no fluxo de trabalho com IA.
+
+**Por que assistir:** Mostra, num projeto acompanhado do começo à entrega, como conceitos de arquitetura ajudam a guiar agentes de código.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Modern Web Guidance: o pacote do Google que orienta agentes a usar a web moderna](https://youtu.be/NXzfIRNUa3I)
+**Matheus Battisti - Hora de Codar** · 06/12/2026 · 🇧🇷 português · intermediário · 1 mil views
+
+Faz o mesmo pedido no Claude Code com e sem o Modern Web Guidance, compara os dois sites num placar, mostra a instalação para o Claude Code e outros agentes e usa o pacote para modernizar um sistema que já existia.
+
+**Por que assistir:** Mostra em português, na prática, quanto o pacote melhora o frontend gerado por agentes de código.
+
+Repositório relacionado: [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) · Área: [Frontend](areas/frontend.md)
+
+---
+
+### [Draw.io MCP: diagramas de arquitetura gerados com IA](https://youtu.be/2TwuLCiaczA)
+**Java Techie** · 05/12/2026 · 🇺🇸 inglês · iniciante · 5 mil views
+
+Usa o Draw.io MCP com o Claude Desktop para criar diagramas de arquitetura, de sequência e de banco de dados a partir de prompts em linguagem natural, gerando diagramas editáveis direto no Draw.io.
+
+**Por que assistir:** Acelera a documentação de system design sem desenhar e ligar cada componente à mão.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Formatos de agentes: de tarefas longas a sistemas abertos](https://youtu.be/QMtY2ZVLyUY)
+**AI Engineer** · 05/12/2026 · 🇺🇸 inglês · avançado · 16 mil views
+
+Yacine Mahdid mapeia oito padrões de agentes em gestão de contexto, memória, ferramentas de código, sandboxes e orquestração, e liga a pesquisa a casos industriais como orçamentos, dados de manufatura e edição de vídeo.
+
+**Por que assistir:** Ajuda a entender onde agentes se perdem em tarefas longas e como verificação, feedback e traces de produção moldam o harness.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Docker Sandboxes: uma microVM isolada para o seu agente de IA](https://youtu.be/lOqIh3iZy6U)
+**NetworkChuck** · 05/12/2026 · 🇺🇸 inglês · iniciante · 214 mil views
+
+Instala o Docker Sandboxes, cria a primeira sandbox com o Claude Code rodando dentro e explica por que o Docker escolheu uma máquina virtual em vez de um contêiner: cada sandbox tem kernel, sistema de arquivos e Docker próprios.
+
+**Por que assistir:** Mostra um jeito simples de dar autonomia a agentes de código sem expor a sua máquina.
+
+Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
 
 ### [Multiagente ou agente único: qual escolher](https://youtu.be/VL5UchzbXyA)
 **Sandeco** · 21 min · 🇧🇷 português · intermediário · 9 mil views
@@ -237,116 +347,6 @@ Eric resume as grandes ideias do livro Designing Data-Intensive Applications, de
 **Por que assistir:** Revisão rápida dos fundamentos de design de sistemas, a parte das decisões que continua sendo sua mesmo com a IA escrevendo o código.
 
 Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [OpenClaw com Hannes Rudolph no Open Source Friday](https://youtu.be/I6ceGEW5Gu0)
-**GitHub** · 1h03 · 🇺🇸 inglês · intermediário · 4 mil views
-
-No canal do GitHub, Hannes Rudolph fala sobre o OpenClaw, assistente de IA local e open source, e responde perguntas do público sobre assistentes de IA.
-
-**Por que assistir:** Boa fonte para entender o OpenClaw contado por quem trabalha no projeto.
-
-Repositório relacionado: [openclaw/openclaw](https://github.com/openclaw/openclaw) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Arquitetura de backend: de um servidor a agentes de IA](https://youtu.be/_I07DBZNUNM)
-**Anton Putra** · 1h20 · 🇺🇸 inglês · intermediário · 9 mil views
-
-Explica a arquitetura de backend passo a passo: um único servidor cresce até virar um backend completo, e cada componente entra para resolver uma falha real, até chegar aos agentes de IA.
-
-**Por que assistir:** Mostra por que cada peça de um backend existe, o que ajuda a desenhar sistemas que vão receber agentes.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [DeepSeek Harness com OpenRouter: tutorial completo](https://youtu.be/b6iiw7qo5dk)
-**Tech2AI** · 18 min · 🇺🇸 inglês · iniciante · 826 views
-
-Tutorial que instala o DeepSeek Harness, agente de código no estilo do Claude Code, e o conecta a modelos gratuitos pelo OpenRouter.
-
-**Por que assistir:** Caminho rápido para testar um agente de código no terminal sem pagar assinatura.
-
-Repositório relacionado: [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Strix: pentest autônomo com IA open source na prática](https://youtu.be/dYtydVLu3fw)
-**Cybersegurançanapratica** · 21 min · 🇧🇷 português · intermediário · 10 mil views
-
-Aula prática com o Strix, ferramenta open source em que agentes de IA procuram vulnerabilidades por conta própria, escrevem o exploit e comprovam que ele funciona.
-
-**Por que assistir:** Mostra em português como um pentest automatizado com IA pode entrar na rotina de segurança de uma aplicação.
-
-Repositório relacionado: [usestrix/strix](https://github.com/usestrix/strix) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [Servidores MCP para iniciantes, com um servidor feito do zero em Python](https://youtu.be/hAHdf8aN4Yw)
-**Internet Made Coder** · 13 min · 🇺🇸 inglês · iniciante · 2 mil views
-
-Explica o que é o Model Context Protocol (MCP) e, no final, constrói um servidor MCP do zero em Python.
-
-**Por que assistir:** Introdução direta para quem quer expor as próprias ferramentas a agentes via MCP.
-
-Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Aider, OpenCode, Goose e Cline: comparação de agentes de código open source](https://youtu.be/k4eC6zjBupw)
-**Full Stack** · 15 min · 🇺🇸 inglês · intermediário · 917 views
-
-Compara quatro agentes de código open source em sete rodadas, entre elas instalação, uso com modelos locais e gestão de contexto.
-
-**Por que assistir:** Ajuda a escolher um agente open source por critérios práticos, não só pela popularidade.
-
-Repositório relacionado: [anomalyco/opencode](https://github.com/anomalyco/opencode) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Um LLM em 3 GPUs com vLLM e balanceador de carga em Python](https://youtu.be/sW6OhnnqKzA)
-**AI INFRA ACADEMY** · 8 min · 🇺🇸 inglês · intermediário · 2 mil views
-
-Sobe o mesmo modelo de linguagem em três GPUs como três servidores vLLM separados, coloca um balanceador de carga em Python na frente e testa o conjunto.
-
-**Por que assistir:** Exemplo direto de como escalar a inferência de um LLM próprio em produção sem depender de API externa.
-
-Repositório relacionado: [vllm-project/vllm](https://github.com/vllm-project/vllm) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Segurança de agentes de IA: prompt injection e guardrails (Stanford CS329Z)](https://youtu.be/svGRZtwuUs4)
-**Stanford Online** · 1h17 · 🇺🇸 inglês · avançado · 9 mil views
-
-Aula de Diyi Yang no curso CS329Z de Stanford sobre o que pode dar errado quando agentes de IA ganham acesso aos seus sistemas, com foco em prompt injection e guardrails.
-
-**Por que assistir:** Base conceitual sólida para quem vai dar ferramentas e permissões a agentes em produção.
-
-Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [RAG em 60 minutos: banco vetorial, Postgres e busca semântica](https://youtu.be/tJNroDId2Ks)
-**RoadsideCoder** · 1h01 · 🇺🇸 inglês · iniciante · 19 mil views
-
-Curso de RAG em uma hora que passa por banco de dados vetorial, Postgres e busca semântica.
-
-**Por que assistir:** Bom ponto de partida para montar o primeiro RAG com um banco de dados de verdade.
-
-Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [.NET e Aspire como cérebro de IA de um robô](https://youtu.be/zGwX09sGVK8)
-**dotnet** · 51 min · 🇺🇸 inglês · intermediário · 4 mil views
-
-Constrói o backend de IA de um robô StackChan em .NET, orquestrado pelo .NET Aspire, e conecta esse backend ao dispositivo.
-
-**Por que assistir:** Exemplo prático de como organizar um backend .NET com IA usando o Aspire.
-
-Área: [Backend e APIs](areas/backend-e-apis.md)
 
 ---
 

@@ -1,6 +1,15 @@
 # 🎬 DevOps e infraestrutura
 
-7 vídeo(s) · atualizado em 06/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+8 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Docker Sandboxes: uma microVM isolada para o seu agente de IA](https://youtu.be/lOqIh3iZy6U)
+**NetworkChuck** · 05/12/2026 · 🇺🇸 inglês · iniciante · 214 mil views
+
+Instala o Docker Sandboxes, cria a primeira sandbox com o Claude Code rodando dentro e explica por que o Docker escolheu uma máquina virtual em vez de um contêiner: cada sandbox tem kernel, sistema de arquivos e Docker próprios.
+
+**Por que assistir:** Mostra um jeito simples de dar autonomia a agentes de código sem expor a sua máquina.
+
+---
 
 ### [Um LLM em 3 GPUs com vLLM e balanceador de carga em Python](https://youtu.be/sW6OhnnqKzA)
 **AI INFRA ACADEMY** · 8 min · 🇺🇸 inglês · intermediário · 2 mil views
