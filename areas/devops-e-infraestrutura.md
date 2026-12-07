@@ -1,31 +1,31 @@
 # DevOps e infraestrutura — IA aplicada (repositórios 20 mil+ estrelas)
 
-Atualizado em 06/12/2026 · 6 de relevância alta · 51 de relevância média · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 07/12/2026 · 6 de relevância alta · 51 de relevância média · [voltar ao catálogo](../CATALOGO.md)
 
 ## Relevância alta
 
 | Repositório | ⭐ | Categoria | Como usar nesta área |
 |---|---|---|---|
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,3 mil | Modelos, inferência e gateways | Servir modelos abertos em produção com bom desempenho por GPU |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,4 mil | Modelos, inferência e gateways | Servir modelos abertos em produção com bom desempenho por GPU |
 | [Kong/kong](https://github.com/Kong/kong) | 44,5 mil | Modelos, inferência e gateways | Rodar como ingress no Kubernetes com políticas centralizadas |
 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39,5 mil | Modelos, inferência e gateways | Servir modelos abertos em GPUs com API compatível com OpenAI |
 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38,3 mil | Plataformas de IA e automação | Rastrear chamadas a LLMs e agentes em produção com custo e latência |
 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | 29,1 mil | Treino e frameworks de ML | Registrar e versionar modelos e acompanhar implantações (MLOps/LLMOps) |
-| [google/skills](https://github.com/google/skills) | 25,6 mil | Skills e configurações para agentes | Instalar as skills no agente para criar e operar recursos do Google Cloud com as práticas recomendadas |
+| [google/skills](https://github.com/google/skills) | 25,7 mil | Skills e configurações para agentes | Instalar as skills no agente para criar e operar recursos do Google Cloud com as práticas recomendadas |
 
 ## Relevância média
 
 | Repositório | ⭐ | Categoria | Como usar nesta área |
 |---|---|---|---|
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,2 mil | Plataformas de IA e automação | Automatizar rotinas operacionais e alertas |
-| [ollama/ollama](https://github.com/ollama/ollama) | 189,3 mil | Modelos, inferência e gateways | Servir modelos internos em servidores próprios |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 137,8 mil | Modelos, inferência e gateways | Rodar modelos em hardware modesto ou na borda |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,4 mil | Plataformas de IA e automação | Automatizar rotinas operacionais e alertas |
+| [ollama/ollama](https://github.com/ollama/ollama) | 189,4 mil | Modelos, inferência e gateways | Servir modelos internos em servidores próprios |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 138 mil | Modelos, inferência e gateways | Rodar modelos em hardware modesto ou na borda |
 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 95 mil | Agentes de código | Rodar agentes de manutenção em sandbox dentro da sua infraestrutura |
 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 92,6 mil | MCP, ferramentas e integrações | Integrar agentes a ferramentas internas de forma padronizada |
 | [warpdotdev/warp](https://github.com/warpdotdev/warp) | 66,2 mil | Agentes de código | Padronizar fluxos de comandos de deploy e diagnóstico para o time |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64,6 mil | Modelos, inferência e gateways | Monitorar custo e uso de IA por time ou cliente |
-| [aaif-goose/goose](https://github.com/aaif-goose/goose) | 57,3 mil | Frameworks de agentes e orquestração | Automatizar rotinas de ambiente e configuração |
-| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 54,4 mil | Gestão de agentes e produtividade | Padronizar onde e como os agentes rodam |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64,7 mil | Modelos, inferência e gateways | Monitorar custo e uso de IA por time ou cliente |
+| [aaif-goose/goose](https://github.com/aaif-goose/goose) | 57,4 mil | Frameworks de agentes e orquestração | Automatizar rotinas de ambiente e configuração |
+| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 54,6 mil | Gestão de agentes e produtividade | Padronizar onde e como os agentes rodam |
 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 53,1 mil | Modelos, inferência e gateways | Controlar gastos com IA por projeto |
 | [mudler/LocalAI](https://github.com/mudler/LocalAI) | 50,7 mil | Modelos, inferência e gateways | Rodar IA em servidores próprios sem GPU |
 | [GokuMohandas/Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) | 50,4 mil | Aprendizado de IA | Aprender práticas de MLOps: versionamento, deploy e monitoramento de modelos |
@@ -34,7 +34,7 @@ Atualizado em 06/12/2026 · 6 de relevância alta · 51 de relevância média ·
 | [milvus-io/milvus](https://github.com/milvus-io/milvus) | 46,8 mil | RAG e processamento de documentos | Implantar no Kubernetes quando o volume de vetores crescer |
 | [ray-project/ray](https://github.com/ray-project/ray) | 44,5 mil | Treino e frameworks de ML | Distribuir inferência e jobs de dados em um cluster com Ray Serve e Ray Data |
 | [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | 43,4 mil | Treino e frameworks de ML | Configurar treinos e ajustes finos distribuídos em várias GPUs |
-| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | 43 mil | Frameworks de agentes e orquestração | Rodar vários agentes de automação em um VPS pequeno |
+| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | 43,1 mil | Frameworks de agentes e orquestração | Rodar vários agentes de automação em um VPS pequeno |
 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | 42,9 mil | MCP, ferramentas e integrações | Reduzir o custo de infraestrutura de agentes que navegam em muitas páginas |
 | [hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI) | 41,4 mil | Treino e frameworks de ML | Distribuir o treino de modelos grandes em clusters de GPU |
 | [PostHog/posthog](https://github.com/PostHog/posthog) | 41,4 mil | Plataformas de IA e automação | Monitorar erros, logs e chamadas a LLMs em produção |
@@ -44,15 +44,15 @@ Atualizado em 06/12/2026 · 6 de relevância alta · 51 de relevância média ·
 | [jax-ml/jax](https://github.com/jax-ml/jax) | 36,7 mil | Treino e frameworks de ML | Treinar e escalar modelos em GPUs e TPUs com compilação JIT |
 | [qdrant/qdrant](https://github.com/qdrant/qdrant) | 35,9 mil | RAG e processamento de documentos | Rodar em contêiner ou cluster próprio com baixo consumo de recursos |
 | [github/github-mcp-server](https://github.com/github/github-mcp-server) | 35 mil | MCP, ferramentas e integrações | Investigar falhas do GitHub Actions pelo agente |
-| [trycua/cua](https://github.com/trycua/cua) | 34,4 mil | Frameworks de agentes e orquestração | Provisionar sandboxes macOS, Linux ou Windows descartáveis para agentes executarem tarefas com segurança |
+| [trycua/cua](https://github.com/trycua/cua) | 34,8 mil | Frameworks de agentes e orquestração | Provisionar sandboxes macOS, Linux ou Windows descartáveis para agentes executarem tarefas com segurança |
 | [TabbyML/tabby](https://github.com/TabbyML/tabby) | 33,9 mil | Agentes de código | Hospedar o servidor do assistente em GPU própria |
 | [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | 33,7 mil | RAG e processamento de documentos | Hospedar no próprio ambiente com Docker ou Kubernetes para manter os dados internos sob controle |
 | [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | 32,5 mil | Frameworks de agentes e orquestração | Monitorar e reprocessar execuções que falharam pela interface web |
 | [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | 31,5 mil | Treino e frameworks de ML | Escalar treinos de uma GPU para clusters distribuídos sem reescrever o código |
 | [modular/modular](https://github.com/modular/modular) | 30,3 mil | Modelos, inferência e gateways | Servir LLMs com endpoint compatível com a OpenAI usando o MAX |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 28,9 mil | Segurança com IA | Rodar o scanner no CI sempre que uma skill for adicionada ao repositório |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 28 mil | Segurança com IA | Integrar as avaliações ao pipeline de CI/CD |
-| [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | 27,8 mil | Modelos, inferência e gateways | Servir modelos DeepSeek em escala em clusters de GPU próprios |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 29 mil | Segurança com IA | Rodar o scanner no CI sempre que uma skill for adicionada ao repositório |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 28,1 mil | Segurança com IA | Integrar as avaliações ao pipeline de CI/CD |
+| [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | 27,9 mil | Modelos, inferência e gateways | Servir modelos DeepSeek em escala em clusters de GPU próprios |
 | [QwenLM/Qwen3](https://github.com/QwenLM/Qwen3) | 27,8 mil | Modelos, inferência e gateways | Hospedar um LLM próprio para cargas sensíveis a privacidade ou custo |
 | [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) | 26,8 mil | Modelos, inferência e gateways | Distribuir um modelo local como binário único para ambientes isolados |
 | [antirez/ds4](https://github.com/antirez/ds4) | 24,5 mil | Modelos, inferência e gateways | Testar a hospedagem local do DeepSeek 4 em GPUs próprias ou em Macs |
@@ -60,11 +60,11 @@ Atualizado em 06/12/2026 · 6 de relevância alta · 51 de relevância média ·
 | [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) | 23,5 mil | Modelos, inferência e gateways | Compilar e servir modelos abertos em hardware variado, inclusive dispositivos móveis |
 | [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | 23,2 mil | Segurança com IA | Padronizar a forma como os agentes rodam e acessam modelos na infraestrutura |
 | [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) | 22,8 mil | Gestão de agentes e produtividade | Gerenciar conexões SSH e arquivos remotos com apoio do assistente |
-| [livekit/livekit](https://github.com/livekit/livekit) | 22,5 mil | Plataformas de IA e automação | Operar o servidor de mídia próprio em vez de depender de serviço gerenciado |
+| [livekit/livekit](https://github.com/livekit/livekit) | 22,6 mil | Plataformas de IA e automação | Operar o servidor de mídia próprio em vez de depender de serviço gerenciado |
 | [ai-openshell/openshell](https://github.com/ai-openshell/openshell) | 22,3 mil | Segurança com IA | Padronizar o ambiente de execução de agentes em servidores e estações |
 | [NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production) | 22 mil | Aprendizado de IA | Seguir os tutoriais de deploy e observabilidade ao publicar o primeiro agente |
 | [onnx/onnx](https://github.com/onnx/onnx) | 21,8 mil | Treino e frameworks de ML | Exportar modelos para ONNX e servi-los com um runtime otimizado |
-| [experientiallabs/experiential](https://github.com/experientiallabs/experiential) | 21,4 mil | Modelos, inferência e gateways | Acompanhar custo e uso de modelos por rota e testar modelos mais baratos com o tráfego real |
+| [experientiallabs/experiential](https://github.com/experientiallabs/experiential) | 21,5 mil | Modelos, inferência e gateways | Acompanhar custo e uso de modelos por rota e testar modelos mais baratos com o tráfego real |
 | [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) | 21,1 mil | Aprendizado de IA | Pesquisar ferramentas de deploy e monitoramento de modelos por categoria |
+| [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | 20,6 mil | Frameworks de agentes e orquestração | Rodar agentes em máquinas da equipe com Ollama para tarefas internas que não podem mandar dados para fora. |
 | [openai/gpt-oss](https://github.com/openai/gpt-oss) | 20,6 mil | Modelos, inferência e gateways | Hospedar um modelo aberto para cargas que não podem sair da empresa |
-| [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | 20,5 mil | Frameworks de agentes e orquestração | Rodar agentes em máquinas da equipe com Ollama para tarefas internas que não podem mandar dados para fora. |
