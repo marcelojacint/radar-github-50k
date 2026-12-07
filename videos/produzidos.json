@@ -41,7 +41,7 @@
   "publicado_em": "2026-11-28T11:11:50-03:00",
   "views": 13,
   "curtidas": 1,
-  "stats_em": "2026-12-06"
+  "stats_em": "2026-12-07"
  },
  "mattpocock/skills": {
   "episodio": 3,
@@ -62,7 +62,7 @@
   "capa_ok": true,
   "views": 9,
   "curtidas": 2,
-  "stats_em": "2026-12-06"
+  "stats_em": "2026-12-07"
  },
  "obra/superpowers": {
   "episodio": 4,
@@ -83,7 +83,7 @@
   "capa_ok": true,
   "views": 3,
   "curtidas": 1,
-  "stats_em": "2026-12-06"
+  "stats_em": "2026-12-07"
  },
  "affaan-m/ECC": {
   "episodio": 5,
@@ -106,11 +106,11 @@
   "short_pronto": true,
   "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-06",
+  "stats_em": "2026-12-07",
   "short_youtube_id": "iPIC01v5GKk",
   "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
   "short_agendado_para": "2026-12-01T18:00:00-03:00",
-  "short_views": 273,
+  "short_views": 275,
   "short_curtidas": 4
  },
  "deepseek-ai/deepseek-harness": {
@@ -139,9 +139,9 @@
   "short_youtube_id": "3YqWQ4sIg2I",
   "short_youtube": "https://youtube.com/shorts/3YqWQ4sIg2I",
   "short_agendado_para": "2026-12-02T18:00:00-03:00",
-  "views": 3,
+  "views": 6,
   "curtidas": 0,
-  "stats_em": "2026-12-06",
+  "stats_em": "2026-12-07",
   "short_views": 62,
   "short_curtidas": 1
  },
@@ -173,8 +173,8 @@
   "short_agendado_para": "2026-12-03T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-06",
-  "short_views": 93,
+  "stats_em": "2026-12-07",
+  "short_views": 97,
   "short_curtidas": 2
  },
  "multica-ai/andrej-karpathy-skills": {
@@ -205,8 +205,8 @@
   "short_agendado_para": "2026-12-04T18:00:00-03:00",
   "views": 12,
   "curtidas": 0,
-  "stats_em": "2026-12-06",
-  "short_views": 221,
+  "stats_em": "2026-12-07",
+  "short_views": 222,
   "short_curtidas": 4
  },
  "anomalyco/opencode": {
@@ -237,8 +237,8 @@
   "short_agendado_para": "2026-12-05T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-06",
-  "short_views": 40,
+  "stats_em": "2026-12-07",
+  "short_views": 90,
   "short_curtidas": 1
  },
  "firecrawl/firecrawl": {
@@ -269,13 +269,15 @@
   "short_agendado_para": "2026-12-06T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-06"
+  "stats_em": "2026-12-07",
+  "short_views": 8,
+  "short_curtidas": 2
  },
  "n8n-io/n8n": {
   "episodio": 11,
   "repo": "n8n-io/n8n",
   "arquivo": "videos/roteiros/011-n8n.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-07",
   "titulo": "Agentes de IA arrastando BLOCOS: por que o n8n tem 213 mil estrelas",
   "abertura": "Cansado de copiar e colar entre apps?",
@@ -283,6 +285,19 @@
    "linha1": "Pare de copiar e colar",
    "linha2": "Automação com IA no n8n"
   },
-  "short_titulo": "Sua IA separando os e-mails URGENTES, sem programar? Dá para montar no n8n"
+  "short_titulo": "Sua IA separando os e-mails URGENTES, sem programar? Dá para montar no n8n #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-011",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/15",
+  "duracao": 271.4,
+  "renderizado_em": "2026-12-07",
+  "short_pronto": true,
+  "youtube_id": "I_y-pWIi9aM",
+  "youtube": "https://youtu.be/I_y-pWIi9aM",
+  "agendado_para": "2026-12-07T06:00:00-03:00",
+  "postado_em": "2026-12-07",
+  "capa_ok": true,
+  "short_youtube_id": "sG5D6ox2mZg",
+  "short_youtube": "https://youtube.com/shorts/sG5D6ox2mZg",
+  "short_agendado_para": "2026-12-07T18:00:00-03:00"
  }
 }
