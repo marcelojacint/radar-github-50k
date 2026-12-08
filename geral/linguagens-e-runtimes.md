@@ -1,13 +1,13 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 07/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 08/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [golang/go](https://github.com/golang/go) | 139,6 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,5 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,6 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
-| [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
+| [denoland/deno](https://github.com/denoland/deno) | 109,2 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
 | [python/cpython](https://github.com/python/cpython) | 78,1 mil | Python | A linguagem de programação Python (CPython). |
 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,7 mil | Swift | A linguagem de programação Swift. |
 | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 67,2 mil | Python | Coleção de acessos a modelos de linguagem sem custo, por meio de provedores de terceiros. |
@@ -27,7 +27,7 @@ Atualizado em 07/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 34 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
 | [meta/folly](https://github.com/meta/folly) | 30,6 mil | C++ | Biblioteca C++ open source desenvolvida e usada pelo Facebook. |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | 30,2 mil | Java | Conjunto de utilitários para Java. |
-| [gabime/spdlog](https://github.com/gabime/spdlog) | 29,9 mil | C++ | Biblioteca de logging rápida para C++. |
+| [gabime/spdlog](https://github.com/gabime/spdlog) | 30 mil | C++ | Biblioteca de logging rápida para C++. |
 | [ml-explore/mlx](https://github.com/ml-explore/mlx) | 29,4 mil | C++ | MLX: framework de arrays para chips Apple silicon. |
 | [meta/zstd](https://github.com/meta/zstd) | 28,5 mil | C | Zstandard: algoritmo de compressão rápido em tempo real. |
 | [taichi-dev/taichi](https://github.com/taichi-dev/taichi) | 28,5 mil | C++ | Programação de GPU produtiva, portátil e de alto desempenho em Python. |

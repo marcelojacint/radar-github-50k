@@ -1,18 +1,18 @@
 # Backend e APIs — repositórios com 20 mil+ estrelas
 
-Atualizado em 07/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 08/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [axios/axios](https://github.com/axios/axios) | 109,6 mil | JavaScript | Cliente HTTP baseado em Promises para navegador e Node.js. |
 | [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | 105,8 mil | Dockerfile | Lista de boas práticas para Node.js. |
-| [fastapi/fastapi](https://github.com/fastapi/fastapi) | 105,3 mil | Python | FastAPI: framework Python de alto desempenho, fácil de aprender e pronto para produção. |
+| [fastapi/fastapi](https://github.com/fastapi/fastapi) | 105,4 mil | Python | FastAPI: framework Python de alto desempenho, fácil de aprender e pronto para produção. |
 | [neovim/neovim](https://github.com/neovim/neovim) | 104,4 mil | Vim Script | Neovim: fork do Vim focado em extensibilidade e usabilidade. |
-| [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | 102,4 mil | Java | Ghidra: framework de engenharia reversa de software da NSA. |
+| [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | 102,5 mil | Java | Ghidra: framework de engenharia reversa de software da NSA. |
 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91,6 mil | TypeScript | Painel de inteligência global em tempo real com agregação de notícias por IA e monitoramento geopolítico. |
 | [django/django](https://github.com/django/django) | 91,3 mil | Python | Django: framework web Python para quem tem prazo. |
 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | 90,7 mil | Go | Hugo: framework muito rápido para gerar sites estáticos. |
-| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 89,7 mil | Go | Gin: framework web HTTP de alto desempenho em Go para APIs REST, aplicações web e microsserviços. |
+| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 89,8 mil | Go | Gin: framework web HTTP de alto desempenho em Go para APIs REST, aplicações web e microsserviços. |
 | [laravel/laravel](https://github.com/laravel/laravel) | 85,6 mil | Blade | Laravel: framework PHP para aplicações web com sintaxe expressiva e elegante. |
 | [macrozheng/mall](https://github.com/macrozheng/mall) | 85,1 mil | Java | Sistema completo de e-commerce (loja e painel administrativo) em Spring Boot + MyBatis, com deploy em Docker. |
 | [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | 82 mil | Java | Spring Boot: cria aplicações e serviços Java prontos para produção com o mínimo de configuração. |
@@ -20,14 +20,14 @@ Atualizado em 07/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALO
 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | 80,1 mil | Go | Caddy: servidor web HTTP/1-2-3 rápido e extensível, com HTTPS automático. |
 | [nestjs/nest](https://github.com/nestjs/nest) | 77,3 mil | TypeScript | NestJS: framework TypeScript progressivo para backends Node.js, de APIs pequenas a sistemas corporativos. |
 | [typicode/json-server](https://github.com/typicode/json-server) | 75,7 mil | JavaScript | Cria uma API REST falsa completa em menos de 30 segundos, sem programar. |
-| [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 74,9 mil | Python | Framework de candidatura a vagas com IA sobre o Claude Code: avalia vagas, adapta currículos, escreve cartas e prepara entrevistas. |
+| [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 75 mil | Python | Framework de candidatura a vagas com IA sobre o Claude Code: avalia vagas, adapta currículos, escreve cartas e prepara entrevistas. |
 | [pallets/flask](https://github.com/pallets/flask) | 74,8 mil | Python | Flask: microframework Python para aplicações web. |
 | [strapi/strapi](https://github.com/strapi/strapi) | 73,7 mil | TypeScript | Strapi: CMS headless open source em JavaScript/TypeScript, totalmente personalizável. |
 | [expressjs/express](https://github.com/expressjs/express) | 69,9 mil | JavaScript | Express: framework web minimalista e rápido para Node.js. |
 | [scrapy/scrapy](https://github.com/scrapy/scrapy) | 65,8 mil | Python | Scrapy: framework Python rápido para crawling e web scraping. |
-| [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework) | 60,3 mil | Java | Spring Framework: base do ecossistema Spring para Java. |
-| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 60,2 mil | C# | Jellyfin: servidor de mídia em software livre. |
-| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 60,2 mil | Go | Expõe ferramentas como Claude Code, Codex e Grok como uma API compatível com OpenAI, Gemini e Claude. |
+| [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework) | 60,4 mil | Java | Spring Framework: base do ecossistema Spring para Java. |
+| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 60,3 mil | C# | Jellyfin: servidor de mídia em software livre. |
+| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 60,3 mil | Go | Expõe ferramentas como Claude Code, Codex e Grok como uma API compatível com OpenAI, Gemini e Claude. |
 | [rails/rails](https://github.com/rails/rails) | 59,2 mil | Ruby | Ruby on Rails: framework web em Ruby. |
 | [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) | 56,9 mil | Python | API de reconhecimento facial mais simples para Python e linha de comando. |
 | [psf/requests](https://github.com/psf/requests) | 54,9 mil | Python | Requests: biblioteca HTTP simples e elegante para Python. |
@@ -42,11 +42,11 @@ Atualizado em 07/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALO
 | [meteor/meteor](https://github.com/meteor/meteor) | 44,8 mil | JavaScript | Plataforma JavaScript full stack para apps web e mobile. |
 | [lysine-dev/retrofit](https://github.com/lysine-dev/retrofit) | 43,9 mil | Java | Cliente HTTP com tipos seguros para Android e JVM. |
 | [apache/dubbo](https://github.com/apache/dubbo) | 41,6 mil | Java | Framework de RPC e microsserviços em Java (Apache Dubbo). |
-| [trpc/trpc](https://github.com/trpc/trpc) | 41 mil | TypeScript | APIs com tipagem de ponta a ponta em TypeScript, sem precisar de esquemas ou geração de código. |
+| [trpc/trpc](https://github.com/trpc/trpc) | 41,1 mil | TypeScript | APIs com tipagem de ponta a ponta em TypeScript, sem precisar de esquemas ou geração de código. |
 | [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) | 40,8 mil | Java | Sistema de gestão em Spring Boot e Vue com permissões, multi-tenant, fluxos de trabalho, pagamentos e módulos de CRM e ERP. |
 | [novuhq/novu](https://github.com/novuhq/novu) | 40,5 mil | TypeScript | Infraestrutura open source de comunicação e notificações para produtos e agentes. |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | 40,4 mil | Go | Framework web em Go inspirado no Express. |
-| [directus/directus](https://github.com/directus/directus) | 38,9 mil | TypeScript | Backend flexível que transforma seu banco em CMS headless, painel admin ou app com APIs instantâneas. |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | 40,5 mil | Go | Framework web em Go inspirado no Express. |
+| [directus/directus](https://github.com/directus/directus) | 39 mil | TypeScript | Backend flexível que transforma seu banco em CMS headless, painel admin ou app com APIs instantâneas. |
 | [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | 38,6 mil | C# | Framework .NET multiplataforma para aplicações web modernas na nuvem. |
 | [medusajs/medusa](https://github.com/medusajs/medusa) | 37,7 mil | TypeScript | Plataforma de comércio eletrônico flexível para desenvolvedores e agentes. |
 | [fastify/fastify](https://github.com/fastify/fastify) | 37,5 mil | JavaScript | Framework web rápido e de baixo custo para Node.js. |
@@ -58,13 +58,13 @@ Atualizado em 07/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALO
 | [zeromicro/go-zero](https://github.com/zeromicro/go-zero) | 33,5 mil | Go | Framework de microsserviços em Go nativo da nuvem, com CLI para produtividade. |
 | [honojs/hono](https://github.com/honojs/hono) | 33,4 mil | TypeScript | Framework web construído sobre os padrões da web. |
 | [binarywang/WxJava](https://github.com/binarywang/WxJava) | 33,2 mil | Java | SDK Java para desenvolver com o WeChat: pagamentos, miniprogramas e contas oficiais. |
-| [labstack/echo](https://github.com/labstack/echo) | 32,9 mil | Go | Framework web minimalista e de alto desempenho para Go. |
+| [labstack/echo](https://github.com/labstack/echo) | 33 mil | Go | Framework web minimalista e de alto desempenho para Go. |
 | [lovell/sharp](https://github.com/lovell/sharp) | 32,9 mil | JavaScript | Processamento de imagens de alto desempenho para Node.js. |
 | [filamentphp/filament](https://github.com/filamentphp/filament) | 32,7 mil | PHP | Framework para construir softwares de negócio em Laravel. |
 | [beego/beego](https://github.com/beego/beego) | 32,5 mil | Go | Framework web de alto desempenho para Go. |
 | [hasura/graphql-engine](https://github.com/hasura/graphql-engine) | 32,1 mil | TypeScript | APIs GraphQL instantâneas e em tempo real sobre seus dados, com controle de acesso detalhado. |
 | [symfony/symfony](https://github.com/symfony/symfony) | 31,5 mil | PHP | Framework PHP Symfony. |
-| [OAI/OpenAPI-Specification](https://github.com/OAI/OpenAPI-Specification) | 31,3 mil | Markdown | Repositório da especificação OpenAPI para descrever APIs HTTP. |
+| [OAI/OpenAPI-Specification](https://github.com/OAI/OpenAPI-Specification) | 31,4 mil | Markdown | Repositório da especificação OpenAPI para descrever APIs HTTP. |
 | [better-auth/better-auth](https://github.com/better-auth/better-auth) | 31 mil | TypeScript | Framework de autenticação completo para TypeScript. |
 | [xuxueli/xxl-job](https://github.com/xuxueli/xxl-job) | 30,7 mil | Java | Framework distribuído de agendamento de tarefas para Java (XXL-JOB). |
 | [spf13/viper](https://github.com/spf13/viper) | 30,6 mil | Go | Biblioteca de configuração para aplicações Go. |
@@ -75,7 +75,7 @@ Atualizado em 07/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALO
 | [python-telegram-bot/python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) | 29,6 mil | Python | Biblioteca em Python para criar bots do Telegram. |
 | [ossrs/srs](https://github.com/ossrs/srs) | 29,5 mil | C++ | Servidor de mídia em tempo real simples e de alto desempenho, com suporte a RTMP, WebRTC, HLS, SRT e outros protocolos. |
 | [celery/celery](https://github.com/celery/celery) | 29,3 mil | Python | Fila de tarefas distribuída para Python. |
-| [alibaba/spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) | 29,1 mil | Java | Solução completa para desenvolvimento de aplicações distribuídas com o middleware da Alibaba no Spring Cloud. |
+| [alibaba/spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) | 29,2 mil | Java | Solução completa para desenvolvimento de aplicações distribuídas com o middleware da Alibaba no Spring Cloud. |
 | [swagger-api/swagger-ui](https://github.com/swagger-api/swagger-ui) | 29,1 mil | JavaScript | Gera documentação interativa a partir de especificações OpenAPI/Swagger. |
 | [tj/commander.js](https://github.com/tj/commander.js) | 28,5 mil | JavaScript | Facilita a criação de interfaces de linha de comando em Node.js. |
 | [nextauthjs/next-auth](https://github.com/nextauthjs/next-auth) | 28,4 mil | TypeScript | Autenticação para aplicações web (Auth.js). |
@@ -86,13 +86,13 @@ Atualizado em 07/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALO
 | [YMFE/yapi](https://github.com/YMFE/yapi) | 27,7 mil | JavaScript | Plataforma visual de gerenciamento de APIs, instalável localmente, que integra frontend, backend e QA. ⚠️ |
 | [go-kit/kit](https://github.com/go-kit/kit) | 27,4 mil | Go | Biblioteca padrão para microsserviços em Go. ⚠️ |
 | [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator) | 26,9 mil | Java | Gera automaticamente SDKs de cliente, stubs de servidor e documentação a partir de uma especificação OpenAPI. |
-| [discordjs/discord.js](https://github.com/discordjs/discord.js) | 26,9 mil | TypeScript | Biblioteca JavaScript para interagir com a API do Discord. |
+| [discordjs/discord.js](https://github.com/discordjs/discord.js) | 26,8 mil | TypeScript | Biblioteca JavaScript para interagir com a API do Discord. |
 | [apify/crawlee](https://github.com/apify/crawlee) | 26,7 mil | TypeScript | Biblioteca de web scraping e automação de navegador para Node.js, para criar crawlers confiáveis e extrair dados para IA. |
 | [littlecodersh/ItChat](https://github.com/littlecodersh/ItChat) | 26,4 mil | Python | API para contas pessoais do WeChat e criação de bots. ⚠️ |
 | [dapr/dapr](https://github.com/dapr/dapr) | 26,2 mil | Go | Runtime portátil para aplicações distribuídas na nuvem e na borda, com arquitetura orientada a eventos e orquestração de workflows. |
 | [vapor/vapor](https://github.com/vapor/vapor) | 26,2 mil | Swift | Framework web HTTP em Swift para servidores. |
-| [go-kratos/kratos](https://github.com/go-kratos/kratos) | 26,1 mil | Go | Framework de microsserviços em Go para a era cloud-native. |
 | [Redocly/redoc](https://github.com/Redocly/redoc) | 26,1 mil | TypeScript | Gera documentação de referência de APIs a partir de especificações OpenAPI/Swagger. |
+| [go-kratos/kratos](https://github.com/go-kratos/kratos) | 26,1 mil | Go | Framework de microsserviços em Go para a era cloud-native. |
 | [apache/incubator-seata](https://github.com/apache/incubator-seata) | 26 mil | Java | Solução open source, fácil de usar e de alto desempenho para transações distribuídas. |
 | [rwf2/Rocket](https://github.com/rwf2/Rocket) | 25,8 mil | Rust | Framework web para Rust. |
 | [sirupsen/logrus](https://github.com/sirupsen/logrus) | 25,8 mil | Go | Logging estruturado e extensível para Go. |

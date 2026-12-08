@@ -16715,6 +16715,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "425134686": {
+  "categoria": "Outros",
+  "categoria_geral": "Ferramentas de desenvolvimento",
+  "foco": false,
+  "gerado_em": "2026-12-08",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Tema de cores em tons pastel, com paletas e versões para centenas de editores, terminais e aplicativos.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "425159471": {
   "categoria": "Outros",
   "categoria_geral": "Aprendizado e listas de recursos",
@@ -23080,6 +23092,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "699432836": {
+  "categoria": "Outros",
+  "categoria_geral": "Apps prontos e self-hosted",
+  "foco": false,
+  "gerado_em": "2026-12-08",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Ferramenta que traduz vídeos de um idioma para outro, com reconhecimento de fala, legendas traduzidas e dublagem por voz sintética.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "699532645": {
   "categoria": "Outros",
   "gerado_em": "2026-11-26",
@@ -26831,6 +26855,33 @@
   "resumo": "Companheira virtual de IA auto-hospedada com conversa por voz em tempo real e capaz de jogar.",
   "segmentos": [],
   "traduzido": true
+ },
+ "897268988": {
+  "categoria": "Design e interfaces com IA",
+  "foco": true,
+  "gerado_em": "2026-12-08",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Padrão recente e conduzido por uma empresa (Thesys); especificação e ecossistema ainda em consolidação — confira a estabilidade da API antes de adotar.",
+  "por_que_importa": "Evita que cada equipe invente seu próprio formato para o modelo gerar telas, formulários e gráficos; vale considerar quando o produto tem um agente que precisa responder com interface interativa e não apenas markdown.",
+  "resumo": "Padrão aberto de UI generativa da Thesys: define como agentes e LLMs devolvem componentes de interface (em React) em vez de só texto, com integração a frameworks como LangChain, Mastra e o protocolo AG-UI.",
+  "segmentos": [
+   {
+    "como_usar": "Renderizar as respostas do agente como componentes React interativos (cards, tabelas, formulários) a partir de uma especificação padronizada.",
+    "relevancia": "alta",
+    "segmento": "Frontend"
+   },
+   {
+    "como_usar": "Definir o conjunto de componentes que o modelo pode usar, mantendo a interface gerada coerente com o design system do produto.",
+    "relevancia": "média",
+    "segmento": "Design e UI/UX"
+   },
+   {
+    "como_usar": "Fazer o backend do agente (LangChain, Mastra ou AG-UI) emitir UI estruturada em streaming para o cliente.",
+    "relevancia": "média",
+    "segmento": "Backend e APIs"
+   }
+  ],
+  "versao": 2
  },
  "89822531": {
   "categoria": "Plataformas de IA e automação",
