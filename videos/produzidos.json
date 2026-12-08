@@ -83,7 +83,7 @@
   "capa_ok": true,
   "views": 3,
   "curtidas": 1,
-  "stats_em": "2026-12-07"
+  "stats_em": "2026-12-08"
  },
  "affaan-m/ECC": {
   "episodio": 5,
@@ -106,7 +106,7 @@
   "short_pronto": true,
   "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-07",
+  "stats_em": "2026-12-08",
   "short_youtube_id": "iPIC01v5GKk",
   "short_youtube": "https://youtube.com/shorts/iPIC01v5GKk",
   "short_agendado_para": "2026-12-01T18:00:00-03:00",
@@ -141,8 +141,8 @@
   "short_agendado_para": "2026-12-02T18:00:00-03:00",
   "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-07",
-  "short_views": 62,
+  "stats_em": "2026-12-08",
+  "short_views": 63,
   "short_curtidas": 1
  },
  "NousResearch/hermes-agent": {
@@ -173,8 +173,8 @@
   "short_agendado_para": "2026-12-03T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-07",
-  "short_views": 107,
+  "stats_em": "2026-12-08",
+  "short_views": 108,
   "short_curtidas": 2
  },
  "multica-ai/andrej-karpathy-skills": {
@@ -205,7 +205,7 @@
   "short_agendado_para": "2026-12-04T18:00:00-03:00",
   "views": 12,
   "curtidas": 0,
-  "stats_em": "2026-12-07",
+  "stats_em": "2026-12-08",
   "short_views": 222,
   "short_curtidas": 4
  },
@@ -237,7 +237,7 @@
   "short_agendado_para": "2026-12-05T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-07",
+  "stats_em": "2026-12-08",
   "short_views": 98,
   "short_curtidas": 1
  },
@@ -269,8 +269,8 @@
   "short_agendado_para": "2026-12-06T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-07",
-  "short_views": 48,
+  "stats_em": "2026-12-08",
+  "short_views": 51,
   "short_curtidas": 2
  },
  "n8n-io/n8n": {
@@ -301,15 +301,15 @@
   "short_agendado_para": "2026-12-07T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-07",
-  "short_views": 4,
+  "stats_em": "2026-12-08",
+  "short_views": 8,
   "short_curtidas": 0
  },
  "DietrichGebert/ponytail": {
   "episodio": 12,
   "repo": "DietrichGebert/ponytail",
   "arquivo": "videos/roteiros/012-ponytail.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-08",
   "titulo": "A skill que deixa o Claude Code PREGUIÇOSO (do jeito bom) | Ponytail",
   "abertura": "Pediu um campo de data e ganhou 335 linhas?",
@@ -317,6 +317,19 @@
    "linha1": "Claude Code mais enxuto",
    "linha2": "A skill do dev preguiçoso"
   },
-  "short_titulo": "335 linhas ou 10? A skill que faz o Claude Code escrever MENOS: Ponytail"
+  "short_titulo": "335 linhas ou 10? A skill que faz o Claude Code escrever MENOS: Ponytail #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-012",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/16",
+  "duracao": 286.7,
+  "renderizado_em": "2026-12-08",
+  "short_pronto": true,
+  "youtube_id": "ajBMf3lfsvc",
+  "youtube": "https://youtu.be/ajBMf3lfsvc",
+  "agendado_para": "2026-12-08T06:00:00-03:00",
+  "postado_em": "2026-12-08",
+  "capa_ok": true,
+  "short_youtube_id": "uk1bNe5F-wM",
+  "short_youtube": "https://youtube.com/shorts/uk1bNe5F-wM",
+  "short_agendado_para": "2026-12-08T18:00:00-03:00"
  }
 }
