@@ -1,6 +1,15 @@
 # 🎬 Design e UI/UX
 
-4 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+5 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [Fluxo de design de produto feito com agentes, sem Figma](https://youtu.be/tfqlgoYVNS0)
+**Inès Mir** · 25 min · 🇺🇸 inglês · intermediário · 5 mil views
+
+Inès Mir, Principal Product Designer em uma big tech, mostra como o seu fluxo de design de produto passou a ser feito com agentes de IA no lugar do Figma.
+
+**Por que assistir:** Exemplo de como um designer trabalha com agentes no dia a dia, útil para aproximar design e código.
+
+---
 
 ### [MCP para designers: 5 servidores que valem a configuração](https://youtu.be/SmH53h0IJr0)
 **Griffin Wooldridge** · 7 min · 🇺🇸 inglês · iniciante · 2 mil views

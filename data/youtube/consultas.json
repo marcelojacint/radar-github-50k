@@ -96,6 +96,14 @@
    "busca": "paddleocr tutorial",
    "desde": "2026-11-30"
   },
+  "PatrickJS/awesome-cursorrules": {
+   "busca": "awesome cursorrules",
+   "desde": "2026-12-08"
+  },
+  "PostHog/posthog": {
+   "busca": "PostHog tutorial",
+   "desde": "2026-12-08"
+  },
   "QuantumNous/new-api": {
    "busca": "new-api QuantumNous gateway",
    "desde": "2026-12-07"
@@ -108,9 +116,17 @@
    "busca": "autogpt platform tutorial",
    "desde": "2026-11-28"
   },
+  "ToolJet/ToolJet": {
+   "busca": "ToolJet tutorial",
+   "desde": "2026-12-08"
+  },
   "VoltAgent/awesome-design-md": {
    "busca": "awesome design md",
    "desde": "2026-11-29"
+  },
+  "Yeachan-Heo/oh-my-claudecode": {
+   "busca": "oh my claudecode",
+   "desde": "2026-12-08"
   },
   "aaif-goose/goose": {
    "busca": "goose ai agent",
@@ -196,6 +212,10 @@
    "busca": "oh my opencode",
    "desde": "2026-12-03"
   },
+  "codewhale-hq/Codewhale": {
+   "busca": "Codewhale coding agent",
+   "desde": "2026-12-08"
+  },
   "colbymchenry/codegraph": {
    "busca": "codegraph claude code",
    "desde": "2026-12-02"
@@ -236,6 +256,10 @@
    "busca": "exo ai cluster",
    "desde": "2026-12-04"
   },
+  "facebookresearch/faiss": {
+   "busca": "faiss vector search tutorial",
+   "desde": "2026-12-08"
+  },
   "farion1231/cc-switch": {
    "busca": "cc switch claude code",
    "desde": "2026-11-28"
@@ -251,6 +275,10 @@
   "ggml-org/llama.cpp": {
    "busca": "llama.cpp tutorial",
    "desde": "2026-11-29"
+  },
+  "github/awesome-copilot": {
+   "busca": "awesome copilot github",
+   "desde": "2026-12-08"
   },
   "github/spec-kit": {
    "busca": "github spec kit",
@@ -300,6 +328,10 @@
    "busca": "dify ai tutorial",
    "desde": "2026-11-28"
   },
+  "lightpanda-io/browser": {
+   "busca": "Lightpanda headless browser",
+   "desde": "2026-12-08"
+  },
   "lyogavin/airllm": {
    "busca": "AirLLM tutorial",
    "desde": "2026-12-07"
@@ -315,6 +347,10 @@
   "mem0ai/mem0": {
    "busca": "mem0 memory agents",
    "desde": "2026-12-03"
+  },
+  "microsoft/BitNet": {
+   "busca": "BitNet 1-bit LLM",
+   "desde": "2026-12-08"
   },
   "microsoft/ai-agents-for-beginners": {
    "busca": "microsoft ai agents for beginners",
@@ -472,6 +508,10 @@
    "busca": "claude mem",
    "desde": "2026-11-29"
   },
+  "tinyhumansai/openhuman": {
+   "busca": "OpenHuman agent harness",
+   "desde": "2026-12-08"
+  },
   "tt-a1i/archify": {
    "busca": "archify claude code",
    "desde": "2026-11-30"
@@ -492,9 +532,17 @@
    "busca": "vercel agent browser",
    "desde": "2026-12-06"
   },
+  "vercel-labs/skills": {
+   "busca": "npx skills vercel",
+   "desde": "2026-12-08"
+  },
   "vllm-project/vllm": {
    "busca": "vllm tutorial",
    "desde": "2026-11-30"
+  },
+  "volcengine/OpenViking": {
+   "busca": "OpenViking context database",
+   "desde": "2026-12-08"
   },
   "wanshuiyin/Auto-claude-code-research-in-sleep": {
    "busca": "auto research in sleep",
@@ -550,6 +598,9 @@
   "ggml-org/whisper.cpp",
   "VoltAgent/awesome-openclaw-skills",
   "ray-project/ray",
-  "deepspeedai/DeepSpeed"
+  "deepspeedai/DeepSpeed",
+  "linshenkx/prompt-optimizer",
+  "patchy631/ai-engineering-hub",
+  "hpcaitech/ColossalAI"
  ]
 }

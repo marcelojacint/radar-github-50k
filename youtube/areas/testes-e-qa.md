@@ -1,6 +1,6 @@
 # 🎬 Testes e QA
 
-11 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+12 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
 
 ### [Verificação formal para agentes de código](https://youtu.be/V549brOY5ow)
 **Warp** · 56 min · 🇺🇸 inglês · avançado · 7 mil views
@@ -8,6 +8,15 @@
 Sessão de quase uma hora no canal da Warp que explica como combinar verificação formal com agentes de código, aproveitando a paciência dos agentes para encontrar bugs.
 
 **Por que assistir:** Apresenta uma forma mais rigorosa de validar código gerado por IA, além dos testes tradicionais.
+
+---
+
+### [Clipy: skill que deixa o Claude Code analisar gravações de tela](https://youtu.be/njPRcmuwZrA)
+**Better Stack** · 06/12/2026 · 🇺🇸 inglês · intermediário · 18 mil views
+
+Instala e testa o Clipy, skill do Claude Code que analisa gravações de tela, vídeos do YouTube e links do Loom com transcrição, timestamps, capturas de tela e dados de interação, usando FFmpeg e reconhecimento de fala local.
+
+**Por que assistir:** Mostra como entregar ao agente um bug gravado em vídeo e o que de fato acontece por trás dessa 'visão'.
 
 ---
 

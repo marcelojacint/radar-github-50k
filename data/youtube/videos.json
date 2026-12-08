@@ -274,6 +274,27 @@
   "url": "https://youtu.be/438fSpJ-FjE",
   "views": 3493
  },
+ "4mS7UvCFc6c": {
+  "area": "Engenharia e produtividade",
+  "canal": "Canonical Ubuntu",
+  "canal_id": "UCJ65UG_WgFa_O_odbiBWZoA",
+  "duracao_s": 1357,
+  "entrada": "2026-12-08",
+  "fontes": [
+   "busca \"ai coding agent\""
+  ],
+  "id": "4mS7UvCFc6c",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Traz outro jeito de desenhar agentes de código: pequenos e próximos das ferramentas do terminal.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Palestra do Ubuntu Summit 26.10 que apresenta o hax, agente de código pensado como uma ferramenta Unix simples, em contraste com agentes que chegam como plataformas com interface própria, plugins e protocolos específicos.",
+  "titulo": "hax: An AI coding agent as a lightweight Unix tool | Ubuntu Summit 26.10",
+  "titulo_pt": "hax: um agente de código como ferramenta Unix leve",
+  "url": "https://youtu.be/4mS7UvCFc6c",
+  "views": 1403
+ },
  "55tlVUHNdFs": {
   "area": "Engenharia e produtividade",
   "canal": "Komputer Mechanic",
@@ -548,6 +569,27 @@
   "url": "https://youtu.be/AekKS44xBhI",
   "views": 6207
  },
+ "AnUH-wLTizU": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-08",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "AnUH-wLTizU",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ajuda a medir o custo de orquestração além da taxa de acerto e a revisar ferramentas e instruções a cada modelo novo.",
+  "publicado": "2026-12-07",
+  "repo": "",
+  "resumo": "Philipp Schmid, do Google DeepMind, compara quatro harnesses em cerca de 350 tarefas de código, trabalho de conhecimento e terminal, e mostra como modelos mais fortes combinam o trabalho pelo Bash.",
+  "titulo": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+  "titulo_pt": "Menos harness, agente melhor: Philipp Schmid compara quatro abordagens",
+  "url": "https://youtu.be/AnUH-wLTizU",
+  "views": 1786
+ },
  "ArSfU9uzWhs": {
   "area": "Backend e APIs",
   "canal": "Milan Jovanović",
@@ -589,6 +631,27 @@
   "titulo_pt": "Dando poderes de programação ao agente Hermes",
   "url": "https://youtu.be/BDdy1MamCfE",
   "views": 77608
+ },
+ "BLXKd0IUqM8": {
+  "area": "Arquitetura de software",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-08",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "BLXKd0IUqM8",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ensina a fazer o agente terminar a migração sem deixar dois jeitos incompatíveis de fazer a mesma coisa no código.",
+  "publicado": "2026-12-07",
+  "repo": "",
+  "resumo": "Justin Poehnelt mostra como usou regras de análise estática, listas de exceções que encolhem e skills temporárias para concluir uma migração para Effect, e compara regras, skills e linters em benchmarks.",
+  "titulo": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen’s Foundry",
+  "titulo_pt": "Migrações com agentes usando regras do ast-grep e skills descartáveis",
+  "url": "https://youtu.be/BLXKd0IUqM8",
+  "views": 7553
  },
  "BrbSt579BP4": {
   "area": "Backend e APIs",
@@ -736,6 +799,27 @@
   "titulo_pt": "De pastas de arquivos a um banco de dados para agentes",
   "url": "https://youtu.be/EQHbmhPT4oY",
   "views": 4019
+ },
+ "FSyw1qc_4JQ": {
+  "area": "Engenharia e produtividade",
+  "canal": "Codesistency",
+  "canal_id": "UCiuh2rVpl8I_wZQASC6wxbg",
+  "duracao_s": 2743,
+  "entrada": "2026-12-08",
+  "fontes": [
+   "busca \"claude code tutorial\" (repo anthropics/claude-code)"
+  ],
+  "id": "FSyw1qc_4JQ",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Bom ponto de partida para quem vai começar a usar o Claude Code nos próprios projetos.",
+  "publicado": null,
+  "repo": "anthropics/claude-code",
+  "resumo": "Tutorial de cerca de 46 minutos que apresenta o Claude Code e mostra como usá-lo para programar, com o código-fonte disponível.",
+  "titulo": "The Only Claude Code Tutorial You Will Ever Need",
+  "titulo_pt": "Tutorial completo de Claude Code",
+  "url": "https://youtu.be/FSyw1qc_4JQ",
+  "views": 22464
  },
  "FwcvrWEldKI": {
   "area": "Backend e APIs",
@@ -1075,6 +1159,27 @@
   "url": "https://youtu.be/QMtY2ZVLyUY",
   "views": 15608
  },
+ "SgXsRUeIzxs": {
+  "area": "Frontend",
+  "canal": "Naresh i Technologies",
+  "canal_id": "UC4o8Fdpv3g_AjgShAeivqpA",
+  "duracao_s": 1861,
+  "entrada": "2026-12-08",
+  "fontes": [
+   "busca \"gradio tutorial\" (repo gradio-app/gradio)"
+  ],
+  "id": "SgXsRUeIzxs",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Caminho curto para transformar um modelo pronto numa aplicação com interface web.",
+  "publicado": null,
+  "repo": "gradio-app/gradio",
+  "resumo": "Tutorial que mostra como criar aplicações de IA em Python com a biblioteca Transformers, da Hugging Face, e interface em Gradio, sem treinar modelos do zero.",
+  "titulo": "Hugging Face Tutorial for Beginners | Build AI Apps with Python, Transformers and Gradio | Naresh IT",
+  "titulo_pt": "Hugging Face e Gradio para iniciantes: apps de IA em Python",
+  "url": "https://youtu.be/SgXsRUeIzxs",
+  "views": 1456
+ },
  "Sj6tz0lZNm8": {
   "area": "Arquitetura de software",
   "canal": "dotnet",
@@ -1351,6 +1456,27 @@
   "titulo_pt": "Pare de rodar o Claude Code no seu notebook",
   "url": "https://youtu.be/Wg9l-ObI90w",
   "views": 16754
+ },
+ "X3mhSd_97Ys": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-08",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "X3mhSd_97Ys",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Visão prática, em português, de como cada recurso novo da ferramenta se comporta num projeto.",
+  "publicado": "2026-12-07",
+  "repo": "",
+  "resumo": "Matheus Battisti testa num único projeto as 12 novidades do Antigravity redesenhado, como /grill-me, /browser, Orchestrator, /swarm, /run-workflow, MCP Apps e a importação do Claude Code.",
+  "titulo": "O NOVO Antigravity chegou: o Google redesenhou tudo (Antigravity 2.0 testado)",
+  "titulo_pt": "Antigravity 2.0 testado: as novidades do agente do Google num projeto",
+  "url": "https://youtu.be/X3mhSd_97Ys",
+  "views": 13016
  },
  "XIO9luFZ_ys": {
   "area": "Engenharia e produtividade",
@@ -1779,6 +1905,27 @@
   "url": "https://youtu.be/hUCn9ZnXujQ",
   "views": 29804
  },
+ "iMHmJ11AUNA": {
+  "area": "Engenharia e produtividade",
+  "canal": "LangChain",
+  "canal_id": "UCC-lyoTfSrcJzA1ab3APAgw",
+  "duracao_s": null,
+  "entrada": "2026-12-08",
+  "fontes": [
+   "canal @LangChain"
+  ],
+  "id": "iMHmJ11AUNA",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo enxuto de agente que transforma pedidos em PRs revisados por uma pessoa antes do deploy.",
+  "publicado": "2026-12-07",
+  "repo": "",
+  "resumo": "Demonstra o Patch, agente feito com Managed Deep Agents que, ao ser marcado numa thread do Slack, abre um pull request no GitHub com a mudança; depois percorre o diretório do agente (agent.py e instructions.md) e as integrações com Slack e GitHub.",
+  "titulo": "How to Build a Coding Agent with LangSmith Managed Agents",
+  "titulo_pt": "Como montar um agente de código com o LangSmith Managed Agents",
+  "url": "https://youtu.be/iMHmJ11AUNA",
+  "views": 477
+ },
  "jHnQycWHW-s": {
   "area": "DevOps e infraestrutura",
   "canal": "NetworkChuck",
@@ -1972,6 +2119,27 @@
   "url": "https://youtu.be/n_jqdTLrMFA",
   "views": 55654
  },
+ "njPRcmuwZrA": {
+  "area": "Testes e QA",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2026-12-08",
+  "fontes": [
+   "canal Better Stack"
+  ],
+  "id": "njPRcmuwZrA",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como entregar ao agente um bug gravado em vídeo e o que de fato acontece por trás dessa 'visão'.",
+  "publicado": "2026-12-06",
+  "repo": "",
+  "resumo": "Instala e testa o Clipy, skill do Claude Code que analisa gravações de tela, vídeos do YouTube e links do Loom com transcrição, timestamps, capturas de tela e dados de interação, usando FFmpeg e reconhecimento de fala local.",
+  "titulo": "Claude Code Can Now \"Watch\" Videos... But There's a Catch",
+  "titulo_pt": "Clipy: skill que deixa o Claude Code analisar gravações de tela",
+  "url": "https://youtu.be/njPRcmuwZrA",
+  "views": 17733
+ },
  "p14xi3Ea3rA": {
   "area": "Testes e QA",
   "canal": "Rob Conery",
@@ -2161,6 +2329,28 @@
   "url": "https://youtu.be/tPkrKJ923aU",
   "views": 5763
  },
+ "tfqlgoYVNS0": {
+  "area": "Design e UI/UX",
+  "canal": "Inès Mir",
+  "canal_id": "UCodqoWDeS21g85dgryKz-Yw",
+  "duracao_s": 1487,
+  "entrada": "2026-12-08",
+  "fontes": [
+   "busca \"agentic coding workflow\"",
+   "busca \"figma mcp design to code\""
+  ],
+  "id": "tfqlgoYVNS0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo de como um designer trabalha com agentes no dia a dia, útil para aproximar design e código.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Inès Mir, Principal Product Designer em uma big tech, mostra como o seu fluxo de design de produto passou a ser feito com agentes de IA no lugar do Figma.",
+  "titulo": "My Entire Product Design Workflow Is Now Agentic",
+  "titulo_pt": "Fluxo de design de produto feito com agentes, sem Figma",
+  "url": "https://youtu.be/tfqlgoYVNS0",
+  "views": 5115
+ },
  "u9r8tN5r5WQ": {
   "area": "Arquitetura de software",
   "canal": "Philipp Lackner",
@@ -2181,6 +2371,32 @@
   "titulo_pt": "DDD como a peça que falta no fluxo de trabalho com IA",
   "url": "https://youtu.be/u9r8tN5r5WQ",
   "views": 1649
+ },
+ "ueLPr_YjAnY": {
+  "area": "Segurança e cibersegurança",
+  "canal": "IBM Technology",
+  "canal_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+  "duracao_s": null,
+  "entrada": "2026-12-08",
+  "fontes": [
+   "canal IBM Technology",
+   "busca \"agentic coding workflow\"",
+   "busca \"ai coding agent\"",
+   "busca \"ai code review\"",
+   "busca \"ai software architecture\"",
+   "busca \"ai agents in production\""
+  ],
+  "id": "ueLPr_YjAnY",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra que a segurança precisa cobrir o que o agente pode fazer, e não só o código que ele gera.",
+  "publicado": "2026-12-07",
+  "repo": "",
+  "resumo": "Jeff Crume, da IBM, explica como o DevSecOps controla agentes de código com varredura, testes, controle de acesso, validação e aprovação humana, e como montar um pipeline para o desenvolvimento assistido por IA.",
+  "titulo": "DevSecOps for AI Coding Agents: Why Scanning Isn’t Enough",
+  "titulo_pt": "DevSecOps para agentes de código: por que só escanear não basta",
+  "url": "https://youtu.be/ueLPr_YjAnY",
+  "views": 17677
  },
  "uzf5HXtZUEc": {
   "area": "Frontend",

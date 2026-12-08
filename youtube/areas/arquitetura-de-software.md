@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-16 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+17 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Migrações com agentes usando regras do ast-grep e skills descartáveis](https://youtu.be/BLXKd0IUqM8)
+**AI Engineer** · 07/12/2026 · 🇺🇸 inglês · avançado · 8 mil views
+
+Justin Poehnelt mostra como usou regras de análise estática, listas de exceções que encolhem e skills temporárias para concluir uma migração para Effect, e compara regras, skills e linters em benchmarks.
+
+**Por que assistir:** Ensina a fazer o agente terminar a migração sem deixar dois jeitos incompatíveis de fazer a mesma coisa no código.
+
+---
 
 ### [DDD como a peça que falta no fluxo de trabalho com IA](https://youtu.be/u9r8tN5r5WQ)
 **Philipp Lackner** · 1h16 · 🇺🇸 inglês · intermediário · 2 mil views

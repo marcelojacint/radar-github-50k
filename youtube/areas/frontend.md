@@ -1,6 +1,17 @@
 # 🎬 Frontend
 
-4 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+5 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [Hugging Face e Gradio para iniciantes: apps de IA em Python](https://youtu.be/SgXsRUeIzxs)
+**Naresh i Technologies** · 31 min · 🇺🇸 inglês · iniciante · 1 mil views
+
+Tutorial que mostra como criar aplicações de IA em Python com a biblioteca Transformers, da Hugging Face, e interface em Gradio, sem treinar modelos do zero.
+
+**Por que assistir:** Caminho curto para transformar um modelo pronto numa aplicação com interface web.
+
+Repositório relacionado: [gradio-app/gradio](https://github.com/gradio-app/gradio)
+
+---
 
 ### [Modern Web Guidance: o pacote do Google que orienta agentes a usar a web moderna](https://youtu.be/NXzfIRNUa3I)
 **Matheus Battisti - Hora de Codar** · 06/12/2026 · 🇧🇷 português · intermediário · 1 mil views

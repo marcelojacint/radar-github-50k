@@ -1,6 +1,6 @@
 # 🎬 DevOps e infraestrutura
 
-8 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+8 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
 
 ### [Docker Sandboxes: uma microVM isolada para o seu agente de IA](https://youtu.be/lOqIh3iZy6U)
 **NetworkChuck** · 05/12/2026 · 🇺🇸 inglês · iniciante · 214 mil views

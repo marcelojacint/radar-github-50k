@@ -1,6 +1,53 @@
 # 🎬 Engenharia e produtividade
 
-39 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+44 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [hax: um agente de código como ferramenta Unix leve](https://youtu.be/4mS7UvCFc6c)
+**Canonical Ubuntu** · 23 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Palestra do Ubuntu Summit 26.10 que apresenta o hax, agente de código pensado como uma ferramenta Unix simples, em contraste com agentes que chegam como plataformas com interface própria, plugins e protocolos específicos.
+
+**Por que assistir:** Traz outro jeito de desenhar agentes de código: pequenos e próximos das ferramentas do terminal.
+
+---
+
+### [Tutorial completo de Claude Code](https://youtu.be/FSyw1qc_4JQ)
+**Codesistency** · 46 min · 🇺🇸 inglês · iniciante · 22 mil views
+
+Tutorial de cerca de 46 minutos que apresenta o Claude Code e mostra como usá-lo para programar, com o código-fonte disponível.
+
+**Por que assistir:** Bom ponto de partida para quem vai começar a usar o Claude Code nos próprios projetos.
+
+Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code)
+
+---
+
+### [Menos harness, agente melhor: Philipp Schmid compara quatro abordagens](https://youtu.be/AnUH-wLTizU)
+**AI Engineer** · 07/12/2026 · 🇺🇸 inglês · avançado · 2 mil views
+
+Philipp Schmid, do Google DeepMind, compara quatro harnesses em cerca de 350 tarefas de código, trabalho de conhecimento e terminal, e mostra como modelos mais fortes combinam o trabalho pelo Bash.
+
+**Por que assistir:** Ajuda a medir o custo de orquestração além da taxa de acerto e a revisar ferramentas e instruções a cada modelo novo.
+
+---
+
+### [Antigravity 2.0 testado: as novidades do agente do Google num projeto](https://youtu.be/X3mhSd_97Ys)
+**Matheus Battisti - Hora de Codar** · 07/12/2026 · 🇧🇷 português · iniciante · 13 mil views
+
+Matheus Battisti testa num único projeto as 12 novidades do Antigravity redesenhado, como /grill-me, /browser, Orchestrator, /swarm, /run-workflow, MCP Apps e a importação do Claude Code.
+
+**Por que assistir:** Visão prática, em português, de como cada recurso novo da ferramenta se comporta num projeto.
+
+---
+
+### [Como montar um agente de código com o LangSmith Managed Agents](https://youtu.be/iMHmJ11AUNA)
+**LangChain** · 07/12/2026 · 🇺🇸 inglês · intermediário · 477 views
+
+Demonstra o Patch, agente feito com Managed Deep Agents que, ao ser marcado numa thread do Slack, abre um pull request no GitHub com a mudança; depois percorre o diretório do agente (agent.py e instructions.md) e as integrações com Slack e GitHub.
+
+**Por que assistir:** Exemplo enxuto de agente que transforma pedidos em PRs revisados por uma pessoa antes do deploy.
+
+---
 
 ### [Goose: agente de código open source em Rust](https://youtu.be/5W7cqjtm-9Q)
 **Repo_AI_Review** · 10 min · 🇺🇸 inglês · iniciante · 161 views

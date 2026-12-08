@@ -1,6 +1,6 @@
 # 🎬 Backend e APIs
 
-14 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+14 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
 
 ### [Roteamento semântico: escolhendo o modelo certo para cada pedido do agente](https://youtu.be/TmtNq5pELvk)
 **IBM Technology** · 7 min · 🇺🇸 inglês · iniciante · 19 mil views

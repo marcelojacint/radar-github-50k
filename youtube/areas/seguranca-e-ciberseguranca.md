@@ -1,6 +1,15 @@
 # 🎬 Segurança e cibersegurança
 
-6 vídeo(s) · atualizado em 07/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+7 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [DevSecOps para agentes de código: por que só escanear não basta](https://youtu.be/ueLPr_YjAnY)
+**IBM Technology** · 07/12/2026 · 🇺🇸 inglês · intermediário · 18 mil views
+
+Jeff Crume, da IBM, explica como o DevSecOps controla agentes de código com varredura, testes, controle de acesso, validação e aprovação humana, e como montar um pipeline para o desenvolvimento assistido por IA.
+
+**Por que assistir:** Mostra que a segurança precisa cobrir o que o agente pode fazer, e não só o código que ele gera.
+
+---
 
 ### [Web agêntica: como proteger o WebMCP](https://youtu.be/2qkPF8EAMgo)
 **Chrome for Developers** · 11 min · 🇺🇸 inglês · intermediário · 788 views
