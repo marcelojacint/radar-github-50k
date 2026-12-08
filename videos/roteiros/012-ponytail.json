@@ -1,0 +1,418 @@
+{
+ "repo": "DietrichGebert/ponytail",
+ "titulo_youtube": "A skill que deixa o Claude Code PREGUIÇOSO (do jeito bom) | Ponytail",
+ "descricao_youtube": "Você pede uma coisa simples e o Claude Code devolve centenas de linhas, biblioteca nova e código que ninguém pediu? O Ponytail tem 206 mil estrelas no GitHub e é uma skill gratuita que faz o seu agente de IA pensar como o dev sênior mais preguiçoso da sala: reaproveitar o que já existe e escrever só o necessário, sem cortar segurança. Você vê o antes e depois, como instalar no Claude Code e no Codex, os comandos principais e de onde vêm os números de economia de tokens que o projeto mostra.",
+ "tags": [
+  "Ponytail",
+  "Claude Code",
+  "agentes de IA",
+  "programar com IA",
+  "código enxuto",
+  "skill Claude Code",
+  "plugin Claude Code",
+  "economizar tokens",
+  "inteligência artificial",
+  "Codex",
+  "Cursor",
+  "Claude"
+ ],
+ "capa": {
+  "linha1": "Claude Code mais enxuto",
+  "linha2": "A skill do dev preguiçoso"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Pediu um campo de data e ganhou 335 linhas?",
+   "subtitulo": "Uma skill que faz o agente de IA escrever só o código que a tarefa precisa",
+   "falas": [
+    {
+     "texto": "Já pediu para a IA um simples campo de data e recebeu mais de trezentas linhas de código?",
+     "falado": "Já pediu para a I A um simples campo de data e recebeu mais de trezentas linhas de código?",
+     "mostra": null
+    },
+    {
+     "texto": "O antídoto é o Ponytail, o número 12 entre os repositórios de IA mais estrelados do GitHub, com 206 mil estrelas.",
+     "falado": "O antídoto é o Pôuni teil, o número 12 entre os repositórios de I A mais estrelados do GitHub, com 206 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele coloca no seu agente de IA, como o Claude Code, aquele dev sênior que olha cinquenta linhas e troca tudo por uma.",
+     "falado": "Ele coloca no seu agente de I A, como o Cláude Côud, aquele dev sênior que olha cinquenta linhas e troca tudo por uma.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o antes e depois, como ele pensa e como instalar. E mais à frente eu conto de onde vêm os números bonitos do projeto.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "O mesmo pedido, duas respostas",
+   "esquerda": {
+    "titulo": "Sem o Ponytail",
+    "itens": [
+     "Instala uma biblioteca ou monta um calendário inteiro",
+     "335 linhas de código"
+    ]
+   },
+   "direita": {
+    "titulo": "Com o Ponytail",
+    "itens": [
+     "Olha primeiro o que o projeto já tem",
+     "Junta o campo do projeto com o calendário do navegador",
+     "10 linhas de código"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Esse exemplo está no próprio repositório: um campo para escolher uma data.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Sem o Ponytail, o agente instala uma biblioteca ou monta um calendário inteiro à mão.",
+     "falado": "Sem o Pôuni teil, o agente instala uma biblioteca ou monta um calendário inteiro à mão.",
+     "mostra": 0
+    },
+    {
+     "texto": "Resultado: 335 linhas de código para você manter.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Com o Ponytail, o agente olha primeiro o que o projeto já tem.",
+     "falado": "Com o Pôuni teil, o agente olha primeiro o que o projeto já tem.",
+     "mostra": 2
+    },
+    {
+     "texto": "O projeto já tinha um campo pronto, e todo navegador já mostra um calendário. Ele junta os dois.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Resultado: 10 linhas. Menos código, menos coisa para quebrar.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Preguiçoso, mas não relaxado",
+   "itens": [
+    "Lê o código e entende o problema antes de decidir",
+    "Prefere reaproveitar o que já existe a escrever do zero",
+    "Nunca corta validação, tratamento de erro, segurança ou acessibilidade",
+    "Lógica arriscada ganha um teste pequeno",
+    "Toda resposta diz o que ficou de fora ou sem conferir"
+   ],
+   "falas": [
+    {
+     "texto": "O Ponytail é uma skill: uma ficha de instruções que o agente, a IA que mexe no seu código, segue enquanto trabalha.",
+     "falado": "O Pôuni teil é uma skíl: uma ficha de instruções que o agente, a I A que mexe no seu código, segue enquanto trabalha.",
+     "mostra": null
+    },
+    {
+     "texto": "Primeiro, ele lê o código envolvido e entende o problema.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Depois escolhe a saída mais simples, de preferência com o que o projeto já tem.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "E nunca corta validação, tratamento de erro, segurança ou acessibilidade.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Em trecho com condição, repetição, dinheiro ou segurança, ele deixa um teste pequeno: um mini programa que confere se funciona.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E cada resposta diz o que ficou sem conferir.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como instalar",
+   "linhas": [
+    "# No Claude Code, um comando de cada vez:",
+    "$ /plugin marketplace add DietrichGebert/ponytail",
+    "$ /plugin install ponytail@ponytail",
+    "# No Codex:",
+    "$ codex plugin marketplace add DietrichGebert/ponytail",
+    "$ codex plugin add ponytail@ponytail",
+    "# Cursor, Copilot, Gemini e outros: veja o INSTALL.md"
+   ],
+   "falas": [
+    {
+     "texto": "No Claude Code, o agente de programação da Anthropic, são dois comandos.",
+     "falado": "No Cláude Côud, o agente de programação da Ântropic, são dois comandos.",
+     "mostra": 0
+    },
+    {
+     "texto": "O primeiro adiciona a loja de plugins do autor: pacotes de extras, como aplicativos no celular.",
+     "falado": "O primeiro adiciona a loja de plúguins do autor: pacotes de extras, como aplicativos no celular.",
+     "mostra": 1
+    },
+    {
+     "texto": "O segundo instala o Ponytail. A partir daí, ele fica ativo em toda sessão.",
+     "falado": "O segundo instala o Pôuni teil. A partir daí, ele fica ativo em toda sessão.",
+     "mostra": 2
+    },
+    {
+     "texto": "No Codex, o agente da OpenAI, também são dois comandos, mais um passo que o README explica.",
+     "falado": "No Códex, o agente da Ôupen Ei Ai, também são dois comandos, mais um passo que o rídmi explica.",
+     "mostra": 5
+    },
+    {
+     "texto": "Usa Cursor, Copilot ou Gemini? Copie o arquivo AGENTS.md para o projeto. O passo a passo está no INSTALL.md.",
+     "falado": "Usa Kêrsor, Côpailot ou Djêmini? Copie o arquivo Êidjents ponto M D para o projeto. O passo a passo está no Instól ponto M D.",
+     "mostra": 6
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Os comandos do dia a dia",
+   "itens": [
+    "/ponytail lite, full ou ultra: escolhe a intensidade (off desliga)",
+    "/ponytail-review: revisa a sua mudança como quem é chamado quando quebra",
+    "/ponytail-audit: a mesma checagem no projeto inteiro",
+    "/ponytail-debt: junta os atalhos que ficaram para depois",
+    "/ponytail band: custo, tokens e testes da tarefa (só no Claude Code)"
+   ],
+   "falas": [
+    {
+     "texto": "Instalado, você ganha comandos. O principal ajusta a intensidade: lite, full ou ultra. E off desliga.",
+     "falado": "Instalado, você ganha comandos. O principal ajusta a intensidade: láit, fûl ou ultra. E óf desliga.",
+     "mostra": 0
+    },
+    {
+     "texto": "O review revisa a sua mudança como o dev que é chamado quando o sistema quebra.",
+     "falado": "O riviú revisa a sua mudança como o dev que é chamado quando o sistema quebra.",
+     "mostra": 1
+    },
+    {
+     "texto": "O audit faz a mesma revisão no projeto inteiro.",
+     "falado": "O ódit faz a mesma revisão no projeto inteiro.",
+     "mostra": 2
+    },
+    {
+     "texto": "O debt junta os atalhos que ficaram para depois, para o depois não virar nunca.",
+     "falado": "O débt junta os atalhos que ficaram para depois, para o depois não virar nunca.",
+     "mostra": 3
+    },
+    {
+     "texto": "E o band mostra quanto a tarefa custou, quantos tokens usou e se os testes passaram. Token é o pedacinho de texto pelo qual a IA cobra.",
+     "falado": "E o bénd mostra quanto a tarefa custou, quantos tôkens usou e se os testes passaram. Tôken é o pedacinho de texto pelo qual a I A cobra.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Os números, e de onde eles vêm",
+   "texto": "53% menos código, 41% menos tempo, 26% menos custo. Medido pelo próprio autor, em 39 tarefas.",
+   "falas": [
+    {
+     "texto": "Agora o que eu prometi. O README mostra números bonitos: 53% menos código, 41% menos tempo e 26% menos custo.",
+     "falado": "Agora o que eu prometi. O rídmi mostra números bonitos: 53% menos código, 41% menos tempo e 26% menos custo.",
+     "mostra": null
+    },
+    {
+     "texto": "E diz que, com ele, 98% da lógica arriscada saiu com teste. Sem ele, 68%.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Mas quem mediu foi o próprio autor: 39 tarefas no Claude Code, cinco rodadas cada, com e sem a skill.",
+     "falado": "Mas quem mediu foi o próprio autor: 39 tarefas no Cláude Côud, cinco rodadas cada, com e sem a skíl.",
+     "mostra": null
+    },
+    {
+     "texto": "Ou seja, não é um teste independente: no seu projeto, o resultado pode ser outro.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Antes de instalar, saiba disso",
+   "itens": [
+    "É um texto de instruções: a IA ainda pode errar, então revise",
+    "Instale só do GitHub oficial ou do npm do autor",
+    "O band pede Claude Code 2.1.290 ou mais novo",
+    "Grátis (MIT), mas o agente que você usa tem custo",
+    "Projeto novo: criado em junho de 2026"
+   ],
+   "falas": [
+    {
+     "texto": "Mais cuidados. É texto, não mágica: o agente ainda pode errar. Revisar continua com você.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Segurança: instale só do GitHub ou do npm do autor. Ele avisa que o Ponytail nunca vem com arquivos .exe ou .dll. Se vier, é falso.",
+     "falado": "Segurança: instale só do GitHub ou do N P M do autor. Ele avisa que o Pôuni teil nunca vem com arquivos ponto E X E ou ponto D L L. Se vier, é falso.",
+     "mostra": 1
+    },
+    {
+     "texto": "O band só funciona em versões recentes do Claude Code, e não aparece no chat do VS Code.",
+     "falado": "O bénd só funciona em versões recentes do Cláude Côud, e não aparece no chat do V S Côud.",
+     "mostra": 2
+    },
+    {
+     "texto": "O Ponytail é grátis, com licença MIT. Mas o agente que você usa continua cobrando assinatura ou uso.",
+     "falado": "O Pôuni teil é grátis, com licença M I T. Mas o agente que você usa continua cobrando assinatura ou uso.",
+     "mostra": 3
+    },
+    {
+     "texto": "E é novo, de junho de 2026. Serve para quem já programa com agente e acha que ele complica demais.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do Ponytail",
+   "falas": [
+    {
+     "texto": "Na ficha: 206 mil estrelas, quase 12 mil forks, que são cópias para modificar, e licença MIT.",
+     "falado": "Na ficha: 206 mil estrelas, quase 12 mil fórks, que são cópias para modificar, e licença M I T.",
+     "mostra": null
+    },
+    {
+     "texto": "Em JavaScript, com o último commit em 22 de novembro.",
+     "falado": "Em Djava Script, com o último cómit em 22 de novembro.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Para levar",
+   "itens": [
+    "Uma skill para o agente escrever só o necessário",
+    "Reaproveita o que já existe, sem cortar segurança",
+    "Dois comandos para instalar no Claude Code",
+    "Números do autor: confira no seu projeto"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Ponytail é uma skill para o agente escrever só o código que a tarefa precisa.",
+     "falado": "Resumindo: o Pôuni teil é uma skíl para o agente escrever só o código que a tarefa precisa.",
+     "mostra": 0
+    },
+    {
+     "texto": "Ele reaproveita o que já existe, sem cortar segurança.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Dois comandos no Claude Code, e funciona em outros agentes.",
+     "falado": "Dois comandos no Cláude Côud, e funciona em outros agentes.",
+     "mostra": 2
+    },
+    {
+     "texto": "E os números são do autor: meça no seu projeto.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E você: prefere uma IA que escreve pouco ou uma que entrega tudo, mesmo com muito código? Me conta nos comentários.",
+     "falado": "E você: prefere uma I A que escreve pouco ou uma que entrega tudo, mesmo com muito código? Me conta nos comentários.",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã é a vez do anthropics/skills, as skills publicadas pela própria Anthropic, a empresa do Claude. Se o Ponytail te interessou, não perde. Te vejo lá!",
+     "falado": "Amanhã é a vez do Ântropics skíls, as skíls publicadas pela própria Ântropic, a empresa do Cláude. Se o Pôuni teil te interessou, não perde. Te vejo lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "335 linhas ou 10? A skill que faz o Claude Code escrever MENOS: Ponytail",
+  "gancho": "335 linhas ou só 10?",
+  "itens": [
+   "Sem skill: biblioteca nova, 335 linhas",
+   "Com Ponytail: usa o que o projeto já tem",
+   "10 linhas, sem cortar segurança"
+  ],
+  "falas": [
+   {
+    "texto": "Mesmo pedido, mesma IA: 335 linhas de código ou só 10?",
+    "falado": "Mesmo pedido, mesma I A: 335 linhas de código ou só 10?",
+    "mostra": null
+   },
+   {
+    "texto": "No exemplo do Ponytail, você pede um campo de data. Sem ele, o agente instala uma biblioteca ou monta um calendário inteiro: 335 linhas.",
+    "falado": "No exemplo do Pôuni teil, você pede um campo de data. Sem ele, o agente instala uma biblioteca ou monta um calendário inteiro: 335 linhas.",
+    "mostra": null
+   },
+   {
+    "texto": "Com o Ponytail, o agente olha primeiro o que o projeto já tem: um campo pronto e o calendário que todo navegador já mostra.",
+    "falado": "Com o Pôuni teil, o agente olha primeiro o que o projeto já tem: um campo pronto e o calendário que todo navegador já mostra.",
+    "mostra": null
+   },
+   {
+    "texto": "Ele junta os dois. Dez linhas, sem cortar validação nem segurança.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "São 206 mil estrelas no GitHub. O vídeo completo, com instalação e cuidados, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 12,
+ "rank": 12,
+ "total_fila": 375,
+ "dados": {
+  "nome": "DietrichGebert/ponytail",
+  "descricao": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+  "estrelas": 206217,
+  "forks": 11901,
+  "linguagem": "JavaScript",
+  "licenca": "MIT",
+  "topicos": [
+   "agent-skills",
+   "ai-agents",
+   "claude",
+   "claude-code",
+   "claude-code-plugin",
+   "cursor-rules",
+   "developer-tools",
+   "llm",
+   "prompt-engineering",
+   "yagni"
+  ],
+  "homepage": "https://ponytail.dev",
+  "criado_em": "2026-06-12",
+  "ultimo_push": "2026-11-22",
+  "url": "https://github.com/DietrichGebert/ponytail"
+ },
+ "proximo": "anthropics/skills",
+ "gerado_em": "2026-12-08",
+ "palavras": 715
+}
