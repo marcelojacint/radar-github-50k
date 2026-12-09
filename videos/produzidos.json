@@ -341,7 +341,7 @@
   "episodio": 13,
   "repo": "anthropics/skills",
   "arquivo": "videos/roteiros/013-skills.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-09",
   "titulo": "Ensine o Claude a trabalhar do SEU jeito com as skills oficiais da Anthropic",
   "abertura": "Cansado de explicar tudo de novo para a IA?",
@@ -349,6 +349,19 @@
    "linha1": "Claude do seu jeito",
    "linha2": "As skills da Anthropic"
   },
-  "short_titulo": "A Anthropic ABRIU as skills que fazem o Claude criar PDF e Excel: anthropics/skills"
+  "short_titulo": "A Anthropic ABRIU as skills que fazem o Claude criar PDF e Excel: anthropics/skills #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-013",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/18",
+  "duracao": 279.7,
+  "renderizado_em": "2026-12-09",
+  "short_pronto": true,
+  "youtube_id": "pZWSCE1MvPY",
+  "youtube": "https://youtu.be/pZWSCE1MvPY",
+  "agendado_para": "2026-12-09T06:00:00-03:00",
+  "postado_em": "2026-12-09",
+  "capa_ok": true,
+  "short_youtube_id": "ncsAKSKEcKk",
+  "short_youtube": "https://youtube.com/shorts/ncsAKSKEcKk",
+  "short_agendado_para": "2026-12-09T18:00:00-03:00"
  }
 }
