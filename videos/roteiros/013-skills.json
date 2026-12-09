@@ -1,0 +1,407 @@
+{
+ "repo": "anthropics/skills",
+ "titulo_youtube": "Ensine o Claude a trabalhar do SEU jeito com as skills oficiais da Anthropic",
+ "descricao_youtube": "Cansado de explicar de novo para o Claude como você quer cada tarefa? O anthropics/skills, repositório oficial da Anthropic com quase 206 mil estrelas no GitHub, mostra como ensinar uma vez com skills: pastas de instruções que a IA abre só quando precisa. Você vê o que tem dentro, como instalar no Claude Code, como criar a sua skill e os cuidados antes de usar com o seu agente de IA.",
+ "tags": [
+  "Anthropic Skills",
+  "Claude Code",
+  "inteligência artificial",
+  "Agent Skills",
+  "skills do Claude",
+  "Claude",
+  "Anthropic",
+  "agentes de IA",
+  "automação com IA",
+  "SKILL.md",
+  "plugin Claude Code",
+  "programar com IA"
+ ],
+ "capa": {
+  "linha1": "Claude do seu jeito",
+  "linha2": "As skills da Anthropic"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Cansado de explicar tudo de novo para a IA?",
+   "subtitulo": "Ensine uma vez e o Claude repete do seu jeito, com as skills oficiais da Anthropic",
+   "falas": [
+    {
+     "texto": "Toda vez que você abre o Claude, precisa explicar de novo como a sua empresa quer aquele relatório?",
+     "falado": "Toda vez que você abre o Cláude, precisa explicar de novo como a sua empresa quer aquele relatório?",
+     "mostra": null
+    },
+    {
+     "texto": "A resposta da própria Anthropic é o anthropics/skills, o número 13 entre os repositórios de IA mais estrelados do GitHub, com quase 206 mil estrelas.",
+     "falado": "A resposta da própria Ântropic é o Ântropics skíls, o número 13 entre os repositórios de I A mais estrelados do GitHub, com quase 206 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que é uma skill, o que tem nesse repositório e como criar a sua.",
+     "falado": "Você vai ver o que é uma skíl, o que tem nesse repositório e como criar a sua.",
+     "mostra": null
+    },
+    {
+     "texto": "E no final eu mostro o aviso que a própria Anthropic deixou no README, e que muita gente pula.",
+     "falado": "E no final eu mostro o aviso que a própria Ântropic deixou no rídmi, e que muita gente pula.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O que é uma skill",
+   "texto": "Uma pasta com instruções, scripts e arquivos de apoio que o Claude abre só quando a tarefa pede.",
+   "falas": [
+    {
+     "texto": "Primeiro, o que é uma skill. Pense na pasta de procedimentos na gaveta de um funcionário novo.",
+     "falado": "Primeiro, o que é uma skíl. Pense na pasta de procedimentos na gaveta de um funcionário novo.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele não decora tudo: chega a tarefa, abre a pasta certa e segue o passo a passo.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Com o Claude é igual. Uma skill é uma pasta com instruções e, se precisar, scripts, que são pequenos programas, e outros arquivos.",
+     "falado": "Com o Cláude é igual. Uma skíl é uma pasta com instruções e, se precisar, scrípts, que são pequenos programas, e outros arquivos.",
+     "mostra": null
+    },
+    {
+     "texto": "A ideia é ensinar uma vez, para ele repetir do mesmo jeito sempre que a tarefa aparecer.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Como o Claude usa uma skill",
+   "itens": [
+    "Cada skill tem um arquivo SKILL.md com nome e descrição",
+    "O Claude lê primeiro só o nome e a descrição",
+    "Se o pedido combina, ele abre as instruções completas",
+    "Scripts e arquivos extras entram só quando precisa"
+   ],
+   "falas": [
+    {
+     "texto": "Por dentro, cada skill tem um arquivo chamado SKILL.md, com um nome e uma descrição no topo.",
+     "falado": "Por dentro, cada skíl tem um arquivo chamado skíl ponto M D, com um nome e uma descrição no topo.",
+     "mostra": 0
+    },
+    {
+     "texto": "O Claude começa lendo só esse cartão de visita, que ocupa pouco espaço na conversa.",
+     "falado": "O Cláude começa lendo só esse cartão de visita, que ocupa pouco espaço na conversa.",
+     "mostra": 1
+    },
+    {
+     "texto": "Quando o seu pedido combina com a descrição, ele abre as instruções completas.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E scripts e arquivos extras só entram se precisar. Por isso dá para ter várias skills instaladas sem pesar.",
+     "falado": "E scrípts e arquivos extras só entram se precisar. Por isso dá para ter várias skíls instaladas sem pesar.",
+     "mostra": 3
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que tem no repositório",
+   "itens": [
+    "Criativas: arte, música e design",
+    "Técnicas: testar aplicativos web e gerar servidores MCP",
+    "De empresa: comunicação interna e identidade da marca",
+    "As skills de Word, PDF, PowerPoint e Excel do Claude",
+    "A especificação do padrão e um modelo para começar"
+   ],
+   "falas": [
+    {
+     "texto": "E o que tem nesse repositório? Exemplos para estudar e copiar o padrão.",
+     "falado": "E o que tem nesse repositório? Exemplos para estudar e copiar o padrão.",
+     "mostra": null
+    },
+    {
+     "texto": "Tem skills criativas, de arte, música e design.",
+     "falado": "Tem skíls criativas, de arte, música e design.",
+     "mostra": 0
+    },
+    {
+     "texto": "Tem técnicas, como testar aplicativos web e gerar servidores MCP, uma tomada padrão que liga a IA a outros programas.",
+     "falado": "Tem técnicas, como testar aplicativos web e gerar servidores M C P, uma tomada padrão que liga a I A a outros programas.",
+     "mostra": 1
+    },
+    {
+     "texto": "De empresa, como comunicação interna e identidade visual da marca.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E o destaque: as skills de Word, PDF, PowerPoint e Excel que, segundo a Anthropic, estão por trás da criação de arquivos no Claude.",
+     "falado": "E o destaque: as skíls de Uôrd, P D F, Páuer Póint e Excel que, segundo a Ântropic, estão por trás da criação de arquivos no Cláude.",
+     "mostra": 3
+    },
+    {
+     "texto": "Por fim, a especificação do padrão Agent Skills e um modelo pronto para você começar.",
+     "falado": "Por fim, a especificação do padrão Êidjent Skíls e um modelo pronto para você começar.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como instalar no Claude Code",
+   "linhas": [
+    "# Dentro do Claude Code:",
+    "$ /plugin marketplace add anthropics/skills",
+    "# Depois, instale um dos pacotes:",
+    "$ /plugin install document-skills@anthropic-agent-skills",
+    "$ /plugin install example-skills@anthropic-agent-skills"
+   ],
+   "falas": [
+    {
+     "texto": "No Claude Code, o agente de programação da Anthropic, o primeiro comando adiciona este repositório como loja de plugins: pacotes de extras, como apps no celular.",
+     "falado": "No Cláude Côud, o agente de programação da Ântropic, o primeiro comando adiciona este repositório como loja de plúguins: pacotes de extras, como apps no celular.",
+     "mostra": 1
+    },
+    {
+     "texto": "Depois você escolhe: document-skills, com as skills de documentos,",
+     "falado": "Depois você escolhe: dócument skíls, com as skíls de documentos,",
+     "mostra": 3
+    },
+    {
+     "texto": "ou example-skills, com os outros exemplos.",
+     "falado": "ou exémpol skíls, com os outros exemplos.",
+     "mostra": 4
+    },
+    {
+     "texto": "Instalou? É só pedir: use a skill de PDF para extrair os campos deste formulário.",
+     "falado": "Instalou? É só pedir: use a skíl de P D F para extrair os campos deste formulário.",
+     "mostra": null
+    },
+    {
+     "texto": "No Claude.ai, os exemplos já estão nos planos pagos. E na API, para programadores, dá para usar as prontas e enviar as suas.",
+     "falado": "No Cláude ponto ai, os exemplos já estão nos planos pagos. E na A P I, para programadores, dá para usar as prontas e enviar as suas.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Criando a sua própria skill",
+   "esquerda": {
+    "titulo": "Sem skill",
+    "itens": [
+     "Você cola as regras da empresa em toda conversa",
+     "Cada resposta pode sair de um jeito",
+     "Esqueceu um detalhe, o padrão quebra"
+    ]
+   },
+   "direita": {
+    "titulo": "Com a sua skill",
+    "itens": [
+     "Uma pasta com um arquivo SKILL.md",
+     "Nome e descrição de quando usar",
+     "Abaixo, suas instruções e exemplos"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Agora a parte mais útil: criar a sua. Sem skill, você cola as regras da empresa em toda conversa.",
+     "falado": "Agora a parte mais útil: criar a sua. Sem skíl, você cola as regras da empresa em toda conversa.",
+     "mostra": 0
+    },
+    {
+     "texto": "Cada resposta pode sair de um jeito, e um detalhe esquecido quebra o padrão.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Com uma skill, segundo o README, basta uma pasta com um arquivo SKILL.md.",
+     "falado": "Com uma skíl, segundo o rídmi, basta uma pasta com um arquivo skíl ponto M D.",
+     "mostra": 3
+    },
+    {
+     "texto": "No topo, só dois campos obrigatórios: o nome, em minúsculas com hífen, e uma descrição do que ela faz e quando usar.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "Abaixo vêm as instruções, exemplos e regras. O repositório tem um modelo pronto para copiar.",
+     "falado": "",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O aviso que muita gente pula",
+   "texto": "Feitas para demonstração e estudo. No Claude, o comportamento pode ser diferente. Teste antes de usar em algo crítico.",
+   "falas": [
+    {
+     "texto": "Agora o que eu prometi. O README tem um aviso direto: essas skills são para demonstração e estudo.",
+     "falado": "Agora o que eu prometi. O rídmi tem um aviso direto: essas skíls são para demonstração e estudo.",
+     "mostra": null
+    },
+    {
+     "texto": "O que você recebe no Claude pode funcionar diferente do que está ali.",
+     "falado": "O que você recebe no Cláude pode funcionar diferente do que está ali.",
+     "mostra": null
+    },
+    {
+     "texto": "E a própria Anthropic pede: teste no seu ambiente antes de confiar em uma skill para uma tarefa crítica.",
+     "falado": "E a própria Ântropic pede: teste no seu ambiente antes de confiar em uma skíl para uma tarefa crítica.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Mais cuidados antes de usar",
+   "itens": [
+    "Skill pode rodar scripts: instale só de fonte confiável",
+    "Muitas são Apache 2.0: confira a licença de cada pasta",
+    "No Claude.ai, os exemplos são dos planos pagos",
+    "É uma coleção de exemplos, não um app pronto"
+   ],
+   "falas": [
+    {
+     "texto": "Mais cuidados. Uma skill pode trazer scripts que rodam no seu computador. Instale só de quem você confia.",
+     "falado": "Mais cuidados. Uma skíl pode trazer scrípts que rodam no seu computador. Instale só de quem você confia.",
+     "mostra": 0
+    },
+    {
+     "texto": "Licença: o GitHub não mostra uma única. O README diz que muitas skills são Apache 2.0, uma licença aberta. Confira em cada pasta.",
+     "falado": "Licença: o GitHub não mostra uma única. O rídmi diz que muitas skíls são Apátchi 2 ponto 0, uma licença aberta. Confira em cada pasta.",
+     "mostra": 1
+    },
+    {
+     "texto": "Custo: no Claude.ai os exemplos são dos planos pagos, e na API você paga pelo uso.",
+     "falado": "Custo: no Cláude ponto ai os exemplos são dos planos pagos, e na A P I você paga pelo uso.",
+     "mostra": 2
+    },
+    {
+     "texto": "E lembre: não é um aplicativo pronto, é uma coleção de exemplos para aprender o padrão.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do anthropics/skills",
+   "falas": [
+    {
+     "texto": "Na ficha: quase 206 mil estrelas e mais de 24 mil forks, que são cópias para modificar.",
+     "falado": "Na ficha: quase 206 mil estrelas e mais de 24 mil fórks, que são cópias para modificar.",
+     "mostra": null
+    },
+    {
+     "texto": "Em Python, criado em setembro de 2025, com último commit em 4 de dezembro.",
+     "falado": "Em Páiton, criado em setembro de 2025, com último cómit em 4 de dezembro.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Para levar",
+   "itens": [
+    "Skill é uma pasta de instruções que o Claude abre quando precisa",
+    "Dois comandos para instalar no Claude Code",
+    "São exemplos de estudo: teste antes de confiar"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: skill é uma pasta de instruções que o Claude abre quando a tarefa pede.",
+     "falado": "Resumindo: skíl é uma pasta de instruções que o Cláude abre quando a tarefa pede.",
+     "mostra": 0
+    },
+    {
+     "texto": "No Claude Code, são dois comandos para instalar.",
+     "falado": "No Cláude Côud, são dois comandos para instalar.",
+     "mostra": 1
+    },
+    {
+     "texto": "São exemplos de estudo: teste antes de confiar.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E você: qual tarefa do seu dia a dia viraria a sua primeira skill? Me conta nos comentários.",
+     "falado": "E você: qual tarefa do seu dia a dia viraria a sua primeira skíl? Me conta nos comentários.",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã é a vez do TensorFlow, o framework do Google, uma caixa de ferramentas para ensinar máquinas a aprender. Quer entender o que tem por trás de uma IA? Não perde. Te vejo lá!",
+     "falado": "Amanhã é a vez do Ténsor Flôu, o fréimuork do Google, uma caixa de ferramentas para ensinar máquinas a aprender. Quer entender o que tem por trás de uma I A? Não perde. Te vejo lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "A Anthropic ABRIU as skills que fazem o Claude criar PDF e Excel: anthropics/skills",
+  "gancho": "As skills do Claude estão abertas",
+  "itens": [
+   "Skills de Word, PDF, PowerPoint e Excel",
+   "Uma pasta que o Claude abre quando precisa",
+   "Estude o padrão e crie a sua"
+  ],
+  "falas": [
+   {
+    "texto": "A Anthropic abriu as skills que fazem o Claude criar PDF e Excel.",
+    "falado": "A Ântropic abriu as skíls que fazem o Cláude criar P D F e Excel.",
+    "mostra": null
+   },
+   {
+    "texto": "Estão no anthropics/skills, com quase 206 mil estrelas no GitHub, junto com as de Word e PowerPoint.",
+    "falado": "Estão no Ântropics skíls, com quase 206 mil estrelas no GitHub, junto com as de Uôrd e Páuer Póint.",
+    "mostra": null
+   },
+   {
+    "texto": "Skill é uma pasta de instruções que o Claude só abre quando a tarefa pede.",
+    "falado": "Skíl é uma pasta de instruções que o Cláude só abre quando a tarefa pede.",
+    "mostra": null
+   },
+   {
+    "texto": "E a parte boa: você pode abrir essas pastas, estudar o padrão e criar a sua com um único arquivo.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com instalação e cuidados, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 13,
+ "rank": 13,
+ "total_fila": 376,
+ "dados": {
+  "nome": "anthropics/skills",
+  "descricao": "Public repository for Agent Skills",
+  "estrelas": 205687,
+  "forks": 24098,
+  "linguagem": "Python",
+  "licenca": "",
+  "topicos": [
+   "agent-skills"
+  ],
+  "homepage": "",
+  "criado_em": "2025-09-22",
+  "ultimo_push": "2026-12-04",
+  "url": "https://github.com/anthropics/skills"
+ },
+ "proximo": "tensorflow/tensorflow",
+ "gerado_em": "2026-12-09",
+ "palavras": 724
+}

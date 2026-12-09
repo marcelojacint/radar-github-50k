@@ -336,5 +336,19 @@
   "stats_em": "2026-12-08",
   "short_views": 0,
   "short_curtidas": 0
+ },
+ "anthropics/skills": {
+  "episodio": 13,
+  "repo": "anthropics/skills",
+  "arquivo": "videos/roteiros/013-skills.json",
+  "status": "roteiro",
+  "data": "2026-12-09",
+  "titulo": "Ensine o Claude a trabalhar do SEU jeito com as skills oficiais da Anthropic",
+  "abertura": "Cansado de explicar tudo de novo para a IA?",
+  "capa": {
+   "linha1": "Claude do seu jeito",
+   "linha2": "As skills da Anthropic"
+  },
+  "short_titulo": "A Anthropic ABRIU as skills que fazem o Claude criar PDF e Excel: anthropics/skills"
  }
 }
