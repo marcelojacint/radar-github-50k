@@ -2579,6 +2579,33 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1134411737": {
+  "categoria": "Design e interfaces com IA",
+  "foco": true,
+  "gerado_em": "2026-12-09",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Projeto experimental do Vercel Labs, criado em janeiro de 2026 e com crescimento muito rápido de estrelas; a API ainda pode mudar.",
+  "por_que_importa": "Deixa o agente responder com cards, formulários e painéis do seu próprio design system em vez de texto ou código livre, mantendo controle sobre o que pode aparecer na tela; vale considerar quando o produto precisa de interface gerada pelo modelo com segurança e consistência visual.",
+  "resumo": "json-render: framework de UI generativa do Vercel Labs em que o LLM devolve JSON restrito a um catálogo de componentes definido por você, e a biblioteca renderiza essa interface em React à medida que a resposta chega em streaming.",
+  "segmentos": [
+   {
+    "como_usar": "Renderizar em React as respostas do modelo como componentes do catálogo, atualizando a tela progressivamente durante o streaming.",
+    "relevancia": "alta",
+    "segmento": "Frontend"
+   },
+   {
+    "como_usar": "Limitar a interface gerada pela IA aos componentes aprovados do design system, garantindo consistência visual.",
+    "relevancia": "média",
+    "segmento": "Design e UI/UX"
+   },
+   {
+    "como_usar": "Fazer a rota de IA devolver JSON validado pelo catálogo em vez de HTML ou markdown, reduzindo o risco de conteúdo inesperado na tela.",
+    "relevancia": "média",
+    "segmento": "Backend e APIs"
+   }
+  ],
+  "versao": 2
+ },
  "1134426800": {
   "categoria": "Skills e configurações para agentes",
   "foco": true,
@@ -19639,6 +19666,28 @@
   ],
   "versao": 2
  },
+ "575321313": {
+  "categoria": "Plataformas de IA e automação",
+  "foco": true,
+  "gerado_em": "2026-12-09",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "",
+  "por_que_importa": "Evita escrever a integração de cada plataforma de chat: conecta modelos (OpenAI, Claude, Gemini, DeepSeek, Ollama) ou agentes já prontos em Dify, n8n, Langflow e Coze aos canais onde o time ou os clientes já conversam.",
+  "resumo": "LangBot: plataforma open source para criar bots com LLM e agentes em canais de mensagem como Discord, Slack, Telegram, LINE, WeChat, Feishu, DingTalk e QQ, com painel web, base de conhecimento (RAG) e sistema de plugins.",
+  "segmentos": [
+   {
+    "como_usar": "Publicar um agente feito em Dify, n8n ou direto com um LLM em Slack, Discord ou Telegram sem implementar a API de cada canal.",
+    "relevancia": "média",
+    "segmento": "Backend e APIs"
+   },
+   {
+    "como_usar": "Montar um bot interno no Slack ou no Feishu que responde dúvidas do time com base na documentação cadastrada na base de conhecimento.",
+    "relevancia": "média",
+    "segmento": "Engenharia e produtividade"
+   }
+  ],
+  "versao": 2
+ },
  "575340621": {
   "categoria": "IA e Machine Learning",
   "foco": false,
@@ -22604,6 +22653,28 @@
   "resumo": "Fooocus: gerador de imagens com IA focado em simplicidade de prompts.",
   "segmentos": [],
   "traduzido": true
+ },
+ "676829188": {
+  "categoria": "Plataformas de IA e automação",
+  "foco": true,
+  "gerado_em": "2026-12-09",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "",
+  "por_que_importa": "Transforma a qualidade das respostas de um app com LLM em testes automatizados, o que permite detectar regressões ao trocar prompt, modelo ou pipeline de RAG antes de chegar ao usuário; boa escolha para quem já testa em Python com pytest.",
+  "resumo": "DeepEval: framework open source em Python para avaliar aplicações com LLM no estilo do pytest, com métricas prontas para RAG, agentes e chatbots (fidelidade, relevância da resposta, alucinação) baseadas em LLM como juiz.",
+  "segmentos": [
+   {
+    "como_usar": "Escrever casos de teste com métricas como fidelidade e relevância e rodá-los com o pytest a cada mudança de prompt ou modelo.",
+    "relevancia": "alta",
+    "segmento": "Testes e QA"
+   },
+   {
+    "como_usar": "Incluir a suíte de avaliações no pipeline de CI/CD e barrar o deploy quando a nota das métricas cair abaixo do limite.",
+    "relevancia": "média",
+    "segmento": "DevOps e infraestrutura"
+   }
+  ],
+  "versao": 2
  },
  "67687706": {
   "categoria": "Aprendizado de IA",

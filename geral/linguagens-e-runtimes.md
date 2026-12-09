@@ -1,6 +1,6 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 08/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 09/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
@@ -12,14 +12,14 @@ Atualizado em 08/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,7 mil | Swift | A linguagem de programação Swift. |
 | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 67,2 mil | Python | Coleção de acessos a modelos de linguagem sem custo, por meio de provedores de terceiros. |
 | [FuelLabs/sway](https://github.com/FuelLabs/sway) | 61,3 mil | Rust | Linguagem para escrever contratos inteligentes confiáveis e eficientes. |
-| [typst/typst](https://github.com/typst/typst) | 57,8 mil | Rust | Typst: sistema de composição de documentos baseado em marcação, poderoso e fácil de aprender. |
+| [typst/typst](https://github.com/typst/typst) | 57,9 mil | Rust | Typst: sistema de composição de documentos baseado em marcação, poderoso e fácil de aprender. |
 | [JetBrains/kotlin](https://github.com/JetBrains/kotlin) | 53,8 mil | Kotlin | A linguagem de programação Kotlin. |
 | [charlax/professional-programming](https://github.com/charlax/professional-programming) | 51,7 mil | Python | Coleção de recursos de aprendizado para engenheiros de software curiosos. |
 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49,3 mil | Julia | A linguagem de programação Julia, voltada a computação numérica de alto desempenho. |
 | [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava) | 48,1 mil | Java | Extensões reativas para a JVM: biblioteca para programas assíncronos baseados em eventos com sequências observáveis. |
 | [ziglang/zig](https://github.com/ziglang/zig) | 43,6 mil | Zig | A linguagem Zig; o repositório principal migrou para o Codeberg. |
 | [php/php-src](https://github.com/php/php-src) | 41,9 mil | C | O interpretador da linguagem PHP. |
-| [llvm/llvm-project](https://github.com/llvm/llvm-project) | 41,7 mil | LLVM | Coleção de tecnologias modulares de compiladores e toolchain (LLVM). |
+| [llvm/llvm-project](https://github.com/llvm/llvm-project) | 41,8 mil | LLVM | Coleção de tecnologias modulares de compiladores e toolchain (LLVM). |
 | [vlang/v](https://github.com/vlang/v) | 38,2 mil | V | Linguagem compilada simples, rápida e segura para software de fácil manutenção. |
 | [raysan5/raylib](https://github.com/raysan5/raylib) | 35,9 mil | C | Biblioteca simples e fácil para programar videogames em C. |
 | [nothings/stb](https://github.com/nothings/stb) | 35,2 mil | C | Bibliotecas de arquivo único e domínio público para C/C++. |
@@ -29,7 +29,7 @@ Atualizado em 08/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | 30,2 mil | Java | Conjunto de utilitários para Java. |
 | [gabime/spdlog](https://github.com/gabime/spdlog) | 30 mil | C++ | Biblioteca de logging rápida para C++. |
 | [ml-explore/mlx](https://github.com/ml-explore/mlx) | 29,4 mil | C++ | MLX: framework de arrays para chips Apple silicon. |
-| [meta/zstd](https://github.com/meta/zstd) | 28,5 mil | C | Zstandard: algoritmo de compressão rápido em tempo real. |
+| [meta/zstd](https://github.com/meta/zstd) | 28,6 mil | C | Zstandard: algoritmo de compressão rápido em tempo real. |
 | [taichi-dev/taichi](https://github.com/taichi-dev/taichi) | 28,5 mil | C++ | Programação de GPU produtiva, portátil e de alto desempenho em Python. |
 | [emscripten-core/emscripten](https://github.com/emscripten-core/emscripten) | 27,8 mil | C++ | Compilador de LLVM para WebAssembly. |
 | [libuv/libuv](https://github.com/libuv/libuv) | 27,4 mil | C | Biblioteca multiplataforma de E/S assíncrona. |
@@ -37,7 +37,7 @@ Atualizado em 08/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [ai/nanoid](https://github.com/ai/nanoid) | 27,1 mil | JavaScript | Gerador minúsculo, seguro e amigável a URLs de IDs únicos para JavaScript. |
 | [elixir-lang/elixir](https://github.com/elixir-lang/elixir) | 26,9 mil | Elixir | Linguagem de programação Elixir. |
 | [google/flatbuffers](https://github.com/google/flatbuffers) | 26,7 mil | C++ | Biblioteca de serialização eficiente em memória. |
-| [bendlang/bend](https://github.com/bendlang/bend) | 26,2 mil | TypeScript | Bend 2: linguagem rápida que bloqueia erros de IA por meio de provas formais. |
+| [bendlang/bend](https://github.com/bendlang/bend) | 26,3 mil | TypeScript | Bend 2: linguagem rápida que bloqueia erros de IA por meio de provas formais. |
 | [fmtlib/fmt](https://github.com/fmtlib/fmt) | 26,1 mil | C++ | Biblioteca moderna de formatação de texto para C++. |
 | [argotorg/solidity](https://github.com/argotorg/solidity) | 25,8 mil | C++ | Solidity, a linguagem de programação de contratos inteligentes. |
 | [zloirock/core-js](https://github.com/zloirock/core-js) | 25,5 mil | JavaScript | Biblioteca padrão modular de polyfills para JavaScript. |

@@ -1,51 +1,51 @@
 # Mobile e Desktop — repositórios com 20 mil+ estrelas
 
-Atualizado em 08/12/2026 · 170 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 09/12/2026 · 170 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 202,5 mil | Batchfile | Scripts de ativação do Windows e do Office (HWID, Ohook, TSforge e KMS online), com ferramentas de diagnóstico. |
+| [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | 202,6 mil | Batchfile | Scripts de ativação do Windows e do Office (HWID, Ohook, TSforge e KMS online), com ferramentas de diagnóstico. |
 | [flutter/flutter](https://github.com/flutter/flutter) | 181,7 mil | Dart | Flutter: framework para criar apps bonitos e rápidos para mobile e outras plataformas. |
-| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 163,1 mil | TypeScript | Cliente gráfico de proxy baseado em Tauri para Windows, macOS e Linux. |
+| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 163,4 mil | TypeScript | Cliente gráfico de proxy baseado em Tauri para Windows, macOS e Linux. |
 | [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | 162,9 mil |  | Domine a linha de comando em uma única página. ⚠️ |
-| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 156,8 mil | C | Mostra e controla seu dispositivo Android pelo computador. |
-| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 141,9 mil | C | Coleção de utilitários da Microsoft para aumentar a produtividade e personalizar o Windows. |
-| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 133,9 mil | Rust | Aplicativo de acesso remoto open source, auto-hospedável, alternativa ao TeamViewer. |
+| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 156,9 mil | C | Mostra e controla seu dispositivo Android pelo computador. |
+| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 142 mil | C | Coleção de utilitários da Microsoft para aumentar a produtividade e personalizar o Windows. |
+| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 134,2 mil | Rust | Aplicativo de acesso remoto open source, auto-hospedável, alternativa ao TeamViewer. |
 | [react/react-native](https://github.com/react/react-native) | 127,1 mil | C++ | Framework para criar aplicativos nativos usando React. |
-| [nodejs/node](https://github.com/nodejs/node) | 123,7 mil | JavaScript | Node.js: runtime de JavaScript. |
+| [nodejs/node](https://github.com/nodejs/node) | 123,8 mil | JavaScript | Node.js: runtime de JavaScript. |
 | [2dust/v2rayN](https://github.com/2dust/v2rayN) | 122,4 mil | C# | Cliente gráfico para Windows, Linux e macOS compatível com Xray, sing-box e outros proxies. |
-| [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | 113,6 mil | Rust | Tauri: crie apps desktop e mobile menores, mais rápidos e seguros com frontend web. |
+| [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | 113,7 mil | Rust | Tauri: crie apps desktop e mobile menores, mais rápidos e seguros com frontend web. |
 | [microsoft/terminal](https://github.com/microsoft/terminal) | 105,6 mil | C++ | O novo Windows Terminal e o console original do Windows. |
-| [localsend/localsend](https://github.com/localsend/localsend) | 102,8 mil | Dart | Alternativa open source e multiplataforma ao AirDrop. |
+| [localsend/localsend](https://github.com/localsend/localsend) | 103 mil | Dart | Alternativa open source e multiplataforma ao AirDrop. |
 | [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) | 89 mil | TypeScript | Assistente de chat com IA sem configuração, com acesso a vários modelos, para web, desktop e mobile. |
-| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 82,6 mil | TypeScript | Base de conhecimento open source que junta planejamento, organização e criação; alternativa ao Notion e ao Miro. |
+| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 82,7 mil | TypeScript | Base de conhecimento open source que junta planejamento, organização e criação; alternativa ao Notion e ao Miro. |
 | [ventoy/Ventoy](https://github.com/ventoy/Ventoy) | 81,6 mil | C | Ferramenta para criar pendrives bootáveis com várias imagens. |
-| [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 80,1 mil | Dart | Workspace colaborativo com IA para projetos, wikis e equipes; alternativa open source ao Notion. |
+| [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 80,2 mil | Dart | Workspace colaborativo com IA para projetos, wikis e equipes; alternativa open source ao Notion. |
 | [tw93/Mole](https://github.com/tw93/Mole) | 77,6 mil | Shell | Limpador open source para Mac e PC, com CLI e apps nativos. |
-| [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) | 67,3 mil | PowerShell | Utilitário para Windows: instala programas, aplica ajustes, correções e atualizações. |
-| [alacritty/alacritty](https://github.com/alacritty/alacritty) | 66,6 mil | Rust | Emulador de terminal multiplataforma acelerado por OpenGL. |
+| [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) | 67,4 mil | PowerShell | Utilitário para Windows: instala programas, aplica ajustes, correções e atualizações. |
 | [termux/termux-app](https://github.com/termux/termux-app) | 66,6 mil | Java | Termux: emulador de terminal para Android, extensível com pacotes. |
-| [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) | 64,9 mil | PowerShell | Script PowerShell que remove apps pré-instalados, desativa telemetria e enxuga o Windows 10/11. |
+| [alacritty/alacritty](https://github.com/alacritty/alacritty) | 66,6 mil | Rust | Emulador de terminal multiplataforma acelerado por OpenGL. |
+| [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) | 65 mil | PowerShell | Script PowerShell que remove apps pré-instalados, desativa telemetria e enxuga o Windows 10/11. |
 | [marktext/marktext](https://github.com/marktext/marktext) | 64,8 mil | TypeScript | Editor de Markdown simples e elegante para Linux, macOS e Windows. |
 | [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) | 64,6 mil | Kotlin | Magisk: ferramenta de root e personalização do Android. |
 | [tldr-pages/tldr](https://github.com/tldr-pages/tldr) | 64,4 mil | Markdown | Cheatsheets colaborativas para comandos de terminal. |
 | [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop) | 64,3 mil | JavaScript | Versão desktop oficial do draw.io (diagramas). |
 | [tw93/Pake](https://github.com/tw93/Pake) | 64,3 mil | Rust | Transforma qualquer site em um app desktop leve com um comando. |
 | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 63,8 mil | C++ | Ferramenta para portar automaticamente executáveis de PS5 para Linux e Windows. |
-| [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) | 62,1 mil | Dart | Lista curada das melhores bibliotecas, ferramentas e tutoriais de Flutter. |
+| [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) | 62,2 mil | Dart | Lista curada das melhores bibliotecas, ferramentas e tutoriais de Flutter. |
 | [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert) | 60,1 mil | Go | Cria certificados de desenvolvimento confiáveis localmente, sem configuração. ⚠️ |
-| [agalwood/Motrix](https://github.com/agalwood/Motrix) | 59,3 mil | TypeScript | Gerenciador de downloads completo. |
+| [agalwood/Motrix](https://github.com/agalwood/Motrix) | 59,4 mil | TypeScript | Gerenciador de downloads completo. |
 | [laurent22/joplin](https://github.com/laurent22/joplin) | 57,5 mil | TypeScript | Joplin: app de notas focado em privacidade, com sincronização em todas as plataformas. |
-| [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) | 56,4 mil | C# | PowerShell para todos os sistemas. |
+| [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) | 56,5 mil | C# | PowerShell para todos os sistemas. |
 | [WerWolv/ImHex](https://github.com/WerWolv/ImHex) | 56,2 mil | C++ | ImHex: editor hexadecimal para engenharia reversa. |
-| [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | 56,1 mil | TypeScript | Player de música baseado em Electron. |
+| [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | 56,2 mil | TypeScript | Player de música baseado em Electron. |
 | [lencx/ChatGPT](https://github.com/lencx/ChatGPT) | 54,7 mil | Rust | Aplicativo desktop do ChatGPT para Mac, Windows e Linux. ⚠️ |
 | [dockur/windows](https://github.com/dockur/windows) | 54,5 mil | Shell | Windows rodando dentro de um container Docker. |
 | [google/material-design-icons](https://github.com/google/material-design-icons) | 54,5 mil |  | Ícones do Material Design do Google (Material Symbols). |
 | [expo/expo](https://github.com/expo/expo) | 54,1 mil | TypeScript | Expo: framework open source para apps nativos universais com React (Android, iOS e web). |
-| [upscayl/upscayl](https://github.com/upscayl/upscayl) | 54 mil | TypeScript | Upscayl: ampliador de imagens com IA, gratuito e open source. |
+| [upscayl/upscayl](https://github.com/upscayl/upscayl) | 54,1 mil | TypeScript | Upscayl: ampliador de imagens com IA, gratuito e open source. |
 | [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) | 53,7 mil |  | Lista colaborativa de apps iOS open source. |
-| [skylot/jadx](https://github.com/skylot/jadx) | 52,2 mil | Java | Descompilador de Dex (Android) para Java. |
+| [skylot/jadx](https://github.com/skylot/jadx) | 52,3 mil | Java | Descompilador de Dex (Android) para Java. |
 | [moeru-ai/airi](https://github.com/moeru-ai/airi) | 52,2 mil | TypeScript | Companheira virtual de IA auto-hospedada com conversa por voz em tempo real e capaz de jogar. |
 | [team-spotube/spotube](https://github.com/team-spotube/spotube) | 51,2 mil | Kotlin | App open source de streaming de música para desktop e mobile. |
 | [Homebrew/brew](https://github.com/Homebrew/brew) | 50,5 mil | Ruby | Homebrew: gerenciador de pacotes. |
@@ -53,19 +53,19 @@ Atualizado em 08/12/2026 · 170 repositórios · [voltar ao catálogo](../CATALO
 | [iina/iina](https://github.com/iina/iina) | 47,5 mil | Swift | Player de vídeo moderno para macOS. |
 | [gedoor/legado](https://github.com/gedoor/legado) | 47,4 mil | Kotlin | Leitor de livros para Android com fontes personalizáveis para ler conteúdo da web. |
 | [zhongyang219/TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) | 47,3 mil | C++ | Janela flutuante para Windows que mostra velocidade de rede, uso de CPU e memória. |
-| [files-community/Files](https://github.com/files-community/Files) | 47 mil | C# | Gerenciador de arquivos moderno para Windows. |
-| [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | 46,8 mil | TypeScript | Editor de vídeo e áudio sem perda de qualidade, baseado no FFmpeg. |
+| [files-community/Files](https://github.com/files-community/Files) | 47,1 mil | C# | Gerenciador de arquivos moderno para Windows. |
+| [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | 46,9 mil | TypeScript | Editor de vídeo e áudio sem perda de qualidade, baseado no FFmpeg. |
 | [zen-browser/desktop](https://github.com/zen-browser/desktop) | 46,2 mil | C++ | Navegador baseado no Firefox focado numa experiência mais calma. |
-| [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | 46 mil | Kotlin | App Android que automatiza toques na tela com base em regras e acessibilidade. |
-| [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | 45,5 mil | Dart | App multiplataforma para assistir animes a partir de fontes definidas por regras. |
+| [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | 46,1 mil | Kotlin | App Android que automatiza toques na tela com base em regras e acessibilidade. |
+| [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | 45,6 mil | Dart | App multiplataforma para assistir animes a partir de fontes definidas por regras. |
 | [exelban/stats](https://github.com/exelban/stats) | 43,9 mil | Swift | Monitor de sistema para a barra de menus do macOS. |
 | [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | 42,7 mil | TypeScript | Cliente desktop de IA para conversar com vários modelos. |
 | [fastlane/fastlane](https://github.com/fastlane/fastlane) | 42,6 mil | Ruby | Automatiza o build e a publicação de apps iOS e Android. |
 | [Alamofire/Alamofire](https://github.com/Alamofire/Alamofire) | 42,4 mil | Swift | Biblioteca elegante de rede HTTP para Swift. |
 | [LC044/WeChatMsg](https://github.com/LC044/WeChatMsg) | 42,4 mil |  | Ferramenta para exportar e analisar o histórico de conversas do WeChat. |
 | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) | 42,3 mil | C++ | Cliente BitTorrent open source. |
-| [ShareX/ShareX](https://github.com/ShareX/ShareX) | 41,8 mil | C# | App gratuito para capturar ou gravar qualquer área da tela e enviar o arquivo. |
-| [cjpais/Handy](https://github.com/cjpais/Handy) | 41,8 mil | Rust | App de reconhecimento de fala gratuito, extensível e totalmente offline. |
+| [ShareX/ShareX](https://github.com/ShareX/ShareX) | 41,9 mil | C# | App gratuito para capturar ou gravar qualquer área da tela e enviar o arquivo. |
+| [cjpais/Handy](https://github.com/cjpais/Handy) | 41,9 mil | Rust | App de reconhecimento de fala gratuito, extensível e totalmente offline. |
 | [dcloudio/uni-app](https://github.com/dcloudio/uni-app) | 41,7 mil | JavaScript | Framework multiplataforma com Vue.js para apps, web e miniprogramas. |
 | [aseprite/aseprite](https://github.com/aseprite/aseprite) | 41,4 mil | C++ | Editor de sprites animados e pixel art. |
 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41,3 mil | Java | Front-end de streaming leve e livre para Android. |
@@ -73,19 +73,19 @@ Atualizado em 08/12/2026 · 170 repositórios · [voltar ao catálogo](../CATALO
 | [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedrive) | 39,7 mil | Rust | Explorador de arquivos multiplataforma com sistema de arquivos distribuído virtual. |
 | [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) | 39,6 mil | C# | Patch para impedir que mensagens apagadas sejam removidas no WeChat e QQ para PC. |
 | [mpv-player/mpv](https://github.com/mpv-player/mpv) | 38,5 mil | C | Player de mídia de linha de comando. |
+| [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 38,2 mil | TypeScript | Cria vídeos de demonstração caprichados sem precisar saber editar. |
+| [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 38,2 mil | Swift | Kit gratuito de utilitários para a barra de menus do macOS. |
 | [PhilJay/MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) | 38,2 mil | Kotlin | Biblioteca de gráficos para Android. |
-| [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 38,1 mil | TypeScript | Cria vídeos de demonstração caprichados sem precisar saber editar. |
-| [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 38,1 mil | Swift | Kit gratuito de utilitários para a barra de menus do macOS. |
 | [NervJS/taro](https://github.com/NervJS/taro) | 37,8 mil | TypeScript | Solução para desenvolver miniprogramas, H5 e React Native com React ou Vue. |
-| [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | 37,4 mil | TypeScript | App desktop para o ecossistema de plugins do DeepSeek Harness. |
+| [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | 37,5 mil | TypeScript | App desktop para o ecossistema de plugins do DeepSeek Harness. |
 | [wailsapp/wails](https://github.com/wailsapp/wails) | 37,3 mil | Go | Cria aplicativos desktop com Go e tecnologias web. |
 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | 37,3 mil | Swift | Chat em malha por Bluetooth, com criptografia de ponta a ponta. |
-| [utmapp/UTM](https://github.com/utmapp/UTM) | 37,2 mil | Swift | Máquinas virtuais para iOS e macOS. |
-| [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) | 37 mil | Java | App para navegar em conteúdo de mídia com suas próprias regras no Android TV. |
+| [utmapp/UTM](https://github.com/utmapp/UTM) | 37,3 mil | Swift | Máquinas virtuais para iOS e macOS. |
+| [yuliskov/SmartTube](https://github.com/yuliskov/SmartTube) | 37,1 mil | Java | App para navegar em conteúdo de mídia com suas próprias regras no Android TV. |
 | [shadowsocks/shadowsocks-android](https://github.com/shadowsocks/shadowsocks-android) | 36,9 mil | Kotlin | Cliente Shadowsocks para Android. |
-| [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36,3 mil | C++ | Modelador 3D paramétrico livre e multiplataforma (FreeCAD). |
+| [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36,4 mil | C++ | Modelador 3D paramétrico livre e multiplataforma (FreeCAD). |
 | [qarmin/czkawka](https://github.com/qarmin/czkawka) | 35,9 mil | Fluent | App para encontrar arquivos duplicados, pastas vazias, imagens parecidas e mais. |
-| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 35,8 mil | Kotlin | Permite que apps Android usem APIs de sistema com privilégios de adb ou root. |
+| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 35,9 mil | Kotlin | Permite que apps Android usem APIs de sistema com privilégios de adb ou root. |
 | [airbnb/lottie-android](https://github.com/airbnb/lottie-android) | 35,8 mil | Java | Renderiza animações do After Effects nativamente no Android, iOS, web e React Native. |
 | [bumptech/glide](https://github.com/bumptech/glide) | 35 mil | Java | Biblioteca de carregamento e cache de imagens para Android. |
 | [MonitorControl/MonitorControl](https://github.com/MonitorControl/MonitorControl) | 35 mil | Swift | Controla brilho e volume de monitores externos no Mac como se fossem da Apple. |
@@ -93,7 +93,7 @@ Atualizado em 08/12/2026 · 170 repositórios · [voltar ao catálogo](../CATALO
 | [balena-io/etcher](https://github.com/balena-io/etcher) | 34,8 mil | TypeScript | Grava imagens de sistemas em cartões SD e pendrives de forma segura. |
 | [zxing/zxing](https://github.com/zxing/zxing) | 34,4 mil | Java | Biblioteca de leitura de códigos de barras e QR codes para Java e Android. |
 | [pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop) | 34,2 mil | TypeScript | Extensão para player de música. |
-| [qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic) | 33,9 mil | Dart | Player de música desktop bonito para arquivos locais, servidores de mídia e plugins. |
+| [qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic) | 34 mil | Dart | Player de música desktop bonito para arquivos locais, servidores de mídia e plugins. |
 | [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop) | 33,8 mil | C++ | App desktop do Telegram. |
 | [Blankj/AndroidUtilCode](https://github.com/Blankj/AndroidUtilCode) | 33,6 mil | Java | Coleção de utilitários para desenvolvedores Android. ⚠️ |
 | [ankitects/anki](https://github.com/ankitects/anki) | 33,4 mil | Rust | Programa de flashcards com repetição espaçada. |
@@ -101,7 +101,7 @@ Atualizado em 08/12/2026 · 170 repositórios · [voltar ao catálogo](../CATALO
 | [barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy) | 33,2 mil | C++ | Exibe e controla Android em tempo real no computador. |
 | [shadowsocks/ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) | 32,9 mil | Swift | Cliente Shadowsocks com interface gráfica para macOS. |
 | [AvaloniaUI/Avalonia](https://github.com/AvaloniaUI/Avalonia) | 31,9 mil | C# | Framework para criar apps desktop, embarcados, mobile e WebAssembly com C# e XAML. |
-| [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 31,4 mil | Kotlin | App Android para baixar vídeos e áudios, baseado no yt-dlp. |
+| [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 31,5 mil | Kotlin | App Android para baixar vídeos e áudios, baseado no yt-dlp. |
 | [librepods-org/librepods](https://github.com/librepods-org/librepods) | 31,2 mil | Kotlin | Libera os AirPods do ecossistema da Apple, com recursos no Android e no Linux. |
 | [microsoft/calculator](https://github.com/microsoft/calculator) | 31,1 mil | C# | Calculadora do Windows, simples e poderosa, que vem com o sistema. |
 | [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) | 30,6 mil | Java | Código-fonte do Telegram para Android. |
@@ -117,13 +117,13 @@ Atualizado em 08/12/2026 · 170 repositórios · [voltar ao catálogo](../CATALO
 | [ChartsOrg/Charts](https://github.com/ChartsOrg/Charts) | 28 mil | Swift | Gráficos bonitos para iOS, tvOS e macOS, versão Apple do MPAndroidChart. |
 | [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) | 27,6 mil | C# | Interface gráfica para os seus gerenciadores de pacotes no Windows. |
 | [airbnb/lottie-ios](https://github.com/airbnb/lottie-ios) | 27 mil | Swift | Biblioteca iOS para renderizar animações vetoriais do After Effects. |
-| [microsoft/winget-cli](https://github.com/microsoft/winget-cli) | 26,7 mil | C++ | Gerenciador de pacotes do Windows. |
 | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) | 26,7 mil | Rust | Alternativa nativa e local ao Logitech Options+, em Rust, para remapear botões e DPI sem conta nem telemetria. |
-| [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) | 26,1 mil | C# | Traz o recurso "Quick Look" do macOS para o Windows. |
-| [mihonapp/mihon](https://github.com/mihonapp/mihon) | 26 mil | Kotlin | Leitor de mangá gratuito e open source para Android. |
+| [microsoft/winget-cli](https://github.com/microsoft/winget-cli) | 26,7 mil | C++ | Gerenciador de pacotes do Windows. |
+| [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) | 26,2 mil | C# | Traz o recurso "Quick Look" do macOS para o Windows. |
+| [mihonapp/mihon](https://github.com/mihonapp/mihon) | 26,1 mil | Kotlin | Leitor de mangá gratuito e open source para Android. |
 | [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed) | 25,9 mil | Java | Framework LSPosed para módulos Xposed no Android. |
 | [NativeScript/NativeScript](https://github.com/NativeScript/NativeScript) | 25,7 mil | TypeScript | Crie apps nativos com TypeScript, usando Angular, React, Solid, Vue ou Svelte. |
-| [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) | 25,6 mil | Kotlin | Galeria que mostra casos de uso de ML e IA generativa no próprio dispositivo e permite testar modelos localmente. |
+| [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) | 25,7 mil | Kotlin | Galeria que mostra casos de uso de ML e IA generativa no próprio dispositivo e permite testar modelos localmente. |
 | [SDWebImage/SDWebImage](https://github.com/SDWebImage/SDWebImage) | 25,6 mil | Objective-C | Download assíncrono de imagens com cache para iOS. |
 | [libgdx/libgdx](https://github.com/libgdx/libgdx) | 25,6 mil | Java | Framework Java de desenvolvimento de jogos para desktop, Android, HTML5 e iOS. |
 | [JakeWharton/butterknife](https://github.com/JakeWharton/butterknife) | 25,3 mil | Java | Liga views e callbacks do Android a campos e métodos (descontinuado). ⚠️ |
@@ -132,13 +132,13 @@ Atualizado em 08/12/2026 · 170 repositórios · [voltar ao catálogo](../CATALO
 | [slint-ui/slint](https://github.com/slint-ui/slint) | 24,9 mil | Rust | Toolkit declarativo open source para criar interfaces nativas em apps Rust, C++, JavaScript ou Python. |
 | [greenrobot/EventBus](https://github.com/greenrobot/EventBus) | 24,7 mil | Java | EventBus: barramento de eventos para Android e Java que simplifica a comunicação entre componentes. ⚠️ |
 | [ReactiveX/RxSwift](https://github.com/ReactiveX/RxSwift) | 24,6 mil | Swift | RxSwift: programação reativa em Swift. |
-| [CymChad/BaseRecyclerViewAdapterHelper](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) | 24,6 mil | Kotlin | BRVAH: adaptador poderoso e flexível para RecyclerView no Android. |
+| [CymChad/BaseRecyclerViewAdapterHelper](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) | 24,5 mil | Kotlin | BRVAH: adaptador poderoso e flexível para RecyclerView no Android. |
 | [react-navigation/react-navigation](https://github.com/react-navigation/react-navigation) | 24,5 mil | TypeScript | React Navigation: roteamento e navegação para apps React Native e web. |
 | [onevcat/Kingfisher](https://github.com/onevcat/Kingfisher) | 24,4 mil | Swift | Kingfisher: biblioteca Swift leve para baixar e armazenar imagens em cache. |
 | [electron-react-boilerplate/electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate) | 24,2 mil | TypeScript | Boilerplate para criar apps desktop multiplataforma com Electron e React. |
 | [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace) | 24,1 mil | Swift | AeroSpace: gerenciador de janelas lado a lado para macOS, no estilo do i3. |
-| [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) | 23,9 mil | Kotlin | DroidDeck: leva a experiência do SteamOS para o Android. |
-| [komi-store/komi-store](https://github.com/komi-store/komi-store) | 23,8 mil | Kotlin | Komi Store: loja de apps gratuita para instalar lançamentos publicados no GitHub, Codeberg e Forgejo. |
+| [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) | 24 mil | Kotlin | DroidDeck: leva a experiência do SteamOS para o Android. |
+| [komi-store/komi-store](https://github.com/komi-store/komi-store) | 23,9 mil | Kotlin | Komi Store: loja de apps gratuita para instalar lançamentos publicados no GitHub, Codeberg e Forgejo. |
 | [alibaba/flutter-go](https://github.com/alibaba/flutter-go) | 23,6 mil | Dart | App de ajuda para desenvolvedores Flutter com demos de mais de 140 componentes e documentação em chinês. ⚠️ |
 | [android/compose-samples](https://github.com/android/compose-samples) | 23,6 mil | Kotlin | Exemplos oficiais do Jetpack Compose. |
 | [dotnet/maui](https://github.com/dotnet/maui) | 23,3 mil | C# | .NET MAUI: framework para criar apps nativos para celular, tablet e desktop com .NET. |
@@ -146,7 +146,7 @@ Atualizado em 08/12/2026 · 170 repositórios · [voltar ao catálogo](../CATALO
 | [CodeEditApp/CodeEdit](https://github.com/CodeEditApp/CodeEdit) | 23,1 mil | Swift | CodeEdit: editor de código open source e gratuito para macOS. |
 | [SwiftyJSON/SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON) | 22,9 mil | Swift | SwiftyJSON: forma mais prática de lidar com JSON em Swift. |
 | [mitesh77/Best-Flutter-UI-Templates](https://github.com/mitesh77/Best-Flutter-UI-Templates) | 22,9 mil | Dart | Modelos gratuitos de interface em Flutter. |
-| [opa334/TrollStore](https://github.com/opa334/TrollStore) | 22,8 mil | Objective-C | TrollStore: app para iOS que instala IPAs permanentemente explorando uma falha da Apple. |
+| [opa334/TrollStore](https://github.com/opa334/TrollStore) | 22,9 mil | Objective-C | TrollStore: app para iOS que instala IPAs permanentemente explorando uma falha da Apple. |
 | [p0deje/Maccy](https://github.com/p0deje/Maccy) | 22,6 mil | Swift | Maccy: gerenciador de área de transferência leve para macOS. |
 | [HeroTransitions/Hero](https://github.com/HeroTransitions/Hero) | 22,5 mil | Swift | Hero: biblioteca de transições elegantes para iOS e tvOS. |
 | [open-ani/animeko](https://github.com/open-ani/animeko) | 22,4 mil | Kotlin | Animeko: plataforma multiplataforma para encontrar e assistir animes com comentários e cache offline. |
@@ -158,15 +158,15 @@ Atualizado em 08/12/2026 · 170 repositórios · [voltar ao catálogo](../CATALO
 | [EastWorld/wechat-app-mall](https://github.com/EastWorld/wechat-app-mall) | 22 mil | JavaScript | Loja virtual em miniprograma do WeChat. |
 | [google/ExoPlayer](https://github.com/google/ExoPlayer) | 21,9 mil | Java | ExoPlayer: player de mídia para Android, descontinuado em favor do AndroidX Media. |
 | [bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | 21,9 mil | Dart | PiliPlus: cliente alternativo do Bilibili feito em Flutter. |
-| [tiann/KernelSU](https://github.com/tiann/KernelSU) | 21,5 mil | Kotlin | KernelSU: solução de root para Android baseada no kernel. |
+| [tiann/KernelSU](https://github.com/tiann/KernelSU) | 21,6 mil | Kotlin | KernelSU: solução de root para Android baseada no kernel. |
 | [CarGuo/GSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer) | 21,5 mil | Java | GSYVideoPlayer: player de vídeo para Android com suporte a vários motores, legendas e comentários na tela. |
 | [JohnCoates/Aerial](https://github.com/JohnCoates/Aerial) | 21,3 mil | Swift | Aerial: protetor de tela do Apple TV para Mac. |
 | [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) | 21,1 mil | C++ | TranslucentTB: deixa a barra de tarefas do Windows translúcida ou transparente. |
 | [ish-app/ish](https://github.com/ish-app/ish) | 20,9 mil | C | iSH: shell Linux para iOS. |
 | [0x192/universal-android-debloater](https://github.com/0x192/universal-android-debloater) | 20,7 mil | Rust | Interface multiplataforma que usa ADB para remover apps de fábrica de Android sem root. ⚠️ |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | 20,4 mil | Rust | SolidCraft: aplicativo de CAD 3D paramétrico open source escrito em Rust, com versões desktop e web e automação via MCP. |
-| [didi/DoKit](https://github.com/didi/DoKit) | 20,4 mil | Java | DoKit (DiDi): plataforma de eficiência para desenvolvimento de apps móveis e miniprogramas. |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | 20,6 mil | Rust | SolidCraft: aplicativo de CAD 3D paramétrico open source escrito em Rust, com versões desktop e web e automação via MCP. |
 | [brunodev85/winlator](https://github.com/brunodev85/winlator) | 20,4 mil | C | Winlator: app Android que roda aplicativos do Windows com Wine e Box86/Box64. |
+| [didi/DoKit](https://github.com/didi/DoKit) | 20,4 mil | Java | DoKit (DiDi): plataforma de eficiência para desenvolvimento de apps móveis e miniprogramas. |
 | [lively-community/lively](https://github.com/lively-community/lively) | 20,4 mil | C# | Lively: papéis de parede animados e protetores de tela para Windows. |
 | [GeekyAnts/NativeBase](https://github.com/GeekyAnts/NativeBase) | 20,4 mil | TypeScript | NativeBase: componentes acessíveis para React Native e web. |
 | [SnapKit/SnapKit](https://github.com/SnapKit/SnapKit) | 20,3 mil | Swift | SnapKit: DSL de Auto Layout em Swift para iOS e macOS. |
