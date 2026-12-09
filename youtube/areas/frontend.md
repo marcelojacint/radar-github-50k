@@ -1,6 +1,6 @@
 # 🎬 Frontend
 
-5 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+5 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
 
 ### [Hugging Face e Gradio para iniciantes: apps de IA em Python](https://youtu.be/SgXsRUeIzxs)
 **Naresh i Technologies** · 31 min · 🇺🇸 inglês · iniciante · 1 mil views

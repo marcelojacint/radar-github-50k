@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**120 vídeos** no catálogo · atualizado em 08/12/2026 · 31 canais seguidos
+**130 vídeos** no catálogo · atualizado em 09/12/2026 · 31 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 17 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 44 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 18 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 48 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 5 vídeo(s)
 - [Frontend](areas/frontend.md) — 5 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 14 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 8 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 16 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 9 vídeo(s)
 - [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 7 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 12 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 14 vídeo(s)
 - [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 8 vídeo(s)
 
 ## Últimos que entraram
+
+### [Desenvolvimento guiado por especificação com Claude Code e OpenSpec](https://youtu.be/6RVG04Zzmss)
+**Nathan Sebhastian** · 16 min · 🇺🇸 inglês · intermediário · 215 views
+
+Nathan Sebhastian mostra como usa o OpenSpec junto com o Claude Code para trabalhar com desenvolvimento guiado por especificação, em vez de programar no improviso com a IA.
+
+**Por que assistir:** Mostra um fluxo concreto para definir a mudança antes de deixar o agente escrever código.
+
+Repositório relacionado: [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Agentes de teste do Playwright: Planner, Generator e Healer](https://youtu.be/D854IUBia40)
+**Ganesh Manoharan** · 18 min · 🇺🇸 inglês · intermediário · 100 views
+
+Tutorial que explica os três agentes de teste com IA que vêm com o Playwright (Planner, Generator e Healer) e como eles trabalham juntos na automação de testes.
+
+**Por que assistir:** Mostra como usar IA para planejar, gerar e consertar testes end-to-end dentro do próprio Playwright.
+
+Repositório relacionado: [microsoft/playwright](https://github.com/microsoft/playwright) · Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [App de imóveis do zero ao deploy com OpenCode e Appwrite](https://youtu.be/ZvmDxJQebFo)
+**James NoCode** · 43 min · 🇺🇸 inglês · iniciante · 968 views
+
+Tutorial de 43 minutos, patrocinado pelo Appwrite, que constrói e publica um aplicativo de imóveis usando o agente OpenCode para escrever o código e o Appwrite como backend.
+
+**Por que assistir:** Mostra um fluxo completo, do código escrito pelo agente ao backend configurado e ao app publicado.
+
+Repositório relacionado: [appwrite/appwrite](https://github.com/appwrite/appwrite) · Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [O que mudou com os agentes de código: prática de programação agêntica, episódio 1](https://youtu.be/bALWYJ15OVM)
+**Apple Developer** · 22 min · 🇺🇸 inglês · iniciante · 8 mil views
+
+Primeiro episódio da série da Apple sobre programação com agentes, que mostra como os agentes de código estão mudando o processo de desenvolvimento de apps.
+
+**Por que assistir:** Visão oficial da Apple sobre como incorporar agentes de código ao desenvolvimento de apps.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Cinco limitações de agentes de IA que o Firecrawl resolve](https://youtu.be/gLSk0B_b0i8)
+**Firecrawl** · 6 min · 🇺🇸 inglês · iniciante · 4 mil views
+
+Guia para iniciantes do canal oficial do Firecrawl que explica o que é a ferramenta e mostra cinco coisas que um agente de IA não consegue fazer sozinho na web e como o Firecrawl cobre cada uma.
+
+**Por que assistir:** Explica de forma direta por que um agente precisa de uma camada própria para buscar e ler a web.
+
+Repositório relacionado: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Infraestrutura para uma força de trabalho de agentes](https://youtu.be/1KedACPCONk)
+**AI Engineer** · 08/12/2026 · 🇺🇸 inglês · avançado · 7 mil views
+
+Ankit Mathur, da Databricks, explica a infraestrutura por trás de muitos agentes trabalhando juntos: dados que podem ser ramificados, memória persistente, sandboxes e sistemas de arquivos. Mostra por que cada ramificação precisa do estado original de trabalho, como consolidar a memória compartilhada e como ramificar permite testar soluções concorrentes.
+
+**Por que assistir:** Ajuda a desenhar sistemas em que vários agentes exploram correções em paralelo sem atrapalhar o estado uns dos outros.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Testando os modelos Granite Docling V2 da IBM em 110 páginas](https://youtu.be/8YHbaulLXAM)
+**Sam Witteveen** · 08/12/2026 · 🇺🇸 inglês · intermediário · 7 mil views
+
+Sam Witteveen apresenta os novos modelos Granite Docling da IBM (2B e 500M), que transformam a imagem de uma página em documento estruturado, e compara os dois com a versão anterior em equações, manuscritos, imagens e num benchmark próprio de 110 páginas.
+
+**Por que assistir:** Ajuda a decidir se o modelo pequeno basta para converter documentos num pipeline de RAG.
+
+Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Sete práticas recomendadas pela Anthropic para usar o Claude Code, sem terminal](https://youtu.be/A7gTve1Cgr0)
+**Matheus Battisti - Hora de Codar** · 08/12/2026 · 🇧🇷 português · iniciante · 2 mil views
+
+Matheus Battisti mostra, pelo app do Claude na aba Code, as sete práticas que a Anthropic recomenda: pedir o trabalho em vez de conversar, passar o contexto que só você tem, pedir uma entrevista, manter o CLAUDE.md curto, dar ao agente um jeito de conferir o resultado, usar hooks como travas e transformar processos em skills com revisão de fora.
+
+**Por que assistir:** Resume em português, em cerca de 20 minutos, as práticas que mais mudam a qualidade do que o Claude Code entrega.
+
+Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Dá para confiar num LLM como juiz? Dez dúvidas sobre avaliação de agentes](https://youtu.be/ft1asCiFVGM)
+**LangChain** · 08/12/2026 · 🇺🇸 inglês · iniciante · 2 mil views
+
+Divya Santhanam, da LangChain, responde em menos de um minuto cada uma de dez perguntas de desenvolvedores sobre avaliação de agentes, como por onde começar e quando uma verificação deve ficar no código ou com um LLM juiz. Tudo funciona no LangSmith, com qualquer framework de agente.
+
+**Por que assistir:** Bom ponto de partida para montar a primeira suíte de avaliações de um agente.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Auditoria do harness no Claude Code: limpe a configuração que envelheceu](https://youtu.be/-K91f75tYjU)
+**Cole Medin** · 07/12/2026 · 🇺🇸 inglês · intermediário · 16 mil views
+
+Cole Medin explica por que, a cada novo modelo, partes da configuração do Claude Code viram peso morto e podem até piorar o agente, e mostra como funciona a auditoria do harness que a Anthropic adicionou ao Claude Code para encontrar e corrigir esses pontos.
+
+**Por que assistir:** Ajuda a manter a configuração do agente enxuta conforme os modelos evoluem, em vez de só acumular regras.
+
+Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
 
 ### [hax: um agente de código como ferramenta Unix leve](https://youtu.be/4mS7UvCFc6c)
 **Canonical Ubuntu** · 23 min · 🇺🇸 inglês · intermediário · 1 mil views
@@ -237,116 +347,6 @@ Instala o Docker Sandboxes, cria a primeira sandbox com o Claude Code rodando de
 **Por que assistir:** Mostra um jeito simples de dar autonomia a agentes de código sem expor a sua máquina.
 
 Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Multiagente ou agente único: qual escolher](https://youtu.be/VL5UchzbXyA)
-**Sandeco** · 21 min · 🇧🇷 português · intermediário · 9 mil views
-
-Discute a arquitetura de agentes e compara sistemas com vários agentes e com um único agente para times de engenharia e desenvolvimento.
-
-**Por que assistir:** Ajuda a decidir, em português, quando vale a complexidade de vários agentes.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Criando um servidor MCP em Python com FastMCP](https://youtu.be/armUKCS14DY)
-**Balaji Chippada** · 49 min · 🇺🇸 inglês · intermediário · 2 mil views
-
-Tutorial que cria um servidor MCP do zero em Python com FastMCP: configuração com uv, a primeira ferramenta, JSON-RPC bruto sobre STDIO e testes com o MCP Inspector.
-
-**Por que assistir:** Passo a passo prático para entender o protocolo por baixo e publicar suas próprias ferramentas para agentes.
-
-Repositório relacionado: [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) · Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Chrome DevTools MCP: agentes de IA depurando aplicações web](https://youtu.be/pQsPvq-UEGk)
-**Java Techie** · 13 min · 🇺🇸 inglês · intermediário · 11 mil views
-
-Mostra o Chrome DevTools MCP, servidor MCP que dá ao agente de IA acesso às ferramentas de desenvolvedor do Chrome para depurar aplicações web.
-
-**Por que assistir:** Ajuda a ligar o agente de código ao navegador para investigar erros reais de frontend.
-
-Repositório relacionado: [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) · Área: [Frontend](areas/frontend.md)
-
----
-
-### [BLA: protegendo apps contra engenharia reversa feita por agentes de IA](https://youtu.be/2dT6H0qyCk4)
-**Better Stack** · 05/12/2026 · 🇺🇸 inglês · intermediário · 19 mil views
-
-Um agente de IA quebra a chave de licença de um app Electron em menos de dois minutos; depois o mesmo app é protegido com o BLA, ferramenta open source que esconde a lógica com iscas, dados falsos e código embaralhado, e o ataque é repetido para medir o custo extra.
-
-**Por que assistir:** Mostra um risco novo de segurança para software distribuído e uma defesa testada na prática.
-
-Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [fast-anything: o Claude Code reescreve em Rust só as funções lentas](https://youtu.be/8vDXQzRgLkE)
-**Matheus Battisti - Hora de Codar** · 05/12/2026 · 🇧🇷 português · intermediário · 248 views
-
-Mostra uma ferramenta open source que encontra as funções que deixam o app lento e pede ao Claude Code para reescrevê-las em Rust, conferindo que o resultado continua igual ao original. O teste é feito num site que transforma foto em pintura, com medição de antes e depois.
-
-**Por que assistir:** Exemplo em português de otimização de desempenho guiada por medição, com verificação de equivalência.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [O time de dados agora fornece contexto para a IA — George Fraser (Fivetran)](https://youtu.be/jluFLznjXSo)
-**AI Engineer** · 05/12/2026 · 🇺🇸 inglês · intermediário · 10 mil views
-
-George Fraser defende que o time de dados entregue contexto de negócio aos agentes pelo data warehouse e pelos modelos dbt que já mantém. Apresenta o esquema AGENTS para metadados do banco e demonstra um analista de F1 que combina consultas estruturadas com busca vetorial em transcrições.
-
-**Por que assistir:** Mostra como preparar o banco de dados para agentes que escrevem SQL sem inventar o significado dos dados.
-
-Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [Modern Web Guidance: skills do Chrome para agentes escreverem web moderna](https://youtu.be/XqJSPT6vBmE)
-**AI Stack Engineer** · 04/12/2026 · 🇺🇸 inglês · intermediário · 721 views
-
-Apresenta o Modern Web Guidance, conjunto open source de skills do time do Chrome, com apoio de Edge, Firefox e MDN, que orienta Claude Code, Codex, Cursor e Copilot sobre HTML, CSS e JavaScript modernos, com dados de compatibilidade do Baseline.
-
-**Por que assistir:** Mostra como melhorar o código de frontend gerado por agentes com orientação dos próprios fabricantes de navegadores.
-
-Repositório relacionado: [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) · Área: [Frontend](areas/frontend.md)
-
----
-
-### [Caveman V5: sessões de agente de código mais baratas](https://youtu.be/HxVKYldvP9M)
-**AI Stack Engineer** · 03/12/2026 · 🇺🇸 inglês · intermediário · 837 views
-
-Apresenta o Caveman, skill e proxy local para Claude Code, Codex, Gemini CLI e OpenCode que encurta respostas e comprime logs, saídas de teste, JSON e páginas antes de o modelo ler. O que é removido fica salvo em disco para o agente recuperar.
-
-**Por que assistir:** Mostra um jeito concreto de reduzir o gasto de tokens dos agentes sem perder informação.
-
-Repositório relacionado: [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [BMad Method v7: novos agentes, árvore de tickets e guia de atualização](https://youtu.be/UOYDJbNErvY)
-**AI Stack Engineer** · 30/11/2026 · 🇺🇸 inglês · intermediário · 2 mil views
-
-Mostra as novidades da versão 7 do BMad Method, framework open source de desenvolvimento guiado por especificação com agentes especialistas de análise, produto, UX, arquitetura e desenvolvimento. Cobre o novo instalador, a árvore de tickets e como atualizar.
-
-**Por que assistir:** Ajuda a registrar decisões antes de o agente de código começar a escrever, com um método aberto e em evolução.
-
-Repositório relacionado: [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [LLM como juiz: como avaliar agentes de IA (Stanford CS329Z)](https://youtu.be/J61-q-mk9y0)
-**Stanford Online** · 28/11/2026 · 🇺🇸 inglês · avançado · 33 mil views
-
-Aula de John Yang sobre os três tipos de avaliadores, como escrever prompts de juiz, vieses conhecidos de LLMs juízes, avaliação pareada e pontual e como medir não determinismo com pass@k e pass^k.
-
-**Por que assistir:** Base sólida para montar testes confiáveis de agentes e LLMs em produção.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
 
 ---
 

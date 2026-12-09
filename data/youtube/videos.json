@@ -1,4 +1,26 @@
 {
+ "-K91f75tYjU": {
+  "area": "Engenharia e produtividade",
+  "canal": "Cole Medin",
+  "canal_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+  "duracao_s": null,
+  "entrada": "2026-12-09",
+  "fontes": [
+   "canal @ColeMedin",
+   "busca \"claude code skills\""
+  ],
+  "id": "-K91f75tYjU",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a manter a configuração do agente enxuta conforme os modelos evoluem, em vez de só acumular regras.",
+  "publicado": "2026-12-07",
+  "repo": "anthropics/claude-code",
+  "resumo": "Cole Medin explica por que, a cada novo modelo, partes da configuração do Claude Code viram peso morto e podem até piorar o agente, e mostra como funciona a auditoria do harness que a Anthropic adicionou ao Claude Code para encontrar e corrigir esses pontos.",
+  "titulo": "Claude Has Outgrown Your Claude Code Setup (Fix This Now)",
+  "titulo_pt": "Auditoria do harness no Claude Code: limpe a configuração que envelheceu",
+  "url": "https://youtu.be/-K91f75tYjU",
+  "views": 15618
+ },
  "-NFMsM2y0Vk": {
   "area": "Engenharia e produtividade",
   "canal": "AI Engineer",
@@ -104,6 +126,27 @@
   "titulo_pt": "llama.cpp 1.0: o que melhorou e onde ainda perde",
   "url": "https://youtu.be/1IxyDY94vLE",
   "views": 60440
+ },
+ "1KedACPCONk": {
+  "area": "Arquitetura de software",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-09",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "1KedACPCONk",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ajuda a desenhar sistemas em que vários agentes exploram correções em paralelo sem atrapalhar o estado uns dos outros.",
+  "publicado": "2026-12-08",
+  "repo": "",
+  "resumo": "Ankit Mathur, da Databricks, explica a infraestrutura por trás de muitos agentes trabalhando juntos: dados que podem ser ramificados, memória persistente, sandboxes e sistemas de arquivos. Mostra por que cada ramificação precisa do estado original de trabalho, como consolidar a memória compartilhada e como ramificar permite testar soluções concorrentes.",
+  "titulo": "The Rise of the Agent Workforce: Rethinking Agent Infrastructure — Ankit Mathur, Databricks",
+  "titulo_pt": "Infraestrutura para uma força de trabalho de agentes",
+  "url": "https://youtu.be/1KedACPCONk",
+  "views": 6929
  },
  "1LnpBJ6TLLc": {
   "area": "Backend e APIs",
@@ -358,6 +401,27 @@
   "url": "https://youtu.be/5hhlNHRVxB4",
   "views": 31644
  },
+ "6RVG04Zzmss": {
+  "area": "Engenharia e produtividade",
+  "canal": "Nathan Sebhastian",
+  "canal_id": "UCvS59S24crXmGfIEiejcr9g",
+  "duracao_s": 981,
+  "entrada": "2026-12-09",
+  "fontes": [
+   "busca \"spec driven development ai\""
+  ],
+  "id": "6RVG04Zzmss",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra um fluxo concreto para definir a mudança antes de deixar o agente escrever código.",
+  "publicado": null,
+  "repo": "Fission-AI/OpenSpec",
+  "resumo": "Nathan Sebhastian mostra como usa o OpenSpec junto com o Claude Code para trabalhar com desenvolvimento guiado por especificação, em vez de programar no improviso com a IA.",
+  "titulo": "How I Do Spec Driven Development With Claude Code + Open Spec | Stop Vibe Coding in 2026",
+  "titulo_pt": "Desenvolvimento guiado por especificação com Claude Code e OpenSpec",
+  "url": "https://youtu.be/6RVG04Zzmss",
+  "views": 215
+ },
  "6qQN_xW_0rc": {
   "area": "Engenharia e produtividade",
   "canal": "Better Stack",
@@ -506,6 +570,27 @@
   "url": "https://youtu.be/8Ofrox5ycgQ",
   "views": 16546
  },
+ "8YHbaulLXAM": {
+  "area": "Banco de dados e dados",
+  "canal": "Sam Witteveen",
+  "canal_id": "UC55ODQSvARtgSyc8ThfiepQ",
+  "duracao_s": null,
+  "entrada": "2026-12-09",
+  "fontes": [
+   "canal @samwitteveenai"
+  ],
+  "id": "8YHbaulLXAM",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a decidir se o modelo pequeno basta para converter documentos num pipeline de RAG.",
+  "publicado": "2026-12-08",
+  "repo": "",
+  "resumo": "Sam Witteveen apresenta os novos modelos Granite Docling da IBM (2B e 500M), que transformam a imagem de uma página em documento estruturado, e compara os dois com a versão anterior em equações, manuscritos, imagens e num benchmark próprio de 110 páginas.",
+  "titulo": "I Tested IBM’s Free Docling V2 Models on 110 Pages",
+  "titulo_pt": "Testando os modelos Granite Docling V2 da IBM em 110 páginas",
+  "url": "https://youtu.be/8YHbaulLXAM",
+  "views": 7140
+ },
  "8vDXQzRgLkE": {
   "area": "Engenharia e produtividade",
   "canal": "Matheus Battisti - Hora de Codar",
@@ -547,6 +632,27 @@
   "titulo_pt": "Apps de IA com Oracle, .NET e EF Core 11",
   "url": "https://youtu.be/8vxdOlv-n9g",
   "views": 1760
+ },
+ "A7gTve1Cgr0": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-09",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "A7gTve1Cgr0",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Resume em português, em cerca de 20 minutos, as práticas que mais mudam a qualidade do que o Claude Code entrega.",
+  "publicado": "2026-12-08",
+  "repo": "anthropics/claude-code",
+  "resumo": "Matheus Battisti mostra, pelo app do Claude na aba Code, as sete práticas que a Anthropic recomenda: pedir o trabalho em vez de conversar, passar o contexto que só você tem, pedir uma entrevista, manter o CLAUDE.md curto, dar ao agente um jeito de conferir o resultado, usar hooks como travas e transformar processos em skills com revisão de fora.",
+  "titulo": "Me dê 20 minutos e eu te deixo ABSURDAMENTE bom no Claude Code (sem terminal)",
+  "titulo_pt": "Sete práticas recomendadas pela Anthropic para usar o Claude Code, sem terminal",
+  "url": "https://youtu.be/A7gTve1Cgr0",
+  "views": 2137
  },
  "AekKS44xBhI": {
   "area": "Arquitetura de software",
@@ -736,6 +842,27 @@
   "titulo_pt": "8 lições da Taste Skill para o Claude Code fazer interfaces melhores",
   "url": "https://youtu.be/D5bQKp5_7Tc",
   "views": 5263
+ },
+ "D854IUBia40": {
+  "area": "Testes e QA",
+  "canal": "Ganesh Manoharan",
+  "canal_id": "UC1-cYzOUBcz_FsXK-pSFuUA",
+  "duracao_s": 1074,
+  "entrada": "2026-12-09",
+  "fontes": [
+   "busca \"ai test automation playwright\""
+  ],
+  "id": "D854IUBia40",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como usar IA para planejar, gerar e consertar testes end-to-end dentro do próprio Playwright.",
+  "publicado": null,
+  "repo": "microsoft/playwright",
+  "resumo": "Tutorial que explica os três agentes de teste com IA que vêm com o Playwright (Planner, Generator e Healer) e como eles trabalham juntos na automação de testes.",
+  "titulo": "Playwright Test Agents Explained: Planner, Generator & Healer | AI Test Automation Tutorial",
+  "titulo_pt": "Agentes de teste do Playwright: Planner, Generator e Healer",
+  "url": "https://youtu.be/D854IUBia40",
+  "views": 100
  },
  "DGw2ObWdP1c": {
   "area": "Testes e QA",
@@ -1565,6 +1692,27 @@
   "url": "https://youtu.be/Zo4hSRXD1Ww",
   "views": 17157
  },
+ "ZvmDxJQebFo": {
+  "area": "Backend e APIs",
+  "canal": "James NoCode",
+  "canal_id": "UCDOUnLypYZFVGjB70QkR8ZQ",
+  "duracao_s": 2564,
+  "entrada": "2026-12-09",
+  "fontes": [
+   "busca \"appwrite tutorial\" (repo appwrite/appwrite)"
+  ],
+  "id": "ZvmDxJQebFo",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra um fluxo completo, do código escrito pelo agente ao backend configurado e ao app publicado.",
+  "publicado": null,
+  "repo": "appwrite/appwrite",
+  "resumo": "Tutorial de 43 minutos, patrocinado pelo Appwrite, que constrói e publica um aplicativo de imóveis usando o agente OpenCode para escrever o código e o Appwrite como backend.",
+  "titulo": "Build and Deploy a Real Estate App with OpenCode + Appwrite (Full Beginner to Advanced Tutorial)",
+  "titulo_pt": "App de imóveis do zero ao deploy com OpenCode e Appwrite",
+  "url": "https://youtu.be/ZvmDxJQebFo",
+  "views": 968
+ },
  "_I07DBZNUNM": {
   "area": "Arquitetura de software",
   "canal": "Anton Putra",
@@ -1733,6 +1881,27 @@
   "url": "https://youtu.be/b6iiw7qo5dk",
   "views": 826
  },
+ "bALWYJ15OVM": {
+  "area": "Engenharia e produtividade",
+  "canal": "Apple Developer",
+  "canal_id": "UCwrVwiJllwhJUKXKmjLcckQ",
+  "duracao_s": 1347,
+  "entrada": "2026-12-09",
+  "fontes": [
+   "busca \"agentic coding workflow\""
+  ],
+  "id": "bALWYJ15OVM",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Visão oficial da Apple sobre como incorporar agentes de código ao desenvolvimento de apps.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Primeiro episódio da série da Apple sobre programação com agentes, que mostra como os agentes de código estão mudando o processo de desenvolvimento de apps.",
+  "titulo": "What has changed? | Agentic coding practice (Episode 1)",
+  "titulo_pt": "O que mudou com os agentes de código: prática de programação agêntica, episódio 1",
+  "url": "https://youtu.be/bALWYJ15OVM",
+  "views": 7818
+ },
  "cSM0yWfrSYk": {
   "area": "Engenharia e produtividade",
   "canal": "AI Stack Engineer",
@@ -1816,6 +1985,48 @@
   "titulo_pt": "Avaliação e observabilidade de agentes de IA em saúde mental com LangSmith (Spring Health)",
   "url": "https://youtu.be/egFi8ZWG3Sc",
   "views": 1361
+ },
+ "ft1asCiFVGM": {
+  "area": "Testes e QA",
+  "canal": "LangChain",
+  "canal_id": "UCC-lyoTfSrcJzA1ab3APAgw",
+  "duracao_s": null,
+  "entrada": "2026-12-09",
+  "fontes": [
+   "canal @LangChain"
+  ],
+  "id": "ft1asCiFVGM",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Bom ponto de partida para montar a primeira suíte de avaliações de um agente.",
+  "publicado": "2026-12-08",
+  "repo": "",
+  "resumo": "Divya Santhanam, da LangChain, responde em menos de um minuto cada uma de dez perguntas de desenvolvedores sobre avaliação de agentes, como por onde começar e quando uma verificação deve ficar no código ou com um LLM juiz. Tudo funciona no LangSmith, com qualquer framework de agente.",
+  "titulo": "Can You Really Trust an LLM Judge? Agent Eval Questions, Answered",
+  "titulo_pt": "Dá para confiar num LLM como juiz? Dez dúvidas sobre avaliação de agentes",
+  "url": "https://youtu.be/ft1asCiFVGM",
+  "views": 2017
+ },
+ "gLSk0B_b0i8": {
+  "area": "Backend e APIs",
+  "canal": "Firecrawl",
+  "canal_id": "UCO60vEm-6WAAtGckVqCi6Vg",
+  "duracao_s": 342,
+  "entrada": "2026-12-09",
+  "fontes": [
+   "busca \"firecrawl\" (repo firecrawl/firecrawl)"
+  ],
+  "id": "gLSk0B_b0i8",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Explica de forma direta por que um agente precisa de uma camada própria para buscar e ler a web.",
+  "publicado": null,
+  "repo": "firecrawl/firecrawl",
+  "resumo": "Guia para iniciantes do canal oficial do Firecrawl que explica o que é a ferramenta e mostra cinco coisas que um agente de IA não consegue fazer sozinho na web e como o Firecrawl cobre cada uma.",
+  "titulo": "5 Things Your AI Agent Can't Do (Firecrawl Fixes ALL of Them)",
+  "titulo_pt": "Cinco limitações de agentes de IA que o Firecrawl resolve",
+  "url": "https://youtu.be/gLSk0B_b0i8",
+  "views": 3747
  },
  "gOtjSXdWxAI": {
   "area": "DevOps e infraestrutura",

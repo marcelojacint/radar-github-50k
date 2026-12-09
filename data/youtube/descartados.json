@@ -11,6 +11,12 @@
   "motivo": "Anúncio de ferramenta nova",
   "titulo": "Google's New Gemini API CLI Works With ANY Model (Local M5 Ultra, Claude Code, Codex & OpenRouter)"
  },
+ "-8eOtXC10Sk": {
+  "canal_id": "UCKqRheBWWCATRulqT1vxrww",
+  "data": "2026-12-09",
+  "motivo": "Canal em chinês; idioma fora de pt/en",
+  "titulo": "Can't Sign In to Claude? Connect DeepSeek to Claude Desktop with CC Switch | Windows"
+ },
  "-AUgb2HLYcU": {
   "canal_id": "UC_mYaQAE6-71rjSN6CeCA-g",
   "data": "2026-12-06",
@@ -34,6 +40,12 @@
   "data": "2026-11-30",
   "motivo": "Patch de terceiros do llama.cpp; já entrou um vídeo melhor sobre o projeto",
   "titulo": "This New llama.cpp Patch Runs 78GB Qwen 3.8 Off Your SSD (52 Tok/s)"
+ },
+ "-MgsvTuoy_o": {
+  "canal_id": "UC_mKdhw-V6CeCM7gTo_Iy7w",
+  "data": "2026-12-09",
+  "motivo": "Reunião de comunidade do Microsoft 365, fora do foco",
+  "titulo": "Copilot, Microsoft 365 & Power Platform community call – 3rd of December, 2026"
  },
  "-QQC8qKUsgw": {
   "canal_id": "UC1weYqfDgX0ALlNOSzcyblQ",
@@ -64,6 +76,12 @@
   "data": "2026-12-04",
   "motivo": "Aula demonstrativa de curso pago",
   "titulo": "Master AI Testing (Playwright + AI Security + Python + Pytest) tutorial || Demo - 1 || by Mr. Vishwa"
+ },
+ "-uInP6T3Bt4": {
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "data": "2026-12-09",
+  "motivo": "Bom tema, mas ficou fora pelo limite diário; canal já bem representado e projeto fora do radar",
+  "titulo": "Firstmate AI: Run a Crew of OpenCode & Claude Code Agents From One Chat"
  },
  "-wd59FQc5sA": {
   "canal_id": "UCIumQAB--XargjJuF-w_MFA",
@@ -143,6 +161,12 @@
   "motivo": "comparação de harnesses; ficou a versão mais completa do mesmo canal fora do limite diário",
   "titulo": "I Gave 14 AI Coding Harnesses the Same Qwen 3.8 Brain"
  },
+ "1P5HzM4uvnQ": {
+  "canal_id": "UCaw58edcO3ZqMw76Bvs0kGQ",
+  "data": "2026-12-09",
+  "motivo": "Canal costuma falar em hindi; FastMCP já tem tutorial recente no catálogo",
+  "titulo": "Build Your First MCP Server in Python | FastMCP | Tools & Testing | Advanced AI Playlist | MIK"
+ },
  "1S4hx3wgvBE": {
   "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
   "data": "2026-11-27",
@@ -172,6 +196,18 @@
   "data": "2026-11-29",
   "motivo": "Code Mode já está no catálogo",
   "titulo": "Anthropic Just Released the Biggest Change to Claude Code (Code Mode)"
+ },
+ "1mfq2bTbTnk": {
+  "canal_id": "UCruGr_wcwjVOZ44XNBCcDrQ",
+  "data": "2026-12-09",
+  "motivo": "Título caça-clique sobre atualização de produto",
+  "titulo": "INSANE New Claude Update! It Builds Apps!"
+ },
+ "1wrb6gou9do": {
+  "canal_id": "UCACzzMVKRM34-2fn-pv7BRg",
+  "data": "2026-12-09",
+  "motivo": "Descrição genérica, sem dizer o que o vídeo ensina",
+  "titulo": "Criei 4 AGENTES de IA usando apenas 1 modelo no meu PC! Veja como funciona"
  },
  "24eDhpJndZk": {
   "canal_id": "UCZDdQED6LeAy2ihV8861_Vg",
@@ -383,6 +419,12 @@
   "motivo": "agente de vendas para iniciantes, longe da entrega de software",
   "titulo": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent"
  },
+ "6-5ps7sh9wc": {
+  "canal_id": "UCNZEktrsM5oJZ-MK4jKPMOQ",
+  "data": "2026-12-09",
+  "motivo": "Descrição truncada e patrocinada; outro vídeo sobre o Firecrawl, mais claro, foi escolhido",
+  "titulo": "Your agent can scrape the web"
+ },
  "6B0rdCDR7E8": {
   "canal_id": "UC4JX40jDee_tINbkjycV4Sg",
   "data": "2026-12-01",
@@ -466,6 +508,12 @@
   "data": "2026-12-03",
   "motivo": "Motion graphics e animação para conteúdo, fora do foco.",
   "titulo": "7 GitHub Repos That Make Claude INSANE at Motion Graphics & Animations"
+ },
+ "7ZD2M_pz0ao": {
+  "canal_id": "UCetGP9xk9LYIxzYO9Id3o6g",
+  "data": "2026-12-09",
+  "motivo": "Ficou fora pelo limite diário; experimento interessante, mas sem relação com o repositório da busca",
+  "titulo": "Claude Opus Managing Your Local Qwen 4 35B: Worth It?"
  },
  "7cX9Jqgi7_I": {
   "canal_id": "UCgscS8mBsQZ5sFRkJIFWD7Q",
@@ -587,6 +635,18 @@
   "motivo": "Conteúdo genérico de escola de cursos; descrição só traz o anúncio",
   "titulo": "How to Build AI Agent Skills the Right Way | 5 Best Practices for Agentic AI | Simplilearn"
  },
+ "9brQZIL79xU": {
+  "canal_id": "UCuO_HCuBEM6v3wrko3Iu8Hw",
+  "data": "2026-12-09",
+  "motivo": "Em japonês e resumo de notícias",
+  "titulo": "【2026年11月まとめ】Anthropic上場・Gemini 4・常駐エージェント戦国時代 ── 今月ぜんぶ触って分かった「使う・待つ・見送り」"
+ },
+ "9edrWgLFHuc": {
+  "canal_id": "UCDUdeFslCNoM29MAlZOfdWQ",
+  "data": "2026-12-09",
+  "motivo": "Em espanhol e sobre carreira",
+  "titulo": "If you're going to learn to program in 2027, look at this first."
+ },
  "9lrkGaHZbJk": {
   "canal_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
   "data": "2026-12-08",
@@ -598,6 +658,12 @@
   "data": "2026-11-27",
   "motivo": "produto muito de nicho",
   "titulo": "How We Tested Jev as an Agent Eval Judge with LangSmith + Deep Agents"
+ },
+ "9wjdMEhXXD8": {
+  "canal_id": "UCO60vEm-6WAAtGckVqCi6Vg",
+  "data": "2026-12-09",
+  "motivo": "Opinião sobre o comportamento do Claude, sem relação com o Firecrawl",
+  "titulo": "Is Claude Sabotaging Your Work? I Ran It 46 Times to Find Out"
  },
  "A4mVHSblhXM": {
   "canal_id": "UCKWaEZ-_VweaEx1j62do_vQ",
@@ -623,11 +689,23 @@
   "motivo": "descrição só com links; fora do limite diário",
   "titulo": "How Google engineers build AI agents in production (complete roadmap)"
  },
+ "BKlqBquKF-s": {
+  "canal_id": "UC5M-w62kRmrD3-Saf-qGTug",
+  "data": "2026-12-09",
+  "motivo": "Notícia e opinião sobre modelos abertos",
+  "titulo": "Why DeepSeek and Amazon Just Ended Open-Weight AI as We Know It"
+ },
  "BO23yu3MjWs": {
   "canal_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
   "data": "2026-12-05",
   "motivo": "título caça-clique e conteúdo pouco descrito",
   "titulo": "Anthropic Just Rewrote the Claude Rulebook"
+ },
+ "BO77sDUaENA": {
+  "canal_id": "UCWGAdtJwk_ZM_TMnIea3_mg",
+  "data": "2026-12-09",
+  "motivo": "Automação de vendas e trabalho pessoal, fora do foco; idioma incerto",
+  "titulo": "How I Use Claude Code to Automate 80% of My Work (Full Guide 2026)"
  },
  "BQdXodKx0Ao": {
   "canal_id": "UCYEHmQ-b1iC02-LMeseQsvw",
@@ -731,6 +809,12 @@
   "motivo": "tutorial genérico com título caça-clique; tema já coberto",
   "titulo": "This Is The Only Claude Code Tutorial You Ever Need"
  },
+ "D0hTkFT08VU": {
+  "canal_id": "UCHfueg36-TAcBhXoUGZQcwg",
+  "data": "2026-12-09",
+  "motivo": "Novela curta em chinês, sem relação com o tema",
+  "titulo": "【末世囤貨】末日即將來臨，拜金女友還把我當舔狗！別人在末日艱難求生，我覺醒末日系統，打造最強安全屋，屯滿空間淡水資源，物資！看窮小子稱霸末日，逆襲人生！"
+ },
  "DIMNFagwIzs": {
   "canal_id": "UCIuDdCJXnKZb4CUzhVO-DcQ",
   "data": "2026-12-02",
@@ -767,6 +851,12 @@
   "motivo": "título caça-clique, descrição só com patrocínio; design já coberto hoje",
   "titulo": "5 Claude Skills That Make Designers 10x Better (steal these)"
  },
+ "DdeWOSJUAqY": {
+  "canal_id": "UCYB57bKC85gQ9JmX8WckDGw",
+  "data": "2026-12-09",
+  "motivo": "Não foi possível confirmar o idioma do canal; ficou fora pelo limite diário",
+  "titulo": "AI Agent Deleted a Production Database: How to Build Guardrails"
+ },
  "Dg2Z6IRbDVI": {
   "canal_id": "UCC-lyoTfSrcJzA1ab3APAgw",
   "data": "2026-11-28",
@@ -790,6 +880,12 @@
   "data": "2026-11-30",
   "motivo": "Análise de modelo quantizado, sem relação com testes ou entrega",
   "titulo": "Ternary Bonsai 2.5 27B: Just 6GB, Near FP16 Intelligence & 59 TPS on M5 Max!"
+ },
+ "E8OgspiDorM": {
+  "canal_id": "UCRRty8f2l3sZ411uKi2DnLQ",
+  "data": "2026-12-09",
+  "motivo": "Título caça-clique e descrição só com palavras-chave",
+  "titulo": "This 30MB FREE AI Model is INSANE! 🔥 AI OCR & Document Parsing (No GPU Required)"
  },
  "EIxxGpRHZHQ": {
   "canal_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
@@ -832,6 +928,12 @@
   "data": "2026-12-05",
   "motivo": "bom, mas ficou fora do limite diário (já entrou outro vídeo do canal hoje)",
   "titulo": "O NOVO JEITO de usar o Claude Code é ABSURDO: ele manda e o Gemini constrói (skill pronta)"
+ },
+ "Ech1vDJjWAE": {
+  "canal_id": "UCEojuEA0eCL267t_G_cc0Fg",
+  "data": "2026-12-09",
+  "motivo": "Voltado a quem não programa; introdução ao GitHub com pouco conteúdo de desenvolvimento",
+  "titulo": "O Setup Que Todo Mundo Que Usa IA Deveria Ter"
  },
  "EnXFHNGtC_k": {
   "canal_id": "UCyHOBY6IDZF9zOKJPou2Rgg",
@@ -959,6 +1061,18 @@
   "motivo": "vídeo em árabe",
   "titulo": "DeepSeek Harness ( 100% FREE ) | طريقة الاستخدام المجانية"
  },
+ "GahJ4l4B9Qk": {
+  "canal_id": "UC_mKdhw-V6CeCM7gTo_Iy7w",
+  "data": "2026-12-09",
+  "motivo": "Demonstração de Microsoft 365/SharePoint, fora de desenvolvimento de software",
+  "titulo": "Copilot UX components - Manage SharePoint site permissions directly from Copilot"
+ },
+ "GiJPtYrq1C4": {
+  "canal_id": "UCgXnn-nDN-PqMVT41vBfokA",
+  "data": "2026-12-09",
+  "motivo": "Ficou fora pelo limite diário; descrição curta",
+  "titulo": "How to Code with AI Like a Software Engineer (ChatGPT Codex & Claude Code)"
+ },
  "GrFez9F0TF4": {
   "canal_id": "UCh13OyDSm-Kb8ij3yZArtFg",
   "data": "2026-11-29",
@@ -971,6 +1085,12 @@
   "motivo": "recurso de produto (Claude Projects), fora do foco de software",
   "titulo": "New Claude Projects Just Changed How You Use Claude"
  },
+ "GwttOOexie0": {
+  "canal_id": "UC4o8Fdpv3g_AjgShAeivqpA",
+  "data": "2026-12-09",
+  "motivo": "Tutorial genérico de RAG com chamada de curso; ficou fora pelo limite diário",
+  "titulo": "Learn RAG in 40 Minutes | Real World AI Chatbot Project | Generative AI & Agentic AI"
+ },
  "Gzwe5lgFwMw": {
   "canal_id": "UC37JpWP5PxLSma2lh79HU9A",
   "data": "2026-12-08",
@@ -982,6 +1102,12 @@
   "data": "2026-11-30",
   "motivo": "Título caça-clique; lista de skills sem mostrar o que o vídeo ensina",
   "titulo": "The ONLY Claude Skills You'll EVER Need | Saptarshi Prakash"
+ },
+ "H15Nvvly5fo": {
+  "canal_id": "UCyHnA-g1oUHzGALhobCoO_w",
+  "data": "2026-12-09",
+  "motivo": "Uso geral do app Claude para iniciantes, fora de desenvolvimento",
+  "titulo": "Claude 2027: Aprenda Skills, Projetos, Conectores e Memória (Para iniciantes)"
  },
  "H1gjLXiL998": {
   "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
@@ -1157,6 +1283,12 @@
   "motivo": "notícia/hype",
   "titulo": "17 million lines of AI slop just cracked a 167-year-old math problem..."
  },
+ "JcmNuLGY0p4": {
+  "canal_id": "UCbx_d228PdYwgB4Jz202SIQ",
+  "data": "2026-12-09",
+  "motivo": "Em espanhol e voltado a quem não programa",
+  "titulo": "Cómo usar bien la IA sin ser programador: curso completo desde cero"
+ },
  "JlF6prIdOXU": {
   "canal_id": "UCPGrgwfbkjTIgPoOh2q1BAg",
   "data": "2026-12-02",
@@ -1229,6 +1361,12 @@
   "motivo": "divulgação de bootcamp",
   "titulo": "Complete AI System Design And Infrastructure Bootcamp- Learn AI The Right Way in 2027"
  },
+ "L6f4lFkgZqk": {
+  "canal_id": "UC4FqRqekoBO-Cmod1D7Zk0A",
+  "data": "2026-12-09",
+  "motivo": "Pesquisa de mercado para negócios, fora do foco",
+  "titulo": "Day 3/30: Build a Market Intelligence Report with Firecrawl + ChatGPT Deep Research"
+ },
  "L9YOFAglB04": {
   "canal_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
   "data": "2026-11-27",
@@ -1264,6 +1402,12 @@
   "data": "2026-11-30",
   "motivo": "Lista de skills para vender automações prontas",
   "titulo": "10 Skills From Anthropic Engineers To Level Up Your Claude Setup"
+ },
+ "Le2MHjYJEfU": {
+  "canal_id": "UCqv6vWCjp_5tzPBW0OnWLWg",
+  "data": "2026-12-09",
+  "motivo": "Descrição só com hashtags; aplicação de nicho em automação industrial",
+  "titulo": "How to Connect Claude AI to Siemens TIA Portal Using MCP Server & TIA Openness"
  },
  "LqgvLRF5O4k": {
   "canal_id": "UCtevzRsHEKhs-RK8pAqwSyQ",
@@ -1325,6 +1469,18 @@
   "motivo": "Descrição só com patrocínio; título não diz o que o vídeo ensina",
   "titulo": "Seriously, Watch This Before You Design Anything With Claude Again"
  },
+ "N4NGnReSbm4": {
+  "canal_id": "UCbNIC-svDbtUOH2qsLnPQPg",
+  "data": "2026-12-09",
+  "motivo": "Promoção de hospedagem, voltado a quem não programa",
+  "titulo": "How to Build an AI Agent with Claude Code in 2026 (EASIEST Way)"
+ },
+ "NAcXnV03r_w": {
+  "canal_id": "UCelfWQr9sXVMTvBzviPGlFw",
+  "data": "2026-12-09",
+  "motivo": "Ficou fora pelo limite diário; já há dois vídeos de testes escolhidos hoje",
+  "titulo": "Cursor Engineer's Fastest Growing Repo Is The Best Claude Code System"
+ },
  "NIKtJEBvVUg": {
   "canal_id": "UC2KfmYEM4KCuA1ZurravgYw",
   "data": "2026-12-08",
@@ -1360,6 +1516,12 @@
   "data": "2026-12-08",
   "motivo": "Custo de hardware e opinião sobre IA local, fora da entrega de software",
   "titulo": "My M5 Ultra 512GB Mac Studio STATS: Perf, Cost, OWNERSHIP"
+ },
+ "Nr7_DFd9hZg": {
+  "canal_id": "UCl5-lvQyfILb-l2abPk4Ntg",
+  "data": "2026-12-09",
+  "motivo": "Em espanhol e sobre previsões gerais de IA",
+  "titulo": "El vicepresidente de Google DeepMind advierte: No estamos preparados para lo que viene"
  },
  "O195bdOFtsI": {
   "canal_id": "UC7NJLsf6IonOy8QI8gt5BeA",
@@ -1565,11 +1727,23 @@
   "motivo": "Descrição sem conteúdo; outro vídeo do Hermes Agent já entrou hoje.",
   "titulo": "Bot Mode vs Kanban in Hermes: Which Should You Actually Use?"
  },
+ "RL3LFnr8HwU": {
+  "canal_id": "UC9qYCj-KbQYJ_1fmnuULr4Q",
+  "data": "2026-12-09",
+  "motivo": "FastMCP já tem tutorial recente no catálogo; poucas visualizações",
+  "titulo": "Learn FastMCP Part 1: Build Your First MCP Server in Python | Tools, Resources & Claude"
+ },
  "RLoIN6fo5UU": {
   "canal_id": "UCutKx7_WN6r2iduofUe7mlw",
   "data": "2026-12-01",
   "motivo": "Descrição pouco clara sobre o que é mostrado; limite diário",
   "titulo": "I Tried Google's Elephant Goldfish Model So You Don't Have To"
+ },
+ "RT3EuXyXi9s": {
+  "canal_id": "UCiuh2rVpl8I_wZQASC6wxbg",
+  "data": "2026-12-09",
+  "motivo": "Ficou fora pelo limite diário; canal entrou no catálogo ontem",
+  "titulo": "How to Setup AI Locally for FREE (Full Guide)"
  },
  "RWP9xtd_wcw": {
   "canal_id": "UCT9EHa1CrvghG0kGz3uA3HQ",
@@ -1685,6 +1859,12 @@
   "motivo": "Aula solta de série; descrição genérica",
   "titulo": "31. Build an AI Employee Assistant Using LangChain 🔥 | End-to-End AI Agent Project"
  },
+ "TVuA6UjVU0A": {
+  "canal_id": "UCtyEhOTxGx45sljlfryc6jw",
+  "data": "2026-12-09",
+  "motivo": "Notícia sobre quantização de modelo, sem foco em entrega de software",
+  "titulo": "We Just Got Looped DeepSeek V4.1 Flash!"
+ },
  "TYhsC-S-Fx0": {
   "canal_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
   "data": "2026-11-27",
@@ -1708,6 +1888,18 @@
   "data": "2026-12-06",
   "motivo": "título caça-clique; skills citadas só de passagem",
   "titulo": "I Finally Fixed AI Slop (i wish someone showed me this before)"
+ },
+ "TyXdoxxVgYU": {
+  "canal_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
+  "data": "2026-12-09",
+  "motivo": "Palestra sobre treino de modelos de fronteira, longe da entrega de software",
+  "titulo": "Stanford CS153 Frontier Systems | Nano Banana: How Frontier Models Get Built with Robert Riachi"
+ },
+ "U7S1rhUMo4s": {
+  "canal_id": "UCvtcSlWVG8Rwn6DynTw7oGA",
+  "data": "2026-12-09",
+  "motivo": "Introdução genérica ao Claude com funil de comunidade; idioma incerto",
+  "titulo": "Where Should You START With Claude ? - Claude and Claude Code From Zero"
  },
  "U92J5mCDLMc": {
   "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
@@ -1811,6 +2003,12 @@
   "motivo": "anúncio de modelo",
   "titulo": "Inkling 2 Mini - The Qwen 27B Killer?"
  },
+ "WB_yfdEbMv8": {
+  "canal_id": "UCZ6vVXFc1HYZ37QMWoesVXg",
+  "data": "2026-12-09",
+  "motivo": "Novidades de versão do OpenSpec; outro vídeo prático sobre o projeto foi escolhido",
+  "titulo": "OpenSpec 2.2: New Skills and Improvements in Spec-Driven Development"
+ },
  "WH-CuZEQa_A": {
   "canal_id": "UCf6AGqO98eGk11nfazociVQ",
   "data": "2026-11-28",
@@ -1846,6 +2044,12 @@
   "data": "2026-12-03",
   "motivo": "Idioma fora da lista (japonês).",
   "titulo": "Orca Botsとは？ Claude Code・Codexを並べる無料アプリOrcaが人気の理由｜今知っておきたいAI"
+ },
+ "X1M1ceOcGjs": {
+  "canal_id": "UCelfWQr9sXVMTvBzviPGlFw",
+  "data": "2026-12-09",
+  "motivo": "Título caça-clique e descrição sem conteúdo claro",
+  "titulo": "Google's New Way Of Designing Using Claude Code Is Actually Insane"
  },
  "X4J1VCz1Xcc": {
   "canal_id": "UCX_dT6nVtCIHRo_GFOsWK2A",
@@ -1901,6 +2105,12 @@
   "motivo": "gestão de empresa, pouco prático",
   "titulo": "How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp"
  },
+ "YAbwl9JTguQ": {
+  "canal_id": "UCUEmbLkwovmHEDRwAOYwZFQ",
+  "data": "2026-12-09",
+  "motivo": "Skills para negócios, com divulgação de produto",
+  "titulo": "Best Claude Code Skills for Business: 7 I Actually Use (+ How to Install Them)"
+ },
  "YCvKoOE0X1w": {
   "canal_id": "UCR9j1jqqB5Rse69wjUnbYwA",
   "data": "2026-11-28",
@@ -1955,6 +2165,12 @@
   "motivo": "self-hosting de fotos, fora do foco",
   "titulo": "you need to self-host Google Photos RIGHT NOW!!"
  },
+ "ZMCwOIqCli8": {
+  "canal_id": "UCtevzRsHEKhs-RK8pAqwSyQ",
+  "data": "2026-12-09",
+  "motivo": "Tutorial introdutório de Claude Code repetido; o catálogo já tem um completo e recente",
+  "titulo": "What Is Claude Code? (And How to Actually Use It)"
+ },
  "ZUJA9v42Lx8": {
   "canal_id": "UCOXRjenlq9PmlTqd_JhAbMQ",
   "data": "2026-12-03",
@@ -1978,6 +2194,12 @@
   "data": "2026-12-05",
   "motivo": "live longa de análise de dados, fora do foco",
   "titulo": "Do Dataset ao Insight: Análise de Dados com Python e Agentes de IA"
+ },
+ "ZlAG6GM27lA": {
+  "canal_id": "UC9_ttxPDUT2n9uHIzFyKfIg",
+  "data": "2026-12-09",
+  "motivo": "Notícia e opinião sobre a estratégia da DeepSeek",
+  "titulo": "DeepSeek Stopped Chasing OpenAI. What It's Building Instead Is Worse for Silicon Valley"
  },
  "ZzGKnMD-rTs": {
   "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
@@ -2441,11 +2663,23 @@
   "motivo": "notícia sobre alerta da NSA, sem conteúdo prático",
   "titulo": "🚨 VAMOS PRECISAR USAR CRIPTOGRAFIA PÓS-QUÂNTICA!"
  },
+ "fpEbMRqQn1I": {
+  "canal_id": "UC-oWhogrnqW5rL7P6l6nfXw",
+  "data": "2026-12-09",
+  "motivo": "Só instalação no Windows; o Herdr já tem vídeo no catálogo",
+  "titulo": "How to Install Herdr Desktop on Windows 11 | Claude Code + Codex Side by Side (2026)"
+ },
  "fth1QR6pNME": {
   "canal_id": "UCFV3j-V6aESI35hwHYrno9Q",
   "data": "2026-11-28",
   "motivo": "título caça-clique, descrição só com patrocínio",
   "titulo": "You're Still Using Claude Code the Old Way (Anthropic Changed the Rules)"
+ },
+ "fv-q2i-hTis": {
+  "canal_id": "UC07G4rT6ZvDv0lokaVHKeQw",
+  "data": "2026-12-09",
+  "motivo": "Lista de conceitos com foco em carreira e funil de curso",
+  "titulo": "12 AI Concepts Every Senior Engineer Should Learn in 2027"
  },
  "fxIulCu9vgQ": {
   "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
@@ -2506,6 +2740,12 @@
   "data": "2026-12-02",
   "motivo": "operação de negócio por assinatura, promoção de produto",
   "titulo": "I Let Claude Run My Subscription Business (Cleeng MCP Server)"
+ },
+ "h9hGvobVeNA": {
+  "canal_id": "UCO60vEm-6WAAtGckVqCi6Vg",
+  "data": "2026-12-09",
+  "motivo": "Anúncio de produto",
+  "titulo": "Introducing Firecrawl Alexandria - The 113M-Source Library Your AI Agent Needs"
  },
  "hFjw_G1luOk": {
   "canal_id": "UCuxgJFotTAClQbeyKjP39EQ",
@@ -2609,6 +2849,12 @@
   "motivo": "Comparação de terminais no Linux, fora do foco",
   "titulo": "Is Kitty Actually the Fastest Hyprland Terminal Now?"
  },
+ "iiNvn6b5_cE": {
+  "canal_id": "UCFV3j-V6aESI35hwHYrno9Q",
+  "data": "2026-12-09",
+  "motivo": "Descrição só traz patrocínio; não dá para dizer quais práticas o vídeo ensina",
+  "titulo": "Stop Hitting the Claude Code Limit (3 Habits to Fix)"
+ },
  "irya-9K08Po": {
   "canal_id": "UCkm6luGCS3hD25jcEhvRMIA",
   "data": "2026-12-05",
@@ -2668,6 +2914,12 @@
   "data": "2026-11-28",
   "motivo": "notícia de MCP sem conteúdo descrito",
   "titulo": "The BIGGEST MCP Upgrade In 2 Years Just Dropped"
+ },
+ "jWO6xPTQ2ac": {
+  "canal_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+  "data": "2026-12-09",
+  "motivo": "Debate de opiniões sobre AGI e temas gerais de IA, sem prática de desenvolvimento",
+  "titulo": "Pick a Side: AI Edition | AGI, ASI, Prompt Injection & Other AI Debates"
  },
  "jdpHIp1M5vs": {
   "canal_id": "UC4JX40jDee_tINbkjycV4Sg",
@@ -2939,6 +3191,12 @@
   "motivo": "bom, mas ficou fora do limite diário (IaC já coberto hoje)",
   "titulo": "IaC Forged in Code: Building Resilient Infrastructure with Modules"
  },
+ "oo63xVGTQ90": {
+  "canal_id": "UCgjzpUKuLZjAr5A6XLWFX7Q",
+  "data": "2026-12-09",
+  "motivo": "Descrição só traz link de indicação; DeepSeek Harness já tem tutorial recente no catálogo",
+  "titulo": "Build an AI Research Agent with DeepSeek Harness and Treg"
+ },
  "oxC876G42f8": {
   "canal_id": "UCrkPsvLGln62OMZRO6K-llg",
   "data": "2026-11-27",
@@ -2962,6 +3220,12 @@
   "data": "2026-12-03",
   "motivo": "Notícia de produto (Cursor virou Grok Build).",
   "titulo": "Cursor Just Became Grok Build (I Tested It)"
+ },
+ "pPdwl-f2Ej4": {
+  "canal_id": "UC16Hy0D3KBn9xeMyL7jQAjw",
+  "data": "2026-12-09",
+  "motivo": "Renderização de arquitetura com IA generativa, fora do foco",
+  "titulo": "How I Changed This RENDER in 2 Minutes with Kling AI!"
  },
  "pZWPq_ZAmM4": {
   "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
@@ -3083,6 +3347,12 @@
   "motivo": "teste de modelo local muito de nicho",
   "titulo": "Inkling 2 Mini: pi + LoRA vs OpenCode & DeepSeek Harness"
  },
+ "r0TjbQVDJHU": {
+  "canal_id": "UC_oXh4fxh6SUDZYU-uHPmeQ",
+  "data": "2026-12-09",
+  "motivo": "Título caça-clique sem conteúdo descrito",
+  "titulo": "don't go to sleep until you watch this"
+ },
  "r5rcIkniIVE": {
   "canal_id": "UCIuDdCJXnKZb4CUzhVO-DcQ",
   "data": "2026-11-30",
@@ -3124,6 +3394,12 @@
   "data": "2026-12-08",
   "motivo": "Título caça-clique; descrição só vende curso",
   "titulo": "The NEW Claude OS Is Disgustingly Good (Here's How To Build It)"
+ },
+ "rga42Rm58LI": {
+  "canal_id": "UCGpsgNbzdF7BECCVbB1COHw",
+  "data": "2026-12-09",
+  "motivo": "Hype sobre agente, canal de marketing",
+  "titulo": "DeepSeek's FREE Super Agent Is More Than a Coder"
  },
  "rkByitBwAQo": {
   "canal_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
@@ -3191,6 +3467,12 @@
   "motivo": "Assunto sem relação (psicologia do sono)",
   "titulo": "The Psychology of People Who Sleep With The TV On"
  },
+ "t7Mn0u8CCnI": {
+  "canal_id": "UCGpsgNbzdF7BECCVbB1COHw",
+  "data": "2026-12-09",
+  "motivo": "Hype sobre atualização de produto",
+  "titulo": "NEW Claude Code Desktop Update Is Absolutely INSANE!"
+ },
  "t8P9nYGUTFc": {
   "canal_id": "UCO-eEx-ckzUnFJtEUvr7Nfg",
   "data": "2026-11-29",
@@ -3232,6 +3514,12 @@
   "data": "2026-11-29",
   "motivo": "edição de vídeo, fora do foco",
   "titulo": "Claude Just Made Video Editing Stupidly Easy"
+ },
+ "thXRJyBOAP0": {
+  "canal_id": "UCotdEpO3uRtnMR-jz4144kA",
+  "data": "2026-12-09",
+  "motivo": "Lista de skills sem detalhe na descrição; ficou fora pelo limite diário",
+  "titulo": "30 Melhores Skills e Plugins GRÁTIS que Deixam o Claude Code Mais Esperto"
  },
  "tjDPL3NxvH8": {
   "canal_id": "UC1A0pqtzef4epwaNj_Qfe3g",
@@ -3292,6 +3580,12 @@
   "data": "2026-12-05",
   "motivo": "bom, mas ficou fora do limite diário (harnesses já cobertos hoje)",
   "titulo": "Is Your Harness Holding Your Model Back?"
+ },
+ "urml1ZH3Zbw": {
+  "canal_id": "UCO60vEm-6WAAtGckVqCi6Vg",
+  "data": "2026-12-09",
+  "motivo": "Comparação de modelos, sem foco em entrega de software",
+  "titulo": "Claude's 1M Context vs a 4M Token Model That Costs $0.35"
  },
  "usfJv9u2z0Q": {
   "canal_id": "UCpM_g95uzZ_OyhgukvrbbiQ",
@@ -3592,6 +3886,12 @@
   "data": "2026-11-30",
   "motivo": "Vídeo em espanhol sobre carreira",
   "titulo": "Developer to AI Engineer: What to learn in 2027?"
+ },
+ "znesf_6MTcw": {
+  "canal_id": "UCeKXAltkQkBwTmp6rLjsMwg",
+  "data": "2026-12-09",
+  "motivo": "Carreira e transição de área",
+  "titulo": "How to Transition from Software Engineering to AI Engineering FAST"
  },
  "zqgI7yftH_E": {
   "canal_id": "UCzg28zIOfS6Upd-nAQG4JtA",

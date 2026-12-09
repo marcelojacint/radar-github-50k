@@ -1,6 +1,6 @@
 # 🎬 Segurança e cibersegurança
 
-7 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+7 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
 
 ### [DevSecOps para agentes de código: por que só escanear não basta](https://youtu.be/ueLPr_YjAnY)
 **IBM Technology** · 07/12/2026 · 🇺🇸 inglês · intermediário · 18 mil views

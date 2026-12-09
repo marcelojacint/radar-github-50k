@@ -1,6 +1,26 @@
 # 🎬 Testes e QA
 
-12 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+14 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Agentes de teste do Playwright: Planner, Generator e Healer](https://youtu.be/D854IUBia40)
+**Ganesh Manoharan** · 18 min · 🇺🇸 inglês · intermediário · 100 views
+
+Tutorial que explica os três agentes de teste com IA que vêm com o Playwright (Planner, Generator e Healer) e como eles trabalham juntos na automação de testes.
+
+**Por que assistir:** Mostra como usar IA para planejar, gerar e consertar testes end-to-end dentro do próprio Playwright.
+
+Repositório relacionado: [microsoft/playwright](https://github.com/microsoft/playwright)
+
+---
+
+### [Dá para confiar num LLM como juiz? Dez dúvidas sobre avaliação de agentes](https://youtu.be/ft1asCiFVGM)
+**LangChain** · 08/12/2026 · 🇺🇸 inglês · iniciante · 2 mil views
+
+Divya Santhanam, da LangChain, responde em menos de um minuto cada uma de dez perguntas de desenvolvedores sobre avaliação de agentes, como por onde começar e quando uma verificação deve ficar no código ou com um LLM juiz. Tudo funciona no LangSmith, com qualquer framework de agente.
+
+**Por que assistir:** Bom ponto de partida para montar a primeira suíte de avaliações de um agente.
+
+---
 
 ### [Verificação formal para agentes de código](https://youtu.be/V549brOY5ow)
 **Warp** · 56 min · 🇺🇸 inglês · avançado · 7 mil views

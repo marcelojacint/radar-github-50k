@@ -1,6 +1,6 @@
 # 🎬 Design e UI/UX
 
-5 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+5 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
 
 ### [Fluxo de design de produto feito com agentes, sem Figma](https://youtu.be/tfqlgoYVNS0)
 **Inès Mir** · 25 min · 🇺🇸 inglês · intermediário · 5 mil views

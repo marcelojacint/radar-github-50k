@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-17 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+18 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Infraestrutura para uma força de trabalho de agentes](https://youtu.be/1KedACPCONk)
+**AI Engineer** · 08/12/2026 · 🇺🇸 inglês · avançado · 7 mil views
+
+Ankit Mathur, da Databricks, explica a infraestrutura por trás de muitos agentes trabalhando juntos: dados que podem ser ramificados, memória persistente, sandboxes e sistemas de arquivos. Mostra por que cada ramificação precisa do estado original de trabalho, como consolidar a memória compartilhada e como ramificar permite testar soluções concorrentes.
+
+**Por que assistir:** Ajuda a desenhar sistemas em que vários agentes exploram correções em paralelo sem atrapalhar o estado uns dos outros.
+
+---
 
 ### [Migrações com agentes usando regras do ast-grep e skills descartáveis](https://youtu.be/BLXKd0IUqM8)
 **AI Engineer** · 07/12/2026 · 🇺🇸 inglês · avançado · 8 mil views

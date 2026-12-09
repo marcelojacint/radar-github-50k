@@ -1,6 +1,15 @@
 # 🎬 Banco de dados e dados
 
-8 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+9 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [Testando os modelos Granite Docling V2 da IBM em 110 páginas](https://youtu.be/8YHbaulLXAM)
+**Sam Witteveen** · 08/12/2026 · 🇺🇸 inglês · intermediário · 7 mil views
+
+Sam Witteveen apresenta os novos modelos Granite Docling da IBM (2B e 500M), que transformam a imagem de uma página em documento estruturado, e compara os dois com a versão anterior em equações, manuscritos, imagens e num benchmark próprio de 110 páginas.
+
+**Por que assistir:** Ajuda a decidir se o modelo pequeno basta para converter documentos num pipeline de RAG.
+
+---
 
 ### [O time de dados agora fornece contexto para a IA — George Fraser (Fivetran)](https://youtu.be/jluFLznjXSo)
 **AI Engineer** · 05/12/2026 · 🇺🇸 inglês · intermediário · 10 mil views

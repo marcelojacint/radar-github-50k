@@ -1,6 +1,37 @@
 # 🎬 Engenharia e produtividade
 
-44 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+48 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Desenvolvimento guiado por especificação com Claude Code e OpenSpec](https://youtu.be/6RVG04Zzmss)
+**Nathan Sebhastian** · 16 min · 🇺🇸 inglês · intermediário · 215 views
+
+Nathan Sebhastian mostra como usa o OpenSpec junto com o Claude Code para trabalhar com desenvolvimento guiado por especificação, em vez de programar no improviso com a IA.
+
+**Por que assistir:** Mostra um fluxo concreto para definir a mudança antes de deixar o agente escrever código.
+
+Repositório relacionado: [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)
+
+---
+
+### [O que mudou com os agentes de código: prática de programação agêntica, episódio 1](https://youtu.be/bALWYJ15OVM)
+**Apple Developer** · 22 min · 🇺🇸 inglês · iniciante · 8 mil views
+
+Primeiro episódio da série da Apple sobre programação com agentes, que mostra como os agentes de código estão mudando o processo de desenvolvimento de apps.
+
+**Por que assistir:** Visão oficial da Apple sobre como incorporar agentes de código ao desenvolvimento de apps.
+
+---
+
+### [Sete práticas recomendadas pela Anthropic para usar o Claude Code, sem terminal](https://youtu.be/A7gTve1Cgr0)
+**Matheus Battisti - Hora de Codar** · 08/12/2026 · 🇧🇷 português · iniciante · 2 mil views
+
+Matheus Battisti mostra, pelo app do Claude na aba Code, as sete práticas que a Anthropic recomenda: pedir o trabalho em vez de conversar, passar o contexto que só você tem, pedir uma entrevista, manter o CLAUDE.md curto, dar ao agente um jeito de conferir o resultado, usar hooks como travas e transformar processos em skills com revisão de fora.
+
+**Por que assistir:** Resume em português, em cerca de 20 minutos, as práticas que mais mudam a qualidade do que o Claude Code entrega.
+
+Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code)
+
+---
 
 ### [hax: um agente de código como ferramenta Unix leve](https://youtu.be/4mS7UvCFc6c)
 **Canonical Ubuntu** · 23 min · 🇺🇸 inglês · intermediário · 1 mil views
@@ -17,6 +48,17 @@ Palestra do Ubuntu Summit 26.10 que apresenta o hax, agente de código pensado c
 Tutorial de cerca de 46 minutos que apresenta o Claude Code e mostra como usá-lo para programar, com o código-fonte disponível.
 
 **Por que assistir:** Bom ponto de partida para quem vai começar a usar o Claude Code nos próprios projetos.
+
+Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code)
+
+---
+
+### [Auditoria do harness no Claude Code: limpe a configuração que envelheceu](https://youtu.be/-K91f75tYjU)
+**Cole Medin** · 07/12/2026 · 🇺🇸 inglês · intermediário · 16 mil views
+
+Cole Medin explica por que, a cada novo modelo, partes da configuração do Claude Code viram peso morto e podem até piorar o agente, e mostra como funciona a auditoria do harness que a Anthropic adicionou ao Claude Code para encontrar e corrigir esses pontos.
+
+**Por que assistir:** Ajuda a manter a configuração do agente enxuta conforme os modelos evoluem, em vez de só acumular regras.
 
 Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code)
 

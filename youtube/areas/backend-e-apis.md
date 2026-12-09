@@ -1,6 +1,28 @@
 # 🎬 Backend e APIs
 
-14 vídeo(s) · atualizado em 08/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+16 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [App de imóveis do zero ao deploy com OpenCode e Appwrite](https://youtu.be/ZvmDxJQebFo)
+**James NoCode** · 43 min · 🇺🇸 inglês · iniciante · 968 views
+
+Tutorial de 43 minutos, patrocinado pelo Appwrite, que constrói e publica um aplicativo de imóveis usando o agente OpenCode para escrever o código e o Appwrite como backend.
+
+**Por que assistir:** Mostra um fluxo completo, do código escrito pelo agente ao backend configurado e ao app publicado.
+
+Repositório relacionado: [appwrite/appwrite](https://github.com/appwrite/appwrite)
+
+---
+
+### [Cinco limitações de agentes de IA que o Firecrawl resolve](https://youtu.be/gLSk0B_b0i8)
+**Firecrawl** · 6 min · 🇺🇸 inglês · iniciante · 4 mil views
+
+Guia para iniciantes do canal oficial do Firecrawl que explica o que é a ferramenta e mostra cinco coisas que um agente de IA não consegue fazer sozinho na web e como o Firecrawl cobre cada uma.
+
+**Por que assistir:** Explica de forma direta por que um agente precisa de uma camada própria para buscar e ler a web.
+
+Repositório relacionado: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+
+---
 
 ### [Roteamento semântico: escolhendo o modelo certo para cada pedido do agente](https://youtu.be/TmtNq5pELvk)
 **IBM Technology** · 7 min · 🇺🇸 inglês · iniciante · 19 mil views
