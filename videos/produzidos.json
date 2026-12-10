@@ -368,5 +368,19 @@
   "stats_em": "2026-12-10",
   "short_views": 12,
   "short_curtidas": 0
+ },
+ "tensorflow/tensorflow": {
+  "episodio": 14,
+  "repo": "tensorflow/tensorflow",
+  "arquivo": "videos/roteiros/014-tensorflow.json",
+  "status": "roteiro",
+  "data": "2026-12-10",
+  "titulo": "Aprender TensorFlow ainda VALE a pena em 2026? O que o Google decidiu",
+  "abertura": "Como uma máquina aprende a reconhecer coisas?",
+  "capa": {
+   "linha1": "Ensine a máquina a ver",
+   "linha2": "TensorFlow: ainda vale?"
+  },
+  "short_titulo": "A máquina aprende a LER números escritos à mão em poucas linhas: TensorFlow"
  }
 }

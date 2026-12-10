@@ -1,0 +1,382 @@
+{
+ "repo": "tensorflow/tensorflow",
+ "titulo_youtube": "Aprender TensorFlow ainda VALE a pena em 2026? O que o Google decidiu",
+ "descricao_youtube": "Quer aprender machine learning e não sabe se começa pelo TensorFlow? Em poucos minutos você entende o que faz o framework de inteligência artificial do Google, com mais de 200 mil estrelas no GitHub, como uma máquina aprende com exemplos e como dar o primeiro passo em Python. No final, você vê o que o próprio Google anunciou em 2026 sobre o futuro do TensorFlow, para decidir onde vale investir o seu tempo.",
+ "tags": [
+  "TensorFlow",
+  "machine learning",
+  "inteligência artificial",
+  "deep learning",
+  "aprender IA",
+  "redes neurais",
+  "Python",
+  "Keras",
+  "PyTorch",
+  "JAX",
+  "Google",
+  "LiteRT"
+ ],
+ "capa": {
+  "linha1": "Ensine a máquina a ver",
+  "linha2": "TensorFlow: ainda vale?"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Como uma máquina aprende a reconhecer coisas?",
+   "subtitulo": "O framework de IA do Google, criado em 2015, e o que mudou nele em 2026",
+   "falas": [
+    {
+     "texto": "Já pensou em como o computador reconhece um rosto numa foto ou um número escrito à mão? Alguém precisou ensinar essa máquina com exemplos.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Uma das ferramentas mais famosas para isso é o TensorFlow, do Google: o número 14 entre os repositórios de IA mais estrelados do GitHub, com mais de 200 mil estrelas.",
+     "falado": "Uma das ferramentas mais famosas para isso é o Tênsor Flôu, do Google: o número 14 entre os repositórios de I A mais estrelados do GitHub, com mais de 200 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai entender o que ele faz, como começar e se ele combina com você.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E no final eu mostro o que o Google anunciou em 2026 sobre o futuro do TensorFlow, e que muda a resposta para muita gente.",
+     "falado": "E no final eu mostro o que o Google anunciou em 2026 sobre o futuro do Tênsor Flôu, e que muda a resposta para muita gente.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Primeiro, o básico",
+   "texto": "Machine learning: em vez de escrever as regras, você mostra milhares de exemplos e a máquina descobre o padrão.",
+   "falas": [
+    {
+     "texto": "Primeiro, o básico. Num programa comum, você escreve as regras.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "No aprendizado de máquina, o famoso machine learning, você mostra milhares de exemplos, cada um com a resposta certa.",
+     "falado": "No aprendizado de máquina, o famoso máxin lérnin, você mostra milhares de exemplos, cada um com a resposta certa.",
+     "mostra": null
+    },
+    {
+     "texto": "É como ensinar uma criança a reconhecer cachorros: você não explica a regra, só aponta vários.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O resultado do treino é o modelo: um arquivo com o que a máquina aprendeu, capaz de responder sobre exemplos novos.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Onde o TensorFlow entra",
+   "itens": [
+    "Uma caixa de ferramentas para criar e treinar modelos",
+    "Nasceu no Google Brain e é aberto desde 2015",
+    "Funciona em Python e C++, no processador ou na placa de vídeo",
+    "Leva o modelo para servidores e, com o LiteRT, para o celular"
+   ],
+   "falas": [
+    {
+     "texto": "E onde entra o TensorFlow? Ele é um framework, uma estrutura pronta, como uma cozinha montada: você só traz a receita.",
+     "falado": "E onde entra o Tênsor Flôu? Ele é um fréimuork, uma estrutura pronta, como uma cozinha montada: você só traz a receita.",
+     "mostra": 0
+    },
+    {
+     "texto": "Foi criado no Google Brain, o time de inteligência artificial do Google, e o código é aberto desde 2015.",
+     "falado": "Foi criado no Google Bréin, o time de inteligência artificial do Google, e o código é aberto desde 2015.",
+     "mostra": 1
+    },
+    {
+     "texto": "Você usa em Python ou C++, no processador comum ou na placa de vídeo, que acelera o treino.",
+     "falado": "Você usa em Páiton ou C mais mais, no processador comum ou na placa de vídeo, que acelera o treino.",
+     "mostra": 2
+    },
+    {
+     "texto": "Depois de treinado, o modelo vai para um servidor ou para o celular, com o LiteRT, o antigo TensorFlow Lite.",
+     "falado": "Depois de treinado, o modelo vai para um servidor ou para o celular, com o Láite R T, o antigo Tênsor Flôu Láite.",
+     "mostra": 3
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Na prática: o primeiro passo",
+   "linhas": [
+    "# Instala a versão completa",
+    "$ pip install tensorflow",
+    "# Ou a versão menor, só para o processador",
+    "$ pip install tensorflow-cpu",
+    "# Primeiro teste, dentro do Python",
+    "$ python",
+    ">>> import tensorflow as tf",
+    ">>> tf.add(1, 2).numpy()",
+    "3"
+   ],
+   "falas": [
+    {
+     "texto": "Na prática, o primeiro passo é um comando só: pip install tensorflow. O pip é o instalador de pacotes do Python.",
+     "falado": "Na prática, o primeiro passo é um comando só: pip install Tênsor Flôu. O pip é o instalador de pacotes do Páiton.",
+     "mostra": 1
+    },
+    {
+     "texto": "Sem placa de vídeo, existe uma versão menor, a tensorflow-cpu, só para o processador.",
+     "falado": "Sem placa de vídeo, existe uma versão menor, a Tênsor Flôu C P U, só para o processador.",
+     "mostra": 3
+    },
+    {
+     "texto": "Para testar, abra o Python e importe a biblioteca.",
+     "falado": "Para testar, abra o Páiton e importe a biblioteca.",
+     "mostra": 6
+    },
+    {
+     "texto": "Depois peça para ele somar 1 mais 2. Se aparecer 3, o motor está ligado.",
+     "falado": "",
+     "mostra": 8
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O primeiro tutorial oficial",
+   "itens": [
+    "70 mil imagens de números escritos à mão",
+    "Um modelo pequeno, montado em poucas linhas com o Keras",
+    "Cinco rodadas de treino",
+    "Cerca de 98% de acerto nesse conjunto de imagens"
+   ],
+   "falas": [
+    {
+     "texto": "Lembra do número escrito à mão do começo? O primeiro tutorial oficial ensina exatamente isso.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Ele usa uma coleção famosa com 70 mil imagens de números de 0 a 9, escritos à mão.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Você monta um modelo pequeno com o Keras, a parte do TensorFlow que simplifica tudo.",
+     "falado": "Você monta um modelo pequeno com o Kéras, a parte do Tênsor Flôu que simplifica tudo.",
+     "mostra": 1
+    },
+    {
+     "texto": "Aí manda treinar. Em cinco rodadas, a máquina revê os exemplos e vai ajustando os palpites.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "No fim, o tutorial diz que ele acerta cerca de 98% nesse conjunto. E dá para rodar no navegador, pelo Google Colab.",
+     "falado": "No fim, o tutorial diz que ele acerta cerca de 98 por cento nesse conjunto. E dá para rodar no navegador, pelo Google Cólab.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha do TensorFlow",
+   "falas": [
+    {
+     "texto": "Agora a ficha. São mais de 200 mil estrelas e mais de 77 mil forks, cópias que outras pessoas fazem para estudar ou modificar.",
+     "falado": "Agora a ficha. São mais de 200 mil estrelas e mais de 77 mil fórks, cópias que outras pessoas fazem para estudar ou modificar.",
+     "mostra": null
+    },
+    {
+     "texto": "Está no GitHub desde novembro de 2015 e segue ativo: o último commit é de dezembro de 2026.",
+     "falado": "Está no GitHub desde novembro de 2015 e segue ativo: o último cômit é de dezembro de 2026.",
+     "mostra": null
+    },
+    {
+     "texto": "A linguagem principal é C++, e a licença é Apache 2.0, que permite até uso comercial, mantendo os avisos de licença.",
+     "falado": "A linguagem principal é C mais mais, e a licença é Apache dois ponto zero, que permite até uso comercial, mantendo os avisos de licença.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O que o Google anunciou",
+   "texto": "Em 2026, o Google disse que o foco do TensorFlow passa a ser segurança, correção de erros e estabilidade.",
+   "falas": [
+    {
+     "texto": "E aqui está o que eu prometi. Em março de 2026, com a versão 2.21, o Google contou o que vem pela frente.",
+     "falado": "E aqui está o que eu prometi. Em março de 2026, com a versão dois ponto vinte e um, o Google contou o que vem pela frente.",
+     "mostra": null
+    },
+    {
+     "texto": "Daqui para frente, o foco é segurança, correção de erros graves e atualização de dependências.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Ou seja: ele segue estável para quem já usa em produção, mas recurso novo deixa de ser a prioridade.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Para trabalhos novos de IA generativa, a que cria texto e imagem, o Google recomenda Keras 3, JAX e PyTorch.",
+     "falado": "Para trabalhos novos de I A generativa, a que cria texto e imagem, o Google recomenda Kéras três, Djéks e Pái Tórtch.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Vale a pena para você?",
+   "esquerda": {
+    "titulo": "Faz sentido se você",
+    "itens": [
+     "Vai cuidar de um sistema que já usa TensorFlow",
+     "Quer estabilidade para um modelo em produção",
+     "Quer estudar os fundamentos com muito material"
+    ]
+   },
+   "direita": {
+    "titulo": "Pense em outra opção se",
+    "itens": [
+     "Vai começar um projeto novo de IA generativa",
+     "Quer recursos novos com frequência",
+     "Usa Windows e quer placa de vídeo sem instalar o WSL2"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Faz sentido se você vai cuidar de um sistema que já usa TensorFlow ou quer estabilidade em produção.",
+     "falado": "Faz sentido se você vai cuidar de um sistema que já usa Tênsor Flôu ou quer estabilidade em produção.",
+     "mostra": 0
+    },
+    {
+     "texto": "Para estudar os fundamentos ele ainda ajuda, com mais de dez anos de tutoriais e respostas na internet.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Mas, se vai começar algo novo de IA generativa ou quer recurso novo sempre, siga a dica do Google e olhe as outras opções.",
+     "falado": "Mas, se vai começar algo novo de I A generativa ou quer recurso novo sempre, siga a dica do Google e olhe as outras opções.",
+     "mostra": 3
+    },
+    {
+     "texto": "E um cuidado: no Windows, o uso da placa de vídeo parou na versão 2.10. Para acelerar, a documentação indica o WSL2, um Linux dentro do Windows.",
+     "falado": "E um cuidado: no Windows, o uso da placa de vídeo parou na versão dois ponto dez. Para acelerar, a documentação indica o W S L dois, um Línux dentro do Windows.",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "TensorFlow: o framework de machine learning do Google",
+    "Instala com pip e tem tutorial oficial para começar",
+    "O modelo roda em servidor e, com o LiteRT, no celular",
+    "Desde 2026, o foco é estabilidade e correções",
+    "IA generativa nova: o Google indica Keras 3, JAX ou PyTorch"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o TensorFlow é a caixa de ferramentas do Google para ensinar máquinas com exemplos.",
+     "falado": "Resumindo: o Tênsor Flôu é a caixa de ferramentas do Google para ensinar máquinas com exemplos.",
+     "mostra": 0
+    },
+    {
+     "texto": "Instala com um comando, tem tutorial oficial e o modelo roda até no celular, com o LiteRT.",
+     "falado": "Instala com um comando, tem tutorial oficial e o modelo roda até no celular, com o Láite R T.",
+     "mostra": 2
+    },
+    {
+     "texto": "Desde 2026, o foco é estabilidade. Para IA generativa nova, o Google indica outros caminhos.",
+     "falado": "Desde 2026, o foco é estabilidade. Para I A generativa nova, o Google indica outros caminhos.",
+     "mostra": 3
+    },
+    {
+     "texto": "E você: começaria pelo TensorFlow mesmo assim, ou iria direto para outra opção? Me conta nos comentários.",
+     "falado": "E você: começaria pelo Tênsor Flôu mesmo assim, ou iria direto para outra opção? Me conta nos comentários.",
+     "mostra": 4
+    },
+    {
+     "texto": "Amanhã, às seis, chega o MarkItDown, da Microsoft: ele transforma PDF, Word e planilhas em texto limpo para a sua IA ler. Até lá!",
+     "falado": "Amanhã, às seis, chega o Márk It Dáun, da Máicrosoft: ele transforma PDF, Uórd e planilhas em texto limpo para a sua I A ler. Até lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "A máquina aprende a LER números escritos à mão em poucas linhas: TensorFlow",
+  "gancho": "Ensine a máquina a ler números",
+  "itens": [
+   "70 mil imagens de números escritos à mão",
+   "Cinco rodadas de treino",
+   "Cerca de 98% de acerto"
+  ],
+  "falas": [
+   {
+    "texto": "Dá para ensinar um computador a ler números escritos à mão em poucas linhas de código.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "É o primeiro tutorial oficial do TensorFlow, o framework de IA do Google com mais de 200 mil estrelas. Ele usa 70 mil imagens de números escritos por pessoas diferentes.",
+    "falado": "É o primeiro tutorial oficial do Tênsor Flôu, o fréimuork de I A do Google com mais de 200 mil estrelas. Ele usa 70 mil imagens de números escritos por pessoas diferentes.",
+    "mostra": null
+   },
+   {
+    "texto": "Você não escreve regra nenhuma. A máquina olha os exemplos cinco vezes e vai ajustando os próprios palpites.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "No fim, o tutorial diz que ela acerta cerca de 98% nesse conjunto. E roda no navegador, pelo Google Colab.",
+    "falado": "No fim, o tutorial diz que ela acerta cerca de 98 por cento nesse conjunto. E roda no navegador, pelo Google Cólab.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com o que o Google anunciou sobre o futuro do TensorFlow, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "O vídeo completo, com o que o Google anunciou sobre o futuro do Tênsor Flôu, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 14,
+ "rank": 14,
+ "total_fila": 379,
+ "dados": {
+  "nome": "tensorflow/tensorflow",
+  "descricao": "An Open Source Machine Learning Framework for Everyone",
+  "estrelas": 201465,
+  "forks": 77330,
+  "linguagem": "C++",
+  "licenca": "Apache-2.0",
+  "topicos": [
+   "deep-learning",
+   "deep-neural-networks",
+   "distributed",
+   "machine-learning",
+   "ml",
+   "neural-network",
+   "python",
+   "tensorflow"
+  ],
+  "homepage": "https://tensorflow.org",
+  "criado_em": "2015-11-07",
+  "ultimo_push": "2026-12-09",
+  "url": "https://github.com/tensorflow/tensorflow"
+ },
+ "proximo": "microsoft/markitdown",
+ "gerado_em": "2026-12-10",
+ "palavras": 715
+}
