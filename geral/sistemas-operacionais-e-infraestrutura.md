@@ -1,13 +1,13 @@
 # Sistemas operacionais e infraestrutura — repositórios com 20 mil+ estrelas
 
-Atualizado em 09/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 10/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [torvalds/linux](https://github.com/torvalds/linux) | 257,7 mil | C | Código-fonte do kernel do Linux. |
-| [omacom/omarchy](https://github.com/omacom/omarchy) | 48,3 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
+| [omacom/omarchy](https://github.com/omacom/omarchy) | 48,4 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
 | [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 40,9 mil | C++ | Compositor Wayland com janelas lado a lado, dinâmico e muito personalizável. |
-| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40,6 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40,7 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
 | [pbatard/rufus](https://github.com/pbatard/rufus) | 38,6 mil | C | Utilitário confiável para formatar pendrives e criar mídias de boot. |
 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) | 38,4 mil | Rust | MicroVMs seguras e rápidas para computação serverless. |
 | [aristocratos/btop](https://github.com/aristocratos/btop) | 35,7 mil | C++ | Monitor de recursos do sistema no terminal. |

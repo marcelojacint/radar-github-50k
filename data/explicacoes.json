@@ -13760,6 +13760,18 @@
   ],
   "versao": 2
  },
+ "300592907": {
+  "categoria": "Outros",
+  "categoria_geral": "Segurança",
+  "foco": false,
+  "gerado_em": "2026-12-10",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Ferramenta de OSINT em Python que investiga contas Google (Gmail, Maps, YouTube, Drive e outros serviços) a partir de um e-mail ou ID.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "300996055": {
   "categoria": "Treino e frameworks de ML",
   "categoria_geral": "Outros",
@@ -27223,6 +27235,28 @@
   "resumo": "Listas de questões do LeetCode por empresa.",
   "segmentos": [],
   "traduzido": true
+ },
+ "911256711": {
+  "categoria": "MCP, ferramentas e integrações",
+  "foco": true,
+  "gerado_em": "2026-12-10",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Depende da plataforma Apify (exige token de API e cobra por uso dos Actors); confira os termos de uso dos sites raspados antes de usar em produção.",
+  "por_que_importa": "Evita escrever e manter raspadores próprios: o agente chama um Actor pronto e recebe dados estruturados da web. Vale quando o produto ou o fluxo do agente precisa de dados externos atualizados e você aceita depender de um serviço pago por uso.",
+  "resumo": "Servidor MCP oficial da Apify que dá a agentes de IA acesso a milhares de raspadores, crawlers e automações prontas (os Actors da Apify Store) para extrair dados de sites, buscadores, mapas, redes sociais e e-commerce.",
+  "segmentos": [
+   {
+    "como_usar": "Alimentar pipelines, bases de RAG ou análises com dados coletados da web por um agente, sem construir crawlers do zero.",
+    "relevancia": "alta",
+    "segmento": "Banco de dados e dados"
+   },
+   {
+    "como_usar": "Conectar o servidor ao Claude, Cursor ou outro cliente MCP para pesquisar concorrentes, documentação ou preços direto do editor.",
+    "relevancia": "média",
+    "segmento": "Engenharia e produtividade"
+   }
+  ],
+  "versao": 2
  },
  "91253698": {
   "categoria": "Outros",
