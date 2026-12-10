@@ -141,7 +141,7 @@
   "short_agendado_para": "2026-12-02T18:00:00-03:00",
   "views": 9,
   "curtidas": 0,
-  "stats_em": "2026-12-08",
+  "stats_em": "2026-12-10",
   "short_views": 63,
   "short_curtidas": 1
  },
@@ -173,7 +173,7 @@
   "short_agendado_para": "2026-12-03T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-08",
+  "stats_em": "2026-12-10",
   "short_views": 108,
   "short_curtidas": 2
  },
@@ -205,8 +205,8 @@
   "short_agendado_para": "2026-12-04T18:00:00-03:00",
   "views": 13,
   "curtidas": 0,
-  "stats_em": "2026-12-08",
-  "short_views": 222,
+  "stats_em": "2026-12-10",
+  "short_views": 223,
   "short_curtidas": 4
  },
  "anomalyco/opencode": {
@@ -237,8 +237,8 @@
   "short_agendado_para": "2026-12-05T18:00:00-03:00",
   "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-08",
-  "short_views": 99,
+  "stats_em": "2026-12-10",
+  "short_views": 101,
   "short_curtidas": 1
  },
  "firecrawl/firecrawl": {
@@ -269,8 +269,8 @@
   "short_agendado_para": "2026-12-06T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-08",
-  "short_views": 60,
+  "stats_em": "2026-12-10",
+  "short_views": 61,
   "short_curtidas": 2
  },
  "n8n-io/n8n": {
@@ -301,8 +301,8 @@
   "short_agendado_para": "2026-12-07T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-08",
-  "short_views": 18,
+  "stats_em": "2026-12-10",
+  "short_views": 25,
   "short_curtidas": 2
  },
  "DietrichGebert/ponytail": {
@@ -333,9 +333,9 @@
   "short_agendado_para": "2026-12-08T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-08",
-  "short_views": 0,
-  "short_curtidas": 0
+  "stats_em": "2026-12-10",
+  "short_views": 34,
+  "short_curtidas": 1
  },
  "anthropics/skills": {
   "episodio": 13,
@@ -362,6 +362,11 @@
   "capa_ok": true,
   "short_youtube_id": "ncsAKSKEcKk",
   "short_youtube": "https://youtube.com/shorts/ncsAKSKEcKk",
-  "short_agendado_para": "2026-12-09T18:00:00-03:00"
+  "short_agendado_para": "2026-12-09T18:00:00-03:00",
+  "views": 0,
+  "curtidas": 0,
+  "stats_em": "2026-12-10",
+  "short_views": 12,
+  "short_curtidas": 0
  }
 }
