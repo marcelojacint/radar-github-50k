@@ -302,7 +302,7 @@
   "views": 1,
   "curtidas": 0,
   "stats_em": "2026-12-10",
-  "short_views": 25,
+  "short_views": 27,
   "short_curtidas": 2
  },
  "DietrichGebert/ponytail": {
@@ -373,7 +373,7 @@
   "episodio": 14,
   "repo": "tensorflow/tensorflow",
   "arquivo": "videos/roteiros/014-tensorflow.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-10",
   "titulo": "Aprender TensorFlow ainda VALE a pena em 2026? O que o Google decidiu",
   "abertura": "Como uma máquina aprende a reconhecer coisas?",
@@ -381,6 +381,19 @@
    "linha1": "Ensine a máquina a ver",
    "linha2": "TensorFlow: ainda vale?"
   },
-  "short_titulo": "A máquina aprende a LER números escritos à mão em poucas linhas: TensorFlow"
+  "short_titulo": "A máquina aprende a LER números escritos à mão em poucas linhas: TensorFlow #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-014",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/20",
+  "duracao": 276.6,
+  "renderizado_em": "2026-12-10",
+  "short_pronto": true,
+  "youtube_id": "lhNYEigYvtY",
+  "youtube": "https://youtu.be/lhNYEigYvtY",
+  "agendado_para": "2026-12-10T06:00:00-03:00",
+  "postado_em": "2026-12-10",
+  "capa_ok": true,
+  "short_youtube_id": "ZWTrn_PRN-o",
+  "short_youtube": "https://youtube.com/shorts/ZWTrn_PRN-o",
+  "short_agendado_para": "2026-12-10T18:00:00-03:00"
  }
 }
