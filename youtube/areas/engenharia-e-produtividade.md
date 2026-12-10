@@ -1,6 +1,35 @@
 # 🎬 Engenharia e produtividade
 
-48 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+51 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [T3 Code em 25 minutos: da instalação ao primeiro PR](https://youtu.be/2KP_kolv7SQ)
+**Hal Shin** · 25 min · 🇺🇸 inglês · iniciante · 17 mil views
+
+Tutorial do T3 Code, a interface para controlar Claude Code, Codex e outros agentes a partir de qualquer computador ou celular, cobrindo da instalação até abrir o primeiro pull request.
+
+**Por que assistir:** Mostra o fluxo completo com a ferramenta, útil para quem quer avaliá-la antes de adotar no dia a dia.
+
+Repositório relacionado: [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+
+---
+
+### [Nove repositórios gratuitos do GitHub para turbinar o Claude Code, testados num projeto](https://youtu.be/FJs-1vonFlQ)
+**Matheus Battisti - Hora de Codar** · 09/12/2026 · 🇧🇷 português · iniciante · 2 mil views
+
+Matheus Battisti instala e testa nove repositórios gratuitos no Claude Code, todos no mesmo projeto, o site de uma padaria em Next.js: especificação antes do código, redesenho do site, logo, diagrama da arquitetura, auditoria de segurança, performance, SEO, vídeo e pesquisa.
+
+**Por que assistir:** Mostra em português, num mesmo projeto, o que cada extensão acrescenta ao fluxo do Claude Code e ajuda a escolher quais adotar.
+
+---
+
+### [Floorplan: entenda uma base de código feita por IA sem ler o código](https://youtu.be/VpTGjtykbYs)
+**AI Stack Engineer** · 09/12/2026 · 🇺🇸 inglês · iniciante · 1 mil views
+
+Apresenta o Floorplan, plugin gratuito e open source para Claude Code e Codex que transforma a base de código num mapa interativo em linguagem simples, com partes, arquivos, endpoints e telas e como se ligam, inclusive entre repositórios separados de frontend e backend. Um check de saúde aponta riscos comuns em apps feitos com IA, como chaves expostas, tabelas abertas no banco e endpoints sem proteção.
+
+**Por que assistir:** Ajuda a se orientar e revisar código gerado por agentes antes de levá-lo para produção.
+
+---
 
 ### [Desenvolvimento guiado por especificação com Claude Code e OpenSpec](https://youtu.be/6RVG04Zzmss)
 **Nathan Sebhastian** · 16 min · 🇺🇸 inglês · intermediário · 215 views

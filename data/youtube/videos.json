@@ -191,6 +191,27 @@
   "url": "https://youtu.be/1WPump3Eob8",
   "views": 3639
  },
+ "2KP_kolv7SQ": {
+  "area": "Engenharia e produtividade",
+  "canal": "Hal Shin",
+  "canal_id": "UCSjCFEM8NuHLM2oJlixbZ6w",
+  "duracao_s": 1520,
+  "entrada": "2026-12-10",
+  "fontes": [
+   "busca \"oh-my-pi coding agent\" (repo can1357/oh-my-pi)"
+  ],
+  "id": "2KP_kolv7SQ",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra o fluxo completo com a ferramenta, útil para quem quer avaliá-la antes de adotar no dia a dia.",
+  "publicado": null,
+  "repo": "pingdotgg/t3code",
+  "resumo": "Tutorial do T3 Code, a interface para controlar Claude Code, Codex e outros agentes a partir de qualquer computador ou celular, cobrindo da instalação até abrir o primeiro pull request.",
+  "titulo": "Learn T3 Code in 25 Minutes (From Setup to Your First PR)",
+  "titulo_pt": "T3 Code em 25 minutos: da instalação ao primeiro PR",
+  "url": "https://youtu.be/2KP_kolv7SQ",
+  "views": 16893
+ },
  "2TwuLCiaczA": {
   "area": "Arquitetura de software",
   "canal": "Java Techie",
@@ -316,6 +337,27 @@
   "titulo_pt": "Ontologias como guardrails para agentes — Frank Coyle (UC Berkeley)",
   "url": "https://youtu.be/438fSpJ-FjE",
   "views": 3493
+ },
+ "4aj51KwATDw": {
+  "area": "Design e UI/UX",
+  "canal": "Apple Developer",
+  "canal_id": "UCwrVwiJllwhJUKXKmjLcckQ",
+  "duracao_s": 1079,
+  "entrada": "2026-12-10",
+  "fontes": [
+   "busca \"agentic coding workflow\""
+  ],
+  "id": "4aj51KwATDw",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a usar o agente para explorar ideias de interface em vez de aceitar a primeira tela genérica que ele gera.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Segundo episódio da série da Apple sobre programação agêntica: como levar os agentes de código além das convenções conhecidas, rumo a designs que pareçam próprios do seu app, usando a prototipação para explorar alternativas.",
+  "titulo": "Prototype with intention | Agentic coding practice (Episode 2)",
+  "titulo_pt": "Prototipar com intenção: prática de programação agêntica, episódio 2",
+  "url": "https://youtu.be/4aj51KwATDw",
+  "views": 939
  },
  "4mS7UvCFc6c": {
   "area": "Engenharia e produtividade",
@@ -633,6 +675,48 @@
   "url": "https://youtu.be/8vxdOlv-n9g",
   "views": 1760
  },
+ "8y9S9nh60zQ": {
+  "area": "Segurança e cibersegurança",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-10",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "8y9S9nh60zQ",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Mostra um padrão concreto para dar credenciais a um agente remoto sem expor os valores, ponto central ao levar agentes para produção.",
+  "publicado": "2026-12-09",
+  "repo": "",
+  "resumo": "Philipp Schmid, do Google DeepMind, constrói um revisor de pull requests do GitHub com Gemini Managed Agents, skills reutilizáveis e MCP remoto, passando por acesso à API, OAuth do GitHub e configuração do ambiente. Ele explica como a Credentials API e um proxy de saída mantêm os segredos fora do sandbox.",
+  "titulo": "AFK Engineering (Part 2): Gemini Managed Agents — Philipp Schmid, Google DeepMind",
+  "titulo_pt": "Revisor de pull requests com Gemini Managed Agents, skills e MCP remoto",
+  "url": "https://youtu.be/8y9S9nh60zQ",
+  "views": 3917
+ },
+ "8ySD9XA19_Y": {
+  "area": "Backend e APIs",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-10",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "8ySD9XA19_Y",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Cobre o que separa um agente que responde perguntas de um que trabalha com segurança fora da máquina do desenvolvedor.",
+  "publicado": "2026-12-08",
+  "repo": "",
+  "resumo": "Owen Kephart, da Vercel, monta um harness que liga chat, permissões de usuário, execução durável e sandboxes isolados. O workshop passa por ferramentas, skills, políticas de aprovação e avaliações, e testa um bot de Slack contra as falhas que aparecem quando o agente sai do ambiente local.",
+  "titulo": "Build Your Own Agent Harness with eve and Vercel — Owen Kephart, Vercel",
+  "titulo_pt": "Monte seu próprio harness de agente com eve e Vercel",
+  "url": "https://youtu.be/8ySD9XA19_Y",
+  "views": 13617
+ },
  "A7gTve1Cgr0": {
   "area": "Engenharia e produtividade",
   "canal": "Matheus Battisti - Hora de Codar",
@@ -801,6 +885,28 @@
   "url": "https://youtu.be/CPFzXqnxIfk",
   "views": 164
  },
+ "CeVqBxt8oGg": {
+  "area": "Backend e APIs",
+  "canal": "Anton Putra",
+  "canal_id": "UCeLvlbC754U6FyFQbKc0UnQ",
+  "duracao_s": 2219,
+  "entrada": "2026-12-10",
+  "fontes": [
+   "busca \"mcp server tutorial\"",
+   "busca \"mcp servidor tutorial\""
+  ],
+  "id": "CeVqBxt8oGg",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Dá critério para decidir se vale criar um servidor MCP ou se a API existente já basta para o agente.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Anton Putra explica o que um servidor MCP (Model Context Protocol) acrescenta a uma API que já existe, com um modelo de IA chamando uma API real.",
+  "titulo": "MCP vs API Explained: Do You Actually Need an MCP Server?",
+  "titulo_pt": "MCP x API: você precisa mesmo de um servidor MCP?",
+  "url": "https://youtu.be/CeVqBxt8oGg",
+  "views": 6306
+ },
  "CsTjmsACj7M": {
   "area": "Engenharia e produtividade",
   "canal": "Better Stack",
@@ -926,6 +1032,27 @@
   "titulo_pt": "De pastas de arquivos a um banco de dados para agentes",
   "url": "https://youtu.be/EQHbmhPT4oY",
   "views": 4019
+ },
+ "FJs-1vonFlQ": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-10",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "FJs-1vonFlQ",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra em português, num mesmo projeto, o que cada extensão acrescenta ao fluxo do Claude Code e ajuda a escolher quais adotar.",
+  "publicado": "2026-12-09",
+  "repo": "",
+  "resumo": "Matheus Battisti instala e testa nove repositórios gratuitos no Claude Code, todos no mesmo projeto, o site de uma padaria em Next.js: especificação antes do código, redesenho do site, logo, diagrama da arquitetura, auditoria de segurança, performance, SEO, vídeo e pesquisa.",
+  "titulo": "9 repositórios GRATUITOS do GitHub que turbinam o Claude Code (instalei e testei todos)",
+  "titulo_pt": "Nove repositórios gratuitos do GitHub para turbinar o Claude Code, testados num projeto",
+  "url": "https://youtu.be/FJs-1vonFlQ",
+  "views": 2074
  },
  "FSyw1qc_4JQ": {
   "area": "Engenharia e produtividade",
@@ -1073,6 +1200,27 @@
   "titulo_pt": "Hermes, o agente de IA que aprende seu fluxo de trabalho",
   "url": "https://youtu.be/ICLA157JrpM",
   "views": 48896
+ },
+ "IQwSgelScFc": {
+  "area": "Arquitetura de software",
+  "canal": "Eric Tech",
+  "canal_id": "UCOXRjenlq9PmlTqd_JhAbMQ",
+  "duracao_s": null,
+  "entrada": "2026-12-10",
+  "fontes": [
+   "canal Eric Tech"
+  ],
+  "id": "IQwSgelScFc",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Troca regras de livro por números medidos, o que ajuda a decidir quando vale a pena complicar a arquitetura.",
+  "publicado": "2026-12-09",
+  "repo": "",
+  "resumo": "Eric confronta nove regras clássicas de system design com resultados de testes de carga: linguagem que aguenta mais usuários, Bun x Node, SQLite x Postgres, ganho do cache, escalar vertical x horizontal, monólito x microsserviços, réplicas e shards, serverless x servidor comum e até onde vai um único servidor.",
+  "titulo": "Can Your App Actually Scale? I Tested 9 System Design Rules",
+  "titulo_pt": "Sua aplicação escala mesmo? Nove regras de system design postas à prova",
+  "url": "https://youtu.be/IQwSgelScFc",
+  "views": 1578
  },
  "J61-q-mk9y0": {
   "area": "Testes e QA",
@@ -1518,6 +1666,27 @@
   "titulo_pt": "Multiagente ou agente único: qual escolher",
   "url": "https://youtu.be/VL5UchzbXyA",
   "views": 9092
+ },
+ "VpTGjtykbYs": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-10",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "VpTGjtykbYs",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ajuda a se orientar e revisar código gerado por agentes antes de levá-lo para produção.",
+  "publicado": "2026-12-09",
+  "repo": "",
+  "resumo": "Apresenta o Floorplan, plugin gratuito e open source para Claude Code e Codex que transforma a base de código num mapa interativo em linguagem simples, com partes, arquivos, endpoints e telas e como se ligam, inclusive entre repositórios separados de frontend e backend. Um check de saúde aponta riscos comuns em apps feitos com IA, como chaves expostas, tabelas abertas no banco e endpoints sem proteção.",
+  "titulo": "Floorplan: Understand an AI-Built Codebase Without Reading Code",
+  "titulo_pt": "Floorplan: entenda uma base de código feita por IA sem ler o código",
+  "url": "https://youtu.be/VpTGjtykbYs",
+  "views": 1478
  },
  "VsIM11iPErQ": {
   "area": "Design e UI/UX",
@@ -1986,6 +2155,28 @@
   "url": "https://youtu.be/egFi8ZWG3Sc",
   "views": 1361
  },
+ "f62b-iE-GFs": {
+  "area": "Arquitetura de software",
+  "canal": "CodeOpinion",
+  "canal_id": "UC3RKA4vunFAfrfxiJhPEplw",
+  "duracao_s": null,
+  "entrada": "2026-12-10",
+  "fontes": [
+   "canal @CodeOpinion",
+   "busca \"ai software architecture\""
+  ],
+  "id": "f62b-iE-GFs",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a criar o hábito de registrar decisões de arquitetura e o motivo de cada escolha.",
+  "publicado": "2026-12-09",
+  "repo": "",
+  "resumo": "O CodeOpinion defende que o código mostra o que foi construído, mas não o porquê: toda arquitetura é feita de trade-offs, necessidades do negócio, restrições e alternativas descartadas. O vídeo trata de como preservar esse contexto, com registros de decisão (ADRs), para o time não repetir erros nem seguir padrões ultrapassados por costume.",
+  "titulo": "Architecture Isn't Code. It's Decisions.",
+  "titulo_pt": "Arquitetura não é código, são decisões",
+  "url": "https://youtu.be/f62b-iE-GFs",
+  "views": 3582
+ },
  "ft1asCiFVGM": {
   "area": "Testes e QA",
   "canal": "LangChain",
@@ -2329,6 +2520,27 @@
   "titulo_pt": "Troquei minha classe Result por uma linha de C# 15",
   "url": "https://youtu.be/n_jqdTLrMFA",
   "views": 55654
+ },
+ "neRNnEglPmg": {
+  "area": "Frontend",
+  "canal": "Cand Dev",
+  "canal_id": "UChspmksoHi3B9sKreATvpCA",
+  "duracao_s": 381,
+  "entrada": "2026-12-10",
+  "fontes": [
+   "busca \"Thesys OpenUI generative UI\" (repo thesysdev/openui)"
+  ],
+  "id": "neRNnEglPmg",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Introdução rápida ao repositório para quem quer trocar o chat em texto por componentes de interface no frontend.",
+  "publicado": null,
+  "repo": "thesysdev/openui",
+  "resumo": "Apresenta o OpenUI, framework open source de UI generativa que deixa os modelos de IA gerarem interfaces interativas usando os seus próprios componentes, no lugar de longas respostas em texto.",
+  "titulo": "OpenUI: No More Long, Boring AI Chat Responses",
+  "titulo_pt": "OpenUI: respostas de IA em forma de interface interativa",
+  "url": "https://youtu.be/neRNnEglPmg",
+  "views": 2415
  },
  "njPRcmuwZrA": {
   "area": "Testes e QA",

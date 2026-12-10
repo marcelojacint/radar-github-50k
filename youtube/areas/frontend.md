@@ -1,6 +1,17 @@
 # 🎬 Frontend
 
-5 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+6 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [OpenUI: respostas de IA em forma de interface interativa](https://youtu.be/neRNnEglPmg)
+**Cand Dev** · 6 min · 🇺🇸 inglês · iniciante · 2 mil views
+
+Apresenta o OpenUI, framework open source de UI generativa que deixa os modelos de IA gerarem interfaces interativas usando os seus próprios componentes, no lugar de longas respostas em texto.
+
+**Por que assistir:** Introdução rápida ao repositório para quem quer trocar o chat em texto por componentes de interface no frontend.
+
+Repositório relacionado: [thesysdev/openui](https://github.com/thesysdev/openui)
+
+---
 
 ### [Hugging Face e Gradio para iniciantes: apps de IA em Python](https://youtu.be/SgXsRUeIzxs)
 **Naresh i Technologies** · 31 min · 🇺🇸 inglês · iniciante · 1 mil views

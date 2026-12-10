@@ -1,6 +1,15 @@
 # 🎬 Segurança e cibersegurança
 
-7 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+8 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Revisor de pull requests com Gemini Managed Agents, skills e MCP remoto](https://youtu.be/8y9S9nh60zQ)
+**AI Engineer** · 09/12/2026 · 🇺🇸 inglês · avançado · 4 mil views
+
+Philipp Schmid, do Google DeepMind, constrói um revisor de pull requests do GitHub com Gemini Managed Agents, skills reutilizáveis e MCP remoto, passando por acesso à API, OAuth do GitHub e configuração do ambiente. Ele explica como a Credentials API e um proxy de saída mantêm os segredos fora do sandbox.
+
+**Por que assistir:** Mostra um padrão concreto para dar credenciais a um agente remoto sem expor os valores, ponto central ao levar agentes para produção.
+
+---
 
 ### [DevSecOps para agentes de código: por que só escanear não basta](https://youtu.be/ueLPr_YjAnY)
 **IBM Technology** · 07/12/2026 · 🇺🇸 inglês · intermediário · 18 mil views

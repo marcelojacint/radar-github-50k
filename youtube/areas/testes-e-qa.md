@@ -1,6 +1,6 @@
 # 🎬 Testes e QA
 
-14 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+14 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
 
 ### [Agentes de teste do Playwright: Planner, Generator e Healer](https://youtu.be/D854IUBia40)
 **Ganesh Manoharan** · 18 min · 🇺🇸 inglês · intermediário · 100 views

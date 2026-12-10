@@ -1,6 +1,15 @@
 # 🎬 Backend e APIs
 
-16 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+18 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [MCP x API: você precisa mesmo de um servidor MCP?](https://youtu.be/CeVqBxt8oGg)
+**Anton Putra** · 37 min · 🇺🇸 inglês · intermediário · 6 mil views
+
+Anton Putra explica o que um servidor MCP (Model Context Protocol) acrescenta a uma API que já existe, com um modelo de IA chamando uma API real.
+
+**Por que assistir:** Dá critério para decidir se vale criar um servidor MCP ou se a API existente já basta para o agente.
+
+---
 
 ### [App de imóveis do zero ao deploy com OpenCode e Appwrite](https://youtu.be/ZvmDxJQebFo)
 **James NoCode** · 43 min · 🇺🇸 inglês · iniciante · 968 views
@@ -21,6 +30,15 @@ Guia para iniciantes do canal oficial do Firecrawl que explica o que é a ferram
 **Por que assistir:** Explica de forma direta por que um agente precisa de uma camada própria para buscar e ler a web.
 
 Repositório relacionado: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+
+---
+
+### [Monte seu próprio harness de agente com eve e Vercel](https://youtu.be/8ySD9XA19_Y)
+**AI Engineer** · 08/12/2026 · 🇺🇸 inglês · avançado · 14 mil views
+
+Owen Kephart, da Vercel, monta um harness que liga chat, permissões de usuário, execução durável e sandboxes isolados. O workshop passa por ferramentas, skills, políticas de aprovação e avaliações, e testa um bot de Slack contra as falhas que aparecem quando o agente sai do ambiente local.
+
+**Por que assistir:** Cobre o que separa um agente que responde perguntas de um que trabalha com segurança fora da máquina do desenvolvedor.
 
 ---
 

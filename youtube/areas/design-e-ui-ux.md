@@ -1,6 +1,15 @@
 # 🎬 Design e UI/UX
 
-5 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+6 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [Prototipar com intenção: prática de programação agêntica, episódio 2](https://youtu.be/4aj51KwATDw)
+**Apple Developer** · 18 min · 🇺🇸 inglês · intermediário · 939 views
+
+Segundo episódio da série da Apple sobre programação agêntica: como levar os agentes de código além das convenções conhecidas, rumo a designs que pareçam próprios do seu app, usando a prototipação para explorar alternativas.
+
+**Por que assistir:** Ajuda a usar o agente para explorar ideias de interface em vez de aceitar a primeira tela genérica que ele gera.
+
+---
 
 ### [Fluxo de design de produto feito com agentes, sem Figma](https://youtu.be/tfqlgoYVNS0)
 **Inès Mir** · 25 min · 🇺🇸 inglês · intermediário · 5 mil views

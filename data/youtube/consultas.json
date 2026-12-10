@@ -20,6 +20,14 @@
    "busca": "awesome claude skills",
    "desde": "2026-12-02"
   },
+  "CopilotKit/CopilotKit": {
+   "busca": "CopilotKit AG-UI",
+   "desde": "2026-12-10"
+  },
+  "DayuanJiang/next-ai-draw-io": {
+   "busca": "next ai draw io",
+   "desde": "2026-12-10"
+  },
   "DeusData/codebase-memory-mcp": {
    "busca": "codebase memory mcp",
    "desde": "2026-12-04"
@@ -124,6 +132,10 @@
    "busca": "autogpt platform tutorial",
    "desde": "2026-11-28"
   },
+  "Tencent/WeKnora": {
+   "busca": "WeKnora RAG",
+   "desde": "2026-12-10"
+  },
   "The-Vibe-Company/quivr": {
    "busca": "Quivr RAG",
    "desde": "2026-12-09"
@@ -163,6 +175,10 @@
   "affaan-m/ECC": {
    "busca": "everything claude code",
    "desde": "2026-11-27"
+  },
+  "agentscope-ai/agentscope": {
+   "busca": "AgentScope multi agent",
+   "desde": "2026-12-10"
   },
   "agno-agi/agno": {
    "busca": "agno agents tutorial",
@@ -244,6 +260,10 @@
    "busca": "codegraph claude code",
    "desde": "2026-12-02"
   },
+  "confident-ai/deepeval": {
+   "busca": "DeepEval LLM evaluation",
+   "desde": "2026-12-10"
+  },
   "crewAIInc/crewAI": {
    "busca": "crewai tutorial",
    "desde": "2026-12-05"
@@ -324,6 +344,10 @@
    "busca": "gradio tutorial",
    "desde": "2026-12-07"
   },
+  "h4ckf0r0day/obscura": {
+   "busca": "Obscura headless browser",
+   "desde": "2026-12-10"
+  },
   "headroomlabs-ai/headroom": {
    "busca": "headroom context compression",
    "desde": "2026-12-01"
@@ -344,6 +368,10 @@
    "busca": "ragflow tutorial",
    "desde": "2026-11-30"
   },
+  "langbot-app/LangBot": {
+   "busca": "LangBot LLM bot",
+   "desde": "2026-12-10"
+  },
   "langchain-ai/langchain": {
    "busca": "langchain agents tutorial",
    "desde": "2026-11-28"
@@ -355,6 +383,10 @@
   "langflow-ai/langflow": {
    "busca": "langflow tutorial",
    "desde": "2026-11-28"
+  },
+  "langfuse/langfuse": {
+   "busca": "Langfuse tutorial",
+   "desde": "2026-12-10"
   },
   "langgenius/dify": {
    "busca": "dify ai tutorial",
@@ -432,9 +464,17 @@
    "busca": "multica agents",
    "desde": "2026-12-06"
   },
+  "musistudio/claude-code-router": {
+   "busca": "claude code router",
+   "desde": "2026-12-10"
+  },
   "n8n-io/n8n": {
    "busca": "n8n ai agent",
    "desde": "2026-11-27"
+  },
+  "naptha/tesseract.js": {
+   "busca": "tesseract.js OCR",
+   "desde": "2026-12-10"
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
    "busca": "ui ux pro max skill",
@@ -544,6 +584,10 @@
    "busca": "stably orca agents",
    "desde": "2026-11-29"
   },
+  "stanfordnlp/dspy": {
+   "busca": "DSPy tutorial",
+   "desde": "2026-12-10"
+  },
   "streamlit/streamlit": {
    "busca": "streamlit tutorial",
    "desde": "2026-12-04"
@@ -583,6 +627,10 @@
   "vercel-labs/agent-browser": {
    "busca": "vercel agent browser",
    "desde": "2026-12-06"
+  },
+  "vercel-labs/json-render": {
+   "busca": "json-render generative UI",
+   "desde": "2026-12-10"
   },
   "vercel-labs/skills": {
    "busca": "npx skills vercel",
@@ -658,6 +706,9 @@
   "linshenkx/prompt-optimizer",
   "patchy631/ai-engineering-hub",
   "hpcaitech/ColossalAI",
-  "ashishpatel26/500-AI-Agents-Projects"
+  "ashishpatel26/500-AI-Agents-Projects",
+  "google-ai-edge/mediapipe",
+  "VoltAgent/awesome-agent-skills",
+  "songquanpeng/one-api"
  ]
 }

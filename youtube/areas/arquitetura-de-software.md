@@ -1,6 +1,24 @@
 # 🎬 Arquitetura de software
 
-18 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+20 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Sua aplicação escala mesmo? Nove regras de system design postas à prova](https://youtu.be/IQwSgelScFc)
+**Eric Tech** · 09/12/2026 · 🇺🇸 inglês · intermediário · 2 mil views
+
+Eric confronta nove regras clássicas de system design com resultados de testes de carga: linguagem que aguenta mais usuários, Bun x Node, SQLite x Postgres, ganho do cache, escalar vertical x horizontal, monólito x microsserviços, réplicas e shards, serverless x servidor comum e até onde vai um único servidor.
+
+**Por que assistir:** Troca regras de livro por números medidos, o que ajuda a decidir quando vale a pena complicar a arquitetura.
+
+---
+
+### [Arquitetura não é código, são decisões](https://youtu.be/f62b-iE-GFs)
+**CodeOpinion** · 09/12/2026 · 🇺🇸 inglês · intermediário · 4 mil views
+
+O CodeOpinion defende que o código mostra o que foi construído, mas não o porquê: toda arquitetura é feita de trade-offs, necessidades do negócio, restrições e alternativas descartadas. O vídeo trata de como preservar esse contexto, com registros de decisão (ADRs), para o time não repetir erros nem seguir padrões ultrapassados por costume.
+
+**Por que assistir:** Ajuda a criar o hábito de registrar decisões de arquitetura e o motivo de cada escolha.
+
+---
 
 ### [Infraestrutura para uma força de trabalho de agentes](https://youtu.be/1KedACPCONk)
 **AI Engineer** · 08/12/2026 · 🇺🇸 inglês · avançado · 7 mil views

@@ -1,6 +1,6 @@
 # 🎬 Banco de dados e dados
 
-9 vídeo(s) · atualizado em 09/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+9 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
 
 ### [Testando os modelos Granite Docling V2 da IBM em 110 páginas](https://youtu.be/8YHbaulLXAM)
 **Sam Witteveen** · 08/12/2026 · 🇺🇸 inglês · intermediário · 7 mil views

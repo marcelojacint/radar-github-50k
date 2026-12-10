@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**130 vídeos** no catálogo · atualizado em 09/12/2026 · 31 canais seguidos
+**140 vídeos** no catálogo · atualizado em 10/12/2026 · 33 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 18 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 48 vídeo(s)
-- [Design e UI/UX](areas/design-e-ui-ux.md) — 5 vídeo(s)
-- [Frontend](areas/frontend.md) — 5 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 16 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 20 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 51 vídeo(s)
+- [Design e UI/UX](areas/design-e-ui-ux.md) — 6 vídeo(s)
+- [Frontend](areas/frontend.md) — 6 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 18 vídeo(s)
 - [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 9 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 7 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 8 vídeo(s)
 - [Testes e QA](areas/testes-e-qa.md) — 14 vídeo(s)
 - [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 8 vídeo(s)
 
 ## Últimos que entraram
+
+### [T3 Code em 25 minutos: da instalação ao primeiro PR](https://youtu.be/2KP_kolv7SQ)
+**Hal Shin** · 25 min · 🇺🇸 inglês · iniciante · 17 mil views
+
+Tutorial do T3 Code, a interface para controlar Claude Code, Codex e outros agentes a partir de qualquer computador ou celular, cobrindo da instalação até abrir o primeiro pull request.
+
+**Por que assistir:** Mostra o fluxo completo com a ferramenta, útil para quem quer avaliá-la antes de adotar no dia a dia.
+
+Repositório relacionado: [pingdotgg/t3code](https://github.com/pingdotgg/t3code) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Prototipar com intenção: prática de programação agêntica, episódio 2](https://youtu.be/4aj51KwATDw)
+**Apple Developer** · 18 min · 🇺🇸 inglês · intermediário · 939 views
+
+Segundo episódio da série da Apple sobre programação agêntica: como levar os agentes de código além das convenções conhecidas, rumo a designs que pareçam próprios do seu app, usando a prototipação para explorar alternativas.
+
+**Por que assistir:** Ajuda a usar o agente para explorar ideias de interface em vez de aceitar a primeira tela genérica que ele gera.
+
+Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
+
+### [MCP x API: você precisa mesmo de um servidor MCP?](https://youtu.be/CeVqBxt8oGg)
+**Anton Putra** · 37 min · 🇺🇸 inglês · intermediário · 6 mil views
+
+Anton Putra explica o que um servidor MCP (Model Context Protocol) acrescenta a uma API que já existe, com um modelo de IA chamando uma API real.
+
+**Por que assistir:** Dá critério para decidir se vale criar um servidor MCP ou se a API existente já basta para o agente.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [OpenUI: respostas de IA em forma de interface interativa](https://youtu.be/neRNnEglPmg)
+**Cand Dev** · 6 min · 🇺🇸 inglês · iniciante · 2 mil views
+
+Apresenta o OpenUI, framework open source de UI generativa que deixa os modelos de IA gerarem interfaces interativas usando os seus próprios componentes, no lugar de longas respostas em texto.
+
+**Por que assistir:** Introdução rápida ao repositório para quem quer trocar o chat em texto por componentes de interface no frontend.
+
+Repositório relacionado: [thesysdev/openui](https://github.com/thesysdev/openui) · Área: [Frontend](areas/frontend.md)
+
+---
+
+### [Revisor de pull requests com Gemini Managed Agents, skills e MCP remoto](https://youtu.be/8y9S9nh60zQ)
+**AI Engineer** · 09/12/2026 · 🇺🇸 inglês · avançado · 4 mil views
+
+Philipp Schmid, do Google DeepMind, constrói um revisor de pull requests do GitHub com Gemini Managed Agents, skills reutilizáveis e MCP remoto, passando por acesso à API, OAuth do GitHub e configuração do ambiente. Ele explica como a Credentials API e um proxy de saída mantêm os segredos fora do sandbox.
+
+**Por que assistir:** Mostra um padrão concreto para dar credenciais a um agente remoto sem expor os valores, ponto central ao levar agentes para produção.
+
+Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [Nove repositórios gratuitos do GitHub para turbinar o Claude Code, testados num projeto](https://youtu.be/FJs-1vonFlQ)
+**Matheus Battisti - Hora de Codar** · 09/12/2026 · 🇧🇷 português · iniciante · 2 mil views
+
+Matheus Battisti instala e testa nove repositórios gratuitos no Claude Code, todos no mesmo projeto, o site de uma padaria em Next.js: especificação antes do código, redesenho do site, logo, diagrama da arquitetura, auditoria de segurança, performance, SEO, vídeo e pesquisa.
+
+**Por que assistir:** Mostra em português, num mesmo projeto, o que cada extensão acrescenta ao fluxo do Claude Code e ajuda a escolher quais adotar.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Sua aplicação escala mesmo? Nove regras de system design postas à prova](https://youtu.be/IQwSgelScFc)
+**Eric Tech** · 09/12/2026 · 🇺🇸 inglês · intermediário · 2 mil views
+
+Eric confronta nove regras clássicas de system design com resultados de testes de carga: linguagem que aguenta mais usuários, Bun x Node, SQLite x Postgres, ganho do cache, escalar vertical x horizontal, monólito x microsserviços, réplicas e shards, serverless x servidor comum e até onde vai um único servidor.
+
+**Por que assistir:** Troca regras de livro por números medidos, o que ajuda a decidir quando vale a pena complicar a arquitetura.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Floorplan: entenda uma base de código feita por IA sem ler o código](https://youtu.be/VpTGjtykbYs)
+**AI Stack Engineer** · 09/12/2026 · 🇺🇸 inglês · iniciante · 1 mil views
+
+Apresenta o Floorplan, plugin gratuito e open source para Claude Code e Codex que transforma a base de código num mapa interativo em linguagem simples, com partes, arquivos, endpoints e telas e como se ligam, inclusive entre repositórios separados de frontend e backend. Um check de saúde aponta riscos comuns em apps feitos com IA, como chaves expostas, tabelas abertas no banco e endpoints sem proteção.
+
+**Por que assistir:** Ajuda a se orientar e revisar código gerado por agentes antes de levá-lo para produção.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Arquitetura não é código, são decisões](https://youtu.be/f62b-iE-GFs)
+**CodeOpinion** · 09/12/2026 · 🇺🇸 inglês · intermediário · 4 mil views
+
+O CodeOpinion defende que o código mostra o que foi construído, mas não o porquê: toda arquitetura é feita de trade-offs, necessidades do negócio, restrições e alternativas descartadas. O vídeo trata de como preservar esse contexto, com registros de decisão (ADRs), para o time não repetir erros nem seguir padrões ultrapassados por costume.
+
+**Por que assistir:** Ajuda a criar o hábito de registrar decisões de arquitetura e o motivo de cada escolha.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Monte seu próprio harness de agente com eve e Vercel](https://youtu.be/8ySD9XA19_Y)
+**AI Engineer** · 08/12/2026 · 🇺🇸 inglês · avançado · 14 mil views
+
+Owen Kephart, da Vercel, monta um harness que liga chat, permissões de usuário, execução durável e sandboxes isolados. O workshop passa por ferramentas, skills, políticas de aprovação e avaliações, e testa um bot de Slack contra as falhas que aparecem quando o agente sai do ambiente local.
+
+**Por que assistir:** Cobre o que separa um agente que responde perguntas de um que trabalha com segurança fora da máquina do desenvolvedor.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
 
 ### [Desenvolvimento guiado por especificação com Claude Code e OpenSpec](https://youtu.be/6RVG04Zzmss)
 **Nathan Sebhastian** · 16 min · 🇺🇸 inglês · intermediário · 215 views
@@ -237,116 +347,6 @@ Instala e testa o Clipy, skill do Claude Code que analisa gravações de tela, v
 **Por que assistir:** Mostra como entregar ao agente um bug gravado em vídeo e o que de fato acontece por trás dessa 'visão'.
 
 Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Web agêntica: como proteger o WebMCP](https://youtu.be/2qkPF8EAMgo)
-**Chrome for Developers** · 11 min · 🇺🇸 inglês · intermediário · 788 views
-
-Sessão do time do Chrome sobre a arquitetura de segurança do WebMCP e dos agentes que rodam no navegador, explorando o modelo de ameaças que surge com eles.
-
-**Por que assistir:** Ajuda quem vai expor ferramentas do site para agentes a pensar nos riscos desde o começo.
-
-Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [Goose: agente de código open source em Rust](https://youtu.be/5W7cqjtm-9Q)
-**Repo_AI_Review** · 10 min · 🇺🇸 inglês · iniciante · 161 views
-
-Apresenta o Goose, agente de código em Rust com cerca de 57 mil estrelas, destacando a inferência local dentro do próprio processo, sem servidor de LLM separado, e o suporte a mais de 85 provedores de IA, além de uma ressalva.
-
-**Por que assistir:** Visão rápida de um agente de código open source que roda modelos locais sem infraestrutura extra.
-
-Repositório relacionado: [aaif-goose/goose](https://github.com/aaif-goose/goose) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Roteamento semântico: escolhendo o modelo certo para cada pedido do agente](https://youtu.be/TmtNq5pELvk)
-**IBM Technology** · 7 min · 🇺🇸 inglês · iniciante · 19 mil views
-
-Explica o roteamento semântico, que escolhe o modelo para cada pedido levando em conta raciocínio, segurança e respostas em cache, e acompanha esse roteamento dentro de um agente de código.
-
-**Por que assistir:** Explicação curta para quem quer cortar custo e latência de LLMs escolhendo o modelo pelo tipo de tarefa.
-
-Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Verificação formal para agentes de código](https://youtu.be/V549brOY5ow)
-**Warp** · 56 min · 🇺🇸 inglês · avançado · 7 mil views
-
-Sessão de quase uma hora no canal da Warp que explica como combinar verificação formal com agentes de código, aproveitando a paciência dos agentes para encontrar bugs.
-
-**Por que assistir:** Apresenta uma forma mais rigorosa de validar código gerado por IA, além dos testes tradicionais.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Microsoft Agent Framework: qual pacote NuGet usar em cada caso](https://youtu.be/a6PmeNeV3xU)
-**Rasmus Wulff Jensen** · 31 min · 🇺🇸 inglês · intermediário · 539 views
-
-Percorre todos os pacotes NuGet do Microsoft Agent Framework e explica o que cada um faz e quais um projeto C# precisa, começando pelo núcleo.
-
-**Por que assistir:** Poupa tempo de quem vai montar agentes em .NET e não sabe por onde começar entre tantos pacotes.
-
-Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [DDD como a peça que falta no fluxo de trabalho com IA](https://youtu.be/u9r8tN5r5WQ)
-**Philipp Lackner** · 1h16 · 🇺🇸 inglês · intermediário · 2 mil views
-
-Terceiro episódio da série em que Philipp Lackner desenvolve e publica um app, agora defendendo o Domain-Driven Design como a peça que falta no fluxo de trabalho com IA.
-
-**Por que assistir:** Mostra, num projeto acompanhado do começo à entrega, como conceitos de arquitetura ajudam a guiar agentes de código.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Modern Web Guidance: o pacote do Google que orienta agentes a usar a web moderna](https://youtu.be/NXzfIRNUa3I)
-**Matheus Battisti - Hora de Codar** · 06/12/2026 · 🇧🇷 português · intermediário · 1 mil views
-
-Faz o mesmo pedido no Claude Code com e sem o Modern Web Guidance, compara os dois sites num placar, mostra a instalação para o Claude Code e outros agentes e usa o pacote para modernizar um sistema que já existia.
-
-**Por que assistir:** Mostra em português, na prática, quanto o pacote melhora o frontend gerado por agentes de código.
-
-Repositório relacionado: [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) · Área: [Frontend](areas/frontend.md)
-
----
-
-### [Draw.io MCP: diagramas de arquitetura gerados com IA](https://youtu.be/2TwuLCiaczA)
-**Java Techie** · 05/12/2026 · 🇺🇸 inglês · iniciante · 5 mil views
-
-Usa o Draw.io MCP com o Claude Desktop para criar diagramas de arquitetura, de sequência e de banco de dados a partir de prompts em linguagem natural, gerando diagramas editáveis direto no Draw.io.
-
-**Por que assistir:** Acelera a documentação de system design sem desenhar e ligar cada componente à mão.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Formatos de agentes: de tarefas longas a sistemas abertos](https://youtu.be/QMtY2ZVLyUY)
-**AI Engineer** · 05/12/2026 · 🇺🇸 inglês · avançado · 16 mil views
-
-Yacine Mahdid mapeia oito padrões de agentes em gestão de contexto, memória, ferramentas de código, sandboxes e orquestração, e liga a pesquisa a casos industriais como orçamentos, dados de manufatura e edição de vídeo.
-
-**Por que assistir:** Ajuda a entender onde agentes se perdem em tarefas longas e como verificação, feedback e traces de produção moldam o harness.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Docker Sandboxes: uma microVM isolada para o seu agente de IA](https://youtu.be/lOqIh3iZy6U)
-**NetworkChuck** · 05/12/2026 · 🇺🇸 inglês · iniciante · 214 mil views
-
-Instala o Docker Sandboxes, cria a primeira sandbox com o Claude Code rodando dentro e explica por que o Docker escolheu uma máquina virtual em vez de um contêiner: cada sandbox tem kernel, sistema de arquivos e Docker próprios.
-
-**Por que assistir:** Mostra um jeito simples de dar autonomia a agentes de código sem expor a sua máquina.
-
-Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
 
 ---
 
