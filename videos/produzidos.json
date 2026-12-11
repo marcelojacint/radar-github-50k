@@ -405,7 +405,7 @@
   "episodio": 15,
   "repo": "microsoft/markitdown",
   "arquivo": "videos/roteiros/015-markitdown.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-11",
   "titulo": "PDF e Excel do jeito que o ChatGPT ENTENDE: MarkItDown, da Microsoft",
   "abertura": "Copiando e colando PDF na IA, um por um?",
@@ -413,6 +413,19 @@
    "linha1": "Seu PDF pronto pra IA",
    "linha2": "O conversor da Microsoft"
   },
-  "short_titulo": "Copiando PDF para a IA na mão? O MarkItDown, da Microsoft, faz com UM comando"
+  "short_titulo": "Copiando PDF para a IA na mão? O MarkItDown, da Microsoft, faz com UM comando #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-015",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/22",
+  "duracao": 280.9,
+  "renderizado_em": "2026-12-11",
+  "short_pronto": true,
+  "youtube_id": "7Ll0uHbBEps",
+  "youtube": "https://youtu.be/7Ll0uHbBEps",
+  "agendado_para": "2026-12-11T06:00:00-03:00",
+  "postado_em": "2026-12-11",
+  "capa_ok": true,
+  "short_youtube_id": "9DAGoQyhR1A",
+  "short_youtube": "https://youtube.com/shorts/9DAGoQyhR1A",
+  "short_agendado_para": "2026-12-11T18:00:00-03:00"
  }
 }
