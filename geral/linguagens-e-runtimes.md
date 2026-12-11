@@ -1,12 +1,12 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 10/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 11/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [golang/go](https://github.com/golang/go) | 139,5 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,5 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
-| [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,6 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,1 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
 | [denoland/deno](https://github.com/denoland/deno) | 109,2 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
 | [python/cpython](https://github.com/python/cpython) | 78 mil | Python | A linguagem de programação Python (CPython). |
 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,7 mil | Swift | A linguagem de programação Swift. |
@@ -23,12 +23,12 @@ Atualizado em 10/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [vlang/v](https://github.com/vlang/v) | 38,2 mil | V | Linguagem compilada simples, rápida e segura para software de fácil manutenção. |
 | [raysan5/raylib](https://github.com/raysan5/raylib) | 36 mil | C | Biblioteca simples e fácil para programar videogames em C. |
 | [nothings/stb](https://github.com/nothings/stb) | 35,2 mil | C | Bibliotecas de arquivo único e domínio público para C/C++. |
-| [carbon-language/carbon-lang](https://github.com/carbon-language/carbon-lang) | 34 mil | C++ | Repositório principal da linguagem experimental Carbon. |
 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 34 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
+| [carbon-language/carbon-lang](https://github.com/carbon-language/carbon-lang) | 34 mil | C++ | Repositório principal da linguagem experimental Carbon. |
 | [meta/folly](https://github.com/meta/folly) | 30,6 mil | C++ | Biblioteca C++ open source desenvolvida e usada pelo Facebook. |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | 30,2 mil | Java | Conjunto de utilitários para Java. |
 | [gabime/spdlog](https://github.com/gabime/spdlog) | 30 mil | C++ | Biblioteca de logging rápida para C++. |
-| [ml-explore/mlx](https://github.com/ml-explore/mlx) | 29,4 mil | C++ | MLX: framework de arrays para chips Apple silicon. |
+| [ml-explore/mlx](https://github.com/ml-explore/mlx) | 29,5 mil | C++ | MLX: framework de arrays para chips Apple silicon. |
 | [meta/zstd](https://github.com/meta/zstd) | 28,6 mil | C | Zstandard: algoritmo de compressão rápido em tempo real. |
 | [taichi-dev/taichi](https://github.com/taichi-dev/taichi) | 28,5 mil | C++ | Programação de GPU produtiva, portátil e de alto desempenho em Python. |
 | [emscripten-core/emscripten](https://github.com/emscripten-core/emscripten) | 27,8 mil | C++ | Compilador de LLVM para WebAssembly. |

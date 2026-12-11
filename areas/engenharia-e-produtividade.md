@@ -1,33 +1,33 @@
 # Engenharia e produtividade — IA aplicada (repositórios 20 mil+ estrelas)
 
-Atualizado em 10/12/2026 · 63 de relevância alta · 77 de relevância média · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 11/12/2026 · 63 de relevância alta · 77 de relevância média · [voltar ao catálogo](../CATALOGO.md)
 
 ## Relevância alta
 
 | Repositório | ⭐ | Categoria | Como usar nesta área |
 |---|---|---|---|
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 344 mil | Skills e configurações para agentes | Adotar skills prontas de engenharia e adaptá-las ao padrão do projeto |
-| [obra/superpowers](https://github.com/obra/superpowers) | 335,7 mil | Skills e configurações para agentes | Dar ao agente um processo disciplinado: planejar, testar primeiro e revisar |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 320,5 mil | Skills e configurações para agentes | Montar rapidamente uma configuração madura de agente para o time |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 239,8 mil | Skills e configurações para agentes | Copiar e adaptar o CLAUDE.md para reduzir erros do agente no projeto |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 232,2 mil | Agentes de código | Usar o mesmo fluxo de agente de código trocando entre modelos pagos e locais |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 208,1 mil | Skills e configurações para agentes | Evitar que o agente crie abstrações e código desnecessários |
-| [anthropics/skills](https://github.com/anthropics/skills) | 206,5 mil | Skills e configurações para agentes | Usar como modelo para criar skills próprias do time (padrões de código, revisão, deploy) |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 158,7 mil | Agentes de código | Implementar features e refatorações em vários arquivos de uma vez, com plano e revisão |
-| [github/spec-kit](https://github.com/github/spec-kit) | 154,9 mil | Skills e configurações para agentes | Padronizar como o time pede features aos agentes |
-| [openai/codex](https://github.com/openai/codex) | 137,8 mil | Agentes de código | Delegar tarefas de código pelo terminal e revisar as mudanças propostas |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 123,9 mil | Skills e configurações para agentes | Aplicar boas práticas de produção no código gerado por agentes |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 122,4 mil | Memória, contexto e economia de tokens | Evitar que o agente esqueça decisões e contexto entre sessões |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 344,7 mil | Skills e configurações para agentes | Adotar skills prontas de engenharia e adaptá-las ao padrão do projeto |
+| [obra/superpowers](https://github.com/obra/superpowers) | 336,2 mil | Skills e configurações para agentes | Dar ao agente um processo disciplinado: planejar, testar primeiro e revisar |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 321,1 mil | Skills e configurações para agentes | Montar rapidamente uma configuração madura de agente para o time |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 240 mil | Skills e configurações para agentes | Copiar e adaptar o CLAUDE.md para reduzir erros do agente no projeto |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 232,4 mil | Agentes de código | Usar o mesmo fluxo de agente de código trocando entre modelos pagos e locais |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 208,7 mil | Skills e configurações para agentes | Evitar que o agente crie abstrações e código desnecessários |
+| [anthropics/skills](https://github.com/anthropics/skills) | 206,9 mil | Skills e configurações para agentes | Usar como modelo para criar skills próprias do time (padrões de código, revisão, deploy) |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 158,9 mil | Agentes de código | Implementar features e refatorações em vários arquivos de uma vez, com plano e revisão |
+| [github/spec-kit](https://github.com/github/spec-kit) | 155,1 mil | Skills e configurações para agentes | Padronizar como o time pede features aos agentes |
+| [openai/codex](https://github.com/openai/codex) | 137,9 mil | Agentes de código | Delegar tarefas de código pelo terminal e revisar as mudanças propostas |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 124,1 mil | Skills e configurações para agentes | Aplicar boas práticas de produção no código gerado por agentes |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 122,5 mil | Memória, contexto e economia de tokens | Evitar que o agente esqueça decisões e contexto entre sessões |
 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 109,9 mil | Agentes de código | Analisar um repositório grande e propor mudanças pelo terminal |
 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 95,3 mil | Agentes de código | Atribuir issues simples a um agente que abre o PR em ambiente isolado |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 89,3 mil | Memória, contexto e economia de tokens | Economizar tokens e limite de uso dos agentes de código |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81,8 mil | Memória, contexto e economia de tokens | Reduzir tokens gastos por agentes de código |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 89,5 mil | Memória, contexto e economia de tokens | Economizar tokens e limite de uso dos agentes de código |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81,9 mil | Memória, contexto e economia de tokens | Reduzir tokens gastos por agentes de código |
 | [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 80,7 mil | Aprendizado de IA | Melhorar prompts, skills e instruções para agentes |
 | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 80 mil | Conhecimento do código e diagramas | Deixar o agente mais rápido e barato em repositórios grandes |
 | [cline/cline](https://github.com/cline/cline) | 72,2 mil | Agentes de código | Programar com um agente dentro da IDE aprovando cada edição e comando |
 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 69,8 mil | Skills e configurações para agentes | Treinar o time em um uso disciplinado de agentes de código |
 | [upstash/context7](https://github.com/upstash/context7) | 66,2 mil | MCP, ferramentas e integrações | Reduzir erros do agente com versões novas de frameworks |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59,1 mil | Agentes de código | Automatizar revisão de PRs com comentários por linha |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59,2 mil | Agentes de código | Automatizar revisão de PRs com comentários por linha |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | 57,5 mil | Frameworks de agentes e orquestração | Automatizar tarefas de desenvolvimento ponta a ponta com qualquer modelo |
 | [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | 56,5 mil | Skills e configurações para agentes | Organizar o desenvolvimento com IA em fases e papéis claros |
 | [Aider-AI/aider](https://github.com/Aider-AI/aider) | 50,4 mil | Agentes de código | Fazer mudanças pequenas e rastreáveis com commits automáticos por alteração |
@@ -36,34 +36,34 @@ Atualizado em 10/12/2026 · 63 de relevância alta · 77 de relevância média �
 | [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus) | 49,1 mil | Conhecimento do código e diagramas | Conectar o grafo via MCP para o agente de código responder com contexto do repositório inteiro |
 | [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | 48 mil | Aprendizado de IA | Usar os templates prontos para padronizar a configuração do Claude Code no time |
 | [wshobson/agents](https://github.com/wshobson/agents) | 43,4 mil | Skills e configurações para agentes | Instalar agentes especialistas prontos e padronizá-los entre Claude Code, Codex e Cursor |
-| [vercel-labs/skills](https://github.com/vercel-labs/skills) | 43 mil | Skills e configurações para agentes | Instalar e atualizar as skills do time nos agentes de código com um único comando |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) | 43,2 mil | Skills e configurações para agentes | Instalar e atualizar as skills do time nos agentes de código com um único comando |
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42 mil | Skills e configurações para agentes | Copiar instruções e agentes personalizados para o repositório e padronizar o Copilot no time |
 | [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 41,3 mil | Skills e configurações para agentes | Paralelizar implementação, revisão e testes entre agentes especializados no Claude Code |
 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 41,2 mil | Agentes de código | Delegar tarefas de código no terminal usando o modelo que o time já contrata ou um modelo local |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 40,9 mil | Agentes de código | Usar como agente de código no terminal com o provedor de modelos de preferência |
-| [continuedev/continue](https://github.com/continuedev/continue) | 36,6 mil | Agentes de código | Usar um agente de código na IDE com o modelo que a empresa já aprovou |
-| [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | 35,8 mil | Agentes de código | Pedir ao Codex uma revisão das mudanças feitas no Claude Code antes do commit |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 35,6 mil | Memória, contexto e economia de tokens | Instalar no agente de código para cortar o consumo de contexto com saídas de testes e logs |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 41 mil | Agentes de código | Usar como agente de código no terminal com o provedor de modelos de preferência |
+| [continuedev/continue](https://github.com/continuedev/continue) | 36,7 mil | Agentes de código | Usar um agente de código na IDE com o modelo que a empresa já aprovou |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 36,1 mil | Memória, contexto e economia de tokens | Instalar no agente de código para cortar o consumo de contexto com saídas de testes e logs |
+| [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | 35,9 mil | Agentes de código | Pedir ao Codex uma revisão das mudanças feitas no Claude Code antes do commit |
 | [github/github-mcp-server](https://github.com/github/github-mcp-server) | 35,1 mil | MCP, ferramentas e integrações | Deixar o agente abrir PRs, comentar revisões e triar issues |
-| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 34,9 mil | Skills e configurações para agentes | Instalar agentes, comandos e hooks prontos no projeto com um comando |
-| [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | 33,7 mil | RAG e processamento de documentos | Montar um assistente que responde com base na documentação, tickets e wikis do time |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 35 mil | Skills e configurações para agentes | Instalar agentes, comandos e hooks prontos no projeto com um comando |
+| [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | 33,8 mil | RAG e processamento de documentos | Montar um assistente que responde com base na documentação, tickets e wikis do time |
 | [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) | 33,1 mil | Conhecimento do código e diagramas | Conectar ao Claude Code via MCP para que revisões de PR consumam menos contexto |
 | [oraios/serena](https://github.com/oraios/serena) | 32,1 mil | MCP, ferramentas e integrações | Conectar ao Claude Code, Codex ou Cursor para buscar e editar código por símbolo |
 | [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 31,3 mil | Agentes de código | Delegar refatorações, correções e explicações de código pelo terminal |
-| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 31,1 mil | Skills e configurações para agentes | Instalar skills de engenharia (revisão, testes, documentação) no agente de código |
+| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 31,2 mil | Skills e configurações para agentes | Instalar skills de engenharia (revisão, testes, documentação) no agente de código |
 | [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) | 30,9 mil | Memória, contexto e economia de tokens | Instalar no agente de código para lembrar convenções e decisões do projeto entre sessões |
 | [yamadashy/repomix](https://github.com/yamadashy/repomix) | 29,8 mil | Conhecimento do código e diagramas | Gerar um arquivo do repositório para revisão ou documentação num chat com LLM |
-| [gastownhall/beads](https://github.com/gastownhall/beads) | 29,5 mil | Gestão de agentes e produtividade | Deixar o agente registrar e retomar tarefas e dependências do projeto entre sessões |
+| [gastownhall/beads](https://github.com/gastownhall/beads) | 29,6 mil | Gestão de agentes e produtividade | Deixar o agente registrar e retomar tarefas e dependências do projeto entre sessões |
 | [openai/skills](https://github.com/openai/skills) | 29,4 mil | Skills e configurações para agentes | Instalar skills no Codex para padronizar tarefas recorrentes do time |
-| [charmbracelet/crush](https://github.com/charmbracelet/crush) | 29,3 mil | Agentes de código | Usar como agente de código no terminal com o modelo que preferir |
+| [charmbracelet/crush](https://github.com/charmbracelet/crush) | 29,4 mil | Agentes de código | Usar como agente de código no terminal com o modelo que preferir |
 | [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | 29 mil | Gestão de agentes e produtividade | Distribuir tarefas entre agentes em worktrees isolados e revisar os diffs antes de mesclar |
 | [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) | 28,6 mil | Gestão de agentes e produtividade | Gerar tarefas a partir do PRD e guiar o agente por elas |
 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28,5 mil | Skills e configurações para agentes | Instalar no Claude Code ou no Codex para tarefas de várias etapas que precisam de um plano persistente |
 | [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | 28,3 mil | Agentes de código | Usar na IDE para gerar, refatorar e depurar código com o modelo preferido |
-| [agentskills/agentskills](https://github.com/agentskills/agentskills) | 28 mil | Skills e configurações para agentes | Seguir a especificação para criar skills do time que funcionem em vários agentes |
+| [agentskills/agentskills](https://github.com/agentskills/agentskills) | 28,1 mil | Skills e configurações para agentes | Seguir a especificação para criar skills do time que funcionem em vários agentes |
 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 27,1 mil | Skills e configurações para agentes | Copiar subagentes de revisão, depuração e documentação para o projeto |
 | [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | 26,4 mil | Skills e configurações para agentes | Adotar o ciclo planejar → executar → revisar → aprender com comandos prontos |
-| [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | 25,9 mil | Skills e configurações para agentes | Criar um AGENTS.md com comandos, convenções e regras do repositório para todos os agentes do time |
+| [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | 26 mil | Skills e configurações para agentes | Criar um AGENTS.md com comandos, convenções e regras do repositório para todos os agentes do time |
 | [slopus/happy](https://github.com/slopus/happy) | 25 mil | Gestão de agentes e produtividade | Acompanhar e aprovar ações de agentes de código pelo celular enquanto eles rodam na sua máquina |
 | [coleam00/Archon](https://github.com/coleam00/Archon) | 24,1 mil | Frameworks de agentes e orquestração | Definir fluxos fixos (planejar, implementar, validar) para os agentes de código do time |
 | [SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) | 24 mil | Skills e configurações para agentes | Instalar os comandos e personas para padronizar o uso do Claude Code no time |
@@ -74,34 +74,34 @@ Atualizado em 10/12/2026 · 63 de relevância alta · 77 de relevância média �
 
 | Repositório | ⭐ | Categoria | Como usar nesta área |
 |---|---|---|---|
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 292,9 mil | Frameworks de agentes e orquestração | Rodar agentes de código com modelos DeepSeek e plugins próprios |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 269,8 mil | Frameworks de agentes e orquestração | Experimentar agentes que evoluem com o uso em tarefas recorrentes |
-| [f/prompts.chat](https://github.com/f/prompts.chat) | 179,7 mil | Skills e configurações para agentes | Montar uma biblioteca interna de prompts reutilizáveis |
-| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 174 mil | Skills e configurações para agentes | Usar papéis prontos (revisor, QA, arquiteto) como subagentes |
-| [stablyai/orca](https://github.com/stablyai/orca) | 171 mil | Gestão de agentes e produtividade | Paralelizar tarefas entre vários agentes de código |
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 160,3 mil | Gestão de agentes e produtividade | Gerenciar configurações e provedores de vários agentes de código |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 159,3 mil | Conhecimento do código e diagramas | Reduzir o tempo do agente procurando contexto em bases grandes |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 143,2 mil | Skills e configurações para agentes | Inspirar um fluxo completo de entrega com papéis definidos para o agente |
-| [earendil-works/pi](https://github.com/earendil-works/pi) | 126,5 mil | Frameworks de agentes e orquestração | Montar um agente de código customizado para o time |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 125,9 mil | Memória, contexto e economia de tokens | Deixar o agente mais econômico e direto |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 120,8 mil | Gestão de agentes e produtividade | Organizar o trabalho de vários agentes como se fossem membros do time |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 107,1 mil | Conhecimento do código e diagramas | Explicar PRs e mudanças com diagramas para revisão |
-| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 96 mil | Conhecimento do código e diagramas | Acelerar o onboarding de devs em sistemas grandes |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 95,2 mil | Gestão de agentes e produtividade | Acompanhar e comandar agentes de código remotamente |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 84 mil | Frameworks de agentes e orquestração | Coordenar vários agentes de código em tarefas paralelas |
-| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | 81,5 mil | Aprendizado de IA | Entender o funcionamento de agentes para usá-los e customizá-los melhor |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 293,4 mil | Frameworks de agentes e orquestração | Rodar agentes de código com modelos DeepSeek e plugins próprios |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 270,5 mil | Frameworks de agentes e orquestração | Experimentar agentes que evoluem com o uso em tarefas recorrentes |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | 179,8 mil | Skills e configurações para agentes | Montar uma biblioteca interna de prompts reutilizáveis |
+| [stablyai/orca](https://github.com/stablyai/orca) | 174,4 mil | Gestão de agentes e produtividade | Paralelizar tarefas entre vários agentes de código |
+| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 174,2 mil | Skills e configurações para agentes | Usar papéis prontos (revisor, QA, arquiteto) como subagentes |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 160,5 mil | Gestão de agentes e produtividade | Gerenciar configurações e provedores de vários agentes de código |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 159,7 mil | Conhecimento do código e diagramas | Reduzir o tempo do agente procurando contexto em bases grandes |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | 143,5 mil | Skills e configurações para agentes | Inspirar um fluxo completo de entrega com papéis definidos para o agente |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | 126,7 mil | Frameworks de agentes e orquestração | Montar um agente de código customizado para o time |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 126,1 mil | Memória, contexto e economia de tokens | Deixar o agente mais econômico e direto |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 121 mil | Gestão de agentes e produtividade | Organizar o trabalho de vários agentes como se fossem membros do time |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 107,7 mil | Conhecimento do código e diagramas | Explicar PRs e mudanças com diagramas para revisão |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 96,3 mil | Gestão de agentes e produtividade | Acompanhar e comandar agentes de código remotamente |
+| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 96,2 mil | Conhecimento do código e diagramas | Acelerar o onboarding de devs em sistemas grandes |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 84,1 mil | Frameworks de agentes e orquestração | Coordenar vários agentes de código em tarefas paralelas |
+| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | 81,6 mil | Aprendizado de IA | Entender o funcionamento de agentes para usá-los e customizá-los melhor |
 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 81,4 mil | Aprendizado de IA | Procurar skills prontas para tarefas recorrentes do time |
-| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 76,8 mil | Skills e configurações para agentes | Revisar mudanças de comportamento antes de o agente implementar |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 76,9 mil | Skills e configurações para agentes | Revisar mudanças de comportamento antes de o agente implementar |
 | [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | 71,7 mil | Aprendizado de IA | Formar base em IA para o time |
 | [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,6 mil | Frameworks de agentes e orquestração | Estudar orquestração de vários agentes em um fluxo de desenvolvimento |
-| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,4 mil | Skills e configurações para agentes | Ativar fluxos de orquestração prontos no agente de código |
-| [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 69 mil | Agentes de código | Automatizar tarefas locais e scripts com modelos abertos |
+| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,5 mil | Skills e configurações para agentes | Ativar fluxos de orquestração prontos no agente de código |
+| [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 69,1 mil | Agentes de código | Automatizar tarefas locais e scripts com modelos abertos |
 | [warpdotdev/warp](https://github.com/warpdotdev/warp) | 66,3 mil | Agentes de código | Executar e explicar comandos com ajuda de IA no dia a dia |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 65,9 mil | Skills e configurações para agentes | Deixar as respostas do agente mais objetivas no dia a dia |
-| [multica-ai/multica](https://github.com/multica-ai/multica) | 60 mil | Gestão de agentes e produtividade | Distribuir tarefas entre devs e agentes no mesmo quadro |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 66 mil | Skills e configurações para agentes | Deixar as respostas do agente mais objetivas no dia a dia |
+| [multica-ai/multica](https://github.com/multica-ai/multica) | 60,1 mil | Gestão de agentes e produtividade | Distribuir tarefas entre devs e agentes no mesmo quadro |
 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 59,8 mil | Aprendizado de IA | Descobrir hooks, comandos e plugins para melhorar o fluxo com o Claude Code |
-| [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | 56 mil | Aprendizado de IA | Aprender técnicas de uso de ferramentas e contexto |
-| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 55,1 mil | Gestão de agentes e produtividade | Manter agentes de código rodando e organizados em sessões |
+| [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | 56,1 mil | Aprendizado de IA | Aprender técnicas de uso de ferramentas e contexto |
+| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 55,2 mil | Gestão de agentes e produtividade | Manter agentes de código rodando e organizados em sessões |
 | [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | 54,2 mil | Aprendizado de IA | Encontrar exemplos de skills para automações com agentes |
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 51,3 mil | Skills e configurações para agentes | Buscar e instalar skills prontas por tipo de tarefa |
 | [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 48,1 mil | Plataformas de IA e automação | Oferecer ao time agentes com MCP e interpretador de código num só lugar |
@@ -110,7 +110,7 @@ Atualizado em 10/12/2026 · 63 de relevância alta · 77 de relevância média �
 | [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | 42,4 mil | Aprendizado de IA | Partir de um projeto de exemplo de RAG ou agente ao prototipar uma funcionalidade |
 | [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | 41,2 mil | Skills e configurações para agentes | Adaptar uma regra pronta da sua stack como base das instruções do projeto |
 | [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | 40,4 mil | Aprendizado de IA | Treinar o time em técnicas de prompt antes de construir funcionalidades com LLM |
-| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 40,1 mil | Skills e configurações para agentes | Converter um livro de referência que o time já usa em skill para o agente consultar |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 40,2 mil | Skills e configurações para agentes | Converter um livro de referência que o time já usa em skill para o agente consultar |
 | [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router) | 38,6 mil | Modelos, inferência e gateways | Rotear tarefas do agente de código para modelos diferentes conforme custo e complexidade |
 | [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | 38 mil | Aprendizado de IA | Procurar skills prontas para a stack do time antes de criar uma do zero |
 | [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,5 mil | Conhecimento do código e diagramas | Pedir ao agente de código que documente um fluxo em diagrama pelo MCP |
@@ -124,30 +124,30 @@ Atualizado em 10/12/2026 · 63 de relevância alta · 77 de relevância média �
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 33,1 mil | MCP, ferramentas e integrações | Expor ações de sites e sistemas internos como comandos para agentes de código |
 | [atuinsh/atuin](https://github.com/atuinsh/atuin) | 33 mil | Gestão de agentes e produtividade | Buscar e retomar sessões anteriores de agentes de código e comandos do terminal entre computadores |
 | [ComposioHQ/composio](https://github.com/ComposioHQ/composio) | 31,5 mil | MCP, ferramentas e integrações | Dar ao agente de código acesso a GitHub, Jira e Slack via MCP |
-| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,4 mil | Memória, contexto e economia de tokens | Compartilhar o conhecimento do projeto entre os agentes de código do time |
+| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,5 mil | Memória, contexto e economia de tokens | Compartilhar o conhecimento do projeto entre os agentes de código do time |
 | [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) | 31,3 mil | Aprendizado de IA | Pesquisar agentes existentes antes de construir um do zero |
 | [HandsOnLLM/Hands-On-Large-Language-Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) | 30,6 mil | Aprendizado de IA | Estudar os fundamentos de LLMs com exemplos executáveis |
 | [simstudioai/sim](https://github.com/simstudioai/sim) | 30,3 mil | Plataformas de IA e automação | Automatizar tarefas internas com agentes montados visualmente |
 | [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) | 29,4 mil | Gestão de agentes e produtividade | Acompanhar o uso de contexto e as tarefas do Claude Code em sessões longas |
-| [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29,1 mil | Gestão de agentes e produtividade | Rodar e monitorar vários agentes de código em paralelo no Mac |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 28,7 mil | MCP, ferramentas e integrações | Dar ao agente de código a capacidade de operar ferramentas de desktop |
+| [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29,2 mil | Gestão de agentes e produtividade | Rodar e monitorar vários agentes de código em paralelo no Mac |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 28,8 mil | MCP, ferramentas e integrações | Dar ao agente de código a capacidade de operar ferramentas de desktop |
 | [Budibase/budibase](https://github.com/Budibase/budibase) | 28,5 mil | Plataformas de IA e automação | Automatizar processos internos com fluxos e agentes |
 | [openai/symphony](https://github.com/openai/symphony) | 28,4 mil | Gestão de agentes e produtividade | Despachar tarefas do backlog para execuções autônomas de agentes e revisar os resultados |
 | [xai-org/grok-build](https://github.com/xai-org/grok-build) | 28,2 mil | Agentes de código | Usar como agente de código no terminal com os modelos Grok |
-| [getpaseo/paseo](https://github.com/getpaseo/paseo) | 27,7 mil | Gestão de agentes e produtividade | Disparar e acompanhar sessões de agentes de código pelo celular |
-| [xerj-org/xerj](https://github.com/xerj-org/xerj) | 26,8 mil | MCP, ferramentas e integrações | Indexar o repositório e a documentação para o agente buscar contexto via MCP |
-| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 26,5 mil | Skills e configurações para agentes | Padronizar revisões de código feitas por agentes no time |
+| [getpaseo/paseo](https://github.com/getpaseo/paseo) | 27,8 mil | Gestão de agentes e produtividade | Disparar e acompanhar sessões de agentes de código pelo celular |
+| [xerj-org/xerj](https://github.com/xerj-org/xerj) | 26,9 mil | MCP, ferramentas e integrações | Indexar o repositório e a documentação para o agente buscar contexto via MCP |
+| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 26,7 mil | Skills e configurações para agentes | Padronizar revisões de código feitas por agentes no time |
 | [activepieces/activepieces](https://github.com/activepieces/activepieces) | 26 mil | Plataformas de IA e automação | Dar aos agentes acesso a ferramentas do dia a dia pelos servidores MCP da plataforma |
 | [lukasmasuch/best-of-ml-python](https://github.com/lukasmasuch/best-of-ml-python) | 23,9 mil | Aprendizado de IA | Consultar antes de adotar uma biblioteca de ML para ver se ela é ativa e popular |
 | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | 23,4 mil | MCP, ferramentas e integrações | Depurar fluxos do n8n com falha diretamente pelo assistente |
+| [cursor/plugins](https://github.com/cursor/plugins) | 23,2 mil | Skills e configurações para agentes | Usar os plugins oficiais como modelo para empacotar as configurações de IA do time no Cursor |
 | [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 23,1 mil | Agentes de código | Testar em tarefas longas de programação e comparar com o agente de código atual do time |
-| [cursor/plugins](https://github.com/cursor/plugins) | 22,9 mil | Skills e configurações para agentes | Usar os plugins oficiais como modelo para empacotar as configurações de IA do time no Cursor |
+| [andrewyng/openworker](https://github.com/andrewyng/openworker) | 23 mil | Gestão de agentes e produtividade | Agendar relatórios recorrentes que cruzam GitHub, Jira ou Linear e Slack, como o resumo semanal de PRs abertos e tickets travados. |
 | [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) | 22,8 mil | Gestão de agentes e produtividade | Pedir ajuda à IA com comandos e erros sem sair do terminal |
-| [andrewyng/openworker](https://github.com/andrewyng/openworker) | 22,7 mil | Gestão de agentes e produtividade | Agendar relatórios recorrentes que cruzam GitHub, Jira ou Linear e Slack, como o resumo semanal de PRs abertos e tickets travados. |
 | [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 22,6 mil | Agentes de código | Validar ideias de produto rapidamente com o modelo e a chave de API que você já usa |
-| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 22,4 mil | Agentes de código | Rodar vários agentes de código em paralelo no terminal para tarefas independentes |
-| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 21 mil | Plataformas de IA e automação | Montar um bot interno no Slack ou no Feishu que responde dúvidas do time com base na documentação cadastrada na base de conhecimento. |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 22,5 mil | Agentes de código | Rodar vários agentes de código em paralelo no terminal para tarefas independentes |
+| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 22,5 mil | Plataformas de IA e automação | Montar um bot interno no Slack ou no Feishu que responde dúvidas do time com base na documentação cadastrada na base de conhecimento. |
 | [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21 mil | Agentes de código | Experimentar a correção automática de issues simples em um repositório de teste |
 | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 20,7 mil | Skills e configurações para agentes | Adaptar o ciclo de revisão entre modelos para que um agente revise o trabalho do outro antes do merge |
-| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 20,2 mil | MCP, ferramentas e integrações | Conectar o servidor ao Claude, Cursor ou outro cliente MCP para pesquisar concorrentes, documentação ou preços direto do editor. |
+| [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) | 20,3 mil | MCP, ferramentas e integrações | Conectar o servidor ao Claude, Cursor ou outro cliente MCP para pesquisar concorrentes, documentação ou preços direto do editor. |
 | [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) | 20,1 mil | Frameworks de agentes e orquestração | Automatizar tarefas de terminal e scripts com um agente personalizável rodando em Docker |

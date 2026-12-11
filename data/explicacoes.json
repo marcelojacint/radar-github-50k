@@ -15645,6 +15645,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "367595430": {
+  "categoria": "Outros",
+  "categoria_geral": "Mobile e Desktop",
+  "foco": false,
+  "gerado_em": "2026-12-11",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Aplicativo móvel de música feito em React Native, versão para celular do LX Music, que busca e toca músicas de várias fontes.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "3678731": {
   "categoria": "Ferramentas de desenvolvimento",
   "gerado_em": "2026-11-26",
@@ -19614,6 +19626,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Conversor universal entre formatos de marcação, como Markdown, HTML, LaTeX e DOCX.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "57224308": {
+  "categoria": "Gestão de agentes e produtividade",
+  "categoria_geral": "Apps prontos e self-hosted",
+  "foco": false,
+  "gerado_em": "2026-12-11",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Rastreador de tempo automático, gratuito e open source, que registra o uso do computador em várias plataformas com foco em privacidade.",
   "segmentos": [],
   "traduzido": true
  },
