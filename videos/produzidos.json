@@ -400,5 +400,19 @@
   "stats_em": "2026-12-11",
   "short_views": 8,
   "short_curtidas": 0
+ },
+ "microsoft/markitdown": {
+  "episodio": 15,
+  "repo": "microsoft/markitdown",
+  "arquivo": "videos/roteiros/015-markitdown.json",
+  "status": "roteiro",
+  "data": "2026-12-11",
+  "titulo": "PDF e Excel do jeito que o ChatGPT ENTENDE: MarkItDown, da Microsoft",
+  "abertura": "Copiando e colando PDF na IA, um por um?",
+  "capa": {
+   "linha1": "Seu PDF pronto pra IA",
+   "linha2": "O conversor da Microsoft"
+  },
+  "short_titulo": "Copiando PDF para a IA na mão? O MarkItDown, da Microsoft, faz com UM comando"
  }
 }

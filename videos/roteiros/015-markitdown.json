@@ -1,0 +1,420 @@
+{
+ "repo": "microsoft/markitdown",
+ "titulo_youtube": "PDF e Excel do jeito que o ChatGPT ENTENDE: MarkItDown, da Microsoft",
+ "descricao_youtube": "Precisa mandar PDF, Word, Excel ou PowerPoint para o ChatGPT ou para o Claude e está copiando e colando tudo na mão? O MarkItDown, da Microsoft, com cerca de 200 mil estrelas no GitHub, converte esses arquivos em Markdown, um texto organizado que a inteligência artificial entende muito bem. Você vê o que ele faz, os comandos para começar, para quem serve e o cuidado de segurança que o próprio projeto pede para você ter.",
+ "tags": [
+  "MarkItDown",
+  "inteligência artificial",
+  "ChatGPT",
+  "converter PDF para Markdown",
+  "Markdown",
+  "Claude",
+  "PDF para IA",
+  "Microsoft",
+  "Python",
+  "RAG",
+  "MCP",
+  "automação"
+ ],
+ "capa": {
+  "linha1": "Seu PDF pronto pra IA",
+  "linha2": "O conversor da Microsoft"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Copiando e colando PDF na IA, um por um?",
+   "subtitulo": "Uma ferramenta da Microsoft que deixa seus arquivos em texto pronto para a IA",
+   "falas": [
+    {
+     "texto": "Você precisa que a IA leia um monte de PDFs, planilhas e apresentações, e está copiando e colando um por um?",
+     "falado": "Você precisa que a I A leia um monte de pê dê éfes, planilhas e apresentações, e está copiando e colando um por um?",
+     "mostra": null
+    },
+    {
+     "texto": "O MarkItDown, da Microsoft, transforma esses arquivos em um texto organizado que a IA entende bem.",
+     "falado": "O Márk It Dáun, da Máicrosoft, transforma esses arquivos em um texto organizado que a I A entende bem.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele é o número 15 entre os repositórios de IA mais estrelados do GitHub, com cerca de 200 mil estrelas.",
+     "falado": "Ele é o número 15 entre os repositórios de I A mais estrelados do GitHub, com cerca de 200 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que ele faz, como começar e para quem serve. E no final, o cuidado de segurança que quase ninguém comenta.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que é o MarkItDown",
+   "itens": [
+    "Ferramenta gratuita em Python que converte arquivos em Markdown",
+    "Markdown: texto simples com marcações, como # para título",
+    "Guarda a estrutura: títulos, listas, tabelas e links",
+    "Feito para a IA ler, não para ficar bonito para gente"
+   ],
+   "falas": [
+    {
+     "texto": "O MarkItDown é uma ferramenta gratuita, em Python, que converte arquivos em Markdown.",
+     "falado": "O Márk It Dáun é uma ferramenta gratuita, em Páiton, que converte arquivos em Márk Dáun.",
+     "mostra": 0
+    },
+    {
+     "texto": "Markdown é texto puro com marcações simples: um jogo da velha na frente vira título, um traço vira item de lista.",
+     "falado": "Márk Dáun é texto puro com marcações simples: um jogo da velha na frente vira título, um traço vira item de lista.",
+     "mostra": 1
+    },
+    {
+     "texto": "E ele tenta guardar a estrutura: títulos, listas, tabelas e links continuam no lugar.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "ChatGPT, Claude e outras IAs leem esse formato muito bem, e ele gasta poucos tokens, os pedacinhos de texto que a IA conta.",
+     "falado": "Chat G P T, Cláude e outras I As leem esse formato muito bem, e ele gasta poucos tôquens, os pedacinhos de texto que a I A conta.",
+     "mostra": null
+    },
+    {
+     "texto": "Só não espere um documento bonito para gente: o foco é a IA ler.",
+     "falado": "Só não espere um documento bonito para gente: o foco é a I A ler.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Na mão ou com o MarkItDown",
+   "esquerda": {
+    "titulo": "Copiar e colar na mão",
+    "itens": [
+     "Um arquivo de cada vez",
+     "Títulos e texto viram um bloco só",
+     "Colunas de tabela podem se embaralhar"
+    ]
+   },
+   "direita": {
+    "titulo": "Com o MarkItDown",
+    "itens": [
+     "Um comando por arquivo, fácil de automatizar",
+     "Títulos marcados, listas e tabelas organizadas",
+     "O mesmo formato para PDF, Word, Excel e mais"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Copiando e colando na mão, é um arquivo de cada vez.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Os títulos se misturam com o texto, e as colunas de uma tabela podem se embaralhar.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Com o MarkItDown, é um comando por arquivo, fácil de automatizar.",
+     "falado": "Com o Márk It Dáun, é um comando por arquivo, fácil de automatizar.",
+     "mostra": 3
+    },
+    {
+     "texto": "Os títulos saem marcados, e as tabelas mantêm linhas e colunas.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "E o formato é o mesmo, venha de PDF, Word ou planilha.",
+     "falado": "E o formato é o mesmo, venha de pê dê éfe, Uórd ou planilha.",
+     "mostra": 5
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que ele consegue ler",
+   "itens": [
+    "PDF, Word, PowerPoint e Excel",
+    "Páginas HTML e dados em CSV, JSON e XML",
+    "Arquivos ZIP, livros EPUB e links do YouTube",
+    "Imagens e áudio: dados do arquivo, descrição e transcrição"
+   ],
+   "falas": [
+    {
+     "texto": "Os principais formatos são os do escritório: PDF, Word, PowerPoint e Excel.",
+     "falado": "Os principais formatos são os do escritório: pê dê éfe, Uórd, Páuer Póint e Éksel.",
+     "mostra": 0
+    },
+    {
+     "texto": "Ele também lê páginas da web e dados em CSV, JSON e XML.",
+     "falado": "Ele também lê páginas da web e dados em cê ésse vê, djêison e xis ême éle.",
+     "mostra": 1
+    },
+    {
+     "texto": "Abre arquivos ZIP, livros digitais em EPUB e até links do YouTube.",
+     "falado": "Abre arquivos zip, livros digitais em i pâb e até links do YouTube.",
+     "mostra": 2
+    },
+    {
+     "texto": "De imagens e áudio, ele tira dados do arquivo e pode descrever a imagem ou transcrever a fala.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Na prática: como começar",
+   "linhas": [
+    "# precisa do Python 3.10 a 3.14",
+    "$ pip install 'markitdown[all]'",
+    "$ markitdown relatorio.pdf -o relatorio.md",
+    "$ markitdown planilha.xlsx > planilha.md",
+    "# instalação menor, só com alguns formatos:",
+    "$ pip install 'markitdown[pdf, docx, pptx]'"
+   ],
+   "falas": [
+    {
+     "texto": "Você precisa do Python, a linguagem do projeto, da versão 3.10 até a 3.14.",
+     "falado": "Você precisa do Páiton, a linguagem do projeto, da versão três ponto dez até a três ponto catorze.",
+     "mostra": 0
+    },
+    {
+     "texto": "Um comando instala pelo pip, o instalador de pacotes do Python. O all entre colchetes traz todos os formatos.",
+     "falado": "Um comando instala pelo pip, o instalador de pacotes do Páiton. O ól entre colchetes traz todos os formatos.",
+     "mostra": 1
+    },
+    {
+     "texto": "Para converter: markitdown, o nome do arquivo e, com o traço o, onde salvar.",
+     "falado": "Para converter: márk it dáun, o nome do arquivo e, com o traço ó, onde salvar.",
+     "mostra": 2
+    },
+    {
+     "texto": "Quer uma instalação menor? Escolha só os formatos que você usa.",
+     "falado": "",
+     "mostra": 5
+    },
+    {
+     "texto": "E quem programa pode chamar a mesma conversão no próprio código Python.",
+     "falado": "E quem programa pode chamar a mesma conversão no próprio código Páiton.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Para quem serve",
+   "itens": [
+    "Quem usa ChatGPT ou Claude e quer mandar arquivos limpos",
+    "Devs que recebem documentos dos usuários antes de passar para a IA",
+    "Quem monta RAG: a IA que consulta os seus documentos",
+    "Quem usa o Claude Desktop: o repositório tem um servidor MCP"
+   ],
+   "falas": [
+    {
+     "texto": "Serve para quem usa ChatGPT ou Claude e quer entregar texto limpo, não arquivo bagunçado.",
+     "falado": "Serve para quem usa Chat G P T ou Cláude e quer entregar texto limpo, não arquivo bagunçado.",
+     "mostra": 0
+    },
+    {
+     "texto": "Para devs, converte o documento que o usuário enviou antes de mandar para a IA.",
+     "falado": "Para devs, converte o documento que o usuário enviou antes de mandar para a I A.",
+     "mostra": 1
+    },
+    {
+     "texto": "Ajuda quem monta um RAG: é como dar à IA uma pasta de consulta, onde ela procura antes de responder, e em Markdown tudo fica padronizado.",
+     "falado": "Ajuda quem monta um rég: é como dar à I A uma pasta de consulta, onde ela procura antes de responder, e em Márk Dáun tudo fica padronizado.",
+     "mostra": 2
+    },
+    {
+     "texto": "E o repositório tem um servidor MCP, uma espécie de tomada padrão que liga ferramentas a apps de IA, como o Claude Desktop.",
+     "falado": "E o repositório tem um servidor M C P, uma espécie de tomada padrão que liga ferramentas a apps de I A, como o Cláude Désktop.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O cuidado que quase ninguém comenta",
+   "texto": "Ele abre arquivos e endereços com as mesmas permissões do programa que o executa. Em sistema aberto ao público, filtre o que entra.",
+   "falas": [
+    {
+     "texto": "Prometido: o aviso fica no topo do README, a página de apresentação do projeto.",
+     "falado": "Prometido: o aviso fica no topo do rí di mí, a página de apresentação do projeto.",
+     "mostra": null
+    },
+    {
+     "texto": "O MarkItDown abre arquivos e links com as mesmas permissões do programa que o executa. O que o programa alcança, ele alcança.",
+     "falado": "O Márk It Dáun abre arquivos e links com as mesmas permissões do programa que o executa. O que o programa alcança, ele alcança.",
+     "mostra": null
+    },
+    {
+     "texto": "Num site onde qualquer um envia arquivos, alguém pode tentar fazer ele ler o que não devia.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "A orientação do projeto: confira o que chega e use a função de conversão mais específica, como a que lê só um arquivo local.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Outros cuidados antes de usar",
+   "itens": [
+    "Texto dentro de imagem, como PDF escaneado, precisa de OCR",
+    "O plugin de OCR usa um modelo de IA com visão: pode ter custo de API",
+    "As opções da Azure, a nuvem da Microsoft, são cobradas por chamada",
+    "Descrição de imagem e transcrição de áudio usam serviços online"
+   ],
+   "falas": [
+    {
+     "texto": "O conversor básico não lê letras dentro de imagens, como num PDF escaneado. Para isso existe um plugin de OCR, a leitura de texto em imagem.",
+     "falado": "O conversor básico não lê letras dentro de imagens, como num pê dê éfe escaneado. Para isso existe um plugin de O C R, a leitura de texto em imagem.",
+     "mostra": 0
+    },
+    {
+     "texto": "Esse plugin usa um modelo de IA que enxerga imagens, então pode ter custo de API, a conta paga por uso.",
+     "falado": "Esse plugin usa um modelo de I A que enxerga imagens, então pode ter custo de A P I, a conta paga por uso.",
+     "mostra": 1
+    },
+    {
+     "texto": "As opções na Azure, a nuvem da Microsoft, têm mais qualidade, mas são cobradas por chamada.",
+     "falado": "As opções na Ájur, a nuvem da Máicrosoft, têm mais qualidade, mas são cobradas por chamada.",
+     "mostra": 2
+    },
+    {
+     "texto": "E descrição de imagem e transcrição de áudio usam serviços online. Pense nisso com arquivo sigiloso.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do MarkItDown",
+   "falas": [
+    {
+     "texto": "Na ficha: é da Microsoft, foi criado em novembro de 2024 e atualizado neste mês de dezembro.",
+     "falado": "Na ficha: é da Máicrosoft, foi criado em novembro de 2024 e atualizado neste mês de dezembro.",
+     "mostra": null
+    },
+    {
+     "texto": "São mais de 15 mil forks, cópias que outras pessoas fazem para adaptar. A licença é MIT: pode usar até em produto comercial, mantendo o aviso de autoria.",
+     "falado": "São mais de 15 mil fórks, cópias que outras pessoas fazem para adaptar. A licença é M I T: pode usar até em produto comercial, mantendo o aviso de autoria.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Para levar",
+   "itens": [
+    "Converte PDF, Office e outros formatos em Markdown",
+    "Instala com pip e converte com um comando",
+    "Bom para preparar arquivos para a IA e para RAG",
+    "Em sistema aberto ao público, filtre o que entra",
+    "OCR e nuvem podem ter custo"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o MarkItDown transforma PDF, Word, Excel e companhia em Markdown, que a IA lê bem.",
+     "falado": "Resumindo: o Márk It Dáun transforma pê dê éfe, Uórd, Éksel e companhia em Márk Dáun, que a I A lê bem.",
+     "mostra": 0
+    },
+    {
+     "texto": "Instala com o pip e converte com um só comando.",
+     "falado": "Instala com o pip e converte com um só comando.",
+     "mostra": 2
+    },
+    {
+     "texto": "Filtre o que entra em sistema aberto ao público, e lembre: OCR e nuvem podem custar.",
+     "falado": "Filtre o que entra em sistema aberto ao público, e lembre: O C R e nuvem podem custar.",
+     "mostra": 4
+    },
+    {
+     "texto": "E você: qual arquivo a sua IA mais sofre para ler, PDF, planilha ou apresentação? Me conta nos comentários.",
+     "falado": "E você: qual arquivo a sua I A mais sofre para ler, pê dê éfe, planilha ou apresentação? Me conta nos comentários.",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã é a vez do Ollama, que roda modelos de IA direto no seu computador. Quer uma IA só sua? Não perde. Até amanhã!",
+     "falado": "Amanhã é a vez do Olâma, que roda modelos de I A direto no seu computador. Quer uma I A só sua? Não perde. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Copiando PDF para a IA na mão? O MarkItDown, da Microsoft, faz com UM comando",
+  "gancho": "Copiando PDF para a IA na mão?",
+  "itens": [
+   "PDF, Word, Excel e PowerPoint",
+   "Um comando: markitdown arquivo.pdf",
+   "Sai em Markdown, com títulos e tabelas"
+  ],
+  "falas": [
+   {
+    "texto": "Ainda copia texto de PDF na mão para colar na IA?",
+    "falado": "Ainda copia texto de pê dê éfe na mão para colar na I A?",
+    "mostra": null
+   },
+   {
+    "texto": "O MarkItDown, da Microsoft, tem cerca de 200 mil estrelas no GitHub e converte PDF, Word, Excel e PowerPoint em Markdown.",
+    "falado": "O Márk It Dáun, da Máicrosoft, tem cerca de 200 mil estrelas no GitHub e converte pê dê éfe, Uórd, Éksel e Páuer Póint em Márk Dáun.",
+    "mostra": 0
+   },
+   {
+    "texto": "Você instala com o pip e roda um comando só: markitdown, o nome do arquivo, e pronto.",
+    "falado": "Você instala com o pip e roda um comando só: márk it dáun, o nome do arquivo, e pronto.",
+    "mostra": 1
+   },
+   {
+    "texto": "Sai um texto com marcações simples, em que títulos, listas e tabelas continuam organizados, do jeito que a IA lê bem.",
+    "falado": "Sai um texto com marcações simples, em que títulos, listas e tabelas continuam organizados, do jeito que a I A lê bem.",
+    "mostra": 2
+   },
+   {
+    "texto": "O vídeo completo, com o cuidado de segurança, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 15,
+ "rank": 15,
+ "total_fila": 380,
+ "dados": {
+  "nome": "microsoft/markitdown",
+  "descricao": "Python tool for converting files and office documents to Markdown.",
+  "estrelas": 200690,
+  "forks": 15341,
+  "linguagem": "Python",
+  "licenca": "MIT",
+  "topicos": [
+   "autogen",
+   "autogen-extension",
+   "langchain",
+   "markdown",
+   "microsoft-office",
+   "openai",
+   "pdf"
+  ],
+  "homepage": "",
+  "criado_em": "2024-11-13",
+  "ultimo_push": "2026-12-03",
+  "url": "https://github.com/microsoft/markitdown"
+ },
+ "proximo": "ollama/ollama",
+ "gerado_em": "2026-12-11",
+ "palavras": 734
+}
