@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-20 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+21 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Desenvolvimento guiado por especificação com o AI Unified Process](https://youtu.be/_O1bOU3-whs)
+**Tech Excellence** · 1h35 · 🇺🇸 inglês · intermediário · 1 mil views
+
+Simon Martinelli apresenta o AI Unified Process, uma abordagem de desenvolvimento guiado por especificação para impedir que specs e código se separem quando agentes escrevem código mais rápido do que a equipe consegue revisar.
+
+**Por que assistir:** Traz um processo para manter requisitos e código alinhados ao trabalhar com agentes de código.
+
+---
 
 ### [Sua aplicação escala mesmo? Nove regras de system design postas à prova](https://youtu.be/IQwSgelScFc)
 **Eric Tech** · 09/12/2026 · 🇺🇸 inglês · intermediário · 2 mil views

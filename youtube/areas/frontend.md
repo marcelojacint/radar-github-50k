@@ -1,6 +1,17 @@
 # 🎬 Frontend
 
-6 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+7 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [OpenUI: respostas de IA como interface em vez de texto](https://youtu.be/2i6Ohb6QYgY)
+**siddhcut** · 7 min · 🇺🇸 inglês · iniciante · 2 mil views
+
+Explica o OpenUI e o problema que ele ataca: assistentes que prendem respostas estruturadas em blocos de markdown ou que pedem ao LLM para gerar JSX de React cru.
+
+**Por que assistir:** Introdução curta a UI generativa para quem constrói frontends com LLM.
+
+Repositório relacionado: [thesysdev/openui](https://github.com/thesysdev/openui)
+
+---
 
 ### [OpenUI: respostas de IA em forma de interface interativa](https://youtu.be/neRNnEglPmg)
 **Cand Dev** · 6 min · 🇺🇸 inglês · iniciante · 2 mil views

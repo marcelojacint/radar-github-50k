@@ -8,6 +8,10 @@
    "busca": "llmfit",
    "desde": "2026-12-09"
   },
+  "BaaRai/ARTEX": {
+   "busca": "ARTEX AI pentest",
+   "desde": "2026-12-11"
+  },
   "BerriAI/litellm": {
    "busca": "litellm tutorial",
    "desde": "2026-12-05"
@@ -216,6 +220,10 @@
    "busca": "anthropic agent skills",
    "desde": "2026-11-27"
   },
+  "apify/apify-mcp-server": {
+   "busca": "apify mcp server",
+   "desde": "2026-12-11"
+  },
   "appwrite/appwrite": {
    "busca": "appwrite tutorial",
    "desde": "2026-12-06"
@@ -264,6 +272,10 @@
    "busca": "DeepEval LLM evaluation",
    "desde": "2026-12-10"
   },
+  "continuedev/continue": {
+   "busca": "continue.dev coding agent",
+   "desde": "2026-12-11"
+  },
   "crewAIInc/crewAI": {
    "busca": "crewai tutorial",
    "desde": "2026-12-05"
@@ -295,6 +307,10 @@
   "earendil-works/pi": {
    "busca": "pi coding agent",
    "desde": "2026-11-29"
+  },
+  "elementalsouls/Claude-BugHunter": {
+   "busca": "Claude BugHunter skills",
+   "desde": "2026-12-11"
   },
   "emilkowalski/skills": {
    "busca": "emil kowalski design skills",
@@ -360,6 +376,10 @@
    "busca": "hindsight agent memory",
    "desde": "2026-12-03"
   },
+  "huggingface/agents-course": {
+   "busca": "hugging face agents course",
+   "desde": "2026-12-11"
+  },
   "ifixai-ai/iFixAi": {
    "busca": "ifixai agent audit",
    "desde": "2026-12-04"
@@ -416,6 +436,10 @@
    "busca": "mem0 memory agents",
    "desde": "2026-12-03"
   },
+  "meta/astryx": {
+   "busca": "Astryx design system",
+   "desde": "2026-12-11"
+  },
   "microsoft/BitNet": {
    "busca": "BitNet 1-bit LLM",
    "desde": "2026-12-08"
@@ -428,6 +452,10 @@
    "busca": "microsoft generative ai beginners",
    "desde": "2026-11-29"
   },
+  "microsoft/graphrag": {
+   "busca": "GraphRAG tutorial",
+   "desde": "2026-12-11"
+  },
   "microsoft/markitdown": {
    "busca": "markitdown",
    "desde": "2026-11-27"
@@ -439,6 +467,10 @@
   "milvus-io/milvus": {
    "busca": "milvus vector database",
    "desde": "2026-12-04"
+  },
+  "mksglu/context-mode": {
+   "busca": "context mode claude code",
+   "desde": "2026-12-11"
   },
   "modelcontextprotocol/servers": {
    "busca": "mcp servers tutorial",
@@ -455,6 +487,10 @@
   "mudler/LocalAI": {
    "busca": "LocalAI tutorial",
    "desde": "2026-12-07"
+  },
+  "mukul975/Anthropic-Cybersecurity-Skills": {
+   "busca": "Anthropic Cybersecurity Skills",
+   "desde": "2026-12-11"
   },
   "multica-ai/andrej-karpathy-skills": {
    "busca": "karpathy claude.md",
@@ -512,6 +548,10 @@
    "busca": "codex cli tutorial",
    "desde": "2026-11-29"
   },
+  "openai/codex-plugin-cc": {
+   "busca": "codex plugin claude code",
+   "desde": "2026-12-11"
+  },
   "openclaw/openclaw": {
    "busca": "openclaw",
    "desde": "2026-11-27"
@@ -551,6 +591,10 @@
   "punkpeye/awesome-mcp-servers": {
    "busca": "awesome mcp servers",
    "desde": "2026-11-30"
+  },
+  "qdrant/qdrant": {
+   "busca": "qdrant tutorial",
+   "desde": "2026-12-11"
   },
   "redis/redis": {
    "busca": "redis vector search",
@@ -628,6 +672,10 @@
    "busca": "vercel agent browser",
    "desde": "2026-12-06"
   },
+  "vercel-labs/agent-skills": {
+   "busca": "vercel agent skills",
+   "desde": "2026-12-11"
+  },
   "vercel-labs/json-render": {
    "busca": "json-render generative UI",
    "desde": "2026-12-10"
@@ -647,6 +695,10 @@
   "volcengine/OpenViking": {
    "busca": "OpenViking context database",
    "desde": "2026-12-08"
+  },
+  "vxcontrol/pentagi": {
+   "busca": "PentAGI pentest",
+   "desde": "2026-12-11"
   },
   "wanshuiyin/Auto-claude-code-research-in-sleep": {
    "busca": "auto research in sleep",
@@ -709,6 +761,8 @@
   "ashishpatel26/500-AI-Agents-Projects",
   "google-ai-edge/mediapipe",
   "VoltAgent/awesome-agent-skills",
-  "songquanpeng/one-api"
+  "songquanpeng/one-api",
+  "huggingface/pytorch-image-models",
+  "jax-ml/jax"
  ]
 }

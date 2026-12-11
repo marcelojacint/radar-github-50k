@@ -1,6 +1,17 @@
 # 🎬 Backend e APIs
 
-18 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+19 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Orquestração de IA em C# com Semantic Kernel, MCP do SQL Server e Ollama](https://youtu.be/h5m-LPqHQmc)
+**LEARNING PARTNER** · 18 min · 🇺🇸 inglês · intermediário · 976 views
+
+Explica o que é orquestração de IA e como ela funciona num projeto real em C# que combina o Microsoft Semantic Kernel, um servidor MCP do SQL Server e modelos rodando no Ollama.
+
+**Por que assistir:** Exemplo concreto para desenvolvedores .NET ligarem LLMs a um banco de dados numa aplicação.
+
+Repositório relacionado: [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)
+
+---
 
 ### [MCP x API: você precisa mesmo de um servidor MCP?](https://youtu.be/CeVqBxt8oGg)
 **Anton Putra** · 37 min · 🇺🇸 inglês · intermediário · 6 mil views

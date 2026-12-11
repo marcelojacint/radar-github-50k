@@ -1,6 +1,15 @@
 # 🎬 DevOps e infraestrutura
 
-8 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+9 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Agentes de IA confiáveis: tolerância a falhas e recuperação](https://youtu.be/FjtrS3hzXh0)
+**IBM Technology** · 10/12/2026 · 🇺🇸 inglês · intermediário · 10 mil views
+
+Prachi Modi, da IBM, explica por que agentes em produção falham quando os sistemas ao redor quebram e apresenta tolerância a falhas, recuperação segura, isolamento de carga, observabilidade e alta disponibilidade, incluindo o escalonamento para um humano.
+
+**Por que assistir:** Dá o checklist de infraestrutura que separa um agente de demonstração de um agente que aguenta produção.
+
+---
 
 ### [Docker Sandboxes: uma microVM isolada para o seu agente de IA](https://youtu.be/lOqIh3iZy6U)
 **NetworkChuck** · 05/12/2026 · 🇺🇸 inglês · iniciante · 214 mil views

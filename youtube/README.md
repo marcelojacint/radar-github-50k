@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**140 vídeos** no catálogo · atualizado em 10/12/2026 · 33 canais seguidos
+**150 vídeos** no catálogo · atualizado em 11/12/2026 · 33 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 20 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 51 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 21 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 53 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 6 vídeo(s)
-- [Frontend](areas/frontend.md) — 6 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 18 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 9 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 8 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 14 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 8 vídeo(s)
+- [Frontend](areas/frontend.md) — 7 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 19 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 11 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 9 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 15 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 9 vídeo(s)
 
 ## Últimos que entraram
+
+### [OpenUI: respostas de IA como interface em vez de texto](https://youtu.be/2i6Ohb6QYgY)
+**siddhcut** · 7 min · 🇺🇸 inglês · iniciante · 2 mil views
+
+Explica o OpenUI e o problema que ele ataca: assistentes que prendem respostas estruturadas em blocos de markdown ou que pedem ao LLM para gerar JSX de React cru.
+
+**Por que assistir:** Introdução curta a UI generativa para quem constrói frontends com LLM.
+
+Repositório relacionado: [thesysdev/openui](https://github.com/thesysdev/openui) · Área: [Frontend](areas/frontend.md)
+
+---
+
+### [LangExtract: extração de dados de documentos com IA](https://youtu.be/UY08tdt1a6o)
+**The Techzeen** · 16 min · 🇺🇸 inglês · iniciante · 343 views
+
+Apresenta o LangExtract, biblioteca open source do Google em Python para extrair dados estruturados de textos com ligação ao trecho de origem, e monta um app ao vivo com ela.
+
+**Por que assistir:** Útil para transformar documentos em dados que dá para conferir até o trecho original.
+
+Repositório relacionado: [google/langextract](https://github.com/google/langextract) · Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Desenvolvimento guiado por especificação com o AI Unified Process](https://youtu.be/_O1bOU3-whs)
+**Tech Excellence** · 1h35 · 🇺🇸 inglês · intermediário · 1 mil views
+
+Simon Martinelli apresenta o AI Unified Process, uma abordagem de desenvolvimento guiado por especificação para impedir que specs e código se separem quando agentes escrevem código mais rápido do que a equipe consegue revisar.
+
+**Por que assistir:** Traz um processo para manter requisitos e código alinhados ao trabalhar com agentes de código.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Orquestração de IA em C# com Semantic Kernel, MCP do SQL Server e Ollama](https://youtu.be/h5m-LPqHQmc)
+**LEARNING PARTNER** · 18 min · 🇺🇸 inglês · intermediário · 976 views
+
+Explica o que é orquestração de IA e como ela funciona num projeto real em C# que combina o Microsoft Semantic Kernel, um servidor MCP do SQL Server e modelos rodando no Ollama.
+
+**Por que assistir:** Exemplo concreto para desenvolvedores .NET ligarem LLMs a um banco de dados numa aplicação.
+
+Repositório relacionado: [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) · Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Oh My Pi: tutorial completo do agente de código](https://youtu.be/sYkp0KdgCzQ)
+**ZCODER** · 24 min · 🇺🇸 inglês · iniciante · 208 views
+
+Passo a passo de instalação e configuração do Oh My Pi (omp), com teste dos principais recursos do agente de código em tarefas reais.
+
+**Por que assistir:** Mostra o projeto do radar funcionando na prática antes de você decidir adotá-lo.
+
+Repositório relacionado: [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Agente Text-to-SQL pronto para produção com LangChain](https://youtu.be/yL16rbBMpYk)
+**Yash Patil** · 49 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Parte de um agente que transforma perguntas em SQL e só funciona na demonstração e mostra o que ele precisa para ir à produção: guardrails, aprovação humana no fluxo (HITL) e avaliações, usando LangChain.
+
+**Por que assistir:** Mostra os cuidados práticos para pôr em produção um agente com acesso a banco de dados.
+
+Repositório relacionado: [langchain-ai/langchain](https://github.com/langchain-ai/langchain) · Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Agentes de IA confiáveis: tolerância a falhas e recuperação](https://youtu.be/FjtrS3hzXh0)
+**IBM Technology** · 10/12/2026 · 🇺🇸 inglês · intermediário · 10 mil views
+
+Prachi Modi, da IBM, explica por que agentes em produção falham quando os sistemas ao redor quebram e apresenta tolerância a falhas, recuperação segura, isolamento de carga, observabilidade e alta disponibilidade, incluindo o escalonamento para um humano.
+
+**Por que assistir:** Dá o checklist de infraestrutura que separa um agente de demonstração de um agente que aguenta produção.
+
+Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [Primeiros passos com a janela de agentes do VS Code](https://youtu.be/_GnVs7SvYOA)
+**Visual Studio Code** · 10/12/2026 · 🇺🇸 inglês · iniciante · 2 mil views
+
+Mostra como rodar várias sessões de agentes em paralelo no VS Code, editar documentação no editor de Markdown, testar o app no navegador integrado e revisar as mudanças feitas pelos agentes.
+
+**Por que assistir:** Ensina a tocar várias tarefas com agentes ao mesmo tempo sem perder o controle do que entra no código.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Fábrica de software segura com IA, na visão da Sonar](https://youtu.be/c3Zw3I_aowU)
+**AI Engineer** · 10/12/2026 · 🇺🇸 inglês · intermediário · 18 mil views
+
+Andrew Finch, da Sonar, mostra que gerar mais código desloca o gargalo para a confiança e propõe quatro ciclos ligados: checagens no pull request, verificação depois do deploy, manutenção contínua e conhecimento compartilhado. Explica como revisão de código com IA e evidências orientam o merge e a automação de baixo risco.
+
+**Por que assistir:** Ajuda a decidir onde a IA pode seguir sozinha e onde o engenheiro continua responsável pelas mudanças arriscadas.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Honeytokens: chaves falsas para barrar agentes de código fora da linha](https://youtu.be/pswPMk4qqr4)
+**Cole Medin** · 10/12/2026 · 🇺🇸 inglês · intermediário · 13 mil views
+
+Cole Medin apresenta a técnica de plantar chaves falsas (honeytokens) que param o agente de código no momento em que ele toca nelas, mesmo depois de uma injeção de prompt, e mostra o hook para configurar isso.
+
+**Por que assistir:** É uma camada de segurança barata que complementa as guardrails do seu agente de código.
+
+Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
 
 ### [T3 Code em 25 minutos: da instalação ao primeiro PR](https://youtu.be/2KP_kolv7SQ)
 **Hal Shin** · 25 min · 🇺🇸 inglês · iniciante · 17 mil views
@@ -237,116 +347,6 @@ Cole Medin explica por que, a cada novo modelo, partes da configuração do Clau
 **Por que assistir:** Ajuda a manter a configuração do agente enxuta conforme os modelos evoluem, em vez de só acumular regras.
 
 Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [hax: um agente de código como ferramenta Unix leve](https://youtu.be/4mS7UvCFc6c)
-**Canonical Ubuntu** · 23 min · 🇺🇸 inglês · intermediário · 1 mil views
-
-Palestra do Ubuntu Summit 26.10 que apresenta o hax, agente de código pensado como uma ferramenta Unix simples, em contraste com agentes que chegam como plataformas com interface própria, plugins e protocolos específicos.
-
-**Por que assistir:** Traz outro jeito de desenhar agentes de código: pequenos e próximos das ferramentas do terminal.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Tutorial completo de Claude Code](https://youtu.be/FSyw1qc_4JQ)
-**Codesistency** · 46 min · 🇺🇸 inglês · iniciante · 22 mil views
-
-Tutorial de cerca de 46 minutos que apresenta o Claude Code e mostra como usá-lo para programar, com o código-fonte disponível.
-
-**Por que assistir:** Bom ponto de partida para quem vai começar a usar o Claude Code nos próprios projetos.
-
-Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Hugging Face e Gradio para iniciantes: apps de IA em Python](https://youtu.be/SgXsRUeIzxs)
-**Naresh i Technologies** · 31 min · 🇺🇸 inglês · iniciante · 1 mil views
-
-Tutorial que mostra como criar aplicações de IA em Python com a biblioteca Transformers, da Hugging Face, e interface em Gradio, sem treinar modelos do zero.
-
-**Por que assistir:** Caminho curto para transformar um modelo pronto numa aplicação com interface web.
-
-Repositório relacionado: [gradio-app/gradio](https://github.com/gradio-app/gradio) · Área: [Frontend](areas/frontend.md)
-
----
-
-### [Fluxo de design de produto feito com agentes, sem Figma](https://youtu.be/tfqlgoYVNS0)
-**Inès Mir** · 25 min · 🇺🇸 inglês · intermediário · 5 mil views
-
-Inès Mir, Principal Product Designer em uma big tech, mostra como o seu fluxo de design de produto passou a ser feito com agentes de IA no lugar do Figma.
-
-**Por que assistir:** Exemplo de como um designer trabalha com agentes no dia a dia, útil para aproximar design e código.
-
-Área: [Design e UI/UX](areas/design-e-ui-ux.md)
-
----
-
-### [Menos harness, agente melhor: Philipp Schmid compara quatro abordagens](https://youtu.be/AnUH-wLTizU)
-**AI Engineer** · 07/12/2026 · 🇺🇸 inglês · avançado · 2 mil views
-
-Philipp Schmid, do Google DeepMind, compara quatro harnesses em cerca de 350 tarefas de código, trabalho de conhecimento e terminal, e mostra como modelos mais fortes combinam o trabalho pelo Bash.
-
-**Por que assistir:** Ajuda a medir o custo de orquestração além da taxa de acerto e a revisar ferramentas e instruções a cada modelo novo.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Migrações com agentes usando regras do ast-grep e skills descartáveis](https://youtu.be/BLXKd0IUqM8)
-**AI Engineer** · 07/12/2026 · 🇺🇸 inglês · avançado · 8 mil views
-
-Justin Poehnelt mostra como usou regras de análise estática, listas de exceções que encolhem e skills temporárias para concluir uma migração para Effect, e compara regras, skills e linters em benchmarks.
-
-**Por que assistir:** Ensina a fazer o agente terminar a migração sem deixar dois jeitos incompatíveis de fazer a mesma coisa no código.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Antigravity 2.0 testado: as novidades do agente do Google num projeto](https://youtu.be/X3mhSd_97Ys)
-**Matheus Battisti - Hora de Codar** · 07/12/2026 · 🇧🇷 português · iniciante · 13 mil views
-
-Matheus Battisti testa num único projeto as 12 novidades do Antigravity redesenhado, como /grill-me, /browser, Orchestrator, /swarm, /run-workflow, MCP Apps e a importação do Claude Code.
-
-**Por que assistir:** Visão prática, em português, de como cada recurso novo da ferramenta se comporta num projeto.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Como montar um agente de código com o LangSmith Managed Agents](https://youtu.be/iMHmJ11AUNA)
-**LangChain** · 07/12/2026 · 🇺🇸 inglês · intermediário · 477 views
-
-Demonstra o Patch, agente feito com Managed Deep Agents que, ao ser marcado numa thread do Slack, abre um pull request no GitHub com a mudança; depois percorre o diretório do agente (agent.py e instructions.md) e as integrações com Slack e GitHub.
-
-**Por que assistir:** Exemplo enxuto de agente que transforma pedidos em PRs revisados por uma pessoa antes do deploy.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [DevSecOps para agentes de código: por que só escanear não basta](https://youtu.be/ueLPr_YjAnY)
-**IBM Technology** · 07/12/2026 · 🇺🇸 inglês · intermediário · 18 mil views
-
-Jeff Crume, da IBM, explica como o DevSecOps controla agentes de código com varredura, testes, controle de acesso, validação e aprovação humana, e como montar um pipeline para o desenvolvimento assistido por IA.
-
-**Por que assistir:** Mostra que a segurança precisa cobrir o que o agente pode fazer, e não só o código que ele gera.
-
-Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [Clipy: skill que deixa o Claude Code analisar gravações de tela](https://youtu.be/njPRcmuwZrA)
-**Better Stack** · 06/12/2026 · 🇺🇸 inglês · intermediário · 18 mil views
-
-Instala e testa o Clipy, skill do Claude Code que analisa gravações de tela, vídeos do YouTube e links do Loom com transcrição, timestamps, capturas de tela e dados de interação, usando FFmpeg e reconhecimento de fala local.
-
-**Por que assistir:** Mostra como entregar ao agente um bug gravado em vídeo e o que de fato acontece por trás dessa 'visão'.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
 
 ---
 

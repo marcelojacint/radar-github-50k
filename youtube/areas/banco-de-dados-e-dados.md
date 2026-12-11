@@ -1,6 +1,28 @@
 # 🎬 Banco de dados e dados
 
-9 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+11 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [LangExtract: extração de dados de documentos com IA](https://youtu.be/UY08tdt1a6o)
+**The Techzeen** · 16 min · 🇺🇸 inglês · iniciante · 343 views
+
+Apresenta o LangExtract, biblioteca open source do Google em Python para extrair dados estruturados de textos com ligação ao trecho de origem, e monta um app ao vivo com ela.
+
+**Por que assistir:** Útil para transformar documentos em dados que dá para conferir até o trecho original.
+
+Repositório relacionado: [google/langextract](https://github.com/google/langextract)
+
+---
+
+### [Agente Text-to-SQL pronto para produção com LangChain](https://youtu.be/yL16rbBMpYk)
+**Yash Patil** · 49 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Parte de um agente que transforma perguntas em SQL e só funciona na demonstração e mostra o que ele precisa para ir à produção: guardrails, aprovação humana no fluxo (HITL) e avaliações, usando LangChain.
+
+**Por que assistir:** Mostra os cuidados práticos para pôr em produção um agente com acesso a banco de dados.
+
+Repositório relacionado: [langchain-ai/langchain](https://github.com/langchain-ai/langchain)
+
+---
 
 ### [Testando os modelos Granite Docling V2 da IBM em 110 páginas](https://youtu.be/8YHbaulLXAM)
 **Sam Witteveen** · 08/12/2026 · 🇺🇸 inglês · intermediário · 7 mil views

@@ -1,6 +1,15 @@
 # 🎬 Segurança e cibersegurança
 
-8 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+9 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Honeytokens: chaves falsas para barrar agentes de código fora da linha](https://youtu.be/pswPMk4qqr4)
+**Cole Medin** · 10/12/2026 · 🇺🇸 inglês · intermediário · 13 mil views
+
+Cole Medin apresenta a técnica de plantar chaves falsas (honeytokens) que param o agente de código no momento em que ele toca nelas, mesmo depois de uma injeção de prompt, e mostra o hook para configurar isso.
+
+**Por que assistir:** É uma camada de segurança barata que complementa as guardrails do seu agente de código.
+
+---
 
 ### [Revisor de pull requests com Gemini Managed Agents, skills e MCP remoto](https://youtu.be/8y9S9nh60zQ)
 **AI Engineer** · 09/12/2026 · 🇺🇸 inglês · avançado · 4 mil views

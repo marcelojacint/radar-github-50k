@@ -275,6 +275,27 @@
   "url": "https://youtu.be/2dT6H0qyCk4",
   "views": 19245
  },
+ "2i6Ohb6QYgY": {
+  "area": "Frontend",
+  "canal": "siddhcut",
+  "canal_id": "UCMNV7ktfnNBVuRPxq67ZT-g",
+  "duracao_s": 421,
+  "entrada": "2026-12-11",
+  "fontes": [
+   "busca \"json-render generative UI\" (repo vercel-labs/json-render)"
+  ],
+  "id": "2i6Ohb6QYgY",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Introdução curta a UI generativa para quem constrói frontends com LLM.",
+  "publicado": null,
+  "repo": "thesysdev/openui",
+  "resumo": "Explica o OpenUI e o problema que ele ataca: assistentes que prendem respostas estruturadas em blocos de markdown ou que pedem ao LLM para gerar JSX de React cru.",
+  "titulo": "Why Raw AI Chatbots Are Dying (OpenUI Explained)",
+  "titulo_pt": "OpenUI: respostas de IA como interface em vez de texto",
+  "url": "https://youtu.be/2i6Ohb6QYgY",
+  "views": 2320
+ },
  "2qkPF8EAMgo": {
   "area": "Segurança e cibersegurança",
   "canal": "Chrome for Developers",
@@ -1075,6 +1096,28 @@
   "url": "https://youtu.be/FSyw1qc_4JQ",
   "views": 22464
  },
+ "FjtrS3hzXh0": {
+  "area": "DevOps e infraestrutura",
+  "canal": "IBM Technology",
+  "canal_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+  "duracao_s": null,
+  "entrada": "2026-12-11",
+  "fontes": [
+   "canal IBM Technology",
+   "busca \"ai agents in production\""
+  ],
+  "id": "FjtrS3hzXh0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Dá o checklist de infraestrutura que separa um agente de demonstração de um agente que aguenta produção.",
+  "publicado": "2026-12-10",
+  "repo": "",
+  "resumo": "Prachi Modi, da IBM, explica por que agentes em produção falham quando os sistemas ao redor quebram e apresenta tolerância a falhas, recuperação segura, isolamento de carga, observabilidade e alta disponibilidade, incluindo o escalonamento para um humano.",
+  "titulo": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
+  "titulo_pt": "Agentes de IA confiáveis: tolerância a falhas e recuperação",
+  "url": "https://youtu.be/FjtrS3hzXh0",
+  "views": 10441
+ },
  "FwcvrWEldKI": {
   "area": "Backend e APIs",
   "canal": "Better Stack",
@@ -1604,6 +1647,27 @@
   "url": "https://youtu.be/UOYDJbNErvY",
   "views": 1575
  },
+ "UY08tdt1a6o": {
+  "area": "Banco de dados e dados",
+  "canal": "The Techzeen",
+  "canal_id": "UCl-HgHmS4p2OuluyW6TqkLQ",
+  "duracao_s": 986,
+  "entrada": "2026-12-11",
+  "fontes": [
+   "busca \"Google LangExtract\" (repo google/langextract)"
+  ],
+  "id": "UY08tdt1a6o",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Útil para transformar documentos em dados que dá para conferir até o trecho original.",
+  "publicado": null,
+  "repo": "google/langextract",
+  "resumo": "Apresenta o LangExtract, biblioteca open source do Google em Python para extrair dados estruturados de textos com ligação ao trecho de origem, e monta um app ao vivo com ela.",
+  "titulo": "Extract Data from Documents with AI! Google LangExtract + Live App",
+  "titulo_pt": "LangExtract: extração de dados de documentos com IA",
+  "url": "https://youtu.be/UY08tdt1a6o",
+  "views": 343
+ },
  "UrqpEhTr8Ow": {
   "area": "Banco de dados e dados",
   "canal": "NeuralNine",
@@ -1882,6 +1946,27 @@
   "url": "https://youtu.be/ZvmDxJQebFo",
   "views": 968
  },
+ "_GnVs7SvYOA": {
+  "area": "Engenharia e produtividade",
+  "canal": "Visual Studio Code",
+  "canal_id": "UCs5Y5_7XK8HLDX0SLNwkd3w",
+  "duracao_s": null,
+  "entrada": "2026-12-11",
+  "fontes": [
+   "canal @code"
+  ],
+  "id": "_GnVs7SvYOA",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ensina a tocar várias tarefas com agentes ao mesmo tempo sem perder o controle do que entra no código.",
+  "publicado": "2026-12-10",
+  "repo": "",
+  "resumo": "Mostra como rodar várias sessões de agentes em paralelo no VS Code, editar documentação no editor de Markdown, testar o app no navegador integrado e revisar as mudanças feitas pelos agentes.",
+  "titulo": "Get started with the Agents window 🪟",
+  "titulo_pt": "Primeiros passos com a janela de agentes do VS Code",
+  "url": "https://youtu.be/_GnVs7SvYOA",
+  "views": 2379
+ },
  "_I07DBZNUNM": {
   "area": "Arquitetura de software",
   "canal": "Anton Putra",
@@ -1902,6 +1987,28 @@
   "titulo_pt": "Arquitetura de backend: de um servidor a agentes de IA",
   "url": "https://youtu.be/_I07DBZNUNM",
   "views": 9216
+ },
+ "_O1bOU3-whs": {
+  "area": "Arquitetura de software",
+  "canal": "Tech Excellence",
+  "canal_id": "UC905GJVaT_10oSdZq8sDoRg",
+  "duracao_s": 5716,
+  "entrada": "2026-12-11",
+  "fontes": [
+   "busca \"spec driven development ai\"",
+   "busca \"ai software architecture\""
+  ],
+  "id": "_O1bOU3-whs",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Traz um processo para manter requisitos e código alinhados ao trabalhar com agentes de código.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Simon Martinelli apresenta o AI Unified Process, uma abordagem de desenvolvimento guiado por especificação para impedir que specs e código se separem quando agentes escrevem código mais rápido do que a equipe consegue revisar.",
+  "titulo": "Spec-Driven Development with the AI Unified Process (Simon Martinelli)",
+  "titulo_pt": "Desenvolvimento guiado por especificação com o AI Unified Process",
+  "url": "https://youtu.be/_O1bOU3-whs",
+  "views": 1289
  },
  "_rUMZwo_bY0": {
   "area": "DevOps e infraestrutura",
@@ -2070,6 +2177,27 @@
   "titulo_pt": "O que mudou com os agentes de código: prática de programação agêntica, episódio 1",
   "url": "https://youtu.be/bALWYJ15OVM",
   "views": 7818
+ },
+ "c3Zw3I_aowU": {
+  "area": "Testes e QA",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-11",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "c3Zw3I_aowU",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a decidir onde a IA pode seguir sozinha e onde o engenheiro continua responsável pelas mudanças arriscadas.",
+  "publicado": "2026-12-10",
+  "repo": "",
+  "resumo": "Andrew Finch, da Sonar, mostra que gerar mais código desloca o gargalo para a confiança e propõe quatro ciclos ligados: checagens no pull request, verificação depois do deploy, manutenção contínua e conhecimento compartilhado. Explica como revisão de código com IA e evidências orientam o merge e a automação de baixo risco.",
+  "titulo": "Building a Safe Software Factory — Andrew Finch, Sonar",
+  "titulo_pt": "Fábrica de software segura com IA, na visão da Sonar",
+  "url": "https://youtu.be/c3Zw3I_aowU",
+  "views": 17698
  },
  "cSM0yWfrSYk": {
   "area": "Engenharia e produtividade",
@@ -2264,6 +2392,27 @@
   "titulo_pt": "Vibe coding ou agentic coding: qual usar?",
   "url": "https://youtu.be/h4tHDFCPmQE",
   "views": 543065
+ },
+ "h5m-LPqHQmc": {
+  "area": "Backend e APIs",
+  "canal": "LEARNING PARTNER",
+  "canal_id": "UCtLj4BjaQkltZ6NfLnmEigg",
+  "duracao_s": 1072,
+  "entrada": "2026-12-11",
+  "fontes": [
+   "busca \"semantic kernel .net\""
+  ],
+  "id": "h5m-LPqHQmc",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo concreto para desenvolvedores .NET ligarem LLMs a um banco de dados numa aplicação.",
+  "publicado": null,
+  "repo": "microsoft/semantic-kernel",
+  "resumo": "Explica o que é orquestração de IA e como ela funciona num projeto real em C# que combina o Microsoft Semantic Kernel, um servidor MCP do SQL Server e modelos rodando no Ollama.",
+  "titulo": "AI Orchestration Explained with Real Project | Semantic Kernel, SQL MCP & Ollama",
+  "titulo_pt": "Orquestração de IA em C# com Semantic Kernel, MCP do SQL Server e Ollama",
+  "url": "https://youtu.be/h5m-LPqHQmc",
+  "views": 976
  },
  "hAHdf8aN4Yw": {
   "area": "Backend e APIs",
@@ -2605,6 +2754,27 @@
   "url": "https://youtu.be/pQsPvq-UEGk",
   "views": 11030
  },
+ "pswPMk4qqr4": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Cole Medin",
+  "canal_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+  "duracao_s": null,
+  "entrada": "2026-12-11",
+  "fontes": [
+   "canal @ColeMedin"
+  ],
+  "id": "pswPMk4qqr4",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "É uma camada de segurança barata que complementa as guardrails do seu agente de código.",
+  "publicado": "2026-12-10",
+  "repo": "",
+  "resumo": "Cole Medin apresenta a técnica de plantar chaves falsas (honeytokens) que param o agente de código no momento em que ele toca nelas, mesmo depois de uma injeção de prompt, e mostra o hook para configurar isso.",
+  "titulo": "Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)",
+  "titulo_pt": "Honeytokens: chaves falsas para barrar agentes de código fora da linha",
+  "url": "https://youtu.be/pswPMk4qqr4",
+  "views": 12678
+ },
  "quH2_AX1wDs": {
   "area": "Engenharia e produtividade",
   "canal": "Matheus Battisti - Hora de Codar",
@@ -2688,6 +2858,27 @@
   "titulo_pt": "Um LLM em 3 GPUs com vLLM e balanceador de carga em Python",
   "url": "https://youtu.be/sW6OhnnqKzA",
   "views": 1711
+ },
+ "sYkp0KdgCzQ": {
+  "area": "Engenharia e produtividade",
+  "canal": "ZCODER",
+  "canal_id": "UCtWOxQvHJIxjp_29qxx2neQ",
+  "duracao_s": 1460,
+  "entrada": "2026-12-11",
+  "fontes": [
+   "busca \"oh-my-pi coding agent\" (repo can1357/oh-my-pi)"
+  ],
+  "id": "sYkp0KdgCzQ",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra o projeto do radar funcionando na prática antes de você decidir adotá-lo.",
+  "publicado": null,
+  "repo": "can1357/oh-my-pi",
+  "resumo": "Passo a passo de instalação e configuração do Oh My Pi (omp), com teste dos principais recursos do agente de código em tarefas reais.",
+  "titulo": "Oh My Pi Tutorial: Full Walkthrough, Features Tested",
+  "titulo_pt": "Oh My Pi: tutorial completo do agente de código",
+  "url": "https://youtu.be/sYkp0KdgCzQ",
+  "views": 208
  },
  "svGRZtwuUs4": {
   "area": "Segurança e cibersegurança",
@@ -2947,6 +3138,27 @@
   "titulo_pt": "Modelos gratuitos no OpenCode: um sistema inteiro sem pagar nada",
   "url": "https://youtu.be/xwVZkI4fp6o",
   "views": 364
+ },
+ "yL16rbBMpYk": {
+  "area": "Banco de dados e dados",
+  "canal": "Yash Patil",
+  "canal_id": "UCEstp6hID-bPTdAt3ONpP4g",
+  "duracao_s": 2943,
+  "entrada": "2026-12-11",
+  "fontes": [
+   "busca \"Langfuse tutorial\" (repo langfuse/langfuse)"
+  ],
+  "id": "yL16rbBMpYk",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra os cuidados práticos para pôr em produção um agente com acesso a banco de dados.",
+  "publicado": null,
+  "repo": "langchain-ai/langchain",
+  "resumo": "Parte de um agente que transforma perguntas em SQL e só funciona na demonstração e mostra o que ele precisa para ir à produção: guardrails, aprovação humana no fluxo (HITL) e avaliações, usando LangChain.",
+  "titulo": "Build a Production-Ready Text-to-SQL Agent with LangChain | Guardrails, HITL & Evals",
+  "titulo_pt": "Agente Text-to-SQL pronto para produção com LangChain",
+  "url": "https://youtu.be/yL16rbBMpYk",
+  "views": 2242
  },
  "zGwX09sGVK8": {
   "area": "Backend e APIs",

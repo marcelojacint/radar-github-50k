@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-14 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+15 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Fábrica de software segura com IA, na visão da Sonar](https://youtu.be/c3Zw3I_aowU)
+**AI Engineer** · 10/12/2026 · 🇺🇸 inglês · intermediário · 18 mil views
+
+Andrew Finch, da Sonar, mostra que gerar mais código desloca o gargalo para a confiança e propõe quatro ciclos ligados: checagens no pull request, verificação depois do deploy, manutenção contínua e conhecimento compartilhado. Explica como revisão de código com IA e evidências orientam o merge e a automação de baixo risco.
+
+**Por que assistir:** Ajuda a decidir onde a IA pode seguir sozinha e onde o engenheiro continua responsável pelas mudanças arriscadas.
+
+---
 
 ### [Agentes de teste do Playwright: Planner, Generator e Healer](https://youtu.be/D854IUBia40)
 **Ganesh Manoharan** · 18 min · 🇺🇸 inglês · intermediário · 100 views

@@ -1,6 +1,26 @@
 # 🎬 Engenharia e produtividade
 
-51 vídeo(s) · atualizado em 10/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+53 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Oh My Pi: tutorial completo do agente de código](https://youtu.be/sYkp0KdgCzQ)
+**ZCODER** · 24 min · 🇺🇸 inglês · iniciante · 208 views
+
+Passo a passo de instalação e configuração do Oh My Pi (omp), com teste dos principais recursos do agente de código em tarefas reais.
+
+**Por que assistir:** Mostra o projeto do radar funcionando na prática antes de você decidir adotá-lo.
+
+Repositório relacionado: [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
+
+---
+
+### [Primeiros passos com a janela de agentes do VS Code](https://youtu.be/_GnVs7SvYOA)
+**Visual Studio Code** · 10/12/2026 · 🇺🇸 inglês · iniciante · 2 mil views
+
+Mostra como rodar várias sessões de agentes em paralelo no VS Code, editar documentação no editor de Markdown, testar o app no navegador integrado e revisar as mudanças feitas pelos agentes.
+
+**Por que assistir:** Ensina a tocar várias tarefas com agentes ao mesmo tempo sem perder o controle do que entra no código.
+
+---
 
 ### [T3 Code em 25 minutos: da instalação ao primeiro PR](https://youtu.be/2KP_kolv7SQ)
 **Hal Shin** · 25 min · 🇺🇸 inglês · iniciante · 17 mil views
