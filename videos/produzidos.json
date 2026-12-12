@@ -432,5 +432,19 @@
   "stats_em": "2026-12-12",
   "short_views": 13,
   "short_curtidas": 0
+ },
+ "ollama/ollama": {
+  "episodio": 16,
+  "repo": "ollama/ollama",
+  "arquivo": "videos/roteiros/016-ollama.json",
+  "status": "roteiro",
+  "data": "2026-12-12",
+  "titulo": "A IA que roda no SEU PC, sem internet e sem mensalidade | Ollama",
+  "abertura": "Para onde vão os dados que você cola na IA?",
+  "capa": {
+   "linha1": "Rode IA sem internet",
+   "linha2": "Seus dados ficam com você"
+  },
+  "short_titulo": "Sua IA funcionando até no modo AVIÃO? O Ollama roda o modelo no seu PC"
  }
 }

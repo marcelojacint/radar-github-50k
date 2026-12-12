@@ -1,0 +1,399 @@
+{
+ "repo": "ollama/ollama",
+ "titulo_youtube": "A IA que roda no SEU PC, sem internet e sem mensalidade | Ollama",
+ "descricao_youtube": "Já colou um contrato ou uma planilha no ChatGPT e ficou na dúvida sobre para onde foram esses dados? O Ollama, com cerca de 190 mil estrelas no GitHub, roda modelos de inteligência artificial abertos, como Gemma, Qwen e DeepSeek, direto no seu computador, até sem internet. Você vê como ele funciona, como começar, como ligar no Claude Code e o cuidado de segurança com a IA local que quase ninguém comenta.",
+ "tags": [
+  "Ollama",
+  "IA local",
+  "inteligência artificial",
+  "rodar IA no computador",
+  "IA offline",
+  "Claude Code",
+  "ChatGPT",
+  "modelos abertos",
+  "LLM",
+  "privacidade",
+  "Gemma",
+  "DeepSeek"
+ ],
+ "capa": {
+  "linha1": "Rode IA sem internet",
+  "linha2": "Seus dados ficam com você"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Para onde vão os dados que você cola na IA?",
+   "subtitulo": "O Ollama roda modelos de IA no seu computador, até sem internet",
+   "falas": [
+    {
+     "texto": "Você colou um contrato ou uma planilha da empresa no ChatGPT e depois bateu a dúvida: para onde foram esses dados?",
+     "falado": "Você colou um contrato ou uma planilha da empresa no Chat G P T e depois bateu a dúvida: para onde foram esses dados?",
+     "mostra": null
+    },
+    {
+     "texto": "O Ollama resolve isso de um jeito simples: ele roda a IA dentro do seu próprio computador.",
+     "falado": "O Olâma resolve isso de um jeito simples: ele roda a I A dentro do seu próprio computador.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele é o número 16 entre os repositórios de IA mais estrelados do GitHub, com cerca de 190 mil estrelas.",
+     "falado": "Ele é o número 16 entre os repositórios de I A mais estrelados do GitHub, com cerca de 190 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver como começar com um comando e como ligar ele no Claude Code. E no final, o cuidado de segurança que quase ninguém comenta.",
+     "falado": "Você vai ver como começar com um comando e como ligar ele no Cláude Côud. E no final, o cuidado de segurança que quase ninguém comenta.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Primeiro: o que é um modelo de IA",
+   "itens": [
+    "Modelo: o cérebro da IA, um arquivo grande que gera as respostas",
+    "Modelos abertos podem ser baixados: Gemma, Qwen, DeepSeek, gpt-oss",
+    "O Ollama baixa, guarda e roda esses modelos para você",
+    "Depois do download, a conversa acontece sem internet"
+   ],
+   "falas": [
+    {
+     "texto": "O modelo é o cérebro da IA: um arquivo grande, treinado com muito texto, que gera as respostas.",
+     "falado": "O modelo é o cérebro da I A: um arquivo grande, treinado com muito texto, que gera as respostas.",
+     "mostra": 0
+    },
+    {
+     "texto": "O ChatGPT e o Claude usam modelos que ficam nos servidores das empresas. Mas existem modelos abertos, que qualquer um pode baixar, como Gemma, Qwen e DeepSeek.",
+     "falado": "O Chat G P T e o Cláude usam modelos que ficam nos servidores das empresas. Mas existem modelos abertos, que qualquer um pode baixar, como Gêma, Kuén e Dípsik.",
+     "mostra": 1
+    },
+    {
+     "texto": "O Ollama é o programa que baixa, guarda e roda esses modelos. Pensa num tocador de música, só que para modelos de IA.",
+     "falado": "O Olâma é o programa que baixa, guarda e roda esses modelos. Pensa num tocador de música, só que para modelos de I A.",
+     "mostra": 2
+    },
+    {
+     "texto": "Com o modelo baixado, você conversa sem internet, e o que escreve fica na sua máquina.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "IA na nuvem ou no seu computador",
+   "esquerda": {
+    "titulo": "IA na nuvem",
+    "itens": [
+     "Roda nos servidores da empresa",
+     "Seu texto viaja pela internet",
+     "Plano mensal ou pagamento por uso",
+     "Em geral, os modelos mais fortes"
+    ]
+   },
+   "direita": {
+    "titulo": "IA local com o Ollama",
+    "itens": [
+     "Roda no seu computador",
+     "Funciona sem internet depois do download",
+     "Sem custo por mensagem",
+     "Depende da memória da sua máquina"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Na nuvem, a IA roda nos servidores da empresa, e o seu texto viaja até lá.",
+     "falado": "Na nuvem, a I A roda nos servidores da empresa, e o seu texto viaja até lá.",
+     "mostra": 1
+    },
+    {
+     "texto": "Você paga plano mensal ou por uso, mas leva, em geral, os modelos mais fortes.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Com o Ollama, o modelo roda no seu computador e funciona sem internet depois do download.",
+     "falado": "Com o Olâma, o modelo roda no seu computador e funciona sem internet depois do download.",
+     "mostra": 5
+    },
+    {
+     "texto": "Não tem custo por mensagem. O limite é a sua máquina: quanto maior o modelo, mais memória ele pede.",
+     "falado": "",
+     "mostra": 7
+    },
+    {
+     "texto": "Se você curte achados assim, se inscreve: todo dia tem um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Na prática: do zero à primeira conversa",
+   "linhas": [
+    "# instalar no macOS ou no Linux",
+    "$ curl -fsSL https://ollama.com/install.sh | sh",
+    "# no Windows, pelo PowerShell",
+    "$ irm https://ollama.com/install.ps1 | iex",
+    "# baixar um modelo e conversar com ele",
+    "$ ollama run gemma4",
+    "# menu de modelos e integrações",
+    "$ ollama"
+   ],
+   "falas": [
+    {
+     "texto": "No Mac ou no Linux, é um comando só no terminal, a janela onde você digita comandos. Também tem instalador no site.",
+     "falado": "No Mék ou no Línux, é um comando só no terminal, a janela onde você digita comandos. Também tem instalador no site.",
+     "mostra": 1
+    },
+    {
+     "texto": "No Windows, o comando é este aqui, no PowerShell. Ou baixe o instalador em ollama.com.",
+     "falado": "No Uíndous, o comando é este aqui, no Páuer Xél. Ou baixe o instalador em olâma ponto com.",
+     "mostra": 3
+    },
+    {
+     "texto": "Depois, ollama run gemma4 baixa o Gemma 4, modelo aberto do Google, e já abre a conversa.",
+     "falado": "Depois, olâma rân gêma quatro baixa o Gêma quatro, modelo aberto do Gúgol, e já abre a conversa.",
+     "mostra": 5
+    },
+    {
+     "texto": "E se você digitar só ollama, aparece um menu para escolher um modelo ou ligar o Ollama a outros programas.",
+     "falado": "E se você digitar só olâma, aparece um menu para escolher um modelo ou ligar o Olâma a outros programas.",
+     "mostra": 7
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Ele conversa com outros programas",
+   "itens": [
+    "API local: outros programas pedem respostas na porta 11434",
+    "Bibliotecas oficiais para Python e JavaScript",
+    "ollama launch claude abre o Claude Code com esses modelos",
+    "Também liga em Codex, Copilot CLI, OpenCode e outros",
+    "Dezenas de apps da comunidade, como o Open WebUI"
+   ],
+   "falas": [
+    {
+     "texto": "O Ollama também tem uma API, um balcão de atendimento: outros programas fazem o pedido e recebem a resposta do modelo.",
+     "falado": "O Olâma também tem uma A P I, um balcão de atendimento: outros programas fazem o pedido e recebem a resposta do modelo.",
+     "mostra": 0
+    },
+    {
+     "texto": "Esse balcão fica no seu próprio computador, na porta 11434, e tem bibliotecas oficiais para Python e JavaScript.",
+     "falado": "Esse balcão fica no seu próprio computador, na porta um um quatro três quatro, e tem bibliotecas oficiais para Páiton e Djava Iscript.",
+     "mostra": 1
+    },
+    {
+     "texto": "Usa o Claude Code? O comando ollama launch claude abre ele com os modelos do Ollama, locais ou na nuvem, no lugar dos da Anthropic.",
+     "falado": "Usa o Cláude Côud? O comando olâma lóntch cláude abre ele com os modelos do Olâma, locais ou na nuvem, no lugar dos da Ântropic.",
+     "mostra": 2
+    },
+    {
+     "texto": "O mesmo vale para Codex, Copilot CLI, OpenCode e outros.",
+     "falado": "O mesmo vale para Códex, Copáilot C L I, Ópen Côud e outros.",
+     "mostra": 3
+    },
+    {
+     "texto": "E dezenas de apps da comunidade, como o Open WebUI, dão aos seus modelos uma tela tipo ChatGPT.",
+     "falado": "E dezenas de apps da comunidade, como o Ópen Uéb U I, dão aos seus modelos uma tela tipo Chat G P T.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Antes de instalar: os cuidados",
+   "itens": [
+    "Precisa de memória: o modelo do guia oficial baixa uns 7 GB",
+    "Modelos pequenos costumam errar mais que os grandes da nuvem",
+    "Os modelos de nuvem do Ollama rodam nos servidores dele",
+    "Cada modelo tem a sua licença; a do Ollama é MIT"
+   ],
+   "falas": [
+    {
+     "texto": "Primeiro, a máquina. Para o modelo de exemplo, um download de uns 7 GB, o guia oficial sugere 8 GB de memória de vídeo. Com menos, fica mais lento.",
+     "falado": "Primeiro, a máquina. Para o modelo de exemplo, um download de uns sete gigas, o guia oficial sugere oito gigas de memória de vídeo. Com menos, fica mais lento.",
+     "mostra": 0
+    },
+    {
+     "texto": "Segundo, a qualidade: modelos pequenos, que cabem num notebook, costumam errar mais que os grandes da nuvem.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Terceiro, o Ollama também tem modelos na nuvem, que rodam nos servidores dele: aí o seu texto sai da máquina. Se quiser só local, dá para desligar essa parte.",
+     "falado": "Terceiro, o Olâma também tem modelos na nuvem, que rodam nos servidores dele: aí o seu texto sai da máquina. Se quiser só local, dá para desligar essa parte.",
+     "mostra": 2
+    },
+    {
+     "texto": "E cada modelo tem a sua licença. O Ollama é MIT, mas confira a do modelo antes de usar num produto.",
+     "falado": "E cada modelo tem a sua licença. O Olâma é ême i tê, mas confira a do modelo antes de usar num produto.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O cuidado que quase ninguém comenta",
+   "texto": "A API local não vem com senha. Abriu a porta 11434 para a rede? Quem chegar até ela usa a sua máquina.",
+   "falas": [
+    {
+     "texto": "Agora, o cuidado que eu prometi. Por padrão, o Ollama só atende o seu próprio computador, e isso é ótimo.",
+     "falado": "Agora, o cuidado que eu prometi. Por padrão, o Olâma só atende o seu próprio computador, e isso é ótimo.",
+     "mostra": null
+    },
+    {
+     "texto": "Mas tem gente que muda uma configuração para acessar de outro lugar, e a API local não vem com senha.",
+     "falado": "Mas tem gente que muda uma configuração para acessar de outro lugar, e a A P I local não vem com senha.",
+     "mostra": null
+    },
+    {
+     "texto": "Aí qualquer um que alcançar esse endereço pode usar a sua máquina e mexer nos seus modelos.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Se precisar de acesso de fora, coloque uma proteção na frente, como uma VPN. Nunca deixe aberto direto na internet.",
+     "falado": "Se precisar de acesso de fora, coloque uma proteção na frente, como uma vê pê ene. Nunca deixe aberto direto na internet.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do Ollama",
+   "falas": [
+    {
+     "texto": "Na ficha: o Ollama é escrito em Go, tem licença MIT e nasceu em 2023.",
+     "falado": "Na ficha: o Olâma é escrito em Gôu, tem licença ême i tê e nasceu em 2023.",
+     "mostra": null
+    },
+    {
+     "texto": "São quase 20 mil forks, cópias para estudar ou modificar, e teve commit ontem: projeto muito ativo.",
+     "falado": "São quase 20 mil fórks, cópias para estudar ou modificar, e teve cômit ontem: projeto muito ativo.",
+     "mostra": null
+    },
+    {
+     "texto": "Por baixo, ele usa o llama.cpp, projeto famoso por rodar modelos em computadores comuns.",
+     "falado": "Por baixo, ele usa o lhama cê pê pê, projeto famoso por rodar modelos em computadores comuns.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Ollama roda modelos de IA abertos no seu computador",
+    "Um comando instala, outro já abre a conversa",
+    "API local e integração com o Claude Code e outros",
+    "Cuidados: memória, qualidade, nuvem e porta aberta"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Ollama roda modelos de IA abertos no seu próprio computador.",
+     "falado": "Resumindo: o Olâma roda modelos de I A abertos no seu próprio computador.",
+     "mostra": 0
+    },
+    {
+     "texto": "Um comando instala, outro já abre a conversa.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Ele tem API local e liga no Claude Code e em vários outros programas.",
+     "falado": "Ele tem A P I local e liga no Cláude Côud e em vários outros programas.",
+     "mostra": 2
+    },
+    {
+     "texto": "Só fique de olho na memória, nos modelos de nuvem e na porta aberta.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E você, que tarefa daria para uma IA rodando no seu computador? Me conta nos comentários.",
+     "falado": "E você, que tarefa daria para uma I A rodando no seu computador? Me conta nos comentários.",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã é a vez do AutoGPT, o projeto que fez muita gente conhecer os agentes de IA, as IAs que fazem tarefas sozinhas. Até lá!",
+     "falado": "Amanhã é a vez do Ôuto G P T, o projeto que fez muita gente conhecer os agentes de I A, as I As que fazem tarefas sozinhas. Até lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Sua IA funcionando até no modo AVIÃO? O Ollama roda o modelo no seu PC",
+  "gancho": "IA funcionando em modo avião",
+  "itens": [
+   "Baixa o modelo uma vez",
+   "$ ollama run gemma4",
+   "Nada sai da sua máquina"
+  ],
+  "falas": [
+   {
+    "texto": "Sua IA funcionando até no modo avião? Dá, sim.",
+    "falado": "Sua I A funcionando até no modo avião? Dá, sim.",
+    "mostra": null
+   },
+   {
+    "texto": "O Ollama, com 190 mil estrelas no GitHub, baixa um modelo de IA aberto para o seu computador. Depois disso, a conversa acontece sem internet.",
+    "falado": "O Olâma, com 190 mil estrelas no GitHub, baixa um modelo de I A aberto para o seu computador. Depois disso, a conversa acontece sem internet.",
+    "mostra": null
+   },
+   {
+    "texto": "Você digita ollama run e o nome do modelo, e já começa a conversar ali no terminal.",
+    "falado": "Você digita olâma rân e o nome do modelo, e já começa a conversar ali no terminal.",
+    "mostra": null
+   },
+   {
+    "texto": "Com um modelo local, nada do que você escreve sai da sua máquina. Só precisa de memória: os modelos ocupam vários gigas.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo está no canal. Segue lá, porque todo dia sai um repositório novo do ranking de IA do GitHub.",
+    "falado": "O vídeo completo está no canal. Segue lá, porque todo dia sai um repositório novo do ranking de I A do GitHub.",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 16,
+ "rank": 16,
+ "total_fila": 380,
+ "dados": {
+  "nome": "ollama/ollama",
+  "descricao": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+  "estrelas": 189914,
+  "forks": 19523,
+  "linguagem": "Go",
+  "licenca": "MIT",
+  "topicos": [
+   "deepseek",
+   "gemma",
+   "glm",
+   "go",
+   "golang",
+   "gpt-oss",
+   "llama",
+   "llm",
+   "llms",
+   "minimax",
+   "mistral",
+   "muse",
+   "ollama",
+   "qwen"
+  ],
+  "homepage": "https://ollama.com",
+  "criado_em": "2023-06-26",
+  "ultimo_push": "2026-12-11",
+  "url": "https://github.com/ollama/ollama"
+ },
+ "proximo": "Significant-Gravitas/AutoGPT",
+ "gerado_em": "2026-12-12",
+ "palavras": 723
+}
