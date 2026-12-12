@@ -1,14 +1,14 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 11/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 12/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [golang/go](https://github.com/golang/go) | 139,5 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,6 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
-| [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,1 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
-| [denoland/deno](https://github.com/denoland/deno) | 109,2 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
-| [python/cpython](https://github.com/python/cpython) | 78 mil | Python | A linguagem de programação Python (CPython). |
+| [golang/go](https://github.com/golang/go) | 139,4 mil | Go | A linguagem de programação Go. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,5 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
+| [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
+| [python/cpython](https://github.com/python/cpython) | 77,9 mil | Python | A linguagem de programação Python (CPython). |
 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,7 mil | Swift | A linguagem de programação Swift. |
 | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 67,2 mil | Python | Coleção de acessos a modelos de linguagem sem custo, por meio de provedores de terceiros. |
 | [FuelLabs/sway](https://github.com/FuelLabs/sway) | 61,3 mil | Rust | Linguagem para escrever contratos inteligentes confiáveis e eficientes. |
@@ -17,14 +17,14 @@ Atualizado em 11/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [charlax/professional-programming](https://github.com/charlax/professional-programming) | 51,7 mil | Python | Coleção de recursos de aprendizado para engenheiros de software curiosos. |
 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49,3 mil | Julia | A linguagem de programação Julia, voltada a computação numérica de alto desempenho. |
 | [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava) | 48,1 mil | Java | Extensões reativas para a JVM: biblioteca para programas assíncronos baseados em eventos com sequências observáveis. |
-| [ziglang/zig](https://github.com/ziglang/zig) | 43,6 mil | Zig | A linguagem Zig; o repositório principal migrou para o Codeberg. |
+| [ziglang/zig](https://github.com/ziglang/zig) | 43,5 mil | Zig | A linguagem Zig; o repositório principal migrou para o Codeberg. |
 | [php/php-src](https://github.com/php/php-src) | 41,9 mil | C | O interpretador da linguagem PHP. |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | 41,8 mil | LLVM | Coleção de tecnologias modulares de compiladores e toolchain (LLVM). |
 | [vlang/v](https://github.com/vlang/v) | 38,2 mil | V | Linguagem compilada simples, rápida e segura para software de fácil manutenção. |
 | [raysan5/raylib](https://github.com/raysan5/raylib) | 36 mil | C | Biblioteca simples e fácil para programar videogames em C. |
 | [nothings/stb](https://github.com/nothings/stb) | 35,2 mil | C | Bibliotecas de arquivo único e domínio público para C/C++. |
-| [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 34 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
 | [carbon-language/carbon-lang](https://github.com/carbon-language/carbon-lang) | 34 mil | C++ | Repositório principal da linguagem experimental Carbon. |
+| [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 34 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
 | [meta/folly](https://github.com/meta/folly) | 30,6 mil | C++ | Biblioteca C++ open source desenvolvida e usada pelo Facebook. |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | 30,2 mil | Java | Conjunto de utilitários para Java. |
 | [gabime/spdlog](https://github.com/gabime/spdlog) | 30 mil | C++ | Biblioteca de logging rápida para C++. |
@@ -35,7 +35,7 @@ Atualizado em 11/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [libuv/libuv](https://github.com/libuv/libuv) | 27,4 mil | C | Biblioteca multiplataforma de E/S assíncrona. |
 | [jashkenas/underscore](https://github.com/jashkenas/underscore) | 27,3 mil | JavaScript | Cinto de utilidades para JavaScript. |
 | [ai/nanoid](https://github.com/ai/nanoid) | 27,1 mil | JavaScript | Gerador minúsculo, seguro e amigável a URLs de IDs únicos para JavaScript. |
-| [elixir-lang/elixir](https://github.com/elixir-lang/elixir) | 26,9 mil | Elixir | Linguagem de programação Elixir. |
+| [elixir-lang/elixir](https://github.com/elixir-lang/elixir) | 26,8 mil | Elixir | Linguagem de programação Elixir. |
 | [google/flatbuffers](https://github.com/google/flatbuffers) | 26,7 mil | C++ | Biblioteca de serialização eficiente em memória. |
 | [bendlang/bend](https://github.com/bendlang/bend) | 26,3 mil | TypeScript | Bend 2: linguagem rápida que bloqueia erros de IA por meio de provas formais. |
 | [fmtlib/fmt](https://github.com/fmtlib/fmt) | 26,1 mil | C++ | Biblioteca moderna de formatação de texto para C++. |
@@ -48,10 +48,10 @@ Atualizado em 11/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [RustPython/RustPython](https://github.com/RustPython/RustPython) | 22,5 mil | Rust | RustPython: interpretador Python escrito em Rust. |
 | [micropython/micropython](https://github.com/micropython/micropython) | 22,3 mil | C | MicroPython: implementação enxuta do Python para microcontroladores. |
 | [meta/flow](https://github.com/meta/flow) | 22,3 mil | Rust | Flow (Meta): adiciona tipagem estática ao JavaScript. |
-| [gleam-lang/gleam](https://github.com/gleam-lang/gleam) | 22,2 mil | Rust | Gleam: linguagem amigável e com tipagem segura para sistemas escaláveis. |
+| [gleam-lang/gleam](https://github.com/gleam-lang/gleam) | 22,1 mil | Rust | Gleam: linguagem amigável e com tipagem segura para sistemas escaláveis. |
 | [dotnet/core](https://github.com/dotnet/core) | 22,1 mil | PowerShell | Notícias, anúncios e notas de versão do .NET. |
 | [oracle/graal](https://github.com/oracle/graal) | 21,8 mil | Java | GraalVM: compila aplicações Java em executáveis nativos que iniciam na hora e usam menos recursos. |
-| [jart/cosmopolitan](https://github.com/jart/cosmopolitan) | 21,5 mil | C | Cosmopolitan: biblioteca C para compilar uma vez e rodar em qualquer sistema. |
+| [jart/cosmopolitan](https://github.com/jart/cosmopolitan) | 21,6 mil | C | Cosmopolitan: biblioteca C para compilar uma vez e rodar em qualquer sistema. |
 | [samber/lo](https://github.com/samber/lo) | 21,5 mil | Go | lo: biblioteca de utilitários no estilo Lodash para Go, baseada em generics. |
 | [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | 21,3 mil | Rust | Wasmer: sandboxes rápidas e leves baseadas em WebAssembly para apps e agentes de IA. |
 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,8 mil | C# | Roslyn: compilador .NET para C# e Visual Basic com APIs de análise de código. |

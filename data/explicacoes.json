@@ -26363,6 +26363,33 @@
   "segmentos": [],
   "traduzido": true
  },
+ "855528273": {
+  "categoria": "Agentes de código",
+  "foco": true,
+  "gerado_em": "2026-12-12",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "A equipe chegou a anunciar pausa no desenvolvimento do IDE em 2025; confira a atividade recente e as releases antes de adotar como editor principal.",
+  "por_que_importa": "Permite usar IA no editor com qualquer provedor (OpenAI, Claude, Gemini) ou com modelos locais via Ollama, mandando as requisições direto ao modelo sem passar por um servidor intermediário. Vale para quem quer a experiência de um IDE com IA sem prender o código a um serviço fechado.",
+  "resumo": "Void é um editor de código open source, fork do VS Code, pensado como alternativa ao Cursor: traz agente de código, chat, autocompletar e edição com IA direto no editor.",
+  "segmentos": [
+   {
+    "como_usar": "Usar o modo agente para editar vários arquivos, refatorar e gerar código a partir de instruções, revisando as mudanças antes de aceitar.",
+    "relevancia": "alta",
+    "segmento": "Engenharia e produtividade"
+   },
+   {
+    "como_usar": "Pedir componentes e ajustes de interface no próprio editor, aproveitando as extensões do VS Code que o time já usa.",
+    "relevancia": "média",
+    "segmento": "Frontend"
+   },
+   {
+    "como_usar": "Rodar o assistente com modelos locais quando o código não pode sair da máquina ou da rede da empresa.",
+    "relevancia": "média",
+    "segmento": "Segurança e cibersegurança"
+   }
+  ],
+  "versao": 2
+ },
  "8575137": {
   "categoria": "Outros",
   "categoria_geral": "Mobile e Desktop",
