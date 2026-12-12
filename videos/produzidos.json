@@ -437,7 +437,7 @@
   "episodio": 16,
   "repo": "ollama/ollama",
   "arquivo": "videos/roteiros/016-ollama.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-12",
   "titulo": "A IA que roda no SEU PC, sem internet e sem mensalidade | Ollama",
   "abertura": "Para onde vão os dados que você cola na IA?",
@@ -445,6 +445,19 @@
    "linha1": "Rode IA sem internet",
    "linha2": "Seus dados ficam com você"
   },
-  "short_titulo": "Sua IA funcionando até no modo AVIÃO? O Ollama roda o modelo no seu PC"
+  "short_titulo": "Sua IA funcionando até no modo AVIÃO? O Ollama roda o modelo no seu PC #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-016",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/23",
+  "duracao": 275.1,
+  "renderizado_em": "2026-12-12",
+  "short_pronto": true,
+  "youtube_id": "3yGgh0TL7Vs",
+  "youtube": "https://youtu.be/3yGgh0TL7Vs",
+  "agendado_para": "2026-12-12T06:00:00-03:00",
+  "postado_em": "2026-12-12",
+  "capa_ok": true,
+  "short_youtube_id": "zQWOWe0o3ao",
+  "short_youtube": "https://youtube.com/shorts/zQWOWe0o3ao",
+  "short_agendado_para": "2026-12-12T18:00:00-03:00"
  }
 }
