@@ -108,6 +108,10 @@
    "busca": "hallmark design skill",
    "desde": "2026-12-03"
   },
+  "OpenBMB/ChatDev": {
+   "busca": "ChatDev multi agent",
+   "desde": "2026-12-12"
+  },
   "OpenHands/OpenHands": {
    "busca": "openhands ai agent",
    "desde": "2026-11-30"
@@ -124,6 +128,10 @@
    "busca": "PostHog tutorial",
    "desde": "2026-12-08"
   },
+  "Pythagora-io/gpt-pilot": {
+   "busca": "GPT Pilot Pythagora",
+   "desde": "2026-12-12"
+  },
   "QuantumNous/new-api": {
    "busca": "new-api QuantumNous gateway",
    "desde": "2026-12-07"
@@ -135,6 +143,10 @@
   "Significant-Gravitas/AutoGPT": {
    "busca": "autogpt platform tutorial",
    "desde": "2026-11-28"
+  },
+  "TabbyML/tabby": {
+   "busca": "TabbyML self-hosted coding",
+   "desde": "2026-12-12"
   },
   "Tencent/WeKnora": {
    "busca": "WeKnora RAG",
@@ -159,6 +171,10 @@
   "Yeachan-Heo/oh-my-claudecode": {
    "busca": "oh my claudecode",
    "desde": "2026-12-08"
+  },
+  "Yeachan-Heo/oh-my-codex": {
+   "busca": "oh my codex",
+   "desde": "2026-12-12"
   },
   "aaif-goose/goose": {
    "busca": "goose ai agent",
@@ -296,6 +312,10 @@
    "busca": "datalab marker pdf markdown",
    "desde": "2026-12-09"
   },
+  "davila7/claude-code-templates": {
+   "busca": "claude code templates",
+   "desde": "2026-12-12"
+  },
   "deepseek-ai/deepseek-harness": {
    "busca": "deepseek harness",
    "desde": "2026-11-27"
@@ -336,6 +356,10 @@
    "busca": "gstack garry tan",
    "desde": "2026-11-29"
   },
+  "getzep/graphiti": {
+   "busca": "Zep Graphiti knowledge graph",
+   "desde": "2026-12-12"
+  },
   "ggml-org/llama.cpp": {
    "busca": "llama.cpp tutorial",
    "desde": "2026-11-29"
@@ -343,6 +367,10 @@
   "github/awesome-copilot": {
    "busca": "awesome copilot github",
    "desde": "2026-12-08"
+  },
+  "github/github-mcp-server": {
+   "busca": "GitHub MCP server",
+   "desde": "2026-12-12"
   },
   "github/spec-kit": {
    "busca": "github spec kit",
@@ -379,6 +407,10 @@
   "huggingface/agents-course": {
    "busca": "hugging face agents course",
    "desde": "2026-12-11"
+  },
+  "iOfficeAI/AionUi": {
+   "busca": "AionUi Claude Code",
+   "desde": "2026-12-12"
   },
   "ifixai-ai/iFixAi": {
    "busca": "ifixai agent audit",
@@ -528,9 +560,17 @@
    "busca": "superpowers claude code",
    "desde": "2026-11-27"
   },
+  "ocrmypdf/OCRmyPDF": {
+   "busca": "OCRmyPDF tutorial",
+   "desde": "2026-12-12"
+  },
   "ollama/ollama": {
    "busca": "ollama local llm",
    "desde": "2026-11-28"
+  },
+  "onyx-dot-app/onyx": {
+   "busca": "Onyx AI enterprise search",
+   "desde": "2026-12-12"
   },
   "oobabooga/textgen": {
    "busca": "oobabooga webui",
@@ -652,6 +692,14 @@
    "busca": "OpenHuman agent harness",
    "desde": "2026-12-08"
   },
+  "topoteretes/cognee": {
+   "busca": "cognee AI memory",
+   "desde": "2026-12-12"
+  },
+  "trycua/cua": {
+   "busca": "trycua cua agent",
+   "desde": "2026-12-12"
+  },
   "tt-a1i/archify": {
    "busca": "archify claude code",
    "desde": "2026-11-30"
@@ -763,6 +811,9 @@
   "VoltAgent/awesome-agent-skills",
   "songquanpeng/one-api",
   "huggingface/pytorch-image-models",
-  "jax-ml/jax"
+  "jax-ml/jax",
+  "huggingface/diffusers",
+  "explosion/spaCy",
+  "lutzroeder/netron"
  ]
 }

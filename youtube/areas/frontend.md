@@ -1,6 +1,6 @@
 # 🎬 Frontend
 
-7 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+7 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
 
 ### [OpenUI: respostas de IA como interface em vez de texto](https://youtu.be/2i6Ohb6QYgY)
 **siddhcut** · 7 min · 🇺🇸 inglês · iniciante · 2 mil views

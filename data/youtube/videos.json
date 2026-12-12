@@ -42,6 +42,27 @@
   "url": "https://youtu.be/-NFMsM2y0Vk",
   "views": 258237
  },
+ "-ZQHi-OiED0": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-12",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "-ZQHi-OiED0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Traz táticas aplicáveis para quem já usa agentes e não dá conta de revisar tudo o que eles geram.",
+  "publicado": "2026-12-11",
+  "repo": "",
+  "resumo": "Lucas Meijer mostra formas práticas de diminuir o esforço de revisar o que um agente de código produz: prompts de limpeza, revisões apoiadas em achados reproduzíveis, planejamento que coloca as decisões primeiro e demonstrações preparadas para avaliação humana. Também apresenta seu fluxo de agentes na nuvem, testes remotos de iOS e relatos de bug narrados.",
+  "titulo": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer",
+  "titulo_pt": "Como reduzir o peso de revisar o trabalho de agentes de código",
+  "url": "https://youtu.be/-ZQHi-OiED0",
+  "views": 5342
+ },
  "0LeT996Hz3E": {
   "area": "DevOps e infraestrutura",
   "canal": "AI Engineer",
@@ -359,6 +380,27 @@
   "url": "https://youtu.be/438fSpJ-FjE",
   "views": 3493
  },
+ "4IrpYXTuGKU": {
+  "area": "Banco de dados e dados",
+  "canal": "Data for AI",
+  "canal_id": "UCuXZhz68JX5adUqqMzIV3Qw",
+  "duracao_s": 770,
+  "entrada": "2026-12-12",
+  "fontes": [
+   "busca \"GraphRAG tutorial\" (repo microsoft/graphrag)"
+  ],
+  "id": "4IrpYXTuGKU",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a decidir quando um grafo de conhecimento vale o esforço em relação ao RAG com vetores.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Compara lado a lado GraphRAG e RAG vetorial tradicional, rodando tudo localmente, e fecha com uma avaliação dos resultados. O código está no GitHub do canal.",
+  "titulo": "GraphRAG vs Traditional RAG: Hands-On, Fully Local, Honest Scorecard",
+  "titulo_pt": "GraphRAG contra RAG tradicional: comparação prática e local",
+  "url": "https://youtu.be/4IrpYXTuGKU",
+  "views": 103
+ },
  "4aj51KwATDw": {
   "area": "Design e UI/UX",
   "canal": "Apple Developer",
@@ -611,6 +653,27 @@
   "titulo_pt": "As skills de Matt Pocock numa fábrica de software",
   "url": "https://youtu.be/8JS4ffthdOA",
   "views": 10090
+ },
+ "8L9EztyKXYU": {
+  "area": "Engenharia e produtividade",
+  "canal": "Takuya Matsuyama (craftzdog)",
+  "canal_id": "UCBZA3z_u8LPiVuIo7YUdDcg",
+  "duracao_s": 442,
+  "entrada": "2026-12-12",
+  "fontes": [
+   "busca \"agentic coding workflow\""
+  ],
+  "id": "8L9EztyKXYU",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Relato curto de quem reorganizou um projeto real pensando em dar mais contexto aos agentes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Takuya Matsuyama, criador do Inkdrop, conta como moveu 39 repositórios para um monorepo para facilitar o trabalho com agentes de código.",
+  "titulo": "I moved 39 repos into a monorepo to boost agentic coding",
+  "titulo_pt": "Juntei 39 repositórios num monorepo para trabalhar melhor com agentes",
+  "url": "https://youtu.be/8L9EztyKXYU",
+  "views": 20372
  },
  "8Ofrox5ycgQ": {
   "area": "Engenharia e produtividade",
@@ -1033,6 +1096,28 @@
   "url": "https://youtu.be/DQwcuXgAIA0",
   "views": 1150
  },
+ "DaKNvTaKo6U": {
+  "area": "Testes e QA",
+  "canal": "Prompt Engineering",
+  "canal_id": "UCDq7SjbgRKty5TgGafW8Clg",
+  "duracao_s": 850,
+  "entrada": "2026-12-12",
+  "fontes": [
+   "busca \"ai coding agent\"",
+   "busca \"ai code review\""
+  ],
+  "id": "DaKNvTaKo6U",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a avaliar uma abordagem prática de revisão de código feita por agentes antes de adotar no time.",
+  "publicado": null,
+  "repo": "google/elephant-goldfish-model",
+  "resumo": "Testa no Antigravity o Elephant-Goldfish Model (EGM), plugin open source do Google para projetar e revisar software com agentes, e compara os resultados para ver se ele resolve o problema do agente que revisa o próprio trabalho.",
+  "titulo": "Google Just Solved AI Coding's Self-Review Problem?",
+  "titulo_pt": "Elephant-Goldfish Model: o agente consegue revisar o próprio código?",
+  "url": "https://youtu.be/DaKNvTaKo6U",
+  "views": 9415
+ },
  "EQHbmhPT4oY": {
   "area": "Banco de dados e dados",
   "canal": "AI Engineer",
@@ -1350,6 +1435,27 @@
   "url": "https://youtu.be/JSC8eVojIWY",
   "views": 5875
  },
+ "KIgVuvexq6Q": {
+  "area": "Engenharia e produtividade",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2026-12-12",
+  "fontes": [
+   "canal Better Stack"
+  ],
+  "id": "KIgVuvexq6Q",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra um jeito de deixar agentes de código trabalhando sozinhos e entregando pull requests sem depender de um serviço fechado.",
+  "publicado": "2026-12-11",
+  "repo": "stablyai/orca",
+  "resumo": "Apresenta o Orca Bots, alternativa gratuita e open source aos bots de IA que rodam na nuvem: ele roda na sua máquina usando o plano do Claude Code ou do Codex que você já paga. Basta mencionar o bot no Slack ou agendar uma tarefa para ele devolver um pull request.",
+  "titulo": "Orca Bots: Always-On AI Bots on Your Own Machine",
+  "titulo_pt": "Orca Bots: agentes de IA sempre ligados na sua própria máquina",
+  "url": "https://youtu.be/KIgVuvexq6Q",
+  "views": 21282
+ },
  "L7hEflQAQeg": {
   "area": "Arquitetura de software",
   "canal": "AI Engineer",
@@ -1433,6 +1539,27 @@
   "titulo_pt": "Modern Web Guidance: o pacote do Google que orienta agentes a usar a web moderna",
   "url": "https://youtu.be/NXzfIRNUa3I",
   "views": 1379
+ },
+ "QAG-Ft1JypM": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Merill Fernando",
+  "canal_id": "UCb9SI6Qyx82z9ZAkIk5c8UQ",
+  "duracao_s": 4329,
+  "entrada": "2026-12-12",
+  "fontes": [
+   "busca \"mcp server tutorial\""
+  ],
+  "id": "QAG-Ft1JypM",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra na prática o que um agente pode fazer via MCP na administração de identidade e por que isso pede cuidado com permissões.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Merill Fernando demonstra ao vivo o servidor MCP do Microsoft Entra, antes chamado Microsoft MCP Server for Enterprise, que passou por uma grande reformulação e agora também consegue fazer alterações no tenant.",
+  "titulo": "Microsoft's Entra MCP Server Can Now Write to Your Tenant (Live Demo)",
+  "titulo_pt": "Servidor MCP do Microsoft Entra agora altera o tenant: demonstração ao vivo",
+  "url": "https://youtu.be/QAG-Ft1JypM",
+  "views": 1476
  },
  "QCR7WXzQRN0": {
   "area": "Testes e QA",
@@ -2241,6 +2368,27 @@
   "url": "https://youtu.be/dYtydVLu3fw",
   "views": 9528
  },
+ "e4fd9cG3N2Q": {
+  "area": "Engenharia e produtividade",
+  "canal": "The Coding Sloth",
+  "canal_id": "UCxVPH8W2ayMey1-b0SY8rBQ",
+  "duracao_s": 483,
+  "entrada": "2026-12-12",
+  "fontes": [
+   "busca \"matt pocock skills\" (repo mattpocock/skills)"
+  ],
+  "id": "e4fd9cG3N2Q",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Indica skills prontas para melhorar a qualidade do que o agente entrega sem precisar escrevê-las do zero.",
+  "publicado": null,
+  "repo": "mattpocock/skills",
+  "resumo": "Apresenta skills para agentes de código que ajudam a evitar código de baixa qualidade gerado por IA, entre elas a improve-codebase-architecture, de Matt Pocock.",
+  "titulo": "Use These Skills To DESTROY AI Slop",
+  "titulo_pt": "Skills para agentes que combatem código ruim gerado por IA",
+  "url": "https://youtu.be/e4fd9cG3N2Q",
+  "views": 117543
+ },
  "eboK7ZFFsyM": {
   "area": "Testes e QA",
   "canal": "AI with Lena Hall",
@@ -2367,6 +2515,28 @@
   "titulo_pt": "Infraestrutura como código de verdade com C# 15 e .NET 11",
   "url": "https://youtu.be/gOtjSXdWxAI",
   "views": 5061
+ },
+ "gy7_neMoMJg": {
+  "area": "Arquitetura de software",
+  "canal": "Milan Jovanović",
+  "canal_id": "UCC_dVe-RI-vgCZfls06mDZQ",
+  "duracao_s": null,
+  "entrada": "2026-12-12",
+  "fontes": [
+   "canal @MilanJovanovicTech",
+   "busca \"ai software architecture\""
+  ],
+  "id": "gy7_neMoMJg",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Experimento concreto sobre como a organização do código afeta o custo e o resultado de agentes de código em .NET.",
+  "publicado": "2026-12-11",
+  "repo": "",
+  "resumo": "Milan constrói o mesmo app .NET com Clean Architecture e com Vertical Slice Architecture e pede ao Claude Opus 5.5 que implemente as mesmas cinco tarefas nos dois, avaliando o código com testes que o agente não conhecia. Com vertical slices o custo ficou cerca de 10% menor.",
+  "titulo": "Your AI Agent Hates Your Software Architecture",
+  "titulo_pt": "Clean Architecture ou Vertical Slice: qual funciona melhor com agentes de IA",
+  "url": "https://youtu.be/gy7_neMoMJg",
+  "views": 12960
  },
  "h4tHDFCPmQE": {
   "area": "Engenharia e produtividade",
@@ -3159,6 +3329,48 @@
   "titulo_pt": "Agente Text-to-SQL pronto para produção com LangChain",
   "url": "https://youtu.be/yL16rbBMpYk",
   "views": 2242
+ },
+ "yPSnCy2RrLU": {
+  "area": "Segurança e cibersegurança",
+  "canal": "ZACK0X01",
+  "canal_id": "UCQua-IVT620sZ77QgHGJk_g",
+  "duracao_s": 760,
+  "entrada": "2026-12-12",
+  "fontes": [
+   "busca \"ARTEX AI pentest\" (repo BaaRai/ARTEX)"
+  ],
+  "id": "yPSnCy2RrLU",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Teste de ponta a ponta de um projeto do radar, útil para quem quer avaliar pentest automatizado com agentes num ambiente controlado.",
+  "publicado": null,
+  "repo": "BaaRai/ARTEX",
+  "resumo": "Instala o ARTEX com Docker, configura a API do OpenRouter e testa o agente autônomo de pentest num laboratório do Nua Bench para ver se ele encontra vulnerabilidades de verdade.",
+  "titulo": "ARTEX AI Hacking Agent: Can It Find Real Bugs?",
+  "titulo_pt": "ARTEX na prática: o agente de pentest com IA encontra falhas reais?",
+  "url": "https://youtu.be/yPSnCy2RrLU",
+  "views": 16419
+ },
+ "yZS9o1nhwBw": {
+  "area": "Engenharia e produtividade",
+  "canal": "Hugging Face",
+  "canal_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+  "duracao_s": 959,
+  "entrada": "2026-12-12",
+  "fontes": [
+   "busca \"hugging face agents course\" (repo huggingface/agents-course)"
+  ],
+  "id": "yZS9o1nhwBw",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Útil para quem coloca LLMs em produção e quer ganhar qualidade trabalhando no sistema em volta do modelo, não no treino.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Mostra como deixar um modelo aberto pequeno competitivo com modelos de ponta sem mexer nos pesos, evoluindo o harness, isto é, o código e as ferramentas que rodam em volta do modelo.",
+  "titulo": "Don't Train the Model, Evolve the Harness",
+  "titulo_pt": "Em vez de treinar o modelo, evolua o harness",
+  "url": "https://youtu.be/yZS9o1nhwBw",
+  "views": 116533
  },
  "zGwX09sGVK8": {
   "area": "Backend e APIs",

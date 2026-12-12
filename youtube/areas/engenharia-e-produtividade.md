@@ -1,6 +1,55 @@
 # 🎬 Engenharia e produtividade
 
-53 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+58 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Juntei 39 repositórios num monorepo para trabalhar melhor com agentes](https://youtu.be/8L9EztyKXYU)
+**Takuya Matsuyama (craftzdog)** · 7 min · 🇺🇸 inglês · intermediário · 20 mil views
+
+Takuya Matsuyama, criador do Inkdrop, conta como moveu 39 repositórios para um monorepo para facilitar o trabalho com agentes de código.
+
+**Por que assistir:** Relato curto de quem reorganizou um projeto real pensando em dar mais contexto aos agentes.
+
+---
+
+### [Skills para agentes que combatem código ruim gerado por IA](https://youtu.be/e4fd9cG3N2Q)
+**The Coding Sloth** · 8 min · 🇺🇸 inglês · iniciante · 118 mil views
+
+Apresenta skills para agentes de código que ajudam a evitar código de baixa qualidade gerado por IA, entre elas a improve-codebase-architecture, de Matt Pocock.
+
+**Por que assistir:** Indica skills prontas para melhorar a qualidade do que o agente entrega sem precisar escrevê-las do zero.
+
+Repositório relacionado: [mattpocock/skills](https://github.com/mattpocock/skills)
+
+---
+
+### [Em vez de treinar o modelo, evolua o harness](https://youtu.be/yZS9o1nhwBw)
+**Hugging Face** · 16 min · 🇺🇸 inglês · avançado · 117 mil views
+
+Mostra como deixar um modelo aberto pequeno competitivo com modelos de ponta sem mexer nos pesos, evoluindo o harness, isto é, o código e as ferramentas que rodam em volta do modelo.
+
+**Por que assistir:** Útil para quem coloca LLMs em produção e quer ganhar qualidade trabalhando no sistema em volta do modelo, não no treino.
+
+---
+
+### [Como reduzir o peso de revisar o trabalho de agentes de código](https://youtu.be/-ZQHi-OiED0)
+**AI Engineer** · 11/12/2026 · 🇺🇸 inglês · intermediário · 5 mil views
+
+Lucas Meijer mostra formas práticas de diminuir o esforço de revisar o que um agente de código produz: prompts de limpeza, revisões apoiadas em achados reproduzíveis, planejamento que coloca as decisões primeiro e demonstrações preparadas para avaliação humana. Também apresenta seu fluxo de agentes na nuvem, testes remotos de iOS e relatos de bug narrados.
+
+**Por que assistir:** Traz táticas aplicáveis para quem já usa agentes e não dá conta de revisar tudo o que eles geram.
+
+---
+
+### [Orca Bots: agentes de IA sempre ligados na sua própria máquina](https://youtu.be/KIgVuvexq6Q)
+**Better Stack** · 11/12/2026 · 🇺🇸 inglês · iniciante · 21 mil views
+
+Apresenta o Orca Bots, alternativa gratuita e open source aos bots de IA que rodam na nuvem: ele roda na sua máquina usando o plano do Claude Code ou do Codex que você já paga. Basta mencionar o bot no Slack ou agendar uma tarefa para ele devolver um pull request.
+
+**Por que assistir:** Mostra um jeito de deixar agentes de código trabalhando sozinhos e entregando pull requests sem depender de um serviço fechado.
+
+Repositório relacionado: [stablyai/orca](https://github.com/stablyai/orca)
+
+---
 
 ### [Oh My Pi: tutorial completo do agente de código](https://youtu.be/sYkp0KdgCzQ)
 **ZCODER** · 24 min · 🇺🇸 inglês · iniciante · 208 views

@@ -1,6 +1,17 @@
 # 🎬 Testes e QA
 
-15 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+16 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Elephant-Goldfish Model: o agente consegue revisar o próprio código?](https://youtu.be/DaKNvTaKo6U)
+**Prompt Engineering** · 14 min · 🇺🇸 inglês · intermediário · 9 mil views
+
+Testa no Antigravity o Elephant-Goldfish Model (EGM), plugin open source do Google para projetar e revisar software com agentes, e compara os resultados para ver se ele resolve o problema do agente que revisa o próprio trabalho.
+
+**Por que assistir:** Ajuda a avaliar uma abordagem prática de revisão de código feita por agentes antes de adotar no time.
+
+Repositório relacionado: [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
+
+---
 
 ### [Fábrica de software segura com IA, na visão da Sonar](https://youtu.be/c3Zw3I_aowU)
 **AI Engineer** · 10/12/2026 · 🇺🇸 inglês · intermediário · 18 mil views

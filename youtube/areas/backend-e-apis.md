@@ -1,6 +1,6 @@
 # 🎬 Backend e APIs
 
-19 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+19 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
 
 ### [Orquestração de IA em C# com Semantic Kernel, MCP do SQL Server e Ollama](https://youtu.be/h5m-LPqHQmc)
 **LEARNING PARTNER** · 18 min · 🇺🇸 inglês · intermediário · 976 views

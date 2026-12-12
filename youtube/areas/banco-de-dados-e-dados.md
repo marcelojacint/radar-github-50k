@@ -1,6 +1,15 @@
 # 🎬 Banco de dados e dados
 
-11 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+12 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [GraphRAG contra RAG tradicional: comparação prática e local](https://youtu.be/4IrpYXTuGKU)
+**Data for AI** · 13 min · 🇺🇸 inglês · intermediário · 103 views
+
+Compara lado a lado GraphRAG e RAG vetorial tradicional, rodando tudo localmente, e fecha com uma avaliação dos resultados. O código está no GitHub do canal.
+
+**Por que assistir:** Ajuda a decidir quando um grafo de conhecimento vale o esforço em relação ao RAG com vetores.
+
+---
 
 ### [LangExtract: extração de dados de documentos com IA](https://youtu.be/UY08tdt1a6o)
 **The Techzeen** · 16 min · 🇺🇸 inglês · iniciante · 343 views

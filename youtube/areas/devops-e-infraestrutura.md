@@ -1,6 +1,6 @@
 # 🎬 DevOps e infraestrutura
 
-9 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+9 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
 
 ### [Agentes de IA confiáveis: tolerância a falhas e recuperação](https://youtu.be/FjtrS3hzXh0)
 **IBM Technology** · 10/12/2026 · 🇺🇸 inglês · intermediário · 10 mil views

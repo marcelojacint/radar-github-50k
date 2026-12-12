@@ -1,6 +1,26 @@
 # 🎬 Segurança e cibersegurança
 
-9 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+11 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Servidor MCP do Microsoft Entra agora altera o tenant: demonstração ao vivo](https://youtu.be/QAG-Ft1JypM)
+**Merill Fernando** · 1h12 · 🇺🇸 inglês · intermediário · 1 mil views
+
+Merill Fernando demonstra ao vivo o servidor MCP do Microsoft Entra, antes chamado Microsoft MCP Server for Enterprise, que passou por uma grande reformulação e agora também consegue fazer alterações no tenant.
+
+**Por que assistir:** Mostra na prática o que um agente pode fazer via MCP na administração de identidade e por que isso pede cuidado com permissões.
+
+---
+
+### [ARTEX na prática: o agente de pentest com IA encontra falhas reais?](https://youtu.be/yPSnCy2RrLU)
+**ZACK0X01** · 13 min · 🇺🇸 inglês · intermediário · 16 mil views
+
+Instala o ARTEX com Docker, configura a API do OpenRouter e testa o agente autônomo de pentest num laboratório do Nua Bench para ver se ele encontra vulnerabilidades de verdade.
+
+**Por que assistir:** Teste de ponta a ponta de um projeto do radar, útil para quem quer avaliar pentest automatizado com agentes num ambiente controlado.
+
+Repositório relacionado: [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+
+---
 
 ### [Honeytokens: chaves falsas para barrar agentes de código fora da linha](https://youtu.be/pswPMk4qqr4)
 **Cole Medin** · 10/12/2026 · 🇺🇸 inglês · intermediário · 13 mil views

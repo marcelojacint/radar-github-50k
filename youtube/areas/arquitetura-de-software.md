@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-21 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+22 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Clean Architecture ou Vertical Slice: qual funciona melhor com agentes de IA](https://youtu.be/gy7_neMoMJg)
+**Milan Jovanović** · 11/12/2026 · 🇺🇸 inglês · intermediário · 13 mil views
+
+Milan constrói o mesmo app .NET com Clean Architecture e com Vertical Slice Architecture e pede ao Claude Opus 5.5 que implemente as mesmas cinco tarefas nos dois, avaliando o código com testes que o agente não conhecia. Com vertical slices o custo ficou cerca de 10% menor.
+
+**Por que assistir:** Experimento concreto sobre como a organização do código afeta o custo e o resultado de agentes de código em .NET.
+
+---
 
 ### [Desenvolvimento guiado por especificação com o AI Unified Process](https://youtu.be/_O1bOU3-whs)
 **Tech Excellence** · 1h35 · 🇺🇸 inglês · intermediário · 1 mil views

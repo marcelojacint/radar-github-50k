@@ -1,6 +1,6 @@
 # 🎬 Design e UI/UX
 
-6 vídeo(s) · atualizado em 11/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+6 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
 
 ### [Prototipar com intenção: prática de programação agêntica, episódio 2](https://youtu.be/4aj51KwATDw)
 **Apple Developer** · 18 min · 🇺🇸 inglês · intermediário · 939 views
