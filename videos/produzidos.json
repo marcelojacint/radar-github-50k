@@ -469,7 +469,7 @@
   "episodio": 17,
   "repo": "Significant-Gravitas/AutoGPT",
   "arquivo": "videos/roteiros/017-autogpt.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-13",
   "titulo": "O pioneiro dos agentes de IA MUDOU. Veja o que o AutoGPT faz hoje",
   "abertura": "Uma equipe de IA para o trabalho repetitivo",
@@ -477,6 +477,19 @@
    "linha1": "Monte sua equipe de IA",
    "linha2": "O AutoGPT mudou de cara"
   },
-  "short_titulo": "4 especialistas de IA e um chefe que divide o trabalho: o novo AutoGPT"
+  "short_titulo": "4 especialistas de IA e um chefe que divide o trabalho: o novo AutoGPT #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-017",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/25",
+  "duracao": 286.2,
+  "renderizado_em": "2026-12-13",
+  "short_pronto": true,
+  "youtube_id": "hDXnRFsjneQ",
+  "youtube": "https://youtu.be/hDXnRFsjneQ",
+  "agendado_para": "2026-12-13T06:00:00-03:00",
+  "postado_em": "2026-12-13",
+  "capa_ok": true,
+  "short_youtube_id": "WCovBEP2M6Y",
+  "short_youtube": "https://youtube.com/shorts/WCovBEP2M6Y",
+  "short_agendado_para": "2026-12-13T18:00:00-03:00"
  }
 }
