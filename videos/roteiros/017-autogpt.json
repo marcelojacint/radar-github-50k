@@ -1,0 +1,456 @@
+{
+ "repo": "Significant-Gravitas/AutoGPT",
+ "titulo_youtube": "O pioneiro dos agentes de IA MUDOU. Veja o que o AutoGPT faz hoje",
+ "descricao_youtube": "Já pensou em passar o trabalho repetitivo, como pesquisa, rascunho de texto e prospecção de clientes, para uma equipe de agentes de IA? O AutoGPT, com cerca de 188 mil estrelas no GitHub, popularizou os agentes autônomos em 2023 e hoje virou uma plataforma de automação em que especialistas de inteligência artificial trabalham juntos, coordenados por um chefe virtual. Você vê o que mudou, como a equipe funciona, quanto custa, como instalar com Docker e a falha de segurança que todo mundo que hospeda o AutoGPT precisa conhecer.",
+ "tags": [
+  "AutoGPT",
+  "agentes de IA",
+  "inteligência artificial",
+  "automação com IA",
+  "agente de IA",
+  "agentes autônomos",
+  "AutoGPT Platform",
+  "ChatGPT",
+  "Claude",
+  "MCP",
+  "Docker",
+  "no-code"
+ ],
+ "capa": {
+  "linha1": "Monte sua equipe de IA",
+  "linha2": "O AutoGPT mudou de cara"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Uma equipe de IA para o trabalho repetitivo",
+   "subtitulo": "O pioneiro dos agentes autônomos mudou: agora são especialistas trabalhando juntos",
+   "falas": [
+    {
+     "texto": "Você perde horas toda semana pesquisando cliente, escrevendo rascunho e montando resumo de reunião?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E se uma equipe de IA fizesse a primeira versão, e você só revisasse?",
+     "falado": "E se uma equipe de I A fizesse a primeira versão, e você só revisasse?",
+     "mostra": null
+    },
+    {
+     "texto": "Esse é o AutoGPT, o número 17 entre os repositórios de IA mais estrelados do GitHub, com cerca de 188 mil estrelas.",
+     "falado": "Esse é o Ôuto G P T, o número 17 entre os repositórios de I A mais estrelados do GitHub, com cerca de 188 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Em 2023, ele popularizou os agentes de IA. Hoje, é outra coisa.",
+     "falado": "Em 2023, ele popularizou os agentes de I A. Hoje, é outra coisa.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que mudou, quanto custa e como instalar. E no final, uma falha nota 10 que quem instala precisa conhecer.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "O AutoGPT de 2023 e o de hoje",
+   "esquerda": {
+    "titulo": "2023: um agente sozinho",
+    "itens": [
+     "Você dava um objetivo e ele seguia sozinho",
+     "Pensava, agia e repetia, em loop",
+     "Mais experimento do que ferramenta"
+    ]
+   },
+   "direita": {
+    "titulo": "Hoje: uma equipe",
+    "itens": [
+     "Especialistas com funções definidas",
+     "Um coordenador que divide o trabalho",
+     "Fluxos visuais e rotinas que se repetem",
+     "Versão na nuvem ou na sua máquina"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Primeiro: um chatbot responde. Um agente faz: planeja, usa ferramentas e entrega. Um estagiário, não um atendente.",
+     "falado": "Primeiro: um chatbót responde. Um agente faz: planeja, usa ferramentas e entrega. Um estagiário, não um atendente.",
+     "mostra": null
+    },
+    {
+     "texto": "Em 2023, o AutoGPT era um agente sozinho: usava a própria resposta como o próximo pedido, em loop, até terminar.",
+     "falado": "Em 2023, o Ôuto G P T era um agente sozinho: usava a própria resposta como o próximo pedido, em lúp, até terminar.",
+     "mostra": 1
+    },
+    {
+     "texto": "Impressionava, mas era mais experimento do que ferramenta.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Hoje, é uma equipe: cada especialista tem uma função, um coordenador divide o trabalho, e tem fluxos visuais e rotinas.",
+     "falado": "",
+     "mostra": 6
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "AutoGPT em números",
+   "falas": [
+    {
+     "texto": "Na ficha: nasceu em 2023, tem quase 46 mil forks, que são cópias para estudar ou modificar, e teve commit ontem.",
+     "falado": "Na ficha: nasceu em 2023, tem quase 46 mil fórks, que são cópias para estudar ou modificar, e teve cômit ontem.",
+     "mostra": null
+    },
+    {
+     "texto": "A licença aparece como outra porque são duas. Já explico.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Conheça a equipe",
+   "itens": [
+    "Otto, chefe de IA: recebe o pedido e distribui o trabalho",
+    "Maria, conteúdo: palavra-chave vira pauta e rascunho de artigo",
+    "Max, vendas: pesquisa clientes e rascunha a abordagem",
+    "Frankie, assistente: reuniões, e-mails e resumo do dia",
+    "Ou crie o seu, com instruções, habilidades e apps conectados"
+   ],
+   "falas": [
+    {
+     "texto": "O chefe de IA é o Otto. Você conta o que precisa, e ele chama os especialistas certos e traz o resultado.",
+     "falado": "O chefe de I A é o Óto. Você conta o que precisa, e ele chama os especialistas certos e traz o resultado.",
+     "mostra": 0
+    },
+    {
+     "texto": "A Maria transforma uma palavra-chave em pauta e rascunho de artigo.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "O Max pesquisa possíveis clientes e rascunha a primeira mensagem.",
+     "falado": "O Méx pesquisa possíveis clientes e rascunha a primeira mensagem.",
+     "mostra": 2
+    },
+    {
+     "texto": "A Frankie, assistente executiva, prepara reuniões, rascunha e-mails e resume o seu dia.",
+     "falado": "A Frênqui, assistente executiva, prepara reuniões, rascunha e-mails e resume o seu dia.",
+     "mostra": 3
+    },
+    {
+     "texto": "E dá para criar o seu especialista, do seu jeito.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Como você coloca a equipe para trabalhar",
+   "itens": [
+    "1. Escolha o especialista ou conte ao Otto o que precisa",
+    "2. Passe o contexto e conecte os apps que ele vai usar",
+    "3. Revise, ajuste e transforme em rotina",
+    "Você define acessos, limite de gastos e acompanha tudo",
+    "Construtor visual, vitrine de fluxos e servidor MCP"
+   ],
+   "falas": [
+    {
+     "texto": "São três passos: escolher o especialista, explicar o contexto e conectar os aplicativos que ele vai usar.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Depois você revisa, ajusta e, se a tarefa sempre volta, vira rotina.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Você decide o que cada um acessa, põe limite de gastos e acompanha tudo.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Tem ainda um construtor visual de blocos, tipo peças de montar, e fluxos prontos para adaptar.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "E um servidor MCP, uma tomada padrão para ligar seus fluxos a outros programas, como o Claude Code.",
+     "falado": "E um servidor M C P, uma tomada padrão para ligar seus fluxos a outros programas, como o Cláude Côud.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Na nuvem ou na sua máquina?",
+   "esquerda": {
+    "titulo": "Plataforma hospedada",
+    "itens": [
+     "Eles cuidam dos servidores",
+     "Modelos de IA já incluídos",
+     "Pago: plano mais uso, com teste",
+     "Dados hospedados por eles"
+    ]
+   },
+   "direita": {
+    "titulo": "Na sua máquina",
+    "itens": [
+     "Você instala, atualiza e mantém",
+     "Sua chave de API ou modelo local",
+     "Custo: servidor e uso do modelo",
+     "Os dados ficam com você"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Na nuvem, eles cuidam dos servidores, e os modelos de IA já vêm incluídos.",
+     "falado": "Na nuvem, eles cuidam dos servidores, e os modelos de I A já vêm incluídos.",
+     "mostra": 1
+    },
+    {
+     "texto": "Mas é pago, com plano mais uso, tem período de teste, e os dados ficam com eles.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Na sua máquina, você cuida de tudo e traz a sua chave de API, a senha de um modelo pago, ou usa um modelo local.",
+     "falado": "Na sua máquina, você cuida de tudo e traz a sua chave de A P I, a senha de um modelo pago, ou usa um modelo local.",
+     "mostra": 5
+    },
+    {
+     "texto": "Você paga o servidor e o uso do modelo, mas os dados ficam com você.",
+     "falado": "",
+     "mostra": 7
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Antes de escolher: custo e licença",
+   "itens": [
+    "Agentes fazem muitos pedidos ao modelo: o custo sobe rápido",
+    "Código da plataforma: licença Polyform Shield",
+    "Uso pessoal e interno na empresa: liberado",
+    "Vender como serviço concorrente: proibido",
+    "Versão clássica e o resto: MIT, bem mais livre"
+   ],
+   "falas": [
+    {
+     "texto": "Cuidado com o custo: um agente faz vários pedidos ao modelo para cada tarefa. Ligue o limite de gastos desde o começo.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Na licença, o código da plataforma usa a Polyform Shield: libera uso pessoal e interno na empresa.",
+     "falado": "Na licença, o código da plataforma usa a Pólifórm Xíld: libera uso pessoal e interno na empresa.",
+     "mostra": 2
+    },
+    {
+     "texto": "Mas proíbe vender o AutoGPT como um serviço hospedado concorrente.",
+     "falado": "Mas proíbe vender o Ôuto G P T como um serviço hospedado concorrente.",
+     "mostra": 3
+    },
+    {
+     "texto": "A versão clássica e o resto do código usam a MIT, bem mais livre.",
+     "falado": "A versão clássica e o resto do código usam a ême i tê, bem mais livre.",
+     "mostra": 4
+    },
+    {
+     "texto": "E revise sempre: até na demonstração oficial, a equipe só prepara, sem enviar nada.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Na prática: na sua máquina com Docker",
+   "linhas": [
+    "# Versão resumida; o comando completo está no README",
+    "$ docker run -d --name autogpt --shm-size 2g \\",
+    "    -p 127.0.0.1:3000:3000 \\",
+    "    -e AUTOGPT_PUBLIC_URL=http://localhost:3000 \\",
+    "    -v autogpt-data:/data significantgravitas/autogpt:latest",
+    "# Espere uns minutos e abra http://localhost:3000",
+    "# Crie sua conta e vire administrador:",
+    "$ docker exec autogpt autogpt-admin promote seu@email.com"
+   ],
+   "falas": [
+    {
+     "texto": "Na sua máquina, o jeito rápido é o Docker, que roda programas em caixinhas isoladas, os contêineres.",
+     "falado": "Na sua máquina, o jeito rápido é o Dóquer, que roda programas em caixinhas isoladas, os contêineres.",
+     "mostra": 0
+    },
+    {
+     "texto": "Este comando, resumido, baixa a imagem oficial e sobe tudo. O completo está na página do projeto.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "Espere uns minutos, abra localhost, porta 3000, no navegador e crie a sua conta.",
+     "falado": "Espere uns minutos, abra lôcal rôst, porta três mil, no navegador e crie a sua conta.",
+     "mostra": 6
+    },
+    {
+     "texto": "Este outro comando te deixa como administrador. No Windows, Mac e Linux também há um instalador.",
+     "falado": "Este outro comando te deixa como administrador. No Uíndous, Mék e Línux também há um instalador.",
+     "mostra": 7
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O cuidado de segurança que eu prometi",
+   "texto": "Chave de segurança padrão é chave de todo mundo. Atualize, troque o que veio de fábrica e não exponha o painel na internet.",
+   "falas": [
+    {
+     "texto": "Agora, o cuidado prometido. Em 2026 saiu o alerta de uma falha na versão instalada por conta própria, com gravidade 10 de 10.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Algumas instalações vinham com uma chave de segurança padrão, igual para todo mundo, e é ela que confirma quem é quem.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Quem conhecia essa chave podia entrar como qualquer usuário, até administrador. É o prédio inteiro com a mesma chave.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "A correção já saiu: atualize, troque o que veio de fábrica e não deixe o painel aberto direto na internet.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "AutoGPT virou uma equipe de agentes de IA",
+    "Otto coordena especialistas de conteúdo, vendas e agenda",
+    "Na nuvem é pago; na sua máquina, com sua chave ou modelo local",
+    "Uso pessoal e interno liberado pela licença",
+    "Atualize sempre e troque as chaves padrão"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o AutoGPT, pioneiro dos agentes de IA, virou uma equipe de especialistas coordenada pelo Otto.",
+     "falado": "Resumindo: o Ôuto G P T, pioneiro dos agentes de I A, virou uma equipe de especialistas coordenada pelo Óto.",
+     "mostra": 1
+    },
+    {
+     "texto": "Na nuvem é pago. Na sua máquina, você traz a chave ou um modelo local.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "O uso pessoal e interno é liberado, mas mantenha tudo atualizado.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "E você, que tarefa repetitiva entregaria primeiro para uma equipe de IA? Me conta nos comentários.",
+     "falado": "E você, que tarefa repetitiva entregaria primeiro para uma equipe de I A? Me conta nos comentários.",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã é a vez do prompts.chat, o antigo Awesome ChatGPT Prompts, com textos prontos para você tirar muito mais da IA. Até lá!",
+     "falado": "Amanhã é a vez do prômpts ponto tchét, o antigo Ósam Chat G P T Prômpts, com textos prontos para você tirar muito mais da I A. Até lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "4 especialistas de IA e um chefe que divide o trabalho: o novo AutoGPT",
+  "gancho": "Uma equipe de IA com chefe e tudo",
+  "itens": [
+   "Otto, o chefe, distribui as tarefas",
+   "Maria escreve, Max vende, Frankie organiza",
+   "Tudo pronto para você revisar"
+  ],
+  "falas": [
+   {
+    "texto": "E se a sua IA tivesse um chefe e uma equipe inteira?",
+    "falado": "E se a sua I A tivesse um chefe e uma equipe inteira?",
+    "mostra": null
+   },
+   {
+    "texto": "O AutoGPT, com 188 mil estrelas no GitHub, funciona assim: você conta ao Otto, o chefe de IA, o que precisa, e ele distribui o trabalho.",
+    "falado": "O Ôuto G P T, com 188 mil estrelas no GitHub, funciona assim: você conta ao Óto, o chefe de I A, o que precisa, e ele distribui o trabalho.",
+    "mostra": null
+   },
+   {
+    "texto": "A Maria transforma uma palavra-chave em rascunho de artigo, o Max pesquisa clientes e a Frankie prepara o resumo do seu dia.",
+    "falado": "A Maria transforma uma palavra-chave em rascunho de artigo, o Méx pesquisa clientes e a Frênqui prepara o resumo do seu dia.",
+    "mostra": null
+   },
+   {
+    "texto": "Na demonstração oficial, eles deixam tudo pronto para você revisar antes de enviar.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com o custo e o cuidado de segurança, está no canal. Segue lá, porque todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 17,
+ "rank": 17,
+ "total_fila": 381,
+ "dados": {
+  "nome": "Significant-Gravitas/AutoGPT",
+  "descricao": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+  "estrelas": 188470,
+  "forks": 45793,
+  "linguagem": "Python",
+  "licenca": "outra",
+  "topicos": [
+   "agentic-ai",
+   "agentic-workflow",
+   "agents",
+   "ai",
+   "ai-agent-builder",
+   "ai-agents",
+   "artificial-intelligence",
+   "automation",
+   "autonomous-agents",
+   "claude",
+   "gpt",
+   "llm",
+   "mcp",
+   "mcp-client",
+   "n8n-alternative",
+   "no-code",
+   "openai",
+   "python",
+   "self-hosted",
+   "workflow-automation"
+  ],
+  "homepage": "https://agpt.co",
+  "criado_em": "2023-03-16",
+  "ultimo_push": "2026-12-12",
+  "url": "https://github.com/Significant-Gravitas/AutoGPT"
+ },
+ "proximo": "f/prompts.chat",
+ "gerado_em": "2026-12-13",
+ "palavras": 717
+}
