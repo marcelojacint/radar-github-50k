@@ -5115,6 +5115,28 @@
   ],
   "versao": 2
  },
+ "1222953295": {
+  "categoria": "RAG e processamento de documentos",
+  "foco": true,
+  "gerado_em": "2026-12-13",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Projeto recente (abril de 2026) e ainda pouco documentado em uso real; avalie a estabilidade da API antes de levar para produção.",
+  "por_que_importa": "Dá ao agente um mapa explícito do significado dos dados, o que torna as consultas geradas mais previsíveis e as respostas mais fáceis de explicar do que em um RAG só com busca vetorial; vale considerar quando o agente precisa consultar bases estruturadas com precisão.",
+  "resumo": "Framework Python da NVIDIA para construir camadas semânticas de raciocínio em grafo (ontologias) sobre os dados, com geração determinística de consultas e recuperação de contexto para LLMs e agentes.",
+  "segmentos": [
+   {
+    "como_usar": "Modelar entidades e relações dos dados numa ontologia para que o agente gere consultas corretas e rastreáveis",
+    "relevancia": "alta",
+    "segmento": "Banco de dados e dados"
+   },
+   {
+    "como_usar": "Expor a camada semântica como fonte de contexto para os agentes e assistentes do produto",
+    "relevancia": "média",
+    "segmento": "Backend e APIs"
+   }
+  ],
+  "versao": 2
+ },
  "1223170290": {
   "categoria": "Design e interfaces com IA",
   "foco": true,
@@ -7526,6 +7548,18 @@
   "maturidade": "Sem commits há 5 anos — verifique se ainda é mantido.",
   "por_que_importa": "",
   "resumo": "Guia para construir um sistema operacional do zero em C++.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "1481116531": {
+  "categoria": "MCP, ferramentas e integrações",
+  "categoria_geral": "Outros",
+  "foco": false,
+  "gerado_em": "2026-12-13",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Motor de modelagem 3D (CAD com B-rep) em Rust puro, leve e voltado para agentes de IA, com CLI e servidor MCP, como alternativa ao Blender sem interface.",
   "segmentos": [],
   "traduzido": true
  },

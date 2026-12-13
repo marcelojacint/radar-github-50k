@@ -1,10 +1,10 @@
 # Sistemas operacionais e infraestrutura — repositórios com 20 mil+ estrelas
 
-Atualizado em 12/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 13/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [torvalds/linux](https://github.com/torvalds/linux) | 257,7 mil | C | Código-fonte do kernel do Linux. |
+| [torvalds/linux](https://github.com/torvalds/linux) | 257,8 mil | C | Código-fonte do kernel do Linux. |
 | [omacom/omarchy](https://github.com/omacom/omarchy) | 48,5 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
 | [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 41 mil | C++ | Compositor Wayland com janelas lado a lado, dinâmico e muito personalizável. |
 | [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40,7 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |

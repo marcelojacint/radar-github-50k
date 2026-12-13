@@ -1,11 +1,11 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 12/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 13/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [golang/go](https://github.com/golang/go) | 139,4 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,5 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [golang/go](https://github.com/golang/go) | 139,5 mil | Go | A linguagem de programação Go. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,6 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
 | [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
 | [python/cpython](https://github.com/python/cpython) | 77,9 mil | Python | A linguagem de programação Python (CPython). |
@@ -23,8 +23,8 @@ Atualizado em 12/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [vlang/v](https://github.com/vlang/v) | 38,2 mil | V | Linguagem compilada simples, rápida e segura para software de fácil manutenção. |
 | [raysan5/raylib](https://github.com/raysan5/raylib) | 36 mil | C | Biblioteca simples e fácil para programar videogames em C. |
 | [nothings/stb](https://github.com/nothings/stb) | 35,2 mil | C | Bibliotecas de arquivo único e domínio público para C/C++. |
-| [carbon-language/carbon-lang](https://github.com/carbon-language/carbon-lang) | 34 mil | C++ | Repositório principal da linguagem experimental Carbon. |
 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 34 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
+| [carbon-language/carbon-lang](https://github.com/carbon-language/carbon-lang) | 34 mil | C++ | Repositório principal da linguagem experimental Carbon. |
 | [meta/folly](https://github.com/meta/folly) | 30,6 mil | C++ | Biblioteca C++ open source desenvolvida e usada pelo Facebook. |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | 30,2 mil | Java | Conjunto de utilitários para Java. |
 | [gabime/spdlog](https://github.com/gabime/spdlog) | 30 mil | C++ | Biblioteca de logging rápida para C++. |
@@ -51,7 +51,7 @@ Atualizado em 12/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [gleam-lang/gleam](https://github.com/gleam-lang/gleam) | 22,1 mil | Rust | Gleam: linguagem amigável e com tipagem segura para sistemas escaláveis. |
 | [dotnet/core](https://github.com/dotnet/core) | 22,1 mil | PowerShell | Notícias, anúncios e notas de versão do .NET. |
 | [oracle/graal](https://github.com/oracle/graal) | 21,8 mil | Java | GraalVM: compila aplicações Java em executáveis nativos que iniciam na hora e usam menos recursos. |
-| [jart/cosmopolitan](https://github.com/jart/cosmopolitan) | 21,6 mil | C | Cosmopolitan: biblioteca C para compilar uma vez e rodar em qualquer sistema. |
+| [jart/cosmopolitan](https://github.com/jart/cosmopolitan) | 21,7 mil | C | Cosmopolitan: biblioteca C para compilar uma vez e rodar em qualquer sistema. |
 | [samber/lo](https://github.com/samber/lo) | 21,5 mil | Go | lo: biblioteca de utilitários no estilo Lodash para Go, baseada em generics. |
 | [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | 21,3 mil | Rust | Wasmer: sandboxes rápidas e leves baseadas em WebAssembly para apps e agentes de IA. |
 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,8 mil | C# | Roslyn: compilador .NET para C# e Visual Basic com APIs de análise de código. |
