@@ -237,8 +237,8 @@
   "short_agendado_para": "2026-12-05T18:00:00-03:00",
   "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-12",
-  "short_views": 104,
+  "stats_em": "2026-12-13",
+  "short_views": 107,
   "short_curtidas": 1
  },
  "firecrawl/firecrawl": {
@@ -269,7 +269,7 @@
   "short_agendado_para": "2026-12-06T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-12",
+  "stats_em": "2026-12-13",
   "short_views": 62,
   "short_curtidas": 2
  },
@@ -299,9 +299,9 @@
   "short_youtube_id": "sG5D6ox2mZg",
   "short_youtube": "https://youtube.com/shorts/sG5D6ox2mZg",
   "short_agendado_para": "2026-12-07T18:00:00-03:00",
-  "views": 1,
+  "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-12",
+  "stats_em": "2026-12-13",
   "short_views": 28,
   "short_curtidas": 2
  },
@@ -333,7 +333,7 @@
   "short_agendado_para": "2026-12-08T18:00:00-03:00",
   "views": 4,
   "curtidas": 0,
-  "stats_em": "2026-12-12",
+  "stats_em": "2026-12-13",
   "short_views": 44,
   "short_curtidas": 1
  },
@@ -363,10 +363,10 @@
   "short_youtube_id": "ncsAKSKEcKk",
   "short_youtube": "https://youtube.com/shorts/ncsAKSKEcKk",
   "short_agendado_para": "2026-12-09T18:00:00-03:00",
-  "views": 0,
+  "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-12",
-  "short_views": 33,
+  "stats_em": "2026-12-13",
+  "short_views": 34,
   "short_curtidas": 1
  },
  "tensorflow/tensorflow": {
@@ -397,9 +397,9 @@
   "short_agendado_para": "2026-12-10T18:00:00-03:00",
   "views": 0,
   "curtidas": 0,
-  "stats_em": "2026-12-12",
-  "short_views": 24,
-  "short_curtidas": 2
+  "stats_em": "2026-12-13",
+  "short_views": 32,
+  "short_curtidas": 3
  },
  "microsoft/markitdown": {
   "episodio": 15,
@@ -427,10 +427,10 @@
   "short_youtube_id": "9DAGoQyhR1A",
   "short_youtube": "https://youtube.com/shorts/9DAGoQyhR1A",
   "short_agendado_para": "2026-12-11T18:00:00-03:00",
-  "views": 4,
+  "views": 5,
   "curtidas": 0,
-  "stats_em": "2026-12-12",
-  "short_views": 13,
+  "stats_em": "2026-12-13",
+  "short_views": 30,
   "short_curtidas": 0
  },
  "ollama/ollama": {
@@ -458,6 +458,11 @@
   "capa_ok": true,
   "short_youtube_id": "zQWOWe0o3ao",
   "short_youtube": "https://youtube.com/shorts/zQWOWe0o3ao",
-  "short_agendado_para": "2026-12-12T18:00:00-03:00"
+  "short_agendado_para": "2026-12-12T18:00:00-03:00",
+  "views": 4,
+  "curtidas": 0,
+  "stats_em": "2026-12-13",
+  "short_views": 23,
+  "short_curtidas": 0
  }
 }
