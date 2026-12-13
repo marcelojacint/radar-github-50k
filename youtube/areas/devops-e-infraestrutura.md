@@ -1,6 +1,15 @@
 # 🎬 DevOps e infraestrutura
 
-9 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+10 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [O que é preciso para operar uma empresa com enxames de agentes — Karan Vaidya, Composio](https://youtu.be/UexsaUJzmjg)
+**AI Engineer** · 12/12/2026 · 🇺🇸 inglês · avançado · 2 mil views
+
+Karan Vaidya mostra como a Composio usa enxames de agentes em segurança e confiabilidade (SRE), com gatilhos, agentes focados, revisão humana, acesso com escopo limitado e defesas contra prompt injection.
+
+**Por que assistir:** Traz padrões concretos para coordenar agentes em produção, controlar permissões e custos e levar feedback para memória e skills.
+
+---
 
 ### [Agentes de IA confiáveis: tolerância a falhas e recuperação](https://youtu.be/FjtrS3hzXh0)
 **IBM Technology** · 10/12/2026 · 🇺🇸 inglês · intermediário · 10 mil views

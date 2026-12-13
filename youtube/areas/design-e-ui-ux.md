@@ -1,6 +1,17 @@
 # 🎬 Design e UI/UX
 
-6 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+7 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [Impeccable, TasteSkill e Hallmark: skills contra o design genérico de IA](https://youtu.be/EBX9svjMMPA)
+**Benjamín Cordero** · 11 min · 🇺🇸 inglês · iniciante · 82 mil views
+
+Compara três skills de design para agentes — Impeccable, TasteSkill e Hallmark —, que somam mais de 300 mil estrelas no GitHub e prometem tirar a cara de "AI slop" das interfaces geradas pelo Claude.
+
+**Por que assistir:** Ajuda a escolher uma skill de design para que o agente entregue interfaces menos genéricas.
+
+Repositório relacionado: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
+
+---
 
 ### [Prototipar com intenção: prática de programação agêntica, episódio 2](https://youtu.be/4aj51KwATDw)
 **Apple Developer** · 18 min · 🇺🇸 inglês · intermediário · 939 views

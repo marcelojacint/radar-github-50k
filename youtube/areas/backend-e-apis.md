@@ -1,6 +1,15 @@
 # 🎬 Backend e APIs
 
-19 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+20 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Servidor MCP stateless com Spring AI 2.1](https://youtu.be/af0i5p_dits)
+**Dan Vega** · 21 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Constrói um servidor MCP sem estado com Spring AI 2.1 que pede informações adicionais ao usuário durante a execução, seguindo a versão 2026-07-28 da especificação do MCP.
+
+**Por que assistir:** Tutorial prático para quem quer expor ferramentas MCP a partir de um backend Java com Spring.
+
+---
 
 ### [Orquestração de IA em C# com Semantic Kernel, MCP do SQL Server e Ollama](https://youtu.be/h5m-LPqHQmc)
 **LEARNING PARTNER** · 18 min · 🇺🇸 inglês · intermediário · 976 views

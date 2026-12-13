@@ -1,6 +1,15 @@
 # 🎬 Segurança e cibersegurança
 
-11 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+12 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [O que é prompt injection e como esses ataques sequestram apps de IA](https://youtu.be/mBSIgADiyQA)
+**TryHackMe** · 9 min · 🇺🇸 inglês · iniciante · 454 views
+
+Explica o prompt injection, ataque que faz um sistema de IA seguir as instruções do atacante em vez da tarefa e das regras para as quais foi construído.
+
+**Por que assistir:** Base de segurança indispensável para quem coloca LLMs e agentes em produção.
+
+---
 
 ### [Servidor MCP do Microsoft Entra agora altera o tenant: demonstração ao vivo](https://youtu.be/QAG-Ft1JypM)
 **Merill Fernando** · 1h12 · 🇺🇸 inglês · intermediário · 1 mil views

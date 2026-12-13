@@ -1,6 +1,15 @@
 # 🎬 Frontend
 
-7 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+8 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [Portfólio 3D em estilo diorama com Claude Code, Three.js, Vite+ e Waku](https://youtu.be/_oMiwKisJZU)
+**devaslife** · 29 min · 🇺🇸 inglês · intermediário · 33 mil views
+
+Mostra a construção de um site de portfólio com um diorama 3D, programado com Claude Code usando Three.js, Vite+, Rex e Waku.
+
+**Por que assistir:** Demonstra na prática um agente de código trabalhando em frontend com 3D e ferramentas atuais do ecossistema JavaScript.
+
+---
 
 ### [OpenUI: respostas de IA como interface em vez de texto](https://youtu.be/2i6Ohb6QYgY)
 **siddhcut** · 7 min · 🇺🇸 inglês · iniciante · 2 mil views

@@ -1,4 +1,25 @@
 {
+ "-GUrusX0tNM": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-13",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "-GUrusX0tNM",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a entender como paralelizar agentes de código com worktrees e automatizar tarefas recorrentes na própria máquina, usando a assinatura que você já tem.",
+  "publicado": "2026-12-12",
+  "repo": "stablyai/orca",
+  "resumo": "Apresenta o Orca, ambiente open source (MIT) que roda Claude Code, OpenCode e outros agentes em paralelo, cada um em seu próprio git worktree, e os Orca Bots, agentes que recebem tarefas do Slack, GitHub, Linear, agendamentos e webhooks.",
+  "titulo": "Orca Bots: 100% Free Open Source AI Employees Using Claude Code or OpenCode",
+  "titulo_pt": "Orca Bots: agentes de longa duração com Claude Code ou OpenCode, open source",
+  "url": "https://youtu.be/-GUrusX0tNM",
+  "views": 868
+ },
  "-K91f75tYjU": {
   "area": "Engenharia e produtividade",
   "canal": "Cole Medin",
@@ -1118,6 +1139,27 @@
   "url": "https://youtu.be/DaKNvTaKo6U",
   "views": 9415
  },
+ "EBX9svjMMPA": {
+  "area": "Design e UI/UX",
+  "canal": "Benjamín Cordero",
+  "canal_id": "UCpq8lHHliCS3oBt-gfL0bKQ",
+  "duracao_s": 671,
+  "entrada": "2026-12-13",
+  "fontes": [
+   "busca \"taste skill claude\" (repo Leonxlnx/taste-skill)"
+  ],
+  "id": "EBX9svjMMPA",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ajuda a escolher uma skill de design para que o agente entregue interfaces menos genéricas.",
+  "publicado": null,
+  "repo": "Leonxlnx/taste-skill",
+  "resumo": "Compara três skills de design para agentes — Impeccable, TasteSkill e Hallmark —, que somam mais de 300 mil estrelas no GitHub e prometem tirar a cara de \"AI slop\" das interfaces geradas pelo Claude.",
+  "titulo": "The #1 Claude problem has finally been solved (AI slop)",
+  "titulo_pt": "Impeccable, TasteSkill e Hallmark: skills contra o design genérico de IA",
+  "url": "https://youtu.be/EBX9svjMMPA",
+  "views": 81500
+ },
  "EQHbmhPT4oY": {
   "area": "Banco de dados e dados",
   "canal": "AI Engineer",
@@ -1795,6 +1837,27 @@
   "url": "https://youtu.be/UY08tdt1a6o",
   "views": 343
  },
+ "UexsaUJzmjg": {
+  "area": "DevOps e infraestrutura",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-13",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "UexsaUJzmjg",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Traz padrões concretos para coordenar agentes em produção, controlar permissões e custos e levar feedback para memória e skills.",
+  "publicado": "2026-12-12",
+  "repo": "",
+  "resumo": "Karan Vaidya mostra como a Composio usa enxames de agentes em segurança e confiabilidade (SRE), com gatilhos, agentes focados, revisão humana, acesso com escopo limitado e defesas contra prompt injection.",
+  "titulo": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
+  "titulo_pt": "O que é preciso para operar uma empresa com enxames de agentes — Karan Vaidya, Composio",
+  "url": "https://youtu.be/UexsaUJzmjg",
+  "views": 2358
+ },
  "UrqpEhTr8Ow": {
   "area": "Banco de dados e dados",
   "canal": "NeuralNine",
@@ -2137,6 +2200,27 @@
   "url": "https://youtu.be/_O1bOU3-whs",
   "views": 1289
  },
+ "_oMiwKisJZU": {
+  "area": "Frontend",
+  "canal": "devaslife",
+  "canal_id": "UC7yZ6keOGsvERMp2HaEbbXQ",
+  "duracao_s": 1715,
+  "entrada": "2026-12-13",
+  "fontes": [
+   "busca \"claude code templates\" (repo davila7/claude-code-templates)"
+  ],
+  "id": "_oMiwKisJZU",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Demonstra na prática um agente de código trabalhando em frontend com 3D e ferramentas atuais do ecossistema JavaScript.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Mostra a construção de um site de portfólio com um diorama 3D, programado com Claude Code usando Three.js, Vite+, Rex e Waku.",
+  "titulo": "How to vibe-code a 3D diorama portfolio w/ Claude Code, Three.js, Vite+, Rex, and Waku",
+  "titulo_pt": "Portfólio 3D em estilo diorama com Claude Code, Three.js, Vite+ e Waku",
+  "url": "https://youtu.be/_oMiwKisJZU",
+  "views": 33463
+ },
  "_rUMZwo_bY0": {
   "area": "DevOps e infraestrutura",
   "canal": "NetworkChuck",
@@ -2242,6 +2326,28 @@
   "url": "https://youtu.be/aIVP6vIKU3U",
   "views": 364
  },
+ "af0i5p_dits": {
+  "area": "Backend e APIs",
+  "canal": "Dan Vega",
+  "canal_id": "UCc98QQw1D-y38wg6mO3w4MQ",
+  "duracao_s": 1278,
+  "entrada": "2026-12-13",
+  "fontes": [
+   "busca \"mcp server tutorial\"",
+   "busca \"mcp servidor tutorial\""
+  ],
+  "id": "af0i5p_dits",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Tutorial prático para quem quer expor ferramentas MCP a partir de um backend Java com Spring.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Constrói um servidor MCP sem estado com Spring AI 2.1 que pede informações adicionais ao usuário durante a execução, seguindo a versão 2026-07-28 da especificação do MCP.",
+  "titulo": "Build a Stateless MCP Server with Spring AI 2.1",
+  "titulo_pt": "Servidor MCP stateless com Spring AI 2.1",
+  "url": "https://youtu.be/af0i5p_dits",
+  "views": 2452
+ },
  "armUKCS14DY": {
   "area": "Backend e APIs",
   "canal": "Balaji Chippada",
@@ -2346,6 +2452,27 @@
   "titulo_pt": "Oh My OpenAgent: harness aberto de agentes com vários modelos",
   "url": "https://youtu.be/cSM0yWfrSYk",
   "views": 6085
+ },
+ "cjLU4JhC0ms": {
+  "area": "Engenharia e produtividade",
+  "canal": "INEMA FTD",
+  "canal_id": "UCyWxHRawNq8vMaOE5p6L_mw",
+  "duracao_s": 1082,
+  "entrada": "2026-12-13",
+  "fontes": [
+   "busca \"claude code português\""
+  ],
+  "id": "cjLU4JhC0ms",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Guia em português para sair do uso passo a passo e delegar tarefas maiores ao Claude Code.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Apresenta o método dos 5 níveis — começando por configurar, comunicar, gerenciar e escalar — com 50 técnicas para deixar o Claude Code trabalhar com autonomia, sem vigiar cada passo.",
+  "titulo": "Claude Code sozinho, e certo: o método dos 5 níveis, completo (50 técnicas)",
+  "titulo_pt": "Claude Code trabalhando sozinho: o método dos 5 níveis",
+  "url": "https://youtu.be/cjLU4JhC0ms",
+  "views": 232
  },
  "dYtydVLu3fw": {
   "area": "Segurança e cibersegurança",
@@ -2710,6 +2837,27 @@
   "url": "https://youtu.be/k4eC6zjBupw",
   "views": 917
  },
+ "kkq0W6Pf7_Y": {
+  "area": "Engenharia e produtividade",
+  "canal": "The Hype Kevin",
+  "canal_id": "UCaU3h5OqvHWhzWFthCGr3gg",
+  "duracao_s": 587,
+  "entrada": "2026-12-13",
+  "fontes": [
+   "busca \"caveman claude code\" (repo JuliusBrussee/caveman)"
+  ],
+  "id": "kkq0W6Pf7_Y",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra por que medir o custo real, e não o contador da ferramenta, antes de adotar economizadores de tokens em agentes de código.",
+  "publicado": null,
+  "repo": "rtk-ai/rtk",
+  "resumo": "Analisa um teste da JetBrains com o RTK em 80 tarefas de programação: o contador da própria ferramenta marcou 96,2 milhões de tokens economizados, mas a conta pelo mesmo trabalho subiu 7,6%.",
+  "titulo": "The Claude Code Token Saver That Raised the Bill 7.6%",
+  "titulo_pt": "O economizador de tokens do Claude Code que aumentou a conta em 7,6%",
+  "url": "https://youtu.be/kkq0W6Pf7_Y",
+  "views": 383
+ },
  "kuGrQJUKnY8": {
   "area": "Backend e APIs",
   "canal": "Codesistency",
@@ -2753,6 +2901,27 @@
   "url": "https://youtu.be/kx6314HoVPI",
   "views": 32804
  },
+ "l0sGnPnP1Qc": {
+  "area": "Arquitetura de software",
+  "canal": "O'Reilly",
+  "canal_id": "UC3BGlwmI-Vk6PWyMt15dKGw",
+  "duracao_s": 3108,
+  "entrada": "2026-12-13",
+  "fontes": [
+   "busca \"ai software architecture\""
+  ],
+  "id": "l0sGnPnP1Qc",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Traz a visão de duas referências em arquitetura de software sobre como adaptar essa prática à programação com IA.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Conversa de Ben Lorica com Neal Ford e Mark Richards, autores de livros de arquitetura de software da O'Reilly, sobre como as equipes podem orientar agentes de código no trabalho de arquitetura.",
+  "titulo": "Generative AI in the Real World: Neal Ford and Mark Richards",
+  "titulo_pt": "IA generativa no mundo real: Neal Ford e Mark Richards sobre arquitetura e agentes de código",
+  "url": "https://youtu.be/l0sGnPnP1Qc",
+  "views": 418
+ },
  "lOqIh3iZy6U": {
   "area": "DevOps e infraestrutura",
   "canal": "NetworkChuck",
@@ -2794,6 +2963,27 @@
   "titulo_pt": "Busca de contexto e memória para agentes, com exemplos do Deep Agents",
   "url": "https://youtu.be/lpfenT47boI",
   "views": 2917
+ },
+ "mBSIgADiyQA": {
+  "area": "Segurança e cibersegurança",
+  "canal": "TryHackMe",
+  "canal_id": "UCRnWD3BsY5Co2MMETB7lHQw",
+  "duracao_s": 537,
+  "entrada": "2026-12-13",
+  "fontes": [
+   "busca \"llm security prompt injection\""
+  ],
+  "id": "mBSIgADiyQA",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Base de segurança indispensável para quem coloca LLMs e agentes em produção.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Explica o prompt injection, ataque que faz um sistema de IA seguir as instruções do atacante em vez da tarefa e das regras para as quais foi construído.",
+  "titulo": "What Is Prompt Injection? How Attacks Hijack AI Apps | TryHackMe",
+  "titulo_pt": "O que é prompt injection e como esses ataques sequestram apps de IA",
+  "url": "https://youtu.be/mBSIgADiyQA",
+  "views": 454
  },
  "mU8WKII1gpk": {
   "area": "Engenharia e produtividade",
@@ -2902,6 +3092,30 @@
   "titulo_pt": "Como revisar código escrito por IA sem ler cada linha",
   "url": "https://youtu.be/p14xi3Ea3rA",
   "views": 336
+ },
+ "p52w80rcRVo": {
+  "area": "Testes e QA",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2026-12-13",
+  "fontes": [
+   "canal Better Stack",
+   "busca \"claude code\"",
+   "busca \"claude code skills\"",
+   "busca \"ai code review\""
+  ],
+  "id": "p52w80rcRVo",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Avalia de forma crítica se a verificação formal pega o código de agente que parece pronto mas não funciona.",
+  "publicado": "2026-12-12",
+  "repo": "",
+  "resumo": "Testa a skill 100x Engineer, para Claude Code, Cursor, Codex e Pi, que usa um verificador de modelos limitado (bounded model checker) para checar código gerado por IA, com bugs reais e comandos como o 100x verify.",
+  "titulo": "Claude Code Can Now \"Prove\" Its Code Works",
+  "titulo_pt": "100x Engineer: verificação formal do código gerado pelo Claude Code",
+  "url": "https://youtu.be/p52w80rcRVo",
+  "views": 15510
  },
  "pQsPvq-UEGk": {
   "area": "Frontend",

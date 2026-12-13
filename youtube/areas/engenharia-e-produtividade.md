@@ -1,6 +1,37 @@
 # 🎬 Engenharia e produtividade
 
-58 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+61 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Claude Code trabalhando sozinho: o método dos 5 níveis](https://youtu.be/cjLU4JhC0ms)
+**INEMA FTD** · 18 min · 🇧🇷 português · intermediário · 232 views
+
+Apresenta o método dos 5 níveis — começando por configurar, comunicar, gerenciar e escalar — com 50 técnicas para deixar o Claude Code trabalhar com autonomia, sem vigiar cada passo.
+
+**Por que assistir:** Guia em português para sair do uso passo a passo e delegar tarefas maiores ao Claude Code.
+
+---
+
+### [O economizador de tokens do Claude Code que aumentou a conta em 7,6%](https://youtu.be/kkq0W6Pf7_Y)
+**The Hype Kevin** · 10 min · 🇺🇸 inglês · intermediário · 383 views
+
+Analisa um teste da JetBrains com o RTK em 80 tarefas de programação: o contador da própria ferramenta marcou 96,2 milhões de tokens economizados, mas a conta pelo mesmo trabalho subiu 7,6%.
+
+**Por que assistir:** Mostra por que medir o custo real, e não o contador da ferramenta, antes de adotar economizadores de tokens em agentes de código.
+
+Repositório relacionado: [rtk-ai/rtk](https://github.com/rtk-ai/rtk)
+
+---
+
+### [Orca Bots: agentes de longa duração com Claude Code ou OpenCode, open source](https://youtu.be/-GUrusX0tNM)
+**AI Stack Engineer** · 12/12/2026 · 🇺🇸 inglês · intermediário · 868 views
+
+Apresenta o Orca, ambiente open source (MIT) que roda Claude Code, OpenCode e outros agentes em paralelo, cada um em seu próprio git worktree, e os Orca Bots, agentes que recebem tarefas do Slack, GitHub, Linear, agendamentos e webhooks.
+
+**Por que assistir:** Ajuda a entender como paralelizar agentes de código com worktrees e automatizar tarefas recorrentes na própria máquina, usando a assinatura que você já tem.
+
+Repositório relacionado: [stablyai/orca](https://github.com/stablyai/orca)
+
+---
 
 ### [Juntei 39 repositórios num monorepo para trabalhar melhor com agentes](https://youtu.be/8L9EztyKXYU)
 **Takuya Matsuyama (craftzdog)** · 7 min · 🇺🇸 inglês · intermediário · 20 mil views

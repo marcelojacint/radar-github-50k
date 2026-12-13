@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-16 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+17 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [100x Engineer: verificação formal do código gerado pelo Claude Code](https://youtu.be/p52w80rcRVo)
+**Better Stack** · 12/12/2026 · 🇺🇸 inglês · intermediário · 16 mil views
+
+Testa a skill 100x Engineer, para Claude Code, Cursor, Codex e Pi, que usa um verificador de modelos limitado (bounded model checker) para checar código gerado por IA, com bugs reais e comandos como o 100x verify.
+
+**Por que assistir:** Avalia de forma crítica se a verificação formal pega o código de agente que parece pronto mas não funciona.
+
+---
 
 ### [Elephant-Goldfish Model: o agente consegue revisar o próprio código?](https://youtu.be/DaKNvTaKo6U)
 **Prompt Engineering** · 14 min · 🇺🇸 inglês · intermediário · 9 mil views

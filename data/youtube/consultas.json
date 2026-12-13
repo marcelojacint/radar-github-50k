@@ -24,6 +24,10 @@
    "busca": "awesome claude skills",
    "desde": "2026-12-02"
   },
+  "ComposioHQ/composio": {
+   "busca": "Composio MCP tutorial",
+   "desde": "2026-12-13"
+  },
   "CopilotKit/CopilotKit": {
    "busca": "CopilotKit AG-UI",
    "desde": "2026-12-10"
@@ -136,6 +140,10 @@
    "busca": "new-api QuantumNous gateway",
    "desde": "2026-12-07"
   },
+  "ScrapeGraphAI/Scrapegraph-ai": {
+   "busca": "ScrapeGraphAI tutorial",
+   "desde": "2026-12-13"
+  },
   "Shubhamsaboo/awesome-llm-apps": {
    "busca": "awesome llm apps",
    "desde": "2026-11-29"
@@ -167,6 +175,10 @@
   "VoltAgent/awesome-design-md": {
    "busca": "awesome design md",
    "desde": "2026-11-29"
+  },
+  "VoltAgent/claude-code-skills": {
+   "busca": "VoltAgent agent skills",
+   "desde": "2026-12-13"
   },
   "Yeachan-Heo/oh-my-claudecode": {
    "busca": "oh my claudecode",
@@ -203,6 +215,10 @@
   "agno-agi/agno": {
    "busca": "agno agents tutorial",
    "desde": "2026-12-07"
+  },
+  "alchaincyf/huashu-design": {
+   "busca": "huashu design skill",
+   "desde": "2026-12-13"
   },
   "alibaba/open-code-review": {
    "busca": "alibaba open code review",
@@ -244,6 +260,14 @@
    "busca": "appwrite tutorial",
    "desde": "2026-12-06"
   },
+  "atuinsh/atuin": {
+   "busca": "atuin shell history",
+   "desde": "2026-12-13"
+  },
+  "baidu/Unlimited-OCR": {
+   "busca": "Baidu Unlimited OCR",
+   "desde": "2026-12-13"
+  },
   "bmad-code-org/BMAD-METHOD": {
    "busca": "bmad method",
    "desde": "2026-12-06"
@@ -284,6 +308,10 @@
    "busca": "codegraph claude code",
    "desde": "2026-12-02"
   },
+  "conductor-oss/conductor": {
+   "busca": "Conductor OSS orchestration",
+   "desde": "2026-12-13"
+  },
   "confident-ai/deepeval": {
    "busca": "DeepEval LLM evaluation",
    "desde": "2026-12-10"
@@ -295,6 +323,10 @@
   "crewAIInc/crewAI": {
    "busca": "crewai tutorial",
    "desde": "2026-12-05"
+  },
+  "cursor/cursor": {
+   "busca": "Cursor agent tutorial",
+   "desde": "2026-12-13"
   },
   "cursor/plugins": {
    "busca": "cursor plugins tutorial",
@@ -420,9 +452,17 @@
    "busca": "ragflow tutorial",
    "desde": "2026-11-30"
   },
+  "jackwener/OpenCLI": {
+   "busca": "OpenCLI browser agent",
+   "desde": "2026-12-13"
+  },
   "langbot-app/LangBot": {
    "busca": "LangBot LLM bot",
    "desde": "2026-12-10"
+  },
+  "langchain-ai/deepagents": {
+   "busca": "LangChain deep agents",
+   "desde": "2026-12-13"
   },
   "langchain-ai/langchain": {
    "busca": "langchain agents tutorial",
@@ -592,6 +632,10 @@
    "busca": "codex plugin claude code",
    "desde": "2026-12-11"
   },
+  "openai/openai-python": {
+   "busca": "OpenAI Python SDK",
+   "desde": "2026-12-13"
+  },
   "openclaw/openclaw": {
    "busca": "openclaw",
    "desde": "2026-11-27"
@@ -603,6 +647,10 @@
   "openinterpreter/openinterpreter": {
    "busca": "open interpreter tutorial",
    "desde": "2026-12-03"
+  },
+  "oraios/serena": {
+   "busca": "Serena MCP coding",
+   "desde": "2026-12-13"
   },
   "paperclipai/paperclip": {
    "busca": "paperclip ai agents",
@@ -680,6 +728,10 @@
    "busca": "supabase tutorial",
    "desde": "2026-11-30"
   },
+  "supermemoryai/supermemory": {
+   "busca": "supermemory AI memory",
+   "desde": "2026-12-13"
+  },
   "thedotmack/claude-mem": {
    "busca": "claude mem",
    "desde": "2026-11-29"
@@ -691,6 +743,10 @@
   "tinyhumansai/openhuman": {
    "busca": "OpenHuman agent harness",
    "desde": "2026-12-08"
+  },
+  "tirth8205/code-review-graph": {
+   "busca": "code review graph MCP",
+   "desde": "2026-12-13"
   },
   "topoteretes/cognee": {
    "busca": "cognee AI memory",
@@ -739,6 +795,10 @@
   "vllm-project/vllm": {
    "busca": "vllm tutorial",
    "desde": "2026-11-30"
+  },
+  "voideditor/void": {
+   "busca": "Void AI code editor",
+   "desde": "2026-12-13"
   },
   "volcengine/OpenViking": {
    "busca": "OpenViking context database",

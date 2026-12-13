@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-22 vídeo(s) · atualizado em 12/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+23 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [IA generativa no mundo real: Neal Ford e Mark Richards sobre arquitetura e agentes de código](https://youtu.be/l0sGnPnP1Qc)
+**O'Reilly** · 52 min · 🇺🇸 inglês · intermediário · 418 views
+
+Conversa de Ben Lorica com Neal Ford e Mark Richards, autores de livros de arquitetura de software da O'Reilly, sobre como as equipes podem orientar agentes de código no trabalho de arquitetura.
+
+**Por que assistir:** Traz a visão de duas referências em arquitetura de software sobre como adaptar essa prática à programação com IA.
+
+---
 
 ### [Clean Architecture ou Vertical Slice: qual funciona melhor com agentes de IA](https://youtu.be/gy7_neMoMJg)
 **Milan Jovanović** · 11/12/2026 · 🇺🇸 inglês · intermediário · 13 mil views
