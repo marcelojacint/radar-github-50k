@@ -6997,6 +6997,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1407950271": {
+  "categoria": "Modelos, inferência e gateways",
+  "categoria_geral": "Outros",
+  "foco": false,
+  "gerado_em": "2026-12-14",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Publicação da OpenAI de manuscritos de pesquisa matemática gerados por IA, parte deles com provas formais verificáveis em Lean.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "1407951147": {
   "categoria": "Outros",
   "categoria_geral": "Outros",
@@ -12212,6 +12224,23 @@
     "como_usar": "Preparar conjuntos de treino e avaliação com processamento em lote e streaming",
     "relevancia": "alta",
     "segmento": "Banco de dados e dados"
+   }
+  ],
+  "versao": 2
+ },
+ "250510075": {
+  "categoria": "Treino e frameworks de ML",
+  "foco": true,
+  "gerado_em": "2026-12-14",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "",
+  "por_que_importa": "É o caminho padrão no ecossistema Hugging Face para alinhar um modelo aberto ao comportamento e ao formato de resposta que o produto precisa, integrado a PEFT/LoRA para caber em pouco hardware.",
+  "resumo": "TRL (Hugging Face): biblioteca para pós-treino de modelos de linguagem com ajuste fino supervisionado (SFT) e aprendizado por reforço, como DPO, GRPO e PPO.",
+  "segmentos": [
+   {
+    "como_usar": "Ajustar um modelo aberto com SFT ou DPO para que ele responda no formato e no tom esperados pelo serviço antes de colocá-lo em produção.",
+    "relevancia": "média",
+    "segmento": "Backend e APIs"
    }
   ],
   "versao": 2
@@ -19769,6 +19798,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "575401013": {
+  "categoria": "RAG e processamento de documentos",
+  "categoria_geral": "Apps prontos e self-hosted",
+  "foco": false,
+  "gerado_em": "2026-12-14",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Immersive Translate: extensão de navegador para tradução bilíngue de páginas, campos de texto, PDFs, EPUBs e legendas.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "575865240": {
   "categoria": "Frameworks de agentes e orquestração",
   "foco": true,
@@ -27161,6 +27202,28 @@
   "resumo": "Arquivamento web self-hosted que salva HTML, JS, PDFs e mídias a partir de URLs, favoritos e histórico.",
   "segmentos": [],
   "traduzido": true
+ },
+ "903700733": {
+  "categoria": "Conhecimento do código e diagramas",
+  "foco": true,
+  "gerado_em": "2026-12-14",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Os diagramas são gerados por LLM e podem omitir ou simplificar partes do código; para rodar localmente ou em repositórios privados é preciso fornecer sua própria chave de API.",
+  "por_que_importa": "Dá em segundos uma visão da estrutura de um repositório desconhecido, o que acelera o onboarding, a avaliação de dependências e a revisão de arquitetura sem desenhar nada à mão.",
+  "resumo": "GitDiagram: transforma qualquer repositório do GitHub em um diagrama de arquitetura interativo gerado por LLM (em Mermaid), além de vídeos curtos explicando o código; basta trocar 'hub' por 'diagram' na URL.",
+  "segmentos": [
+   {
+    "como_usar": "Gerar o diagrama de componentes de um repositório antes de uma revisão de arquitetura ou de adotar uma biblioteca.",
+    "relevancia": "alta",
+    "segmento": "Arquitetura de software"
+   },
+   {
+    "como_usar": "Incluir o diagrama gerado no material de onboarding de quem chega a um projeto novo.",
+    "relevancia": "média",
+    "segmento": "Engenharia e produtividade"
+   }
+  ],
+  "versao": 2
  },
  "90528830": {
   "categoria": "Mobile e Desktop",

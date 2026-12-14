@@ -1,11 +1,11 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 13/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 14/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [golang/go](https://github.com/golang/go) | 139,5 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,6 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,7 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
 | [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
 | [python/cpython](https://github.com/python/cpython) | 77,9 mil | Python | A linguagem de programação Python (CPython). |
@@ -17,7 +17,7 @@ Atualizado em 13/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [charlax/professional-programming](https://github.com/charlax/professional-programming) | 51,7 mil | Python | Coleção de recursos de aprendizado para engenheiros de software curiosos. |
 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49,3 mil | Julia | A linguagem de programação Julia, voltada a computação numérica de alto desempenho. |
 | [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava) | 48,1 mil | Java | Extensões reativas para a JVM: biblioteca para programas assíncronos baseados em eventos com sequências observáveis. |
-| [ziglang/zig](https://github.com/ziglang/zig) | 43,5 mil | Zig | A linguagem Zig; o repositório principal migrou para o Codeberg. |
+| [ziglang/zig](https://github.com/ziglang/zig) | 43,6 mil | Zig | A linguagem Zig; o repositório principal migrou para o Codeberg. |
 | [php/php-src](https://github.com/php/php-src) | 41,9 mil | C | O interpretador da linguagem PHP. |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | 41,8 mil | LLVM | Coleção de tecnologias modulares de compiladores e toolchain (LLVM). |
 | [vlang/v](https://github.com/vlang/v) | 38,2 mil | V | Linguagem compilada simples, rápida e segura para software de fácil manutenção. |
@@ -46,12 +46,12 @@ Atualizado em 13/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [ruby/ruby](https://github.com/ruby/ruby) | 23,9 mil | Ruby | Ruby: a linguagem de programação. |
 | [openjdk/jdk](https://github.com/openjdk/jdk) | 23,6 mil | Java | Desenvolvimento principal do JDK (OpenJDK). |
 | [RustPython/RustPython](https://github.com/RustPython/RustPython) | 22,5 mil | Rust | RustPython: interpretador Python escrito em Rust. |
-| [micropython/micropython](https://github.com/micropython/micropython) | 22,3 mil | C | MicroPython: implementação enxuta do Python para microcontroladores. |
+| [micropython/micropython](https://github.com/micropython/micropython) | 22,4 mil | C | MicroPython: implementação enxuta do Python para microcontroladores. |
 | [meta/flow](https://github.com/meta/flow) | 22,3 mil | Rust | Flow (Meta): adiciona tipagem estática ao JavaScript. |
 | [gleam-lang/gleam](https://github.com/gleam-lang/gleam) | 22,1 mil | Rust | Gleam: linguagem amigável e com tipagem segura para sistemas escaláveis. |
 | [dotnet/core](https://github.com/dotnet/core) | 22,1 mil | PowerShell | Notícias, anúncios e notas de versão do .NET. |
+| [jart/cosmopolitan](https://github.com/jart/cosmopolitan) | 21,8 mil | C | Cosmopolitan: biblioteca C para compilar uma vez e rodar em qualquer sistema. |
 | [oracle/graal](https://github.com/oracle/graal) | 21,8 mil | Java | GraalVM: compila aplicações Java em executáveis nativos que iniciam na hora e usam menos recursos. |
-| [jart/cosmopolitan](https://github.com/jart/cosmopolitan) | 21,7 mil | C | Cosmopolitan: biblioteca C para compilar uma vez e rodar em qualquer sistema. |
 | [samber/lo](https://github.com/samber/lo) | 21,5 mil | Go | lo: biblioteca de utilitários no estilo Lodash para Go, baseada em generics. |
 | [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | 21,3 mil | Rust | Wasmer: sandboxes rápidas e leves baseadas em WebAssembly para apps e agentes de IA. |
 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,8 mil | C# | Roslyn: compilador .NET para C# e Visual Basic com APIs de análise de código. |

@@ -1,25 +1,25 @@
 # Sistemas operacionais e infraestrutura — repositórios com 20 mil+ estrelas
 
-Atualizado em 13/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 14/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [torvalds/linux](https://github.com/torvalds/linux) | 257,8 mil | C | Código-fonte do kernel do Linux. |
-| [omacom/omarchy](https://github.com/omacom/omarchy) | 48,5 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
+| [torvalds/linux](https://github.com/torvalds/linux) | 257,9 mil | C | Código-fonte do kernel do Linux. |
+| [omacom/omarchy](https://github.com/omacom/omarchy) | 48,6 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
 | [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 41 mil | C++ | Compositor Wayland com janelas lado a lado, dinâmico e muito personalizável. |
-| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40,7 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40,8 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
 | [pbatard/rufus](https://github.com/pbatard/rufus) | 38,7 mil | C | Utilitário confiável para formatar pendrives e criar mídias de boot. |
 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) | 38,5 mil | Rust | MicroVMs seguras e rápidas para computação serverless. |
 | [aristocratos/btop](https://github.com/aristocratos/btop) | 35,7 mil | C++ | Monitor de recursos do sistema no terminal. |
 | [microsoft/WSL](https://github.com/microsoft/WSL) | 34,6 mil | C++ | Subsistema do Windows para Linux (WSL). |
-| [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 34,5 mil | C | Melhora o ambiente de trabalho do Windows. |
+| [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 34,6 mil | C | Melhora o ambiente de trabalho do Windows. |
 | [nicolargo/glances](https://github.com/nicolargo/glances) | 34,1 mil | Python | Alternativa ao top e ao htop para monitorar o sistema em vários sistemas operacionais. |
 | [SerenityOS/serenity](https://github.com/SerenityOS/serenity) | 34,1 mil | C++ | Sistema operacional Serenity. |
 | [ValveSoftware/Proton](https://github.com/ValveSoftware/Proton) | 33,5 mil | C++ | Camada de compatibilidade da Steam para rodar jogos de Windows no Linux. |
 | [coolsnowwolf/lede](https://github.com/coolsnowwolf/lede) | 31,6 mil | C | Código-fonte do LEDE mantido por Lean, firmware baseado em OpenWrt para roteadores. |
-| [openwrt/openwrt](https://github.com/openwrt/openwrt) | 29,6 mil | C | Espelho do repositório do OpenWrt, sistema operacional para roteadores (apenas para referência). |
-| [niri-wm/niri](https://github.com/niri-wm/niri) | 29,5 mil | Rust | Compositor Wayland com mosaico rolável. |
-| [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) | 27,1 mil | Nix | Coleção de pacotes do Nix e o NixOS. |
+| [openwrt/openwrt](https://github.com/openwrt/openwrt) | 29,7 mil | C | Espelho do repositório do OpenWrt, sistema operacional para roteadores (apenas para referência). |
+| [niri-wm/niri](https://github.com/niri-wm/niri) | 29,6 mil | Rust | Compositor Wayland com mosaico rolável. |
+| [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) | 27,2 mil | Nix | Coleção de pacotes do Nix e o NixOS. |
 | [arendst/Tasmota](https://github.com/arendst/Tasmota) | 25,1 mil | C | Firmware alternativo para dispositivos ESP8266 e ESP32, com interface web, atualização OTA e automação. |
 | [uutils/coreutils](https://github.com/uutils/coreutils) | 24,5 mil | Rust | Reescrita multiplataforma em Rust dos GNU coreutils. |
 | [kholia/OSX-KVM](https://github.com/kholia/OSX-KVM) | 23,9 mil | Shell | Roda o macOS sobre QEMU/KVM. |
