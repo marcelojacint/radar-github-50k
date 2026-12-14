@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**170 vídeos** no catálogo · atualizado em 13/12/2026 · 33 canais seguidos
+**180 vídeos** no catálogo · atualizado em 14/12/2026 · 33 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 23 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 61 vídeo(s)
-- [Design e UI/UX](areas/design-e-ui-ux.md) — 7 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 25 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 63 vídeo(s)
+- [Design e UI/UX](areas/design-e-ui-ux.md) — 8 vídeo(s)
 - [Frontend](areas/frontend.md) — 8 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 20 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 12 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 22 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 13 vídeo(s)
 - [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 12 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 17 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 10 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 18 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 11 vídeo(s)
 
 ## Últimos que entraram
+
+### [Curso completo de agentes de IA em produção: agentes duráveis em grafo do zero](https://youtu.be/LoKdPE_-Rhc)
+**The Neural Maze** · 2h39 · 🇺🇸 inglês · avançado · 3 mil views
+
+Curso da The Neural Maze que constrói do zero agentes baseados em grafo e duráveis, pensados para ficar rodando sem supervisão com confiabilidade.
+
+**Por que assistir:** Foca no que separa um agente de demonstração de um agente confiável em produção.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [DTCC: modernização de mainframe com desenvolvimento guiado por especificação](https://youtu.be/UbuQ-Imk-0M)
+**AWS Events** · 43 min · 🇺🇸 inglês · avançado · 174 views
+
+Palestra da AWS em que a DTCC conta como usou o Kiro, o Amazon Bedrock AgentCore, o AWS Continuum e o AWS DevOps Agent para repensar a modernização dos seus sistemas de mainframe com especificações.
+
+**Por que assistir:** Caso real de uma grande empresa aplicando agentes e especificações na modernização de sistemas legados.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Tutorial do LangChain Deep Agents: orquestração com cinco agentes especialistas](https://youtu.be/YF2SU6u7cN4)
+**SkillWisor** · 23 min · 🇺🇸 inglês · intermediário · 112 views
+
+Explica a orquestração de agentes desde o básico e depois constrói com o LangChain Deep Agents o Keystone, uma mesa de vendas com cinco agentes especialistas que dividem o trabalho.
+
+**Por que assistir:** Exemplo completo de como dividir uma tarefa entre vários agentes com o Deep Agents.
+
+Repositório relacionado: [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) · Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [20 servidores MCP gratuitos para o Claude Code, em ordem de estrelas no GitHub](https://youtu.be/mqQp9nRMQfQ)
+**Jovem Adulto** · 9 min · 🇧🇷 português · iniciante · 621 views
+
+Contagem regressiva de 20 servidores MCP gratuitos para o Claude Code, do menos ao mais estrelado no GitHub.
+
+**Por que assistir:** Panorama rápido, em português, dos MCPs mais usados para ampliar o Claude Code.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Spec Kit: extensão para corrigir bugs com desenvolvimento guiado por especificação](https://youtu.be/qLnbazimQm0)
+**Joe Maddalone** · 5 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Guia passo a passo da extensão de bugs do Spec Kit, que automatiza a análise de causa raiz, aplica a correção no código e verifica o resultado.
+
+**Por que assistir:** Mostra como levar o fluxo guiado por especificação também para a correção de bugs.
+
+Repositório relacionado: [github/spec-kit](https://github.com/github/spec-kit) · Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Agente do Copilot Studio ligado a mais de 2.000 apps por uma conexão MCP com o Composio](https://youtu.be/sxMc1qaADPg)
+**Daniel Anderson** · 8 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+Mostra como conectar um agente do Microsoft Copilot Studio ao Composio por uma única conexão MCP para dar a ele acesso a milhares de aplicativos externos, com artigo de apoio.
+
+**Por que assistir:** Mostra na prática como integrar ferramentas externas a um agente corporativo usando o Composio.
+
+Repositório relacionado: [ComposioHQ/composio](https://github.com/ComposioHQ/composio) · Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [DBHub MCP: Claude consultando um banco MySQL em linguagem natural](https://youtu.be/1cKtAiKVM8Q)
+**Java Techie** · 13/12/2026 · 🇺🇸 inglês · iniciante · 3 mil views
+
+Apresenta o servidor MCP DBHub e mostra como conectar o Claude a um banco MySQL para entender o esquema, executar consultas SQL e tirar informações dos dados a partir de prompts.
+
+**Por que assistir:** Mostra, passo a passo, como dar a um agente acesso ao banco de dados por MCP.
+
+Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Mantenha o harness e controle a inferência com a vLLM Agentic API](https://youtu.be/8qaJcrhTraA)
+**AI Engineer** · 13/12/2026 · 🇺🇸 inglês · avançado · 7 mil views
+
+Francisco Javier Arceo mostra como a vLLM Agentic API liga ferramentas de código conhecidas a modelos abertos, cuidando no servidor do estado da conversa, da execução de ferramentas, da recuperação e da compactação. Ele acompanha uma requisição pelo loop do agente, demonstra uma correção de código e discute serving desagregado para frotas de agentes.
+
+**Por que assistir:** Útil para quem quer rodar agentes de código sobre modelos abertos em infraestrutura própria.
+
+Repositório relacionado: [vllm-project/vllm](https://github.com/vllm-project/vllm) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [Seu CLAUDE.md pode estar piorando o Claude, segundo a Anthropic](https://youtu.be/YafF4wKPeJ0)
+**Better Stack** · 13/12/2026 · 🇺🇸 inglês · intermediário · 20 mil views
+
+Explica o post "Unhobbling agent harnesses" da Anthropic: por que regras antigas como "confira seu trabalho" e delegação forçada a subagentes gastam tokens e atrapalham. Depois analisa 90 arquivos CLAUDE.md do GitHub, roda a auditoria de prompt da Anthropic e testa se um CLAUDE.md enxuto muda o resultado.
+
+**Por que assistir:** Ajuda a revisar as instruções do projeto para gastar menos tokens e deixar o agente terminar melhor as tarefas.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [OpenPencil: editor de design open source que abre arquivos do Figma e aceita agentes via MCP](https://youtu.be/uB9e0v1Xz5A)
+**AI Stack Engineer** · 13/12/2026 · 🇺🇸 inglês · iniciante · 822 views
+
+Apresenta o OpenPencil, editor de design gratuito e com licença MIT que abre e salva arquivos .fig do Figma, roda localmente ou no navegador e dá aos agentes acesso de escrita a todas as camadas por MCP, CLI e chat embutido.
+
+**Por que assistir:** Mostra um caminho aberto para o Claude Code editar arquivos de design direto.
+
+Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
 
 ### [Impeccable, TasteSkill e Hallmark: skills contra o design genérico de IA](https://youtu.be/EBX9svjMMPA)
 **Benjamín Cordero** · 11 min · 🇺🇸 inglês · iniciante · 82 mil views
@@ -237,116 +347,6 @@ Milan constrói o mesmo app .NET com Clean Architecture e com Vertical Slice Arc
 **Por que assistir:** Experimento concreto sobre como a organização do código afeta o custo e o resultado de agentes de código em .NET.
 
 Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [OpenUI: respostas de IA como interface em vez de texto](https://youtu.be/2i6Ohb6QYgY)
-**siddhcut** · 7 min · 🇺🇸 inglês · iniciante · 2 mil views
-
-Explica o OpenUI e o problema que ele ataca: assistentes que prendem respostas estruturadas em blocos de markdown ou que pedem ao LLM para gerar JSX de React cru.
-
-**Por que assistir:** Introdução curta a UI generativa para quem constrói frontends com LLM.
-
-Repositório relacionado: [thesysdev/openui](https://github.com/thesysdev/openui) · Área: [Frontend](areas/frontend.md)
-
----
-
-### [LangExtract: extração de dados de documentos com IA](https://youtu.be/UY08tdt1a6o)
-**The Techzeen** · 16 min · 🇺🇸 inglês · iniciante · 343 views
-
-Apresenta o LangExtract, biblioteca open source do Google em Python para extrair dados estruturados de textos com ligação ao trecho de origem, e monta um app ao vivo com ela.
-
-**Por que assistir:** Útil para transformar documentos em dados que dá para conferir até o trecho original.
-
-Repositório relacionado: [google/langextract](https://github.com/google/langextract) · Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [Desenvolvimento guiado por especificação com o AI Unified Process](https://youtu.be/_O1bOU3-whs)
-**Tech Excellence** · 1h35 · 🇺🇸 inglês · intermediário · 1 mil views
-
-Simon Martinelli apresenta o AI Unified Process, uma abordagem de desenvolvimento guiado por especificação para impedir que specs e código se separem quando agentes escrevem código mais rápido do que a equipe consegue revisar.
-
-**Por que assistir:** Traz um processo para manter requisitos e código alinhados ao trabalhar com agentes de código.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Orquestração de IA em C# com Semantic Kernel, MCP do SQL Server e Ollama](https://youtu.be/h5m-LPqHQmc)
-**LEARNING PARTNER** · 18 min · 🇺🇸 inglês · intermediário · 976 views
-
-Explica o que é orquestração de IA e como ela funciona num projeto real em C# que combina o Microsoft Semantic Kernel, um servidor MCP do SQL Server e modelos rodando no Ollama.
-
-**Por que assistir:** Exemplo concreto para desenvolvedores .NET ligarem LLMs a um banco de dados numa aplicação.
-
-Repositório relacionado: [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) · Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Oh My Pi: tutorial completo do agente de código](https://youtu.be/sYkp0KdgCzQ)
-**ZCODER** · 24 min · 🇺🇸 inglês · iniciante · 208 views
-
-Passo a passo de instalação e configuração do Oh My Pi (omp), com teste dos principais recursos do agente de código em tarefas reais.
-
-**Por que assistir:** Mostra o projeto do radar funcionando na prática antes de você decidir adotá-lo.
-
-Repositório relacionado: [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Agente Text-to-SQL pronto para produção com LangChain](https://youtu.be/yL16rbBMpYk)
-**Yash Patil** · 49 min · 🇺🇸 inglês · intermediário · 2 mil views
-
-Parte de um agente que transforma perguntas em SQL e só funciona na demonstração e mostra o que ele precisa para ir à produção: guardrails, aprovação humana no fluxo (HITL) e avaliações, usando LangChain.
-
-**Por que assistir:** Mostra os cuidados práticos para pôr em produção um agente com acesso a banco de dados.
-
-Repositório relacionado: [langchain-ai/langchain](https://github.com/langchain-ai/langchain) · Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [Agentes de IA confiáveis: tolerância a falhas e recuperação](https://youtu.be/FjtrS3hzXh0)
-**IBM Technology** · 10/12/2026 · 🇺🇸 inglês · intermediário · 10 mil views
-
-Prachi Modi, da IBM, explica por que agentes em produção falham quando os sistemas ao redor quebram e apresenta tolerância a falhas, recuperação segura, isolamento de carga, observabilidade e alta disponibilidade, incluindo o escalonamento para um humano.
-
-**Por que assistir:** Dá o checklist de infraestrutura que separa um agente de demonstração de um agente que aguenta produção.
-
-Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Primeiros passos com a janela de agentes do VS Code](https://youtu.be/_GnVs7SvYOA)
-**Visual Studio Code** · 10/12/2026 · 🇺🇸 inglês · iniciante · 2 mil views
-
-Mostra como rodar várias sessões de agentes em paralelo no VS Code, editar documentação no editor de Markdown, testar o app no navegador integrado e revisar as mudanças feitas pelos agentes.
-
-**Por que assistir:** Ensina a tocar várias tarefas com agentes ao mesmo tempo sem perder o controle do que entra no código.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Fábrica de software segura com IA, na visão da Sonar](https://youtu.be/c3Zw3I_aowU)
-**AI Engineer** · 10/12/2026 · 🇺🇸 inglês · intermediário · 18 mil views
-
-Andrew Finch, da Sonar, mostra que gerar mais código desloca o gargalo para a confiança e propõe quatro ciclos ligados: checagens no pull request, verificação depois do deploy, manutenção contínua e conhecimento compartilhado. Explica como revisão de código com IA e evidências orientam o merge e a automação de baixo risco.
-
-**Por que assistir:** Ajuda a decidir onde a IA pode seguir sozinha e onde o engenheiro continua responsável pelas mudanças arriscadas.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Honeytokens: chaves falsas para barrar agentes de código fora da linha](https://youtu.be/pswPMk4qqr4)
-**Cole Medin** · 10/12/2026 · 🇺🇸 inglês · intermediário · 13 mil views
-
-Cole Medin apresenta a técnica de plantar chaves falsas (honeytokens) que param o agente de código no momento em que ele toca nelas, mesmo depois de uma injeção de prompt, e mostra o hook para configurar isso.
-
-**Por que assistir:** É uma camada de segurança barata que complementa as guardrails do seu agente de código.
-
-Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
 
 ---
 

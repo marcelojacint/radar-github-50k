@@ -1,6 +1,26 @@
 # 🎬 Arquitetura de software
 
-23 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+25 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [DTCC: modernização de mainframe com desenvolvimento guiado por especificação](https://youtu.be/UbuQ-Imk-0M)
+**AWS Events** · 43 min · 🇺🇸 inglês · avançado · 174 views
+
+Palestra da AWS em que a DTCC conta como usou o Kiro, o Amazon Bedrock AgentCore, o AWS Continuum e o AWS DevOps Agent para repensar a modernização dos seus sistemas de mainframe com especificações.
+
+**Por que assistir:** Caso real de uma grande empresa aplicando agentes e especificações na modernização de sistemas legados.
+
+---
+
+### [Tutorial do LangChain Deep Agents: orquestração com cinco agentes especialistas](https://youtu.be/YF2SU6u7cN4)
+**SkillWisor** · 23 min · 🇺🇸 inglês · intermediário · 112 views
+
+Explica a orquestração de agentes desde o básico e depois constrói com o LangChain Deep Agents o Keystone, uma mesa de vendas com cinco agentes especialistas que dividem o trabalho.
+
+**Por que assistir:** Exemplo completo de como dividir uma tarefa entre vários agentes com o Deep Agents.
+
+Repositório relacionado: [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents)
+
+---
 
 ### [IA generativa no mundo real: Neal Ford e Mark Richards sobre arquitetura e agentes de código](https://youtu.be/l0sGnPnP1Qc)
 **O'Reilly** · 52 min · 🇺🇸 inglês · intermediário · 418 views

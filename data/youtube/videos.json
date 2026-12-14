@@ -233,6 +233,27 @@
   "url": "https://youtu.be/1WPump3Eob8",
   "views": 3639
  },
+ "1cKtAiKVM8Q": {
+  "area": "Banco de dados e dados",
+  "canal": "Java Techie",
+  "canal_id": "UCORuRdpN2QTCKnsuEaeK-kQ",
+  "duracao_s": null,
+  "entrada": "2026-12-14",
+  "fontes": [
+   "canal Java Techie"
+  ],
+  "id": "1cKtAiKVM8Q",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra, passo a passo, como dar a um agente acesso ao banco de dados por MCP.",
+  "publicado": "2026-12-13",
+  "repo": "",
+  "resumo": "Apresenta o servidor MCP DBHub e mostra como conectar o Claude a um banco MySQL para entender o esquema, executar consultas SQL e tirar informações dos dados a partir de prompts.",
+  "titulo": "🚀 AI Can Now Talk to Your Database (No Code) | DBHub in Action",
+  "titulo_pt": "DBHub MCP: Claude consultando um banco MySQL em linguagem natural",
+  "url": "https://youtu.be/1cKtAiKVM8Q",
+  "views": 3004
+ },
  "2KP_kolv7SQ": {
   "area": "Engenharia e produtividade",
   "canal": "Hal Shin",
@@ -737,6 +758,27 @@
   "titulo_pt": "Testando os modelos Granite Docling V2 da IBM em 110 páginas",
   "url": "https://youtu.be/8YHbaulLXAM",
   "views": 7140
+ },
+ "8qaJcrhTraA": {
+  "area": "DevOps e infraestrutura",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-14",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "8qaJcrhTraA",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Útil para quem quer rodar agentes de código sobre modelos abertos em infraestrutura própria.",
+  "publicado": "2026-12-13",
+  "repo": "vllm-project/vllm",
+  "resumo": "Francisco Javier Arceo mostra como a vLLM Agentic API liga ferramentas de código conhecidas a modelos abertos, cuidando no servidor do estado da conversa, da execução de ferramentas, da recuperação e da compactação. Ele acompanha uma requisição pelo loop do agente, demonstra uma correção de código e discute serving desagregado para frotas de agentes.",
+  "titulo": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
+  "titulo_pt": "Mantenha o harness e controle a inferência com a vLLM Agentic API",
+  "url": "https://youtu.be/8qaJcrhTraA",
+  "views": 6832
  },
  "8vDXQzRgLkE": {
   "area": "Engenharia e produtividade",
@@ -1540,6 +1582,27 @@
   "url": "https://youtu.be/Ln64NESfgzg",
   "views": 9915
  },
+ "LoKdPE_-Rhc": {
+  "area": "Backend e APIs",
+  "canal": "The Neural Maze",
+  "canal_id": "UCaixkLsW_TWWe_0yZNmvPaw",
+  "duracao_s": 9539,
+  "entrada": "2026-12-14",
+  "fontes": [
+   "busca \"ai agents in production\""
+  ],
+  "id": "LoKdPE_-Rhc",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Foca no que separa um agente de demonstração de um agente confiável em produção.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Curso da The Neural Maze que constrói do zero agentes baseados em grafo e duráveis, pensados para ficar rodando sem supervisão com confiabilidade.",
+  "titulo": "Production AI Agents Full Course | Durable Graph Agents from Scratch",
+  "titulo_pt": "Curso completo de agentes de IA em produção: agentes duráveis em grafo do zero",
+  "url": "https://youtu.be/LoKdPE_-Rhc",
+  "views": 3240
+ },
  "MsIAIIO_5GU": {
   "area": "Engenharia e produtividade",
   "canal": "Rafael Quintanilha – QuantBrasil",
@@ -1837,6 +1900,27 @@
   "url": "https://youtu.be/UY08tdt1a6o",
   "views": 343
  },
+ "UbuQ-Imk-0M": {
+  "area": "Arquitetura de software",
+  "canal": "AWS Events",
+  "canal_id": "UCdoadna9HFHsxXWhafhNvKw",
+  "duracao_s": 2559,
+  "entrada": "2026-12-14",
+  "fontes": [
+   "busca \"spec driven development ai\""
+  ],
+  "id": "UbuQ-Imk-0M",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Caso real de uma grande empresa aplicando agentes e especificações na modernização de sistemas legados.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Palestra da AWS em que a DTCC conta como usou o Kiro, o Amazon Bedrock AgentCore, o AWS Continuum e o AWS DevOps Agent para repensar a modernização dos seus sistemas de mainframe com especificações.",
+  "titulo": "DTCC: Rethinking mainframe modernization with spec-driven development",
+  "titulo_pt": "DTCC: modernização de mainframe com desenvolvimento guiado por especificação",
+  "url": "https://youtu.be/UbuQ-Imk-0M",
+  "views": 174
+ },
  "UexsaUJzmjg": {
   "area": "DevOps e infraestrutura",
   "canal": "AI Engineer",
@@ -2070,6 +2154,27 @@
   "url": "https://youtu.be/XqJSPT6vBmE",
   "views": 721
  },
+ "YF2SU6u7cN4": {
+  "area": "Arquitetura de software",
+  "canal": "SkillWisor",
+  "canal_id": "UChQTgmXit5iVNxB17G8q1Cw",
+  "duracao_s": 1378,
+  "entrada": "2026-12-14",
+  "fontes": [
+   "busca \"LangChain deep agents\" (repo langchain-ai/deepagents)"
+  ],
+  "id": "YF2SU6u7cN4",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo completo de como dividir uma tarefa entre vários agentes com o Deep Agents.",
+  "publicado": null,
+  "repo": "langchain-ai/deepagents",
+  "resumo": "Explica a orquestração de agentes desde o básico e depois constrói com o LangChain Deep Agents o Keystone, uma mesa de vendas com cinco agentes especialistas que dividem o trabalho.",
+  "titulo": "I Built an AI Sales Team With 5 Agents (LangChain Deep Agents Tutorial 2026)",
+  "titulo_pt": "Tutorial do LangChain Deep Agents: orquestração com cinco agentes especialistas",
+  "url": "https://youtu.be/YF2SU6u7cN4",
+  "views": 112
+ },
  "YMGPttdQF8U": {
   "area": "Testes e QA",
   "canal": "Python Simplified",
@@ -2093,6 +2198,27 @@
   "titulo_pt": "Faça o agente seguir TDD em vez de vibe coding",
   "url": "https://youtu.be/YMGPttdQF8U",
   "views": 429
+ },
+ "YafF4wKPeJ0": {
+  "area": "Engenharia e produtividade",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2026-12-14",
+  "fontes": [
+   "canal Better Stack"
+  ],
+  "id": "YafF4wKPeJ0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a revisar as instruções do projeto para gastar menos tokens e deixar o agente terminar melhor as tarefas.",
+  "publicado": "2026-12-13",
+  "repo": "",
+  "resumo": "Explica o post \"Unhobbling agent harnesses\" da Anthropic: por que regras antigas como \"confira seu trabalho\" e delegação forçada a subagentes gastam tokens e atrapalham. Depois analisa 90 arquivos CLAUDE.md do GitHub, roda a auditoria de prompt da Anthropic e testa se um CLAUDE.md enxuto muda o resultado.",
+  "titulo": "Anthropic: \"Your CLAUDE.md Is Making Claude Worse\"",
+  "titulo_pt": "Seu CLAUDE.md pode estar piorando o Claude, segundo a Anthropic",
+  "url": "https://youtu.be/YafF4wKPeJ0",
+  "views": 19531
  },
  "Zo4hSRXD1Ww": {
   "area": "Engenharia e produtividade",
@@ -3009,6 +3135,27 @@
   "url": "https://youtu.be/mU8WKII1gpk",
   "views": 666459
  },
+ "mqQp9nRMQfQ": {
+  "area": "Engenharia e produtividade",
+  "canal": "Jovem Adulto",
+  "canal_id": "UCotdEpO3uRtnMR-jz4144kA",
+  "duracao_s": 555,
+  "entrada": "2026-12-14",
+  "fontes": [
+   "busca \"Serena MCP coding\" (repo oraios/serena)"
+  ],
+  "id": "mqQp9nRMQfQ",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Panorama rápido, em português, dos MCPs mais usados para ampliar o Claude Code.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Contagem regressiva de 20 servidores MCP gratuitos para o Claude Code, do menos ao mais estrelado no GitHub.",
+  "titulo": "20 Melhores MCPs GRÁTIS que Deixam o Claude Code 10x Mais Poderoso",
+  "titulo_pt": "20 servidores MCP gratuitos para o Claude Code, em ordem de estrelas no GitHub",
+  "url": "https://youtu.be/mqQp9nRMQfQ",
+  "views": 621
+ },
  "n_jqdTLrMFA": {
   "area": "Backend e APIs",
   "canal": "Milan Jovanović",
@@ -3159,6 +3306,27 @@
   "url": "https://youtu.be/pswPMk4qqr4",
   "views": 12678
  },
+ "qLnbazimQm0": {
+  "area": "Testes e QA",
+  "canal": "Joe Maddalone",
+  "canal_id": "UCutKx7_WN6r2iduofUe7mlw",
+  "duracao_s": 324,
+  "entrada": "2026-12-14",
+  "fontes": [
+   "busca \"spec driven development ai\""
+  ],
+  "id": "qLnbazimQm0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como levar o fluxo guiado por especificação também para a correção de bugs.",
+  "publicado": null,
+  "repo": "github/spec-kit",
+  "resumo": "Guia passo a passo da extensão de bugs do Spec Kit, que automatiza a análise de causa raiz, aplica a correção no código e verifica o resultado.",
+  "titulo": "Spec-Driven AI Development: Spec Kit Bug Extension",
+  "titulo_pt": "Spec Kit: extensão para corrigir bugs com desenvolvimento guiado por especificação",
+  "url": "https://youtu.be/qLnbazimQm0",
+  "views": 2106
+ },
  "quH2_AX1wDs": {
   "area": "Engenharia e produtividade",
   "canal": "Matheus Battisti - Hora de Codar",
@@ -3285,6 +3453,27 @@
   "url": "https://youtu.be/svGRZtwuUs4",
   "views": 8719
  },
+ "sxMc1qaADPg": {
+  "area": "Backend e APIs",
+  "canal": "Daniel Anderson",
+  "canal_id": "UCsYYpxfrYrZaKwFPGM7shtQ",
+  "duracao_s": 492,
+  "entrada": "2026-12-14",
+  "fontes": [
+   "busca \"Composio MCP tutorial\" (repo ComposioHQ/composio)"
+  ],
+  "id": "sxMc1qaADPg",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra na prática como integrar ferramentas externas a um agente corporativo usando o Composio.",
+  "publicado": null,
+  "repo": "ComposioHQ/composio",
+  "resumo": "Mostra como conectar um agente do Microsoft Copilot Studio ao Composio por uma única conexão MCP para dar a ele acesso a milhares de aplicativos externos, com artigo de apoio.",
+  "titulo": "Give Your Copilot Studio Agent 2,000+ Apps with One MCP Connection (Composio)",
+  "titulo_pt": "Agente do Copilot Studio ligado a mais de 2.000 apps por uma conexão MCP com o Composio",
+  "url": "https://youtu.be/sxMc1qaADPg",
+  "views": 2556
+ },
  "tJNroDId2Ks": {
   "area": "Banco de dados e dados",
   "canal": "RoadsideCoder",
@@ -3369,6 +3558,27 @@
   "titulo_pt": "DDD como a peça que falta no fluxo de trabalho com IA",
   "url": "https://youtu.be/u9r8tN5r5WQ",
   "views": 1649
+ },
+ "uB9e0v1Xz5A": {
+  "area": "Design e UI/UX",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-14",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "uB9e0v1Xz5A",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra um caminho aberto para o Claude Code editar arquivos de design direto.",
+  "publicado": "2026-12-13",
+  "repo": "",
+  "resumo": "Apresenta o OpenPencil, editor de design gratuito e com licença MIT que abre e salva arquivos .fig do Figma, roda localmente ou no navegador e dá aos agentes acesso de escrita a todas as camadas por MCP, CLI e chat embutido.",
+  "titulo": "OpenPencil: 100% Free Open Source Figma Alternative, Lets Claude Code Edit Design Files",
+  "titulo_pt": "OpenPencil: editor de design open source que abre arquivos do Figma e aceita agentes via MCP",
+  "url": "https://youtu.be/uB9e0v1Xz5A",
+  "views": 822
  },
  "ueLPr_YjAnY": {
   "area": "Segurança e cibersegurança",

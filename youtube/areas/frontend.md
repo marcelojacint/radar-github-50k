@@ -1,6 +1,6 @@
 # 🎬 Frontend
 
-8 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+8 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
 
 ### [Portfólio 3D em estilo diorama com Claude Code, Three.js, Vite+ e Waku](https://youtu.be/_oMiwKisJZU)
 **devaslife** · 29 min · 🇺🇸 inglês · intermediário · 33 mil views

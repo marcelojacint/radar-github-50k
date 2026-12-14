@@ -1,6 +1,15 @@
 # 🎬 Design e UI/UX
 
-7 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+8 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [OpenPencil: editor de design open source que abre arquivos do Figma e aceita agentes via MCP](https://youtu.be/uB9e0v1Xz5A)
+**AI Stack Engineer** · 13/12/2026 · 🇺🇸 inglês · iniciante · 822 views
+
+Apresenta o OpenPencil, editor de design gratuito e com licença MIT que abre e salva arquivos .fig do Figma, roda localmente ou no navegador e dá aos agentes acesso de escrita a todas as camadas por MCP, CLI e chat embutido.
+
+**Por que assistir:** Mostra um caminho aberto para o Claude Code editar arquivos de design direto.
+
+---
 
 ### [Impeccable, TasteSkill e Hallmark: skills contra o design genérico de IA](https://youtu.be/EBX9svjMMPA)
 **Benjamín Cordero** · 11 min · 🇺🇸 inglês · iniciante · 82 mil views

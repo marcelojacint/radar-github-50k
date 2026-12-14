@@ -1,6 +1,17 @@
 # 🎬 Testes e QA
 
-17 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+18 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Spec Kit: extensão para corrigir bugs com desenvolvimento guiado por especificação](https://youtu.be/qLnbazimQm0)
+**Joe Maddalone** · 5 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Guia passo a passo da extensão de bugs do Spec Kit, que automatiza a análise de causa raiz, aplica a correção no código e verifica o resultado.
+
+**Por que assistir:** Mostra como levar o fluxo guiado por especificação também para a correção de bugs.
+
+Repositório relacionado: [github/spec-kit](https://github.com/github/spec-kit)
+
+---
 
 ### [100x Engineer: verificação formal do código gerado pelo Claude Code](https://youtu.be/p52w80rcRVo)
 **Better Stack** · 12/12/2026 · 🇺🇸 inglês · intermediário · 16 mil views

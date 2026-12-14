@@ -1,6 +1,24 @@
 # 🎬 Engenharia e produtividade
 
-61 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+63 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [20 servidores MCP gratuitos para o Claude Code, em ordem de estrelas no GitHub](https://youtu.be/mqQp9nRMQfQ)
+**Jovem Adulto** · 9 min · 🇧🇷 português · iniciante · 621 views
+
+Contagem regressiva de 20 servidores MCP gratuitos para o Claude Code, do menos ao mais estrelado no GitHub.
+
+**Por que assistir:** Panorama rápido, em português, dos MCPs mais usados para ampliar o Claude Code.
+
+---
+
+### [Seu CLAUDE.md pode estar piorando o Claude, segundo a Anthropic](https://youtu.be/YafF4wKPeJ0)
+**Better Stack** · 13/12/2026 · 🇺🇸 inglês · intermediário · 20 mil views
+
+Explica o post "Unhobbling agent harnesses" da Anthropic: por que regras antigas como "confira seu trabalho" e delegação forçada a subagentes gastam tokens e atrapalham. Depois analisa 90 arquivos CLAUDE.md do GitHub, roda a auditoria de prompt da Anthropic e testa se um CLAUDE.md enxuto muda o resultado.
+
+**Por que assistir:** Ajuda a revisar as instruções do projeto para gastar menos tokens e deixar o agente terminar melhor as tarefas.
+
+---
 
 ### [Claude Code trabalhando sozinho: o método dos 5 níveis](https://youtu.be/cjLU4JhC0ms)
 **INEMA FTD** · 18 min · 🇧🇷 português · intermediário · 232 views

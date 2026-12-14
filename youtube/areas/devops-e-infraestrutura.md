@@ -1,6 +1,17 @@
 # 🎬 DevOps e infraestrutura
 
-10 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+11 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Mantenha o harness e controle a inferência com a vLLM Agentic API](https://youtu.be/8qaJcrhTraA)
+**AI Engineer** · 13/12/2026 · 🇺🇸 inglês · avançado · 7 mil views
+
+Francisco Javier Arceo mostra como a vLLM Agentic API liga ferramentas de código conhecidas a modelos abertos, cuidando no servidor do estado da conversa, da execução de ferramentas, da recuperação e da compactação. Ele acompanha uma requisição pelo loop do agente, demonstra uma correção de código e discute serving desagregado para frotas de agentes.
+
+**Por que assistir:** Útil para quem quer rodar agentes de código sobre modelos abertos em infraestrutura própria.
+
+Repositório relacionado: [vllm-project/vllm](https://github.com/vllm-project/vllm)
+
+---
 
 ### [O que é preciso para operar uma empresa com enxames de agentes — Karan Vaidya, Composio](https://youtu.be/UexsaUJzmjg)
 **AI Engineer** · 12/12/2026 · 🇺🇸 inglês · avançado · 2 mil views

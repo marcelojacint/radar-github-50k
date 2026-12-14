@@ -1,6 +1,6 @@
 # 🎬 Segurança e cibersegurança
 
-12 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+12 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
 
 ### [O que é prompt injection e como esses ataques sequestram apps de IA](https://youtu.be/mBSIgADiyQA)
 **TryHackMe** · 9 min · 🇺🇸 inglês · iniciante · 454 views

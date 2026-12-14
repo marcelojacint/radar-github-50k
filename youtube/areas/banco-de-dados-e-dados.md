@@ -1,6 +1,15 @@
 # 🎬 Banco de dados e dados
 
-12 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+13 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [DBHub MCP: Claude consultando um banco MySQL em linguagem natural](https://youtu.be/1cKtAiKVM8Q)
+**Java Techie** · 13/12/2026 · 🇺🇸 inglês · iniciante · 3 mil views
+
+Apresenta o servidor MCP DBHub e mostra como conectar o Claude a um banco MySQL para entender o esquema, executar consultas SQL e tirar informações dos dados a partir de prompts.
+
+**Por que assistir:** Mostra, passo a passo, como dar a um agente acesso ao banco de dados por MCP.
+
+---
 
 ### [GraphRAG contra RAG tradicional: comparação prática e local](https://youtu.be/4IrpYXTuGKU)
 **Data for AI** · 13 min · 🇺🇸 inglês · intermediário · 103 views

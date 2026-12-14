@@ -1,6 +1,26 @@
 # 🎬 Backend e APIs
 
-20 vídeo(s) · atualizado em 13/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+22 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Curso completo de agentes de IA em produção: agentes duráveis em grafo do zero](https://youtu.be/LoKdPE_-Rhc)
+**The Neural Maze** · 2h39 · 🇺🇸 inglês · avançado · 3 mil views
+
+Curso da The Neural Maze que constrói do zero agentes baseados em grafo e duráveis, pensados para ficar rodando sem supervisão com confiabilidade.
+
+**Por que assistir:** Foca no que separa um agente de demonstração de um agente confiável em produção.
+
+---
+
+### [Agente do Copilot Studio ligado a mais de 2.000 apps por uma conexão MCP com o Composio](https://youtu.be/sxMc1qaADPg)
+**Daniel Anderson** · 8 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+Mostra como conectar um agente do Microsoft Copilot Studio ao Composio por uma única conexão MCP para dar a ele acesso a milhares de aplicativos externos, com artigo de apoio.
+
+**Por que assistir:** Mostra na prática como integrar ferramentas externas a um agente corporativo usando o Composio.
+
+Repositório relacionado: [ComposioHQ/composio](https://github.com/ComposioHQ/composio)
+
+---
 
 ### [Servidor MCP stateless com Spring AI 2.1](https://youtu.be/af0i5p_dits)
 **Dan Vega** · 21 min · 🇺🇸 inglês · intermediário · 2 mil views

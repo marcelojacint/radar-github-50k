@@ -60,6 +60,10 @@
    "busca": "Made With ML",
    "desde": "2026-12-07"
   },
+  "GoogleChrome/modern-web-guidance": {
+   "busca": "Chrome modern web guidance",
+   "desde": "2026-12-14"
+  },
   "Graphify-Labs/graphify": {
    "busca": "graphify claude code",
    "desde": "2026-11-28"
@@ -75,6 +79,10 @@
   "HKUDS/nanobot": {
    "busca": "HKUDS nanobot agent",
    "desde": "2026-12-07"
+  },
+  "HandsOnLLM/Hands-On-Large-Language-Models": {
+   "busca": "Hands-On Large Language Models",
+   "desde": "2026-12-14"
   },
   "JuliusBrussee/caveman": {
    "busca": "caveman claude code",
@@ -103,6 +111,14 @@
   "Mintplex-Labs/anything-llm": {
    "busca": "anythingllm tutorial",
    "desde": "2026-12-03"
+  },
+  "NVIDIA/auto-ontology": {
+   "busca": "NVIDIA auto-ontology",
+   "desde": "2026-12-14"
+  },
+  "NirDiamant/RAG_Techniques": {
+   "busca": "Nir Diamant RAG Techniques",
+   "desde": "2026-12-14"
   },
   "NousResearch/hermes-agent": {
    "busca": "hermes agent nous research",
@@ -140,6 +156,10 @@
    "busca": "new-api QuantumNous gateway",
    "desde": "2026-12-07"
   },
+  "QwenLM/qwen-code": {
+   "busca": "Qwen Code CLI",
+   "desde": "2026-12-14"
+  },
   "ScrapeGraphAI/Scrapegraph-ai": {
    "busca": "ScrapeGraphAI tutorial",
    "desde": "2026-12-13"
@@ -159,6 +179,10 @@
   "Tencent/WeKnora": {
    "busca": "WeKnora RAG",
    "desde": "2026-12-10"
+  },
+  "TencentCloud/TencentDB-Agent-Memory": {
+   "busca": "TencentDB Agent Memory",
+   "desde": "2026-12-14"
   },
   "The-Vibe-Company/quivr": {
    "busca": "Quivr RAG",
@@ -440,6 +464,10 @@
    "busca": "hugging face agents course",
    "desde": "2026-12-11"
   },
+  "huggingface/smolagents": {
+   "busca": "smolagents tutorial",
+   "desde": "2026-12-14"
+  },
   "iOfficeAI/AionUi": {
    "busca": "AionUi Claude Code",
    "desde": "2026-12-12"
@@ -548,6 +576,10 @@
    "busca": "mcp servers tutorial",
    "desde": "2026-12-01"
   },
+  "modular/modular": {
+   "busca": "Modular MAX Mojo",
+   "desde": "2026-12-14"
+  },
   "morluto/rea": {
    "busca": "ai agent reverse engineering",
    "desde": "2026-11-27"
@@ -632,6 +664,10 @@
    "busca": "codex plugin claude code",
    "desde": "2026-12-11"
   },
+  "openai/openai-agents-python": {
+   "busca": "OpenAI Agents SDK",
+   "desde": "2026-12-14"
+  },
   "openai/openai-python": {
    "busca": "OpenAI Python SDK",
    "desde": "2026-12-13"
@@ -643,6 +679,10 @@
   "opendatalab/MinerU": {
    "busca": "mineru pdf markdown",
    "desde": "2026-12-01"
+  },
+  "opendataloader-project/opendataloader-pdf": {
+   "busca": "OpenDataLoader PDF",
+   "desde": "2026-12-14"
   },
   "openinterpreter/openinterpreter": {
    "busca": "open interpreter tutorial",
@@ -688,6 +728,10 @@
    "busca": "redis vector search",
    "desde": "2026-12-02"
   },
+  "rohitg00/agentmemory": {
+   "busca": "agentmemory Claude Code",
+   "desde": "2026-12-14"
+  },
   "rtk-ai/rtk": {
    "busca": "rtk tokens claude code",
    "desde": "2026-12-01"
@@ -711,6 +755,10 @@
   "sickn33/agentic-awesome-skills": {
    "busca": "agentic awesome skills",
    "desde": "2026-12-07"
+  },
+  "simstudioai/sim": {
+   "busca": "Sim Studio AI agents",
+   "desde": "2026-12-14"
   },
   "stablyai/orca": {
    "busca": "stably orca agents",
@@ -874,6 +922,9 @@
   "jax-ml/jax",
   "huggingface/diffusers",
   "explosion/spaCy",
-  "lutzroeder/netron"
+  "lutzroeder/netron",
+  "Lightning-AI/pytorch-lightning",
+  "e2b-dev/awesome-ai-agents",
+  "alirezarezvani/claude-skills"
  ]
 }
