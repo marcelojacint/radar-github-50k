@@ -501,7 +501,7 @@
   "episodio": 18,
   "repo": "f/prompts.chat",
   "arquivo": "videos/roteiros/018-prompts-chat.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-14",
   "titulo": "Resposta genérica do ChatGPT? Pegue um prompt PRONTO no prompts.chat",
   "abertura": "Resposta genérica? O problema pode ser o pedido",
@@ -509,6 +509,19 @@
    "linha1": "Copie o prompt certo",
    "linha2": "ChatGPT, Claude e Gemini"
   },
-  "short_titulo": "Pedido de UMA linha dá resposta genérica. Veja como escrevem no prompts.chat"
+  "short_titulo": "Pedido de UMA linha dá resposta genérica. Veja como escrevem no prompts.chat #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-018",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/27",
+  "duracao": 279.8,
+  "renderizado_em": "2026-12-14",
+  "short_pronto": true,
+  "youtube_id": "1mNGFbbMJoc",
+  "youtube": "https://youtu.be/1mNGFbbMJoc",
+  "agendado_para": "2026-12-14T06:00:00-03:00",
+  "postado_em": "2026-12-14",
+  "capa_ok": true,
+  "short_youtube_id": "u7HATcXeaTQ",
+  "short_youtube": "https://youtube.com/shorts/u7HATcXeaTQ",
+  "short_agendado_para": "2026-12-14T18:00:00-03:00"
  }
 }
