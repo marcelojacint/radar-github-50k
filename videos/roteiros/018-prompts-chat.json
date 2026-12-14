@@ -1,0 +1,393 @@
+{
+ "repo": "f/prompts.chat",
+ "titulo_youtube": "Resposta genérica do ChatGPT? Pegue um prompt PRONTO no prompts.chat",
+ "descricao_youtube": "Cansado de resposta genérica do ChatGPT ou do Claude? Conheça o prompts.chat, a biblioteca aberta de prompts com cerca de 180 mil estrelas no GitHub, e aprenda a pedir melhor para a IA com prompts prontos que você só adapta. Você também vê como montar a biblioteca de prompts da sua empresa, os cuidados com bots da comunidade e como usar tudo dentro do Claude Code, por plugin ou MCP.",
+ "tags": [
+  "prompts.chat",
+  "ChatGPT",
+  "inteligência artificial",
+  "prompts prontos",
+  "engenharia de prompt",
+  "prompt para ChatGPT",
+  "Claude",
+  "Claude Code",
+  "MCP",
+  "Gemini",
+  "Awesome ChatGPT Prompts",
+  "como usar IA"
+ ],
+ "capa": {
+  "linha1": "Copie o prompt certo",
+  "linha2": "ChatGPT, Claude e Gemini"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Resposta genérica? O problema pode ser o pedido",
+   "subtitulo": "Uma biblioteca aberta de prompts, feita pela comunidade, para ChatGPT, Claude e Gemini",
+   "falas": [
+    {
+     "texto": "Você pede um texto para a IA e recebe uma resposta genérica, sem graça, que serve para qualquer um?",
+     "falado": "Você pede um texto para a I A e recebe uma resposta genérica, sem graça, que serve para qualquer um?",
+     "mostra": null
+    },
+    {
+     "texto": "Muitas vezes, o problema não é a IA, é o pedido. E tem gente que já escreveu pedidos melhores e deixou tudo aberto.",
+     "falado": "Muitas vezes, o problema não é a I A, é o pedido. E tem gente que já escreveu pedidos melhores e deixou tudo aberto.",
+     "mostra": null
+    },
+    {
+     "texto": "É o prompts.chat, o número 18 entre os repositórios de IA mais estrelados do GitHub, com cerca de 180 mil estrelas.",
+     "falado": "É o prómpts ponto tchét, o número 18 entre os repositórios de I A mais estrelados do GitHub, com cerca de 180 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que tem lá, como usar hoje e os cuidados. E no final, como puxar esses prompts de dentro do Claude Code, sem copiar e colar.",
+     "falado": "Você vai ver o que tem lá, como usar hoje e os cuidados. E no final, como puxar esses prompts de dentro do Cláude Côud, sem copiar e colar.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Pedido solto ou prompt pronto",
+   "esquerda": {
+    "titulo": "Pedido solto",
+    "itens": [
+     "Escreva um post sobre café",
+     "Sem papel, sem público, sem formato",
+     "A IA chuta, e a resposta sai genérica"
+    ]
+   },
+   "direita": {
+    "titulo": "Prompt da biblioteca",
+    "itens": [
+     "Dá um papel: aja como um guia de viagem",
+     "Explica a tarefa, as regras e o formato",
+     "Você só troca os detalhes do seu caso"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Prompt é o pedido que você escreve para a IA. Pense num briefing: quanto mais claro, melhor o trabalho.",
+     "falado": "Prompt é o pedido que você escreve para a I A. Pense num briefing: quanto mais claro, melhor o trabalho.",
+     "mostra": 0
+    },
+    {
+     "texto": "Um pedido solto, tipo escreva um post sobre café, não diz para quem é, nem o tom. Aí a IA chuta no meio.",
+     "falado": "Um pedido solto, tipo escreva um post sobre café, não diz para quem é, nem o tom. Aí a I A chuta no meio.",
+     "mostra": 2
+    },
+    {
+     "texto": "Os prompts clássicos da biblioteca dão um papel para a IA, tipo: aja como um guia de viagem. Depois explicam a tarefa, as regras e o formato.",
+     "falado": "Os prompts clássicos da biblioteca dão um papel para a I A, tipo: aja como um guia de viagem. Depois explicam a tarefa, as regras e o formato.",
+     "mostra": 4
+    },
+    {
+     "texto": "Você troca os detalhes pelo seu caso, e a resposta tende a sair mais certeira.",
+     "falado": "",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que tem no prompts.chat",
+   "itens": [
+    "Prompts da comunidade, prontos para copiar no site",
+    "Livro interativo e gratuito sobre prompts, em 17 idiomas",
+    "Um jogo para crianças aprenderem a conversar com a IA",
+    "Bots e equipes de bots: agentes de IA sempre ligados"
+   ],
+   "falas": [
+    {
+     "texto": "No site, você procura, copia e usa no ChatGPT, no Claude, no Gemini ou em outra IA.",
+     "falado": "No site, você procura, copia e usa no Chat G P T, no Cláude, no Djêmini ou em outra I A.",
+     "mostra": 0
+    },
+    {
+     "texto": "Tem um livro interativo e gratuito sobre prompts, com mais de 31 capítulos, em 17 idiomas.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "E um jogo para crianças de 8 a 14 anos aprenderem a conversar com a IA.",
+     "falado": "E um jogo para crianças de 8 a 14 anos aprenderem a conversar com a I A.",
+     "mostra": 2
+    },
+    {
+     "texto": "A novidade são os bots: agentes de IA que não só respondem, executam tarefas, como um assistente. E dá para montar equipes deles.",
+     "falado": "A novidade são os bots: agentes de I A que não só respondem, executam tarefas, como um assistente. E dá para montar equipes deles.",
+     "mostra": 3
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Na prática: como usar hoje",
+   "itens": [
+    "Procure pela tarefa: entrevista, viagem e mais",
+    "Copie e troque os detalhes pelo seu caso",
+    "Prompt em inglês? Peça a resposta em português",
+    "Funcionou? Guarde e reaproveite"
+   ],
+   "falas": [
+    {
+     "texto": "Na prática: procure pela tarefa no site, como simular uma entrevista de emprego ou planejar uma viagem.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Troque os detalhes pelo seu caso: o cargo da vaga, a cidade, o tom.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "A coleção original foi escrita em inglês. Sem problema: cole assim mesmo e acrescente no fim, responda em português.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Quando um prompt funcionar, guarde. Ele vira a sua receita, e você não começa do zero.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Para empresas: uma biblioteca só sua",
+   "linhas": [
+    "# Biblioteca própria, com a sua marca",
+    "$ npx prompts.chat new my-prompt-library",
+    "$ cd my-prompt-library",
+    "# Ou pelo código, com o assistente de configuração:",
+    "$ git clone https://github.com/f/prompts.chat.git",
+    "$ cd prompts.chat",
+    "$ npm install && npm run setup"
+   ],
+   "falas": [
+    {
+     "texto": "Para empresas: dá para hospedar a sua própria cópia, com a sua marca e só para o seu time.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "O jeito rápido é um comando NPX, que baixa e roda o programa na hora.",
+     "falado": "O jeito rápido é um comando N P X, que baixa e roda o programa na hora.",
+     "mostra": 2
+    },
+    {
+     "texto": "Ou baixe o código e rode o assistente, que ajusta marca, tema e login.",
+     "falado": "",
+     "mostra": 6
+    },
+    {
+     "texto": "Você vai precisar do Node.js e de um banco de dados PostgreSQL, onde o site guarda os prompts.",
+     "falado": "Você vai precisar do Nôde J S e de um banco de dados Póstgres, onde o site guarda os prompts.",
+     "mostra": 6
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Antes de usar: os cuidados",
+   "itens": [
+    "Prompt da comunidade não é garantia: revise",
+    "Bot ou skill de terceiros: entenda antes de instalar",
+    "Veja onde o bot roda: na nuvem, no seu PC ou nos dois",
+    "Código com licença MIT; prompts em domínio público"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, os cuidados. Os prompts vêm da comunidade, então a qualidade varia. Revise e confira a resposta, principalmente em assunto sério.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Com bots e skills, mais atenção. Skill é um pacote de instruções que ensina uma habilidade nova à IA. Só instale o que você entende.",
+     "falado": "Com bots e skills, mais atenção. Skill é um pacote de instruções que ensina uma habilidade nova à I A. Só instale o que você entende.",
+     "mostra": 1
+    },
+    {
+     "texto": "Cada página de bot mostra onde ele roda: na nuvem, no seu computador ou nos dois.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Na licença, boa notícia: código MIT e prompts em domínio público. Dá para usar até em projeto comercial.",
+     "falado": "Na licença, boa notícia: código M I T e prompts em domínio público. Dá para usar até em projeto comercial.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do prompts.chat",
+   "falas": [
+    {
+     "texto": "Na ficha: o projeto nasceu em dezembro de 2022, poucos dias depois do lançamento do ChatGPT, e recebeu atualização no último sábado.",
+     "falado": "Na ficha: o projeto nasceu em dezembro de 2022, poucos dias depois do lançamento do Chat G P T, e recebeu atualização no último sábado.",
+     "mostra": null
+    },
+    {
+     "texto": "São quase 23 mil forks, cópias para estudar ou adaptar. Segundo o projeto, foi a primeira biblioteca de prompts e já tem mais de 40 citações acadêmicas.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Prometido: os prompts dentro do Claude",
+   "linhas": [
+    "# No Claude Code, dois comandos:",
+    "/plugin marketplace add f/prompts.chat",
+    "/plugin install prompts.chat@prompts.chat",
+    "# Como servidor MCP no seu app de IA:",
+    "# remoto: https://prompts.chat/api/mcp",
+    "# ou local:",
+    "$ npx -y prompts.chat mcp"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, o prometido. No Claude Code, o prompts.chat vira um plugin com dois comandos. Plugin é uma extensão, como as do navegador.",
+     "falado": "Agora, o prometido. No Cláude Côud, o prómpts ponto tchét vira um plugin com dois comandos. Plugin é uma extensão, como as do navegador.",
+     "mostra": 2
+    },
+    {
+     "texto": "Também dá para ligar a biblioteca por MCP. MCP é como uma tomada universal: conecta a IA a ferramentas de fora, e ela usa quando precisa.",
+     "falado": "Também dá para ligar a biblioteca por M C P. M C P é como uma tomada universal: conecta a I A a ferramentas de fora, e ela usa quando precisa.",
+     "mostra": 3
+    },
+    {
+     "texto": "O jeito recomendado é o remoto: você coloca o endereço no seu app de IA, e as buscas passam pelo servidor do projeto. Ou roda local, com NPX.",
+     "falado": "O jeito recomendado é o remoto: você coloca o endereço no seu app de I A, e as buscas passam pelo servidor do projeto. Ou roda local, com N P X.",
+     "mostra": 6
+    },
+    {
+     "texto": "Aí, em vez de copiar e colar, você pede: procura um prompt para entrevista de emprego. E a IA busca na biblioteca para você.",
+     "falado": "Aí, em vez de copiar e colar, você pede: procura um prompt para entrevista de emprego. E a I A busca na biblioteca para você.",
+     "mostra": 6
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Para levar",
+   "itens": [
+    "Resposta boa começa com pedido claro",
+    "prompts.chat: prompts prontos para copiar e adaptar",
+    "Livro gratuito, jogo para crianças e bots",
+    "Revise o que copiar e só instale o que entende",
+    "No Claude Code: plugin ou MCP"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: resposta boa começa com pedido claro, com papel, tarefa e formato.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "O prompts.chat te dá esses pedidos prontos, um livro gratuito, um jogo para crianças e bots.",
+     "falado": "O prómpts ponto tchét te dá esses pedidos prontos, um livro gratuito, um jogo para crianças e bots.",
+     "mostra": 2
+    },
+    {
+     "texto": "Revise o que copiar e, se usa o Claude Code, ligue a biblioteca por plugin ou MCP.",
+     "falado": "Revise o que copiar e, se usa o Cláude Côud, ligue a biblioteca por plugin ou M C P.",
+     "mostra": 4
+    },
+    {
+     "texto": "Agora me conta nos comentários: qual tarefa você mais pede para a IA e queria que saísse melhor?",
+     "falado": "Agora me conta nos comentários: qual tarefa você mais pede para a I A e queria que saísse melhor?",
+     "mostra": 4
+    },
+    {
+     "texto": "Amanhã, às seis, vem o Orca, que roda uma frota de bots com a sua própria assinatura do Claude Code, do Codex e de outros. Hoje você aprendeu a pedir melhor; amanhã, vê agentes trabalhando juntos. Até amanhã!",
+     "falado": "Amanhã, às seis, vem o Órca, que roda uma frota de bots com a sua própria assinatura do Cláude Côud, do Códex e de outros. Hoje você aprendeu a pedir melhor; amanhã, vê agentes trabalhando juntos. Até amanhã!",
+     "mostra": 4
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Pedido de UMA linha dá resposta genérica. Veja como escrevem no prompts.chat",
+  "gancho": "Pedido vago, resposta genérica",
+  "itens": [
+   "1. Dê um papel: aja como...",
+   "2. Explique a tarefa e as regras",
+   "3. Diga o formato da resposta"
+  ],
+  "falas": [
+   {
+    "texto": "Pedido de uma linha costuma dar resposta genérica.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Os prompts clássicos do prompts.chat, uma biblioteca aberta com cerca de 180 mil estrelas no GitHub, começam dando um papel para a IA: aja como um guia de viagem, por exemplo.",
+    "falado": "Os prompts clássicos do prómpts ponto tchét, uma biblioteca aberta com cerca de 180 mil estrelas no GitHub, começam dando um papel para a I A: aja como um guia de viagem, por exemplo.",
+    "mostra": null
+   },
+   {
+    "texto": "Depois explicam a tarefa e as regras: o que fazer, o que evitar e para quem é.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Muitos ainda dizem o formato da resposta. Você copia, troca os detalhes pelo seu caso e usa no ChatGPT, no Claude ou no Gemini.",
+    "falado": "Muitos ainda dizem o formato da resposta. Você copia, troca os detalhes pelo seu caso e usa no Chat G P T, no Cláude ou no Djêmini.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com os cuidados e como usar dentro do Claude Code, está no canal. Segue lá, porque todo dia sai um repositório novo do ranking.",
+    "falado": "O vídeo completo, com os cuidados e como usar dentro do Cláude Côud, está no canal. Segue lá, porque todo dia sai um repositório novo do ranking.",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 18,
+ "rank": 18,
+ "total_fila": 382,
+ "dados": {
+  "nome": "f/prompts.chat",
+  "descricao": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+  "estrelas": 179933,
+  "forks": 22849,
+  "linguagem": "MDX",
+  "licenca": "outra",
+  "topicos": [
+   "ai",
+   "artificial-intelligence",
+   "awesome-list",
+   "chatgpt",
+   "chatgpt-prompts",
+   "claude",
+   "gemini",
+   "gpt",
+   "gpt-4",
+   "llm",
+   "machine-learning",
+   "nextjs",
+   "open-source",
+   "openai",
+   "prompt-engineering",
+   "prompts",
+   "prompts-chat",
+   "typescript"
+  ],
+  "homepage": "https://prompts.chat",
+  "criado_em": "2022-12-05",
+  "ultimo_push": "2026-12-12",
+  "url": "https://github.com/f/prompts.chat"
+ },
+ "proximo": "stablyai/orca",
+ "gerado_em": "2026-12-14",
+ "palavras": 727
+}

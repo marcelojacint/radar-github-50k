@@ -496,5 +496,19 @@
   "stats_em": "2026-12-14",
   "short_views": 30,
   "short_curtidas": 0
+ },
+ "f/prompts.chat": {
+  "episodio": 18,
+  "repo": "f/prompts.chat",
+  "arquivo": "videos/roteiros/018-prompts-chat.json",
+  "status": "roteiro",
+  "data": "2026-12-14",
+  "titulo": "Resposta genérica do ChatGPT? Pegue um prompt PRONTO no prompts.chat",
+  "abertura": "Resposta genérica? O problema pode ser o pedido",
+  "capa": {
+   "linha1": "Copie o prompt certo",
+   "linha2": "ChatGPT, Claude e Gemini"
+  },
+  "short_titulo": "Pedido de UMA linha dá resposta genérica. Veja como escrevem no prompts.chat"
  }
 }
