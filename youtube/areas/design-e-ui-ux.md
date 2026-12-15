@@ -1,6 +1,17 @@
 # 🎬 Design e UI/UX
 
-8 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+9 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [Hallmark: skill de design para o Claude Code e o OpenCode fugirem do visual genérico de IA](https://youtu.be/8WUIQKnnavk)
+**AI Stack Engineer** · 14/12/2026 · 🇺🇸 inglês · intermediário · 965 views
+
+Apresenta o Hallmark, skill open source da Together AI para Claude Code, Cursor, Codex CLI e OpenCode, com 50 temas visuais, portões de qualidade em três níveis, fotos reais do Wikimedia Commons e o linter sloplint, que roda num navegador headless.
+
+**Por que assistir:** Mostra um jeito concreto de impor padrões de design aos sites gerados por agentes de código.
+
+Repositório relacionado: [Nutlope/hallmark](https://github.com/Nutlope/hallmark)
+
+---
 
 ### [OpenPencil: editor de design open source que abre arquivos do Figma e aceita agentes via MCP](https://youtu.be/uB9e0v1Xz5A)
 **AI Stack Engineer** · 13/12/2026 · 🇺🇸 inglês · iniciante · 822 views

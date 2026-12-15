@@ -1,6 +1,17 @@
 # 🎬 Testes e QA
 
-18 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+19 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [agent-skills, de Addy Osmani: skills para o Claude Code parar de dizer "pronto" sem testar](https://youtu.be/wPH87B6AkeA)
+**André Lug | Autoridade com IA** · 8 min · 🇧🇷 português · iniciante · 1 mil views
+
+Mostra o agent-skills, plugin gratuito de skills de Addy Osmani, como forma de evitar que o Claude Code declare uma tarefa concluída sem ter verificado se ela funciona.
+
+**Por que assistir:** Vídeo curto em português sobre como cobrar verificação do agente antes de aceitar o trabalho.
+
+Repositório relacionado: [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
+
+---
 
 ### [Spec Kit: extensão para corrigir bugs com desenvolvimento guiado por especificação](https://youtu.be/qLnbazimQm0)
 **Joe Maddalone** · 5 min · 🇺🇸 inglês · intermediário · 2 mil views

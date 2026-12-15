@@ -1,6 +1,28 @@
 # 🎬 Banco de dados e dados
 
-13 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+15 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [NVIDIA Auto Ontology: o mapa open source que explica aos agentes o significado dos seus dados](https://youtu.be/CCjFgIR4xic)
+**Learn-AI-with-Walid** · 8 min · 🇺🇸 inglês · intermediário · 27 mil views
+
+Explica por que um agente pode escrever uma consulta correta e ainda devolver o número errado, e como o Auto Ontology, da NVIDIA, dá aos agentes um mapa do que os dados da empresa significam.
+
+**Por que assistir:** Útil para quem liga agentes a bancos de dados e precisa de respostas confiáveis, não só de SQL válido.
+
+Repositório relacionado: [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology)
+
+---
+
+### [Agentes de código em paralelo, cada um com seu branch de banco no Neon](https://youtu.be/tcm6IpeJHqU)
+**ZazenCodes** · 18 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Mostra como usar o branching de banco de dados do Neon para dar a cada agente de código sua própria cópia do banco e rodar vários agentes em paralelo sem conflito.
+
+**Por que assistir:** Resolve um problema prático de quem roda vários agentes ao mesmo tempo sobre o mesmo banco.
+
+Repositório relacionado: [neondatabase/neon](https://github.com/neondatabase/neon)
+
+---
 
 ### [DBHub MCP: Claude consultando um banco MySQL em linguagem natural](https://youtu.be/1cKtAiKVM8Q)
 **Java Techie** · 13/12/2026 · 🇺🇸 inglês · iniciante · 3 mil views

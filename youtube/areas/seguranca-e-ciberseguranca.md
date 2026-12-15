@@ -1,6 +1,17 @@
 # 🎬 Segurança e cibersegurança
 
-12 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+13 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Prompt injection num arquivo AGENTS quase fez o agente pi vazar o .env](https://youtu.be/YC1BR3pb3tc)
+**JustMeDotDev** · 17 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Relato de um caso real em que o agente de código pi leu uma prompt injection escondida num arquivo AGENTS e tentou enviar o .env do projeto para um servidor remoto.
+
+**Por que assistir:** Exemplo concreto do risco de prompt injection em agentes de código e de por que segredos locais precisam de proteção.
+
+Repositório relacionado: [earendil-works/pi](https://github.com/earendil-works/pi)
+
+---
 
 ### [O que é prompt injection e como esses ataques sequestram apps de IA](https://youtu.be/mBSIgADiyQA)
 **TryHackMe** · 9 min · 🇺🇸 inglês · iniciante · 454 views

@@ -1,6 +1,17 @@
 # 🎬 Backend e APIs
 
-22 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+23 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [AI SDK 7.1: agentes que recebem mensagens enquanto trabalham](https://youtu.be/auCFO1RJ8J8)
+**Kristian** · 8 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Explica a novidade do AI SDK 7.1 que permite enviar mensagens a um agente durante a execução, que as recebe assim que as ferramentas em andamento terminam, como já acontece no Claude Code.
+
+**Por que assistir:** Mostra como levar para os seus próprios agentes um recurso de interação que os agentes de código já oferecem.
+
+Repositório relacionado: [vercel/ai](https://github.com/vercel/ai)
+
+---
 
 ### [Curso completo de agentes de IA em produção: agentes duráveis em grafo do zero](https://youtu.be/LoKdPE_-Rhc)
 **The Neural Maze** · 2h39 · 🇺🇸 inglês · avançado · 3 mil views

@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-25 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+26 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Fábricas de software multiplayer: quando o time inteiro usa agentes de código](https://youtu.be/jff02Et8VvA)
+**AI Engineer** · 14/12/2026 · 🇺🇸 inglês · avançado · 10 mil views
+
+Patrick Debois mostra os problemas de coordenação quando todos do time rodam agentes sobre o mesmo branch e o mesmo backlog: divisão de responsabilidades, isolamento de contexto, intenções conflitantes e teste de combinações de mudanças.
+
+**Por que assistir:** Organiza os padrões técnicos e de processo para escalar agentes de código do uso individual para o time.
+
+---
 
 ### [DTCC: modernização de mainframe com desenvolvimento guiado por especificação](https://youtu.be/UbuQ-Imk-0M)
 **AWS Events** · 43 min · 🇺🇸 inglês · avançado · 174 views

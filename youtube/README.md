@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**180 vídeos** no catálogo · atualizado em 14/12/2026 · 33 canais seguidos
+**190 vídeos** no catálogo · atualizado em 15/12/2026 · 33 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 25 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 63 vídeo(s)
-- [Design e UI/UX](areas/design-e-ui-ux.md) — 8 vídeo(s)
-- [Frontend](areas/frontend.md) — 8 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 22 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 13 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 12 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 18 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 26 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 65 vídeo(s)
+- [Design e UI/UX](areas/design-e-ui-ux.md) — 9 vídeo(s)
+- [Frontend](areas/frontend.md) — 9 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 23 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 15 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 13 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 19 vídeo(s)
 - [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 11 vídeo(s)
 
 ## Últimos que entraram
+
+### [NVIDIA Auto Ontology: o mapa open source que explica aos agentes o significado dos seus dados](https://youtu.be/CCjFgIR4xic)
+**Learn-AI-with-Walid** · 8 min · 🇺🇸 inglês · intermediário · 27 mil views
+
+Explica por que um agente pode escrever uma consulta correta e ainda devolver o número errado, e como o Auto Ontology, da NVIDIA, dá aos agentes um mapa do que os dados da empresa significam.
+
+**Por que assistir:** Útil para quem liga agentes a bancos de dados e precisa de respostas confiáveis, não só de SQL válido.
+
+Repositório relacionado: [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) · Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Prompt injection num arquivo AGENTS quase fez o agente pi vazar o .env](https://youtu.be/YC1BR3pb3tc)
+**JustMeDotDev** · 17 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Relato de um caso real em que o agente de código pi leu uma prompt injection escondida num arquivo AGENTS e tentou enviar o .env do projeto para um servidor remoto.
+
+**Por que assistir:** Exemplo concreto do risco de prompt injection em agentes de código e de por que segredos locais precisam de proteção.
+
+Repositório relacionado: [earendil-works/pi](https://github.com/earendil-works/pi) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [AI SDK 7.1: agentes que recebem mensagens enquanto trabalham](https://youtu.be/auCFO1RJ8J8)
+**Kristian** · 8 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Explica a novidade do AI SDK 7.1 que permite enviar mensagens a um agente durante a execução, que as recebe assim que as ferramentas em andamento terminam, como já acontece no Claude Code.
+
+**Por que assistir:** Mostra como levar para os seus próprios agentes um recurso de interação que os agentes de código já oferecem.
+
+Repositório relacionado: [vercel/ai](https://github.com/vercel/ai) · Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Agentes de código em paralelo, cada um com seu branch de banco no Neon](https://youtu.be/tcm6IpeJHqU)
+**ZazenCodes** · 18 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Mostra como usar o branching de banco de dados do Neon para dar a cada agente de código sua própria cópia do banco e rodar vários agentes em paralelo sem conflito.
+
+**Por que assistir:** Resolve um problema prático de quem roda vários agentes ao mesmo tempo sobre o mesmo banco.
+
+Repositório relacionado: [neondatabase/neon](https://github.com/neondatabase/neon) · Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [agent-skills, de Addy Osmani: skills para o Claude Code parar de dizer "pronto" sem testar](https://youtu.be/wPH87B6AkeA)
+**André Lug | Autoridade com IA** · 8 min · 🇧🇷 português · iniciante · 1 mil views
+
+Mostra o agent-skills, plugin gratuito de skills de Addy Osmani, como forma de evitar que o Claude Code declare uma tarefa concluída sem ter verificado se ela funciona.
+
+**Por que assistir:** Vídeo curto em português sobre como cobrar verificação do agente antes de aceitar o trabalho.
+
+Repositório relacionado: [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [BMAD ou GSD: qual método funciona melhor para programar com agentes](https://youtu.be/-Mip_TAht3M)
+**IBM Technology** · 14/12/2026 · 🇺🇸 inglês · intermediário · 45 mil views
+
+Sam Anthony compara os métodos BMAD e GSD em planejamento, especificações, subagentes e engenharia de contexto, mostrando como cada um lida com tarefas grandes e com a degradação do contexto.
+
+**Por que assistir:** Ajuda a escolher entre planejamento detalhado guiado por especificação e execução focada com contexto enxuto em projetos com agentes de código.
+
+Repositório relacionado: [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Hallmark: skill de design para o Claude Code e o OpenCode fugirem do visual genérico de IA](https://youtu.be/8WUIQKnnavk)
+**AI Stack Engineer** · 14/12/2026 · 🇺🇸 inglês · intermediário · 965 views
+
+Apresenta o Hallmark, skill open source da Together AI para Claude Code, Cursor, Codex CLI e OpenCode, com 50 temas visuais, portões de qualidade em três níveis, fotos reais do Wikimedia Commons e o linter sloplint, que roda num navegador headless.
+
+**Por que assistir:** Mostra um jeito concreto de impor padrões de design aos sites gerados por agentes de código.
+
+Repositório relacionado: [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
+
+### [Curso completo: loja virtual com Claude Code e Next.js 16, do zero ao deploy](https://youtu.be/BTHDcCXdQ9Q)
+**Codesistency** · 14/12/2026 · 🇺🇸 inglês · iniciante · 7 mil views
+
+Curso que constrói e publica uma loja virtual com Claude Code e Next.js 16, partindo de uma pasta vazia até um pedido de teste no site no ar, com os prompts usados e os bugs encontrados pelo caminho.
+
+**Por que assistir:** Mostra o fluxo inteiro de um projeto real com agente de código, incluindo como evitar o design genérico de IA.
+
+Área: [Frontend](areas/frontend.md)
+
+---
+
+### [Fábricas de software multiplayer: quando o time inteiro usa agentes de código](https://youtu.be/jff02Et8VvA)
+**AI Engineer** · 14/12/2026 · 🇺🇸 inglês · avançado · 10 mil views
+
+Patrick Debois mostra os problemas de coordenação quando todos do time rodam agentes sobre o mesmo branch e o mesmo backlog: divisão de responsabilidades, isolamento de contexto, intenções conflitantes e teste de combinações de mudanças.
+
+**Por que assistir:** Organiza os padrões técnicos e de processo para escalar agentes de código do uso individual para o time.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Hermes 2.0: agentes do PC e de uma VPS no mesmo app](https://youtu.be/rO9JKjZFavw)
+**Matheus Battisti - Hora de Codar** · 14/12/2026 · 🇧🇷 português · iniciante · 8 mil views
+
+Mostra o novo app do Hermes Agent, a instalação numa VPS e a ligação com os agentes do PC: um agente programa e outro revisa, o modo /goal monta um site inteiro e rotinas avisam pelo Telegram.
+
+**Por que assistir:** Demonstração em português de como organizar vários agentes, locais e remotos, trabalhando juntos.
+
+Repositório relacionado: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
 
 ### [Curso completo de agentes de IA em produção: agentes duráveis em grafo do zero](https://youtu.be/LoKdPE_-Rhc)
 **The Neural Maze** · 2h39 · 🇺🇸 inglês · avançado · 3 mil views
@@ -237,116 +347,6 @@ Testa a skill 100x Engineer, para Claude Code, Cursor, Codex e Pi, que usa um ve
 **Por que assistir:** Avalia de forma crítica se a verificação formal pega o código de agente que parece pronto mas não funciona.
 
 Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [GraphRAG contra RAG tradicional: comparação prática e local](https://youtu.be/4IrpYXTuGKU)
-**Data for AI** · 13 min · 🇺🇸 inglês · intermediário · 103 views
-
-Compara lado a lado GraphRAG e RAG vetorial tradicional, rodando tudo localmente, e fecha com uma avaliação dos resultados. O código está no GitHub do canal.
-
-**Por que assistir:** Ajuda a decidir quando um grafo de conhecimento vale o esforço em relação ao RAG com vetores.
-
-Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [Juntei 39 repositórios num monorepo para trabalhar melhor com agentes](https://youtu.be/8L9EztyKXYU)
-**Takuya Matsuyama (craftzdog)** · 7 min · 🇺🇸 inglês · intermediário · 20 mil views
-
-Takuya Matsuyama, criador do Inkdrop, conta como moveu 39 repositórios para um monorepo para facilitar o trabalho com agentes de código.
-
-**Por que assistir:** Relato curto de quem reorganizou um projeto real pensando em dar mais contexto aos agentes.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Elephant-Goldfish Model: o agente consegue revisar o próprio código?](https://youtu.be/DaKNvTaKo6U)
-**Prompt Engineering** · 14 min · 🇺🇸 inglês · intermediário · 9 mil views
-
-Testa no Antigravity o Elephant-Goldfish Model (EGM), plugin open source do Google para projetar e revisar software com agentes, e compara os resultados para ver se ele resolve o problema do agente que revisa o próprio trabalho.
-
-**Por que assistir:** Ajuda a avaliar uma abordagem prática de revisão de código feita por agentes antes de adotar no time.
-
-Repositório relacionado: [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) · Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Servidor MCP do Microsoft Entra agora altera o tenant: demonstração ao vivo](https://youtu.be/QAG-Ft1JypM)
-**Merill Fernando** · 1h12 · 🇺🇸 inglês · intermediário · 1 mil views
-
-Merill Fernando demonstra ao vivo o servidor MCP do Microsoft Entra, antes chamado Microsoft MCP Server for Enterprise, que passou por uma grande reformulação e agora também consegue fazer alterações no tenant.
-
-**Por que assistir:** Mostra na prática o que um agente pode fazer via MCP na administração de identidade e por que isso pede cuidado com permissões.
-
-Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [Skills para agentes que combatem código ruim gerado por IA](https://youtu.be/e4fd9cG3N2Q)
-**The Coding Sloth** · 8 min · 🇺🇸 inglês · iniciante · 118 mil views
-
-Apresenta skills para agentes de código que ajudam a evitar código de baixa qualidade gerado por IA, entre elas a improve-codebase-architecture, de Matt Pocock.
-
-**Por que assistir:** Indica skills prontas para melhorar a qualidade do que o agente entrega sem precisar escrevê-las do zero.
-
-Repositório relacionado: [mattpocock/skills](https://github.com/mattpocock/skills) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [ARTEX na prática: o agente de pentest com IA encontra falhas reais?](https://youtu.be/yPSnCy2RrLU)
-**ZACK0X01** · 13 min · 🇺🇸 inglês · intermediário · 16 mil views
-
-Instala o ARTEX com Docker, configura a API do OpenRouter e testa o agente autônomo de pentest num laboratório do Nua Bench para ver se ele encontra vulnerabilidades de verdade.
-
-**Por que assistir:** Teste de ponta a ponta de um projeto do radar, útil para quem quer avaliar pentest automatizado com agentes num ambiente controlado.
-
-Repositório relacionado: [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [Em vez de treinar o modelo, evolua o harness](https://youtu.be/yZS9o1nhwBw)
-**Hugging Face** · 16 min · 🇺🇸 inglês · avançado · 117 mil views
-
-Mostra como deixar um modelo aberto pequeno competitivo com modelos de ponta sem mexer nos pesos, evoluindo o harness, isto é, o código e as ferramentas que rodam em volta do modelo.
-
-**Por que assistir:** Útil para quem coloca LLMs em produção e quer ganhar qualidade trabalhando no sistema em volta do modelo, não no treino.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Como reduzir o peso de revisar o trabalho de agentes de código](https://youtu.be/-ZQHi-OiED0)
-**AI Engineer** · 11/12/2026 · 🇺🇸 inglês · intermediário · 5 mil views
-
-Lucas Meijer mostra formas práticas de diminuir o esforço de revisar o que um agente de código produz: prompts de limpeza, revisões apoiadas em achados reproduzíveis, planejamento que coloca as decisões primeiro e demonstrações preparadas para avaliação humana. Também apresenta seu fluxo de agentes na nuvem, testes remotos de iOS e relatos de bug narrados.
-
-**Por que assistir:** Traz táticas aplicáveis para quem já usa agentes e não dá conta de revisar tudo o que eles geram.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Orca Bots: agentes de IA sempre ligados na sua própria máquina](https://youtu.be/KIgVuvexq6Q)
-**Better Stack** · 11/12/2026 · 🇺🇸 inglês · iniciante · 21 mil views
-
-Apresenta o Orca Bots, alternativa gratuita e open source aos bots de IA que rodam na nuvem: ele roda na sua máquina usando o plano do Claude Code ou do Codex que você já paga. Basta mencionar o bot no Slack ou agendar uma tarefa para ele devolver um pull request.
-
-**Por que assistir:** Mostra um jeito de deixar agentes de código trabalhando sozinhos e entregando pull requests sem depender de um serviço fechado.
-
-Repositório relacionado: [stablyai/orca](https://github.com/stablyai/orca) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Clean Architecture ou Vertical Slice: qual funciona melhor com agentes de IA](https://youtu.be/gy7_neMoMJg)
-**Milan Jovanović** · 11/12/2026 · 🇺🇸 inglês · intermediário · 13 mil views
-
-Milan constrói o mesmo app .NET com Clean Architecture e com Vertical Slice Architecture e pede ao Claude Opus 5.5 que implemente as mesmas cinco tarefas nos dois, avaliando o código com testes que o agente não conhecia. Com vertical slices o custo ficou cerca de 10% menor.
-
-**Por que assistir:** Experimento concreto sobre como a organização do código afeta o custo e o resultado de agentes de código em .NET.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
 
 ---
 

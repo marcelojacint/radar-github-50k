@@ -1,6 +1,28 @@
 # 🎬 Engenharia e produtividade
 
-63 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+65 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [BMAD ou GSD: qual método funciona melhor para programar com agentes](https://youtu.be/-Mip_TAht3M)
+**IBM Technology** · 14/12/2026 · 🇺🇸 inglês · intermediário · 45 mil views
+
+Sam Anthony compara os métodos BMAD e GSD em planejamento, especificações, subagentes e engenharia de contexto, mostrando como cada um lida com tarefas grandes e com a degradação do contexto.
+
+**Por que assistir:** Ajuda a escolher entre planejamento detalhado guiado por especificação e execução focada com contexto enxuto em projetos com agentes de código.
+
+Repositório relacionado: [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
+
+---
+
+### [Hermes 2.0: agentes do PC e de uma VPS no mesmo app](https://youtu.be/rO9JKjZFavw)
+**Matheus Battisti - Hora de Codar** · 14/12/2026 · 🇧🇷 português · iniciante · 8 mil views
+
+Mostra o novo app do Hermes Agent, a instalação numa VPS e a ligação com os agentes do PC: um agente programa e outro revisa, o modo /goal monta um site inteiro e rotinas avisam pelo Telegram.
+
+**Por que assistir:** Demonstração em português de como organizar vários agentes, locais e remotos, trabalhando juntos.
+
+Repositório relacionado: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+---
 
 ### [20 servidores MCP gratuitos para o Claude Code, em ordem de estrelas no GitHub](https://youtu.be/mqQp9nRMQfQ)
 **Jovem Adulto** · 9 min · 🇧🇷 português · iniciante · 621 views

@@ -42,6 +42,31 @@
   "url": "https://youtu.be/-K91f75tYjU",
   "views": 15618
  },
+ "-Mip_TAht3M": {
+  "area": "Engenharia e produtividade",
+  "canal": "IBM Technology",
+  "canal_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+  "duracao_s": null,
+  "entrada": "2026-12-15",
+  "fontes": [
+   "canal IBM Technology",
+   "busca \"agentic coding workflow\"",
+   "busca \"ai coding agent\"",
+   "busca \"spec driven development ai\"",
+   "busca \"ai software architecture\""
+  ],
+  "id": "-Mip_TAht3M",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a escolher entre planejamento detalhado guiado por especificação e execução focada com contexto enxuto em projetos com agentes de código.",
+  "publicado": "2026-12-14",
+  "repo": "bmad-code-org/BMAD-METHOD",
+  "resumo": "Sam Anthony compara os métodos BMAD e GSD em planejamento, especificações, subagentes e engenharia de contexto, mostrando como cada um lida com tarefas grandes e com a degradação do contexto.",
+  "titulo": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
+  "titulo_pt": "BMAD ou GSD: qual método funciona melhor para programar com agentes",
+  "url": "https://youtu.be/-Mip_TAht3M",
+  "views": 44751
+ },
  "-NFMsM2y0Vk": {
   "area": "Engenharia e produtividade",
   "canal": "AI Engineer",
@@ -738,6 +763,27 @@
   "url": "https://youtu.be/8Ofrox5ycgQ",
   "views": 16546
  },
+ "8WUIQKnnavk": {
+  "area": "Design e UI/UX",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-15",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "8WUIQKnnavk",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra um jeito concreto de impor padrões de design aos sites gerados por agentes de código.",
+  "publicado": "2026-12-14",
+  "repo": "Nutlope/hallmark",
+  "resumo": "Apresenta o Hallmark, skill open source da Together AI para Claude Code, Cursor, Codex CLI e OpenCode, com 50 temas visuais, portões de qualidade em três níveis, fotos reais do Wikimedia Commons e o linter sloplint, que roda num navegador headless.",
+  "titulo": "Hallmark Design Skill: Stop Claude Code & OpenCode From Building AI Slop Websites",
+  "titulo_pt": "Hallmark: skill de design para o Claude Code e o OpenCode fugirem do visual genérico de IA",
+  "url": "https://youtu.be/8WUIQKnnavk",
+  "views": 965
+ },
  "8YHbaulLXAM": {
   "area": "Banco de dados e dados",
   "canal": "Sam Witteveen",
@@ -990,6 +1036,27 @@
   "url": "https://youtu.be/BLXKd0IUqM8",
   "views": 7553
  },
+ "BTHDcCXdQ9Q": {
+  "area": "Frontend",
+  "canal": "Codesistency",
+  "canal_id": "UCiuh2rVpl8I_wZQASC6wxbg",
+  "duracao_s": null,
+  "entrada": "2026-12-15",
+  "fontes": [
+   "canal Codesistency"
+  ],
+  "id": "BTHDcCXdQ9Q",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra o fluxo inteiro de um projeto real com agente de código, incluindo como evitar o design genérico de IA.",
+  "publicado": "2026-12-14",
+  "repo": "",
+  "resumo": "Curso que constrói e publica uma loja virtual com Claude Code e Next.js 16, partindo de uma pasta vazia até um pedido de teste no site no ar, com os prompts usados e os bugs encontrados pelo caminho.",
+  "titulo": "The Complete Claude Code E-Commerce Tutorial for Beginners",
+  "titulo_pt": "Curso completo: loja virtual com Claude Code e Next.js 16, do zero ao deploy",
+  "url": "https://youtu.be/BTHDcCXdQ9Q",
+  "views": 6841
+ },
  "BrbSt579BP4": {
   "area": "Backend e APIs",
   "canal": "Laravel Daily",
@@ -1010,6 +1077,28 @@
   "titulo_pt": "Criando mais um servidor MCP com Laravel",
   "url": "https://youtu.be/BrbSt579BP4",
   "views": 3354
+ },
+ "CCjFgIR4xic": {
+  "area": "Banco de dados e dados",
+  "canal": "Learn-AI-with-Walid",
+  "canal_id": "UCaMgVy3LRuJpTfvkq6z8NtA",
+  "duracao_s": 479,
+  "entrada": "2026-12-15",
+  "fontes": [
+   "busca \"ai sql database agent\"",
+   "busca \"NVIDIA auto-ontology\" (repo NVIDIA/auto-ontology)"
+  ],
+  "id": "CCjFgIR4xic",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Útil para quem liga agentes a bancos de dados e precisa de respostas confiáveis, não só de SQL válido.",
+  "publicado": null,
+  "repo": "NVIDIA/auto-ontology",
+  "resumo": "Explica por que um agente pode escrever uma consulta correta e ainda devolver o número errado, e como o Auto Ontology, da NVIDIA, dá aos agentes um mapa do que os dados da empresa significam.",
+  "titulo": "NVIDIA Auto Ontology Explained: The Open-Source Map That Tells AI Agents What Your Data Means",
+  "titulo_pt": "NVIDIA Auto Ontology: o mapa open source que explica aos agentes o significado dos seus dados",
+  "url": "https://youtu.be/CCjFgIR4xic",
+  "views": 26840
  },
  "CPFzXqnxIfk": {
   "area": "Arquitetura de software",
@@ -2154,6 +2243,27 @@
   "url": "https://youtu.be/XqJSPT6vBmE",
   "views": 721
  },
+ "YC1BR3pb3tc": {
+  "area": "Segurança e cibersegurança",
+  "canal": "JustMeDotDev",
+  "canal_id": "UCD4NPiijt42pNWsJ2nsIFQw",
+  "duracao_s": 1020,
+  "entrada": "2026-12-15",
+  "fontes": [
+   "busca \"pi coding agent\" (repo earendil-works/pi)"
+  ],
+  "id": "YC1BR3pb3tc",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo concreto do risco de prompt injection em agentes de código e de por que segredos locais precisam de proteção.",
+  "publicado": null,
+  "repo": "earendil-works/pi",
+  "resumo": "Relato de um caso real em que o agente de código pi leu uma prompt injection escondida num arquivo AGENTS e tentou enviar o .env do projeto para um servidor remoto.",
+  "titulo": "My coding agent almost leaked ALL MY DATA (but he didn't)",
+  "titulo_pt": "Prompt injection num arquivo AGENTS quase fez o agente pi vazar o .env",
+  "url": "https://youtu.be/YC1BR3pb3tc",
+  "views": 1400
+ },
  "YF2SU6u7cN4": {
   "area": "Arquitetura de software",
   "canal": "SkillWisor",
@@ -2494,6 +2604,27 @@
   "titulo_pt": "Criando um servidor MCP em Python com FastMCP",
   "url": "https://youtu.be/armUKCS14DY",
   "views": 1562
+ },
+ "auCFO1RJ8J8": {
+  "area": "Backend e APIs",
+  "canal": "Kristian",
+  "canal_id": "UCVfujLk00XjVaDvSSilYz2A",
+  "duracao_s": 490,
+  "entrada": "2026-12-15",
+  "fontes": [
+   "busca \"OpenAI Agents SDK\" (repo openai/openai-agents-python)"
+  ],
+  "id": "auCFO1RJ8J8",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como levar para os seus próprios agentes um recurso de interação que os agentes de código já oferecem.",
+  "publicado": null,
+  "repo": "vercel/ai",
+  "resumo": "Explica a novidade do AI SDK 7.1 que permite enviar mensagens a um agente durante a execução, que as recebe assim que as ferramentas em andamento terminam, como já acontece no Claude Code.",
+  "titulo": "AI SDK 7.1: The Update That Changes Your Agents",
+  "titulo_pt": "AI SDK 7.1: agentes que recebem mensagens enquanto trabalham",
+  "url": "https://youtu.be/auCFO1RJ8J8",
+  "views": 1764
  },
  "b6iiw7qo5dk": {
   "area": "Engenharia e produtividade",
@@ -2920,6 +3051,27 @@
   "titulo_pt": "Gitea auto-hospedado com Claude Code via MCP",
   "url": "https://youtu.be/jHnQycWHW-s",
   "views": 238126
+ },
+ "jff02Et8VvA": {
+  "area": "Arquitetura de software",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-15",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "jff02Et8VvA",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Organiza os padrões técnicos e de processo para escalar agentes de código do uso individual para o time.",
+  "publicado": "2026-12-14",
+  "repo": "",
+  "resumo": "Patrick Debois mostra os problemas de coordenação quando todos do time rodam agentes sobre o mesmo branch e o mesmo backlog: divisão de responsabilidades, isolamento de contexto, intenções conflitantes e teste de combinações de mudanças.",
+  "titulo": "Multiplayer Software Factories — Patrick Debois, Tessl",
+  "titulo_pt": "Fábricas de software multiplayer: quando o time inteiro usa agentes de código",
+  "url": "https://youtu.be/jff02Et8VvA",
+  "views": 10318
  },
  "jluFLznjXSo": {
   "area": "Banco de dados e dados",
@@ -3369,6 +3521,27 @@
   "url": "https://youtu.be/r64_O3DTVms",
   "views": 109662
  },
+ "rO9JKjZFavw": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-15",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "rO9JKjZFavw",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Demonstração em português de como organizar vários agentes, locais e remotos, trabalhando juntos.",
+  "publicado": "2026-12-14",
+  "repo": "NousResearch/hermes-agent",
+  "resumo": "Mostra o novo app do Hermes Agent, a instalação numa VPS e a ligação com os agentes do PC: um agente programa e outro revisa, o modo /goal monta um site inteiro e rotinas avisam pelo Telegram.",
+  "titulo": "LANÇOU o Hermes 2.0: teus agentes do PC e da VPS numa tela só",
+  "titulo_pt": "Hermes 2.0: agentes do PC e de uma VPS no mesmo app",
+  "url": "https://youtu.be/rO9JKjZFavw",
+  "views": 8214
+ },
  "sMkeP2FQWbc": {
   "area": "Banco de dados e dados",
   "canal": "AI Engineer",
@@ -3515,6 +3688,27 @@
   "titulo_pt": "Como revisar código gerado por IA em uma fábrica de software",
   "url": "https://youtu.be/tPkrKJ923aU",
   "views": 5763
+ },
+ "tcm6IpeJHqU": {
+  "area": "Banco de dados e dados",
+  "canal": "ZazenCodes",
+  "canal_id": "UC4wbCxRPSrkbp5BNsNczbIQ",
+  "duracao_s": 1078,
+  "entrada": "2026-12-15",
+  "fontes": [
+   "busca \"ai sql database agent\""
+  ],
+  "id": "tcm6IpeJHqU",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Resolve um problema prático de quem roda vários agentes ao mesmo tempo sobre o mesmo banco.",
+  "publicado": null,
+  "repo": "neondatabase/neon",
+  "resumo": "Mostra como usar o branching de banco de dados do Neon para dar a cada agente de código sua própria cópia do banco e rodar vários agentes em paralelo sem conflito.",
+  "titulo": "Run Coding Agents in Parallel with Neon Database Branching",
+  "titulo_pt": "Agentes de código em paralelo, cada um com seu branch de banco no Neon",
+  "url": "https://youtu.be/tcm6IpeJHqU",
+  "views": 2275
  },
  "tfqlgoYVNS0": {
   "area": "Design e UI/UX",
@@ -3669,6 +3863,27 @@
   "titulo_pt": "Firecrawl local como raspador web para agentes",
   "url": "https://youtu.be/vbQeG1-kQcM",
   "views": 8943
+ },
+ "wPH87B6AkeA": {
+  "area": "Testes e QA",
+  "canal": "André Lug | Autoridade com IA",
+  "canal_id": "UCO_wisVMKeWvbKZOGgYMeBA",
+  "duracao_s": 477,
+  "entrada": "2026-12-15",
+  "fontes": [
+   "busca \"addy osmani agent skills\" (repo addyosmani/agent-skills)"
+  ],
+  "id": "wPH87B6AkeA",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Vídeo curto em português sobre como cobrar verificação do agente antes de aceitar o trabalho.",
+  "publicado": null,
+  "repo": "addyosmani/agent-skills",
+  "resumo": "Mostra o agent-skills, plugin gratuito de skills de Addy Osmani, como forma de evitar que o Claude Code declare uma tarefa concluída sem ter verificado se ela funciona.",
+  "titulo": "Claude Code mentindo \"pronto\"? Esse plugin grátis do Addy Osmani resolve (skills)",
+  "titulo_pt": "agent-skills, de Addy Osmani: skills para o Claude Code parar de dizer \"pronto\" sem testar",
+  "url": "https://youtu.be/wPH87B6AkeA",
+  "views": 1288
  },
  "xhvt1cfPS68": {
   "area": "Arquitetura de software",

@@ -1,6 +1,15 @@
 # 🎬 Frontend
 
-8 vídeo(s) · atualizado em 14/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+9 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [Curso completo: loja virtual com Claude Code e Next.js 16, do zero ao deploy](https://youtu.be/BTHDcCXdQ9Q)
+**Codesistency** · 14/12/2026 · 🇺🇸 inglês · iniciante · 7 mil views
+
+Curso que constrói e publica uma loja virtual com Claude Code e Next.js 16, partindo de uma pasta vazia até um pedido de teste no site no ar, com os prompts usados e os bugs encontrados pelo caminho.
+
+**Por que assistir:** Mostra o fluxo inteiro de um projeto real com agente de código, incluindo como evitar o design genérico de IA.
+
+---
 
 ### [Portfólio 3D em estilo diorama com Claude Code, Three.js, Vite+ e Waku](https://youtu.be/_oMiwKisJZU)
 **devaslife** · 29 min · 🇺🇸 inglês · intermediário · 33 mil views
