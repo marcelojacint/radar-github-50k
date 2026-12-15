@@ -331,9 +331,9 @@
   "short_youtube_id": "uk1bNe5F-wM",
   "short_youtube": "https://youtube.com/shorts/uk1bNe5F-wM",
   "short_agendado_para": "2026-12-08T18:00:00-03:00",
-  "views": 5,
+  "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-14",
+  "stats_em": "2026-12-15",
   "short_views": 46,
   "short_curtidas": 1
  },
@@ -365,8 +365,8 @@
   "short_agendado_para": "2026-12-09T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-14",
-  "short_views": 34,
+  "stats_em": "2026-12-15",
+  "short_views": 35,
   "short_curtidas": 1
  },
  "tensorflow/tensorflow": {
@@ -397,7 +397,7 @@
   "short_agendado_para": "2026-12-10T18:00:00-03:00",
   "views": 0,
   "curtidas": 0,
-  "stats_em": "2026-12-14",
+  "stats_em": "2026-12-15",
   "short_views": 32,
   "short_curtidas": 3
  },
@@ -427,9 +427,9 @@
   "short_youtube_id": "9DAGoQyhR1A",
   "short_youtube": "https://youtube.com/shorts/9DAGoQyhR1A",
   "short_agendado_para": "2026-12-11T18:00:00-03:00",
-  "views": 7,
+  "views": 9,
   "curtidas": 0,
-  "stats_em": "2026-12-14",
+  "stats_em": "2026-12-15",
   "short_views": 39,
   "short_curtidas": 0
  },
@@ -461,8 +461,8 @@
   "short_agendado_para": "2026-12-12T18:00:00-03:00",
   "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-14",
-  "short_views": 51,
+  "stats_em": "2026-12-15",
+  "short_views": 54,
   "short_curtidas": 0
  },
  "Significant-Gravitas/AutoGPT": {
@@ -493,9 +493,9 @@
   "short_agendado_para": "2026-12-13T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-14",
-  "short_views": 30,
-  "short_curtidas": 0
+  "stats_em": "2026-12-15",
+  "short_views": 59,
+  "short_curtidas": 1
  },
  "f/prompts.chat": {
   "episodio": 18,
@@ -522,7 +522,12 @@
   "capa_ok": true,
   "short_youtube_id": "u7HATcXeaTQ",
   "short_youtube": "https://youtube.com/shorts/u7HATcXeaTQ",
-  "short_agendado_para": "2026-12-14T18:00:00-03:00"
+  "short_agendado_para": "2026-12-14T18:00:00-03:00",
+  "views": 5,
+  "curtidas": 0,
+  "stats_em": "2026-12-15",
+  "short_views": 11,
+  "short_curtidas": 0
  },
  "stablyai/orca": {
   "episodio": 19,
@@ -549,6 +554,9 @@
   "capa_ok": true,
   "short_youtube_id": "buAn4i6pm74",
   "short_youtube": "https://youtube.com/shorts/buAn4i6pm74",
-  "short_agendado_para": "2026-12-15T18:00:00-03:00"
+  "short_agendado_para": "2026-12-15T18:00:00-03:00",
+  "views": 0,
+  "curtidas": 0,
+  "stats_em": "2026-12-15"
  }
 }
