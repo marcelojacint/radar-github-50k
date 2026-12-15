@@ -1,10 +1,10 @@
 # Sistemas operacionais e infraestrutura — repositórios com 20 mil+ estrelas
 
-Atualizado em 14/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 15/12/2026 · 30 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [torvalds/linux](https://github.com/torvalds/linux) | 257,9 mil | C | Código-fonte do kernel do Linux. |
+| [torvalds/linux](https://github.com/torvalds/linux) | 256,8 mil | C | Código-fonte do kernel do Linux. |
 | [omacom/omarchy](https://github.com/omacom/omarchy) | 48,6 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
 | [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 41 mil | C++ | Compositor Wayland com janelas lado a lado, dinâmico e muito personalizável. |
 | [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40,8 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
@@ -32,4 +32,5 @@ Atualizado em 14/12/2026 · 29 repositórios · [voltar ao catálogo](../CATALOG
 | [dockur/macos](https://github.com/dockur/macos) | 22,1 mil | Shell | macOS rodando dentro de um contêiner Docker. |
 | [Chuyu-Team/Dism-Multi-language](https://github.com/Chuyu-Team/Dism-Multi-language) | 20,9 mil | HTML | Dism++: suporte multilíngue e relatórios de bugs da ferramenta de manutenção do Windows. |
 | [BluePointLilac/ContextMenuManager](https://github.com/BluePointLilac/ContextMenuManager) | 20,6 mil | C# | Gerenciador do menu de contexto (botão direito) do Windows. ⚠️ |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 20,5 mil | Rust | Gerenciador de tarefas moderno para Windows, feito em Rust com a biblioteca de interface GPUI. |
 | [gvisor/gvisor](https://github.com/gvisor/gvisor) | 20,3 mil | Go | Kernel de aplicação que isola containers com uma camada de sandbox entre o app e o kernel do Linux. |

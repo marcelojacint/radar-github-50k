@@ -7104,6 +7104,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1415551131": {
+  "categoria": "Outros",
+  "categoria_geral": "Sistemas operacionais e infraestrutura",
+  "foco": false,
+  "gerado_em": "2026-12-15",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Gerenciador de tarefas moderno para Windows, feito em Rust com a biblioteca de interface GPUI.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "14158237": {
   "categoria": "Outros",
   "categoria_geral": "Sistemas operacionais e infraestrutura",
