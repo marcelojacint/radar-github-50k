@@ -1,0 +1,403 @@
+{
+ "repo": "stablyai/orca",
+ "titulo_youtube": "Claude Code e Codex trabalhando ao MESMO tempo no seu projeto: Orca",
+ "descricao_youtube": "Cansou de esperar o Claude Code terminar uma tarefa para pedir a próxima? Veja como o Orca, com mais de 181 mil estrelas no GitHub, coloca vários agentes de IA trabalhando em paralelo usando a sua própria assinatura. Você vai ver os bots que atendem pelo Slack, o app no celular, a pegadinha na instalação e os cuidados antes de usar essa ferramenta de programar com IA.",
+ "tags": [
+  "Orca",
+  "Claude Code",
+  "agentes de IA",
+  "Codex",
+  "programar com IA",
+  "agente de IA",
+  "automação",
+  "vários agentes em paralelo",
+  "inteligência artificial",
+  "IA para programadores",
+  "código aberto",
+  "GitHub"
+ ],
+ "capa": {
+  "linha1": "Rode vários agentes",
+  "linha2": "Claude Code e Codex juntos"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "E se vários agentes trabalhassem ao mesmo tempo?",
+   "subtitulo": "O app de código aberto que organiza seus agentes de IA, do PC ao celular",
+   "falas": [
+    {
+     "texto": "Você já pediu uma tarefa para o Claude Code e ficou olhando ele trabalhar, sem poder pedir outra coisa ao mesmo tempo?",
+     "falado": "Você já pediu uma tarefa para o Cláude Code e ficou olhando ele trabalhar, sem poder pedir outra coisa ao mesmo tempo?",
+     "mostra": null
+    },
+    {
+     "texto": "É isso que o Orca resolve. Ele é o número 18 entre os repositórios de IA mais estrelados do GitHub, com cerca de 181 mil estrelas.",
+     "falado": "É isso que o Órca resolve. Ele é o número 18 entre os repositórios de IA mais estrelados do GitHub, com cerca de 181 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Hoje você vai entender o que ele faz, como começar e para quem vale a pena. E no caminho eu mostro a pegadinha que pode te fazer instalar o programa errado.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que é o Orca",
+   "itens": [
+    "Agente de IA: um assistente que executa a tarefa, não só responde",
+    "Um app gratuito onde vários agentes trabalham lado a lado",
+    "Funciona com Claude Code, Codex, Cursor, Copilot e outros",
+    "Não traz IA própria: usa a assinatura que você já tem"
+   ],
+   "falas": [
+    {
+     "texto": "Primeiro, um termo. Um agente de IA é como um estagiário que não só responde: ele abre arquivos, roda comandos e entrega a tarefa feita.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O Orca é um aplicativo para computador, gratuito e de código aberto, onde vários desses agentes trabalham lado a lado. É como uma mesa de trabalho feita para eles.",
+     "falado": "O Órca é um aplicativo para computador, gratuito e de código aberto, onde vários desses agentes trabalham lado a lado. É como uma mesa de trabalho feita para eles.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele funciona com o Claude Code, o Codex, o Cursor, o Copilot e, segundo o projeto, com qualquer agente que rode no terminal.",
+     "falado": "Ele funciona com o Cláude Code, o Códex, o Cârsor, o Cópailot e, segundo o projeto, com qualquer agente que rode no terminal.",
+     "mostra": null
+    },
+    {
+     "texto": "E ele não traz IA própria: usa a assinatura que você já tem.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Um agente por vez x vários em paralelo",
+   "esquerda": {
+    "titulo": "Sem organização",
+    "itens": [
+     "Você espera uma tarefa acabar para pedir outra",
+     "Dois agentes na mesma pasta podem se atropelar"
+    ]
+   },
+   "direita": {
+    "titulo": "Com o Orca",
+    "itens": [
+     "Cada agente ganha uma cópia isolada do projeto",
+     "Você revisa e só entra o que aprovar"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Sem uma ferramenta assim, você espera um agente terminar para pedir a próxima tarefa.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E se colocar dois agentes na mesma pasta, um pode bagunçar o trabalho do outro.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O Orca usa o que o Git chama de worktree. Pense em fotocópias do mesmo caderno: cada agente escreve na sua, sem rabiscar a do vizinho.",
+     "falado": "O Órca usa o que o Guit chama de uôrk tri. Pense em fotocópias do mesmo caderno: cada agente escreve na sua, sem rabiscar a do vizinho.",
+     "mostra": null
+    },
+    {
+     "texto": "No fim, você revisa as mudanças, pede ajustes e só entra o que você aprovar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Os bots: peça pelo Slack",
+   "itens": [
+    "Peça uma correção no Slack, no Linear ou no GitHub",
+    "O bot trabalha e devolve um pull request testado",
+    "Pode rodar por agenda ou quando um teste falha",
+    "A memória do bot fica em arquivos de texto editáveis"
+   ],
+   "falas": [
+    {
+     "texto": "A parte que mais chama atenção são os bots. Você pede no Slack, no Linear ou no GitHub para corrigir um bug.",
+     "falado": "A parte que mais chama atenção são os bóts. Você pede no Slék, no Láinear ou no GitHub para corrigir um bug.",
+     "mostra": null
+    },
+    {
+     "texto": "E volta depois para encontrar um pull request testado, que é a proposta de mudança no código, pronta para você revisar.",
+     "falado": "E volta depois para encontrar um pul request testado, que é a proposta de mudança no código, pronta para você revisar.",
+     "mostra": null
+    },
+    {
+     "texto": "Dá para deixar o bot numa agenda, ou fazer ele começar sozinho quando um teste falha.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E a memória dele fica em arquivos de texto simples, que você pode abrir e editar. Nada fica escondido.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Longe do computador",
+   "itens": [
+    "App para iPhone e Android avisa quando o agente precisa de você",
+    "Servidor remoto: os agentes seguem com o notebook fechado"
+   ],
+   "falas": [
+    {
+     "texto": "E longe do computador? O app para iPhone e Android avisa quando um agente precisa de você, e você responde ali mesmo.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E com um servidor remoto ou uma máquina na nuvem, os agentes seguem trabalhando mesmo com o notebook dormindo.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como começar",
+   "linhas": [
+    "# Baixe em orca.dev: Mac, Windows e Linux",
+    "# No Mac, pelo Homebrew, use o nome COMPLETO:",
+    "$ brew install --cask stablyai/orca/orca",
+    "# Só 'orca' instala outro programa, sem relação",
+    "# No Arch Linux:",
+    "$ yay -S stably-orca-bin"
+   ],
+   "falas": [
+    {
+     "texto": "Para começar, o caminho mais simples é baixar o aplicativo no site orca ponto dev. Tem versão para Mac, Windows e Linux.",
+     "falado": "Para começar, o caminho mais simples é baixar o aplicativo no site órca ponto dév. Tem versão para Mac, Windows e Linux.",
+     "mostra": 0
+    },
+    {
+     "texto": "E aqui está a pegadinha que eu prometi. No Mac, pelo Homebrew, você precisa digitar o nome completo do pacote.",
+     "falado": "E aqui está a pegadinha que eu prometi. No Mac, pelo Rôum brú, você precisa digitar o nome completo do pacote.",
+     "mostra": 2
+    },
+    {
+     "texto": "Se digitar só orca, o Homebrew instala outro programa, de gráficos, que não tem nada a ver. O próprio projeto avisa.",
+     "falado": "Se digitar só órca, o Rôum brú instala outro programa, de gráficos, que não tem nada a ver. O próprio projeto avisa.",
+     "mostra": 3
+    },
+    {
+     "texto": "E lembre: você precisa já ter o Claude Code, o Codex ou outro agente funcionando no seu computador.",
+     "falado": "E lembre: você precisa já ter o Cláude Code, o Códex ou outro agente funcionando no seu computador.",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Vale para você?",
+   "esquerda": {
+    "titulo": "Faz sentido se você",
+    "itens": [
+     "Já usa Claude Code ou Codex todo dia",
+     "Quer várias tarefas andando ao mesmo tempo",
+     "Trabalha com GitHub, Linear ou Slack"
+    ]
+   },
+   "direita": {
+    "titulo": "Talvez não, se você",
+    "itens": [
+     "Só usa IA no chat do navegador",
+     "Não tem assinatura de um agente de código",
+     "Precisa de algo que não muda toda semana"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Para quem serve? Se você já usa o Claude Code ou o Codex todo dia e quer várias tarefas andando ao mesmo tempo, ele foi feito para você.",
+     "falado": "Para quem serve? Se você já usa o Cláude Code ou o Códex todo dia e quer várias tarefas andando ao mesmo tempo, ele foi feito para você.",
+     "mostra": 2
+    },
+    {
+     "texto": "Agora, se você só usa IA no chat do navegador, ou não tem assinatura de um agente de código, ele não vai fazer muita coisa por você.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "E se você precisa de algo estável, que não muda toda semana, vale esperar.",
+     "falado": "",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Antes de usar, atenção",
+   "itens": [
+    "Projeto muito novo: criado em março de 2026 e muda todo dia",
+    "Vários agentes ao mesmo tempo gastam seu limite mais rápido",
+    "Bot que mexe no código precisa de limites: revise tudo",
+    "Coleta dados de uso anônimos, e dá para desligar"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, os cuidados. O projeto é muito novo: nasceu em março de 2026 e recebe atualização quase todo dia. Espere mudanças e alguns tropeços.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Rodar vários agentes ao mesmo tempo gasta o limite da sua assinatura mais rápido. O Orca até mostra quanto você já usou, mas a conta é sua.",
+     "falado": "Rodar vários agentes ao mesmo tempo gasta o limite da sua assinatura mais rápido. O Órca até mostra quanto você já usou, mas a conta é sua.",
+     "mostra": null
+    },
+    {
+     "texto": "Um bot que mexe no seu código precisa de limites: leia a página de segurança do projeto e revise todo pull request.",
+     "falado": "Um bót que mexe no seu código precisa de limites: leia a página de segurança do projeto e revise todo pul request.",
+     "mostra": null
+    },
+    {
+     "texto": "E o aplicativo coleta dados de uso anônimos, mas a documentação ensina a desligar.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do Orca",
+   "falas": [
+    {
+     "texto": "Na ficha: licença MIT, que deixa usar até em projeto comercial, escrito em TypeScript e com mais de 11 mil forks, que são cópias feitas por outros desenvolvedores.",
+     "falado": "Na ficha: licença ÊM Í TÊ, que deixa usar até em projeto comercial, escrito em TáipScript e com mais de 11 mil fórks, que são cópias feitas por outros desenvolvedores.",
+     "mostra": null
+    },
+    {
+     "texto": "E o último commit foi ontem: o projeto está bem vivo.",
+     "falado": "E o último cómit foi ontem: o projeto está bem vivo.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumo",
+   "itens": [
+    "Vários agentes em paralelo, cada um no seu espaço",
+    "Usa a sua assinatura do Claude Code ou do Codex",
+    "Bots pelo Slack, app no celular e servidor remoto",
+    "Instale pelo nome completo e revise tudo"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Orca coloca vários agentes trabalhando em paralelo, cada um no seu espaço, usando a assinatura que você já tem.",
+     "falado": "Resumindo: o Órca coloca vários agentes trabalhando em paralelo, cada um no seu espaço, usando a assinatura que você já tem.",
+     "mostra": 1
+    },
+    {
+     "texto": "Tem bots pelo Slack e app no celular. Mas é novo: instale pelo nome completo e revise tudo o que ele entregar.",
+     "falado": "Tem bóts pelo Slék e app no celular. Mas é novo: instale pelo nome completo e revise tudo o que ele entregar.",
+     "mostra": 3
+    },
+    {
+     "texto": "E você? Deixaria vários agentes de IA mexendo no seu projeto ao mesmo tempo? Me conta nos comentários.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã tem o Agency Agents: uma agência de IA inteira, com agentes especialistas e personalidade própria. Te vejo lá!",
+     "falado": "Amanhã tem o Eidjênci Eidjents: uma agência de IA inteira, com agentes especialistas e personalidade própria. Te vejo lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Pede no Slack e o agente de IA volta com o bug CORRIGIDO pra você revisar | Orca",
+  "gancho": "Pede no Slack, a IA corrige o bug",
+  "itens": [
+   "Usa seu Claude Code ou Codex",
+   "Devolve um pull request testado",
+   "Projeto novo: revise antes de aprovar"
+  ],
+  "falas": [
+   {
+    "texto": "Você pede no Slack para corrigir um bug e volta com a correção pronta.",
+    "falado": "Você pede no Slék para corrigir um bug e volta com a correção pronta.",
+    "mostra": null
+   },
+   {
+    "texto": "Esse é o Orca, um aplicativo gratuito que usa a sua própria assinatura do Claude Code ou do Codex.",
+    "falado": "Esse é o Órca, um aplicativo gratuito que usa a sua própria assinatura do Cláude Code ou do Códex.",
+    "mostra": null
+   },
+   {
+    "texto": "O bot recebe o pedido, trabalha sozinho e devolve um pull request testado, que é a mudança no código pronta para você revisar.",
+    "falado": "O bót recebe o pedido, trabalha sozinho e devolve um pul request testado, que é a mudança no código pronta para você revisar.",
+    "mostra": null
+   },
+   {
+    "texto": "Só lembre: o projeto é novo e muda todo dia, então revise tudo antes de aprovar.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com a instalação e os cuidados, está no canal. Segue o canal, porque todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 19,
+ "rank": 18,
+ "total_fila": 384,
+ "dados": {
+  "nome": "stablyai/orca",
+  "descricao": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+  "estrelas": 181344,
+  "forks": 11690,
+  "linguagem": "TypeScript",
+  "licenca": "MIT",
+  "topicos": [
+   "agent-ide",
+   "ai-agents",
+   "automation",
+   "bot",
+   "claude-code",
+   "codex",
+   "ghostty",
+   "grok-bot",
+   "hermes-agent",
+   "mobile-app",
+   "muse",
+   "openclaw",
+   "opencode",
+   "orchestration",
+   "pi",
+   "runtime",
+   "swarm",
+   "terminal",
+   "worktrees",
+   "yc-backed"
+  ],
+  "homepage": "https://orca.dev",
+  "criado_em": "2026-03-17",
+  "ultimo_push": "2026-12-14",
+  "url": "https://github.com/stablyai/orca"
+ },
+ "proximo": "msitarzewski/agency-agents",
+ "gerado_em": "2026-12-15",
+ "palavras": 731
+}

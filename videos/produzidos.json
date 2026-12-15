@@ -523,5 +523,19 @@
   "short_youtube_id": "u7HATcXeaTQ",
   "short_youtube": "https://youtube.com/shorts/u7HATcXeaTQ",
   "short_agendado_para": "2026-12-14T18:00:00-03:00"
+ },
+ "stablyai/orca": {
+  "episodio": 19,
+  "repo": "stablyai/orca",
+  "arquivo": "videos/roteiros/019-orca.json",
+  "status": "roteiro",
+  "data": "2026-12-15",
+  "titulo": "Claude Code e Codex trabalhando ao MESMO tempo no seu projeto: Orca",
+  "abertura": "E se vários agentes trabalhassem ao mesmo tempo?",
+  "capa": {
+   "linha1": "Rode vários agentes",
+   "linha2": "Claude Code e Codex juntos"
+  },
+  "short_titulo": "Pede no Slack e o agente de IA volta com o bug CORRIGIDO pra você revisar | Orca"
  }
 }
