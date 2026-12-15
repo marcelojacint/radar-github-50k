@@ -528,7 +528,7 @@
   "episodio": 19,
   "repo": "stablyai/orca",
   "arquivo": "videos/roteiros/019-orca.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-15",
   "titulo": "Claude Code e Codex trabalhando ao MESMO tempo no seu projeto: Orca",
   "abertura": "E se vários agentes trabalhassem ao mesmo tempo?",
@@ -536,6 +536,19 @@
    "linha1": "Rode vários agentes",
    "linha2": "Claude Code e Codex juntos"
   },
-  "short_titulo": "Pede no Slack e o agente de IA volta com o bug CORRIGIDO pra você revisar | Orca"
+  "short_titulo": "Pede no Slack e o agente de IA volta com o bug CORRIGIDO pra você revisar | Orca #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-019",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/29",
+  "duracao": 273.6,
+  "renderizado_em": "2026-12-15",
+  "short_pronto": true,
+  "youtube_id": "zT2c2X-yb_w",
+  "youtube": "https://youtu.be/zT2c2X-yb_w",
+  "agendado_para": "2026-12-15T06:00:00-03:00",
+  "postado_em": "2026-12-15",
+  "capa_ok": true,
+  "short_youtube_id": "buAn4i6pm74",
+  "short_youtube": "https://youtube.com/shorts/buAn4i6pm74",
+  "short_agendado_para": "2026-12-15T18:00:00-03:00"
  }
 }
