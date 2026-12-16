@@ -1,0 +1,403 @@
+{
+ "repo": "msitarzewski/agency-agents",
+ "titulo_youtube": "Mais de 100 agentes especialistas para o SEU Claude Code | Agency Agents",
+ "descricao_youtube": "Seu assistente de IA entende um pouco de tudo, mas e quando você precisa de um especialista? Veja o Agency Agents, com cerca de 176 mil estrelas no GitHub: mais de 100 agentes de IA prontos, do revisor de código ao comandante de incidentes, que você instala no Claude Code, no Cursor ou no Codex. Você vai ver o que tem dentro de cada agente, como começar e o cuidado antes de instalar tudo de uma vez.",
+ "tags": [
+  "Agency Agents",
+  "Claude Code",
+  "agentes de IA",
+  "subagentes",
+  "especialistas de IA",
+  "Cursor",
+  "Codex",
+  "programar com IA",
+  "agente de IA",
+  "inteligência artificial",
+  "código aberto",
+  "GitHub"
+ ],
+ "capa": {
+  "linha1": "Chame um especialista",
+  "linha2": "Mais de 100 agentes prontos"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Sua IA sabe de tudo um pouco. E um especialista?",
+   "subtitulo": "Mais de 100 agentes especialistas prontos para o Claude Code, o Cursor, o Codex e outros",
+   "falas": [
+    {
+     "texto": "Você pede ajuda para a IA e recebe a resposta de quem entende um pouco de tudo, mas não é especialista em nada?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O Agency Agents quer mudar isso. É o número 20 entre os repositórios de IA mais estrelados do GitHub, com cerca de 176 mil estrelas.",
+     "falado": "O Êidjensi Êidjents quer mudar isso. É o número 20 entre os repositórios de IA mais estrelados do GitHub, com cerca de 176 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que tem dentro dele e como instalar. E no final eu conto por que instalar todos os agentes de uma vez pode ser má ideia.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "A ideia em uma frase",
+   "texto": "Cada agente é um arquivo de texto que dá à sua IA um cargo, uma personalidade e um passo a passo de trabalho.",
+   "falas": [
+    {
+     "texto": "Primeiro, um termo. Um agente de IA é um assistente que não só conversa: ele lê arquivos, roda comandos e entrega a tarefa feita.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O Agency Agents não é um programa. É uma coleção de arquivos de texto, um por especialista.",
+     "falado": "O Êidjensi Êidjents não é um programa. É uma coleção de arquivos de texto, um por especialista.",
+     "mostra": null
+    },
+    {
+     "texto": "Pense num crachá com o manual do cargo: você entrega para a sua IA, e ela passa a trabalhar como aquele profissional.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Quem trabalha nessa agência",
+   "itens": [
+    "Desenvolvedor de interfaces, para telas de sites e apps",
+    "Revisor de código, de olho em segurança e manutenção",
+    "Comandante de incidentes, para quando o sistema cai",
+    "Até especialista em comunidades do Reddit"
+   ],
+   "falas": [
+    {
+     "texto": "No time de engenharia tem o desenvolvedor de interfaces, que cuida das telas de sites e aplicativos.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Tem o revisor de código, de olho em segurança e manutenção.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E até um comandante de incidentes, para organizar a correria quando o sistema cai.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E tem times fora da programação, como especialistas em comunidades do Reddit.",
+     "falado": "E tem times fora da programação, como especialistas em comunidades do Rédit.",
+     "mostra": null
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que tem dentro de cada agente",
+   "itens": [
+    "Identidade e personalidade: o jeito de falar e de agir",
+    "Missão e fluxo de trabalho: o passo a passo do cargo",
+    "Entregas técnicas, com exemplos de código",
+    "Métricas de sucesso: como saber se ficou bom"
+   ],
+   "falas": [
+    {
+     "texto": "Abrindo um arquivo, você encontra primeiro a identidade: quem é esse especialista, como fala e como age.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Depois, a missão e o passo a passo que ele segue em cada tarefa.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Tem entregas técnicas com exemplos de código, para a IA saber o que produzir.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E métricas de sucesso, para saber se o trabalho ficou bom. Isso separa um especialista de um pedido de uma linha.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como começar no Claude Code",
+   "linhas": [
+    "# Na pasta do projeto, instale todos os agentes:",
+    "$ ./scripts/install.sh --tool claude-code",
+    "# Ou copie só um time para a pasta de agentes:",
+    "$ cp engineering/*.md ~/.claude/agents/",
+    "# Veja todos os times e quantos agentes cada um tem:",
+    "$ ./scripts/install.sh --list teams",
+    "# Depois, é só pedir na conversa:",
+    "# \"Claude, ative o modo Frontend Developer\""
+   ],
+   "falas": [
+    {
+     "texto": "Pelo terminal, você baixa o projeto e roda o script de instalação apontando para o Claude Code.",
+     "falado": "Pelo terminal, você baixa o projeto e roda o script de instalação apontando para o Cláude Code.",
+     "mostra": 1
+    },
+    {
+     "texto": "Ou copia só um time para a pasta de subagentes do Claude Code: colegas que ele chama para uma parte do trabalho.",
+     "falado": "Ou copia só um time para a pasta de subagentes do Cláude Code: colegas que ele chama para uma parte do trabalho.",
+     "mostra": 3
+    },
+    {
+     "texto": "Outro comando lista os times e quantos agentes cada um tem.",
+     "falado": "",
+     "mostra": 5
+    },
+    {
+     "texto": "Depois é só pedir: Claude, ative o modo desenvolvedor de interfaces e me ajude com essa tela.",
+     "falado": "Depois é só pedir: Cláude, ative o modo desenvolvedor de interfaces e me ajude com essa tela.",
+     "mostra": 7
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Sem terminal ou com terminal",
+   "esquerda": {
+    "titulo": "App Agency Agents",
+    "itens": [
+     "Para Mac, Linux e Windows, instala com um clique",
+     "Coloca os agentes no Claude Code, Cursor, Codex e Gemini",
+     "Se atualiza sozinho"
+    ]
+   },
+   "direita": {
+    "titulo": "Scripts no terminal",
+    "itens": [
+     "Você escolhe a ferramenta e os times",
+     "Mais de dez ferramentas, como Copilot, Windsurf e Aider",
+     "Modo de teste: mostra o que faria, sem instalar"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Sem terminal, tem o aplicativo para Mac, Linux e Windows, que instala os agentes com um clique.",
+     "falado": "Sem terminal, tem o aplicativo para Méc, Línux e Uíndous, que instala os agentes com um clique.",
+     "mostra": 0
+    },
+    {
+     "texto": "Ele coloca os agentes no Claude Code, no Cursor, no Codex e no Gemini, e se atualiza sozinho.",
+     "falado": "Ele coloca os agentes no Cláude Code, no Cârsor, no Códex e no Djêmini, e se atualiza sozinho.",
+     "mostra": 2
+    },
+    {
+     "texto": "Pelo terminal, você escolhe a ferramenta e os times.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "São mais de dez ferramentas, como Copilot, Windsurf e Aider.",
+     "falado": "São mais de dez ferramentas, como Cópailot, Uíndsurf e Êider.",
+     "mostra": 4
+    },
+    {
+     "texto": "E um modo de teste mostra o que seria instalado, sem mexer em nada.",
+     "falado": "",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Para quem serve",
+   "itens": [
+    "Quem programa com Claude Code, Cursor ou Codex",
+    "Quem trabalha sozinho e quer um revisor ou testador",
+    "Quem quer aprender a dar instruções melhores para a IA",
+    "Quem monta um produto do zero, com times por objetivo"
+   ],
+   "falas": [
+    {
+     "texto": "Serve para quem já programa com Claude Code, Cursor ou Codex e quer respostas mais focadas.",
+     "falado": "Serve para quem já programa com Cláude Code, Cârsor ou Códex e quer respostas mais focadas.",
+     "mostra": null
+    },
+    {
+     "texto": "Para quem trabalha sozinho e sente falta de um revisor ou testador.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E mesmo sem programar, os arquivos ensinam a dar instruções claras a uma IA.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Tem até roteiros que juntam vários agentes por objetivo, como montar a primeira versão de uma startup.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Os cuidados antes de instalar",
+   "itens": [
+    "Mais agentes não é melhor: instale só os times que usa",
+    "No OpenCode, só cerca de 119 entram; o resto é descartado",
+    "São instruções, não mágica: depende da IA que você usa",
+    "Leia o script antes de rodar e revise o que a IA entrega"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, a promessa do começo. Instalar todos os agentes parece ótimo, mas o próprio projeto sugere escolher só os times que você vai usar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "No OpenCode, por exemplo, um defeito faz só cerca de 119 agentes serem carregados, e o resto é descartado sem aviso.",
+     "falado": "No Ópen Code, por exemplo, um defeito faz só cerca de 119 agentes serem carregados, e o resto é descartado sem aviso.",
+     "mostra": null
+    },
+    {
+     "texto": "E são instruções, não mágica: o resultado depende da IA que você usa, e você paga a sua assinatura ou a API, o acesso pago por uso.",
+     "falado": "E são instruções, não mágica: o resultado depende da IA que você usa, e você paga a sua assinatura ou a A P I, o acesso pago por uso.",
+     "mostra": null
+    },
+    {
+     "texto": "Pronto para produção é promessa do autor. Leia um script antes de rodar e revise o que a IA entregar.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha do projeto",
+   "falas": [
+    {
+     "texto": "Na ficha: cerca de 176 mil estrelas e mais de 28 mil forks, que são cópias que outras pessoas fazem para adaptar.",
+     "falado": "Na ficha: cerca de 176 mil estrelas e mais de 28 mil fórks, que são cópias que outras pessoas fazem para adaptar.",
+     "mostra": null
+    },
+    {
+     "texto": "A licença MIT permite usar e modificar, até em projetos comerciais. Criado em outubro de 2025, foi atualizado no começo de dezembro.",
+     "falado": "A licença M I T permite usar e modificar, até em projetos comerciais. Criado em outubro de 2025, foi atualizado no começo de dezembro.",
+     "mostra": null
+    },
+    {
+     "texto": "Aparece como Shell porque o único código são os scripts de instalação; o coração são os textos.",
+     "falado": "Aparece como Xél porque o único código são os scripts de instalação; o coração são os textos.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Mais de 100 agentes especialistas em arquivos de texto",
+    "Funciona no Claude Code, Cursor, Codex e outros",
+    "Instala por aplicativo ou por scripts",
+    "Escolha só os times que usa e revise as entregas"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Agency Agents reúne mais de cem agentes especialistas, cada um num arquivo de texto.",
+     "falado": "Resumindo: o Êidjensi Êidjents reúne mais de cem agentes especialistas, cada um num arquivo de texto.",
+     "mostra": null
+    },
+    {
+     "texto": "Funciona no Claude Code, no Cursor, no Codex e em várias outras ferramentas.",
+     "falado": "Funciona no Cláude Code, no Cârsor, no Códex e em várias outras ferramentas.",
+     "mostra": null
+    },
+    {
+     "texto": "Instala por aplicativo ou por scripts no terminal.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E o cuidado principal: escolha só os times que usa e revise as entregas.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Me conta nos comentários: qual especialista você chamaria primeiro para o seu time de IA?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã vem o Transformers, da Hugging Face, que muita gente usa para rodar e treinar modelos de IA. Até amanhã!",
+     "falado": "Amanhã vem o Transfórmers, da Râguin Feis, que muita gente usa para rodar e treinar modelos de IA. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Um arquivo de texto e o Claude Code vira REVISOR de código | Agency Agents",
+  "gancho": "Um arquivo e a IA muda de cargo",
+  "itens": [
+   "Cada agente é um arquivo de texto",
+   "Revisor, banco de dados, documentação...",
+   "No Claude Code, no Cursor e no Codex"
+  ],
+  "falas": [
+   {
+    "texto": "Um simples arquivo de texto pode mudar o cargo da sua IA.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Essa é a ideia do Agency Agents, um dos repositórios de IA mais estrelados do GitHub. Cada agente é um arquivo com cargo, personalidade e passo a passo de trabalho.",
+    "falado": "Essa é a ideia do Êidjensi Êidjents, um dos repositórios de IA mais estrelados do GitHub. Cada agente é um arquivo com cargo, personalidade e passo a passo de trabalho.",
+    "mostra": null
+   },
+   {
+    "texto": "Tem revisor de código, otimizador de banco de dados, redator técnico e mais de cem especialistas no total.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Você instala no Claude Code, no Cursor ou no Codex e chama o especialista certo para cada tarefa.",
+    "falado": "Você instala no Cláude Code, no Cârsor ou no Códex e chama o especialista certo para cada tarefa.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo está no canal. Segue o canal, porque todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 20,
+ "rank": 20,
+ "total_fila": 384,
+ "dados": {
+  "nome": "msitarzewski/agency-agents",
+  "descricao": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+  "estrelas": 175618,
+  "forks": 28715,
+  "linguagem": "Shell",
+  "licenca": "MIT",
+  "topicos": [],
+  "homepage": "",
+  "criado_em": "2025-10-13",
+  "ultimo_push": "2026-12-03",
+  "url": "https://github.com/msitarzewski/agency-agents"
+ },
+ "proximo": "huggingface/transformers",
+ "gerado_em": "2026-12-16",
+ "palavras": 710
+}

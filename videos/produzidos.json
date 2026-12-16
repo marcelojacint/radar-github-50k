@@ -560,5 +560,19 @@
   "stats_em": "2026-12-16",
   "short_views": 20,
   "short_curtidas": 0
+ },
+ "msitarzewski/agency-agents": {
+  "episodio": 20,
+  "repo": "msitarzewski/agency-agents",
+  "arquivo": "videos/roteiros/020-agency-agents.json",
+  "status": "roteiro",
+  "data": "2026-12-16",
+  "titulo": "Mais de 100 agentes especialistas para o SEU Claude Code | Agency Agents",
+  "abertura": "Sua IA sabe de tudo um pouco. E um especialista?",
+  "capa": {
+   "linha1": "Chame um especialista",
+   "linha2": "Mais de 100 agentes prontos"
+  },
+  "short_titulo": "Um arquivo de texto e o Claude Code vira REVISOR de código | Agency Agents"
  }
 }
