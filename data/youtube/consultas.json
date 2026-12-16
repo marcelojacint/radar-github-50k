@@ -16,6 +16,14 @@
    "busca": "litellm tutorial",
    "desde": "2026-12-05"
   },
+  "BloopAI/vibe-kanban": {
+   "busca": "Vibe Kanban",
+   "desde": "2026-12-16"
+  },
+  "Budibase/budibase": {
+   "busca": "Budibase tutorial",
+   "desde": "2026-12-16"
+  },
   "ChromeDevTools/chrome-devtools-mcp": {
    "busca": "chrome devtools mcp",
    "desde": "2026-12-05"
@@ -92,6 +100,10 @@
    "busca": "shannon ai pentester",
    "desde": "2026-12-07"
   },
+  "KnowifyLab/Understand-Anything": {
+   "busca": "Understand Anything knowledge graph",
+   "desde": "2026-12-16"
+  },
   "Kong/kong": {
    "busca": "kong ai gateway",
    "desde": "2026-12-07"
@@ -140,6 +152,10 @@
    "busca": "openhands ai agent",
    "desde": "2026-11-30"
   },
+  "OthmanAdi/planning-with-files": {
+   "busca": "planning-with-files skill",
+   "desde": "2026-12-16"
+  },
   "PaddlePaddle/PaddleOCR": {
    "busca": "paddleocr tutorial",
    "desde": "2026-11-30"
@@ -151,6 +167,10 @@
   "PostHog/posthog": {
    "busca": "PostHog tutorial",
    "desde": "2026-12-08"
+  },
+  "PrefectHQ/fastmcp": {
+   "busca": "FastMCP server tutorial",
+   "desde": "2026-12-16"
   },
   "Pythagora-io/gpt-pilot": {
    "busca": "GPT Pilot Pythagora",
@@ -416,6 +436,10 @@
    "busca": "exo ai cluster",
    "desde": "2026-12-04"
   },
+  "eyaltoledano/claude-task-master": {
+   "busca": "Claude Task Master",
+   "desde": "2026-12-16"
+  },
   "facebookresearch/faiss": {
    "busca": "faiss vector search tutorial",
    "desde": "2026-12-08"
@@ -564,6 +588,10 @@
    "busca": "AirLLM tutorial",
    "desde": "2026-12-07"
   },
+  "manaflow-ai/cmux": {
+   "busca": "cmux terminal coding agents",
+   "desde": "2026-12-16"
+  },
   "mastra-ai/mastra": {
    "busca": "Mastra AI agents",
    "desde": "2026-12-15"
@@ -608,6 +636,10 @@
    "busca": "Playwright MCP server",
    "desde": "2026-12-09"
   },
+  "microsoft/semantic-kernel": {
+   "busca": "Semantic Kernel agents C#",
+   "desde": "2026-12-16"
+  },
   "milvus-io/milvus": {
    "busca": "milvus vector database",
    "desde": "2026-12-04"
@@ -615,6 +647,10 @@
   "mksglu/context-mode": {
    "busca": "context mode claude code",
    "desde": "2026-12-11"
+  },
+  "mlflow/mlflow": {
+   "busca": "MLflow agent tracing",
+   "desde": "2026-12-16"
   },
   "modelcontextprotocol/servers": {
    "busca": "mcp servers tutorial",
@@ -720,6 +756,10 @@
    "busca": "OpenAI Codex skills",
    "desde": "2026-12-15"
   },
+  "openai/symphony": {
+   "busca": "OpenAI Symphony agents",
+   "desde": "2026-12-16"
+  },
   "openclaw/openclaw": {
    "busca": "openclaw",
    "desde": "2026-11-27"
@@ -763,6 +803,10 @@
   "pingdotgg/t3code": {
    "busca": "t3 code theo",
    "desde": "2026-12-01"
+  },
+  "promptfoo/promptfoo": {
+   "busca": "promptfoo red teaming",
+   "desde": "2026-12-16"
   },
   "punkpeye/awesome-mcp-servers": {
    "busca": "awesome mcp servers",
@@ -872,6 +916,10 @@
    "busca": "vercel agent browser",
    "desde": "2026-12-06"
   },
+  "vercel-labs/agent-desktop": {
+   "busca": "Vercel agent-desktop computer use",
+   "desde": "2026-12-16"
+  },
   "vercel-labs/agent-skills": {
    "busca": "vercel agent skills",
    "desde": "2026-12-11"
@@ -883,6 +931,10 @@
   "vercel-labs/skills": {
    "busca": "npx skills vercel",
    "desde": "2026-12-08"
+  },
+  "vercel/ai": {
+   "busca": "Vercel AI SDK",
+   "desde": "2026-12-16"
   },
   "virgiliojr94/book-to-skill": {
    "busca": "book-to-skill Claude Code",
@@ -979,6 +1031,8 @@
   "e2b-dev/awesome-ai-agents",
   "alirezarezvani/claude-skills",
   "huggingface/trl",
-  "JaidedAI/EasyOCR"
+  "JaidedAI/EasyOCR",
+  "dmlc/xgboost",
+  "HumanSignal/label-studio"
  ]
 }

@@ -1,6 +1,26 @@
 # 🎬 Testes e QA
 
-19 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+21 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Além do revisor de IA: lentes, verificadores e loops de feedback para agentes](https://youtu.be/ULZY5IooSOg)
+**AI Native Dev** · 43 min · 🇺🇸 inglês · avançado · 265 views
+
+Amy Heineike explica por que a revisão de código com IA pega um bug só uma vez e como loops de feedback, com lentes e verificadores, fazem os agentes de código pararem de escrever o mesmo erro.
+
+**Por que assistir:** Leva a revisão de código com IA de um filtro no fim do processo para um mecanismo que melhora o que o agente escreve.
+
+---
+
+### [Hill climbing com o Claude Code: melhorando um app de IA com evals](https://youtu.be/rjI-Xieb9v8)
+**Claude** · 6 min · 🇺🇸 inglês · intermediário · 156 mil views
+
+Vídeo oficial do Claude que explica o que é um eval, um teste que dá nota ao app de IA, e como usar o Claude Code num loop de hill climbing que sobe essa nota uma mudança por vez.
+
+**Por que assistir:** Mostra em poucos minutos um método repetível para melhorar um app com LLM guiado por testes, e não por impressão.
+
+Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code)
+
+---
 
 ### [agent-skills, de Addy Osmani: skills para o Claude Code parar de dizer "pronto" sem testar](https://youtu.be/wPH87B6AkeA)
 **André Lug | Autoridade com IA** · 8 min · 🇧🇷 português · iniciante · 1 mil views

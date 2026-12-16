@@ -1,6 +1,6 @@
 # 🎬 DevOps e infraestrutura
 
-11 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+11 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
 
 ### [Mantenha o harness e controle a inferência com a vLLM Agentic API](https://youtu.be/8qaJcrhTraA)
 **AI Engineer** · 13/12/2026 · 🇺🇸 inglês · avançado · 7 mil views

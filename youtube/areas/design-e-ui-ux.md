@@ -1,6 +1,15 @@
 # 🎬 Design e UI/UX
 
-9 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+10 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [Quatro skills de design do Claude no mesmo site: o que cada uma fez](https://youtu.be/OPQu-e30Od4)
+**THE AI WAY** · 6 min · 🇺🇸 inglês · iniciante · 3 mil views
+
+O vídeo dá o mesmo briefing de landing page a quatro skills de design do Claude e compara o resultado que cada uma entregou.
+
+**Por que assistir:** Comparação lado a lado que ajuda a escolher uma skill para melhorar o visual de interfaces feitas com agentes.
+
+---
 
 ### [Hallmark: skill de design para o Claude Code e o OpenCode fugirem do visual genérico de IA](https://youtu.be/8WUIQKnnavk)
 **AI Stack Engineer** · 14/12/2026 · 🇺🇸 inglês · intermediário · 965 views

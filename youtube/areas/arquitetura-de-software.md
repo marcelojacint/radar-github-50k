@@ -1,6 +1,24 @@
 # 🎬 Arquitetura de software
 
-26 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+28 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Arquitetando com IA: um jornal para Kindle feito em Go](https://youtu.be/xTE8sTVBGi0)
+**Tiago** · 48 min · 🇺🇸 inglês · intermediário · 4 mil views
+
+Em cerca de 48 minutos, Tiago constrói em Go um projeto que monta um jornal para ler no Kindle e mostra como usa a IA para tomar as decisões de arquitetura ao longo do caminho.
+
+**Por que assistir:** Acompanha um projeto pequeno e real do começo ao fim, útil para ver onde a IA ajuda e onde o desenvolvedor decide.
+
+---
+
+### [Por que agentes quebram em produção, com o fundador do Inngest](https://youtu.be/doT2Ngir3KA)
+**Cole Medin** · 15/12/2026 · 🇺🇸 inglês · intermediário · 1 mil views
+
+Cole Medin conversa com Tony Holdstock-Brown, fundador do Inngest, sobre evals como testes unitários de agentes e sobre medir o resultado real em produção (o PR foi aceito, o ticket foi resolvido). Falam de quando a execução durável é necessária e de como orquestração e memória do agente se encaixam.
+
+**Por que assistir:** Ajuda a decidir quando um agente precisa de execução durável e como medir se ele funciona depois que vai para produção.
+
+---
 
 ### [Fábricas de software multiplayer: quando o time inteiro usa agentes de código](https://youtu.be/jff02Et8VvA)
 **AI Engineer** · 14/12/2026 · 🇺🇸 inglês · avançado · 10 mil views

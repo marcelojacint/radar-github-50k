@@ -1,6 +1,6 @@
 # 🎬 Banco de dados e dados
 
-15 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+15 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
 
 ### [NVIDIA Auto Ontology: o mapa open source que explica aos agentes o significado dos seus dados](https://youtu.be/CCjFgIR4xic)
 **Learn-AI-with-Walid** · 8 min · 🇺🇸 inglês · intermediário · 27 mil views

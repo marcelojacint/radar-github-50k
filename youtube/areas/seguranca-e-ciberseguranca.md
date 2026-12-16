@@ -1,6 +1,15 @@
 # 🎬 Segurança e cibersegurança
 
-13 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+14 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [O bug report no GitHub que escondia uma mensagem para um agente de IA](https://youtu.be/xYiE5qLtfp0)
+**David Bombal** · 9 min · 🇺🇸 inglês · intermediário · 43 mil views
+
+David Bombal analisa um caso de prompt injection em que um bug report no GitHub trazia instruções escondidas para agentes de código, e discute quem está atacando agentes dessa forma.
+
+**Por que assistir:** Deixa concreto o risco de deixar um agente de código ler issues e conteúdo externo sem proteção.
+
+---
 
 ### [Prompt injection num arquivo AGENTS quase fez o agente pi vazar o .env](https://youtu.be/YC1BR3pb3tc)
 **JustMeDotDev** · 17 min · 🇺🇸 inglês · intermediário · 1 mil views

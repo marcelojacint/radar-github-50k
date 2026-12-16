@@ -1,6 +1,6 @@
 # 🎬 Backend e APIs
 
-23 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+23 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
 
 ### [AI SDK 7.1: agentes que recebem mensagens enquanto trabalham](https://youtu.be/auCFO1RJ8J8)
 **Kristian** · 8 min · 🇺🇸 inglês · intermediário · 2 mil views

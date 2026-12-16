@@ -1397,6 +1397,27 @@
   "url": "https://youtu.be/FwcvrWEldKI",
   "views": 38289
  },
+ "GyWXLrRptDY": {
+  "area": "Engenharia e produtividade",
+  "canal": "Pedro Nauck",
+  "canal_id": "UC4wkWQBqfo6zdJRt0IncFjw",
+  "duracao_s": 1001,
+  "entrada": "2026-12-16",
+  "fontes": [
+   "busca \"agentes de ia programação\""
+  ],
+  "id": "GyWXLrRptDY",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra em português um fluxo real de agentes em paralelo e o custo de máquina que ele traz.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Pedro Nauck mostra como trabalha com várias specs em paralelo, cada agente na sua própria worktree, e como isso passou a esgotar até um Mac de 128 GB.",
+  "titulo": "Meu Mac de 128 GB não aguenta mais meus agentes de IA",
+  "titulo_pt": "Agentes em paralelo com worktrees: quando a máquina vira o gargalo",
+  "url": "https://youtu.be/GyWXLrRptDY",
+  "views": 2102
+ },
  "HxUZeO0eTnk": {
   "area": "Banco de dados e dados",
   "canal": "AWS Developers",
@@ -1734,6 +1755,27 @@
   "url": "https://youtu.be/NXzfIRNUa3I",
   "views": 1379
  },
+ "OPQu-e30Od4": {
+  "area": "Design e UI/UX",
+  "canal": "THE AI WAY",
+  "canal_id": "UC9t8ivuQ-589Ki7vKKVcl0g",
+  "duracao_s": 371,
+  "entrada": "2026-12-16",
+  "fontes": [
+   "busca \"unslop design skill\" (repo heydamir/unslop)"
+  ],
+  "id": "OPQu-e30Od4",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Comparação lado a lado que ajuda a escolher uma skill para melhorar o visual de interfaces feitas com agentes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "O vídeo dá o mesmo briefing de landing page a quatro skills de design do Claude e compara o resultado que cada uma entregou.",
+  "titulo": "I Tested Claude's 4 Top Design Skills on One Website (here's what each one actually did)",
+  "titulo_pt": "Quatro skills de design do Claude no mesmo site: o que cada uma fez",
+  "url": "https://youtu.be/OPQu-e30Od4",
+  "views": 3390
+ },
  "QAG-Ft1JypM": {
   "area": "Segurança e cibersegurança",
   "canal": "Merill Fernando",
@@ -1946,6 +1988,27 @@
   "titulo_pt": "Claude Ship na prática: Claude Code abrindo PRs e revisando código (/ship)",
   "url": "https://youtu.be/U8Acw5RftHk",
   "views": 6941
+ },
+ "ULZY5IooSOg": {
+  "area": "Testes e QA",
+  "canal": "AI Native Dev",
+  "canal_id": "UCg3pI4p6OKSFrDVZcwRIx8A",
+  "duracao_s": 2588,
+  "entrada": "2026-12-16",
+  "fontes": [
+   "busca \"ai code review\""
+  ],
+  "id": "ULZY5IooSOg",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Leva a revisão de código com IA de um filtro no fim do processo para um mecanismo que melhora o que o agente escreve.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Amy Heineike explica por que a revisão de código com IA pega um bug só uma vez e como loops de feedback, com lentes e verificadores, fazem os agentes de código pararem de escrever o mesmo erro.",
+  "titulo": "Beyond the AI Reviewer: Lenses, Verifiers & Loops",
+  "titulo_pt": "Além do revisor de IA: lentes, verificadores e loops de feedback para agentes",
+  "url": "https://youtu.be/ULZY5IooSOg",
+  "views": 265
  },
  "UOYDJbNErvY": {
   "area": "Engenharia e produtividade",
@@ -2668,6 +2731,27 @@
   "url": "https://youtu.be/bALWYJ15OVM",
   "views": 7818
  },
+ "bQp756z71R0": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-16",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "bQp756z71R0",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Caso real de agentes que abrem PRs a partir de dados de produção, com o que foi preciso para manter a atenção humana só no que vale entregar.",
+  "publicado": "2026-12-15",
+  "repo": "PostHog/posthog",
+  "resumo": "Alex Lebedev mostra os agentes do PostHog partindo de rastreamento de erros e session replay para relatórios priorizados, pull requests em sandbox e pedidos de feature, com demo ao vivo. Depois explica a engenharia por trás: scouts, memória persistente, benchmarks e verificações de acompanhamento.",
+  "titulo": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
+  "titulo_pt": "Agentes do PostHog: de 6 mil PRs a features guiadas por dados do produto",
+  "url": "https://youtu.be/bQp756z71R0",
+  "views": 7366
+ },
  "c3Zw3I_aowU": {
   "area": "Testes e QA",
   "canal": "AI Engineer",
@@ -2751,6 +2835,28 @@
   "titulo_pt": "Strix: pentest autônomo com IA open source na prática",
   "url": "https://youtu.be/dYtydVLu3fw",
   "views": 9528
+ },
+ "doT2Ngir3KA": {
+  "area": "Arquitetura de software",
+  "canal": "Cole Medin",
+  "canal_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+  "duracao_s": null,
+  "entrada": "2026-12-16",
+  "fontes": [
+   "canal @ColeMedin",
+   "busca \"ai agents in production\""
+  ],
+  "id": "doT2Ngir3KA",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a decidir quando um agente precisa de execução durável e como medir se ele funciona depois que vai para produção.",
+  "publicado": "2026-12-15",
+  "repo": "",
+  "resumo": "Cole Medin conversa com Tony Holdstock-Brown, fundador do Inngest, sobre evals como testes unitários de agentes e sobre medir o resultado real em produção (o PR foi aceito, o ticket foi resolvido). Falam de quando a execução durável é necessária e de como orquestração e memória do agente se encaixam.",
+  "titulo": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
+  "titulo_pt": "Por que agentes quebram em produção, com o fundador do Inngest",
+  "url": "https://youtu.be/doT2Ngir3KA",
+  "views": 1483
  },
  "e4fd9cG3N2Q": {
   "area": "Engenharia e produtividade",
@@ -3242,6 +3348,27 @@
   "url": "https://youtu.be/lpfenT47boI",
   "views": 2917
  },
+ "lzTU0cv9Dek": {
+  "area": "Engenharia e produtividade",
+  "canal": "Diolinux",
+  "canal_id": "UCEf5U1dB5a2e2S-XUlnhxSA",
+  "duracao_s": 1883,
+  "entrada": "2026-12-16",
+  "fontes": [
+   "busca \"engenharia de software com ia\""
+  ],
+  "id": "lzTU0cv9Dek",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Relato em português que ajuda a calibrar o que esperar ao construir apps inteiros com agentes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "O Diolinux conta como foi criar mais de dez apps com IA em um mês e por que a maioria ficou ruim. No caminho cita as skills de engenharia de software do Matt Pocock e a configuração de tmux que usou.",
+  "titulo": "Fiz 10+ apps com IA em 30 dias (a maioria ficou horrível)",
+  "titulo_pt": "Fiz mais de 10 apps com IA em 30 dias: o que deu errado",
+  "url": "https://youtu.be/lzTU0cv9Dek",
+  "views": 19458
+ },
  "mBSIgADiyQA": {
   "area": "Segurança e cibersegurança",
   "canal": "TryHackMe",
@@ -3370,6 +3497,27 @@
   "titulo_pt": "Clipy: skill que deixa o Claude Code analisar gravações de tela",
   "url": "https://youtu.be/njPRcmuwZrA",
   "views": 17733
+ },
+ "ntwZ5MrQ1RI": {
+  "area": "Engenharia e produtividade",
+  "canal": "Nick Chapsas",
+  "canal_id": "UCrkPsvLGln62OMZRO6K-llg",
+  "duracao_s": null,
+  "entrada": "2026-12-16",
+  "fontes": [
+   "canal @NickChapsas"
+  ],
+  "id": "ntwZ5MrQ1RI",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Opção gratuita a conhecer para quem programa em C# e quer uma IDE mais leve.",
+  "publicado": "2026-12-15",
+  "repo": "",
+  "resumo": "Nick Chapsas apresenta o Passenger, uma IDE nova para .NET escrita em .NET, rápida e com código no GitHub, e mostra os recursos que o fizeram trocar de ferramenta.",
+  "titulo": "I Replaced my .NET IDEs With This Free One",
+  "titulo_pt": "Passenger: a nova IDE .NET gratuita que substituiu as IDEs do Nick Chapsas",
+  "url": "https://youtu.be/ntwZ5MrQ1RI",
+  "views": 47394
  },
  "p14xi3Ea3rA": {
   "area": "Testes e QA",
@@ -3541,6 +3689,28 @@
   "titulo_pt": "Hermes 2.0: agentes do PC e de uma VPS no mesmo app",
   "url": "https://youtu.be/rO9JKjZFavw",
   "views": 8214
+ },
+ "rjI-Xieb9v8": {
+  "area": "Testes e QA",
+  "canal": "Claude",
+  "canal_id": "UCV03SRZXJEz-hchIAogeJOg",
+  "duracao_s": 358,
+  "entrada": "2026-12-16",
+  "fontes": [
+   "busca \"claude code\"",
+   "busca \"claude code skills\""
+  ],
+  "id": "rjI-Xieb9v8",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra em poucos minutos um método repetível para melhorar um app com LLM guiado por testes, e não por impressão.",
+  "publicado": null,
+  "repo": "anthropics/claude-code",
+  "resumo": "Vídeo oficial do Claude que explica o que é um eval, um teste que dá nota ao app de IA, e como usar o Claude Code num loop de hill climbing que sobe essa nota uma mudança por vez.",
+  "titulo": "Hill climbing with Claude Code",
+  "titulo_pt": "Hill climbing com o Claude Code: melhorando um app de IA com evals",
+  "url": "https://youtu.be/rjI-Xieb9v8",
+  "views": 155771
  },
  "sMkeP2FQWbc": {
   "area": "Banco de dados e dados",
@@ -3884,6 +4054,48 @@
   "titulo_pt": "agent-skills, de Addy Osmani: skills para o Claude Code parar de dizer \"pronto\" sem testar",
   "url": "https://youtu.be/wPH87B6AkeA",
   "views": 1288
+ },
+ "xTE8sTVBGi0": {
+  "area": "Arquitetura de software",
+  "canal": "Tiago",
+  "canal_id": "UCZwW2PXNovXy_xUIhmYv7cg",
+  "duracao_s": 2895,
+  "entrada": "2026-12-16",
+  "fontes": [
+   "busca \"ai software architecture\""
+  ],
+  "id": "xTE8sTVBGi0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Acompanha um projeto pequeno e real do começo ao fim, útil para ver onde a IA ajuda e onde o desenvolvedor decide.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Em cerca de 48 minutos, Tiago constrói em Go um projeto que monta um jornal para ler no Kindle e mostra como usa a IA para tomar as decisões de arquitetura ao longo do caminho.",
+  "titulo": "How I Architect with AI: Building a Kindle Newspaper in Go",
+  "titulo_pt": "Arquitetando com IA: um jornal para Kindle feito em Go",
+  "url": "https://youtu.be/xTE8sTVBGi0",
+  "views": 3775
+ },
+ "xYiE5qLtfp0": {
+  "area": "Segurança e cibersegurança",
+  "canal": "David Bombal",
+  "canal_id": "UCP7WmQ_U4GB3K51Od9QvM0w",
+  "duracao_s": 548,
+  "entrada": "2026-12-16",
+  "fontes": [
+   "busca \"Beads coding agents\" (repo gastownhall/beads)"
+  ],
+  "id": "xYiE5qLtfp0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Deixa concreto o risco de deixar um agente de código ler issues e conteúdo externo sem proteção.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "David Bombal analisa um caso de prompt injection em que um bug report no GitHub trazia instruções escondidas para agentes de código, e discute quem está atacando agentes dessa forma.",
+  "titulo": "This GitHub Bug Report Hid a Secret Message for an AI Agent",
+  "titulo_pt": "O bug report no GitHub que escondia uma mensagem para um agente de IA",
+  "url": "https://youtu.be/xYiE5qLtfp0",
+  "views": 43176
  },
  "xhvt1cfPS68": {
   "area": "Arquitetura de software",

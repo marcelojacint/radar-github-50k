@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**190 vídeos** no catálogo · atualizado em 15/12/2026 · 33 canais seguidos
+**200 vídeos** no catálogo · atualizado em 16/12/2026 · 33 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 26 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 65 vídeo(s)
-- [Design e UI/UX](areas/design-e-ui-ux.md) — 9 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 28 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 69 vídeo(s)
+- [Design e UI/UX](areas/design-e-ui-ux.md) — 10 vídeo(s)
 - [Frontend](areas/frontend.md) — 9 vídeo(s)
 - [Backend e APIs](areas/backend-e-apis.md) — 23 vídeo(s)
 - [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 15 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 13 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 19 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 14 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 21 vídeo(s)
 - [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 11 vídeo(s)
 
 ## Últimos que entraram
+
+### [Agentes em paralelo com worktrees: quando a máquina vira o gargalo](https://youtu.be/GyWXLrRptDY)
+**Pedro Nauck** · 17 min · 🇧🇷 português · intermediário · 2 mil views
+
+Pedro Nauck mostra como trabalha com várias specs em paralelo, cada agente na sua própria worktree, e como isso passou a esgotar até um Mac de 128 GB.
+
+**Por que assistir:** Mostra em português um fluxo real de agentes em paralelo e o custo de máquina que ele traz.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Quatro skills de design do Claude no mesmo site: o que cada uma fez](https://youtu.be/OPQu-e30Od4)
+**THE AI WAY** · 6 min · 🇺🇸 inglês · iniciante · 3 mil views
+
+O vídeo dá o mesmo briefing de landing page a quatro skills de design do Claude e compara o resultado que cada uma entregou.
+
+**Por que assistir:** Comparação lado a lado que ajuda a escolher uma skill para melhorar o visual de interfaces feitas com agentes.
+
+Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
+
+### [Além do revisor de IA: lentes, verificadores e loops de feedback para agentes](https://youtu.be/ULZY5IooSOg)
+**AI Native Dev** · 43 min · 🇺🇸 inglês · avançado · 265 views
+
+Amy Heineike explica por que a revisão de código com IA pega um bug só uma vez e como loops de feedback, com lentes e verificadores, fazem os agentes de código pararem de escrever o mesmo erro.
+
+**Por que assistir:** Leva a revisão de código com IA de um filtro no fim do processo para um mecanismo que melhora o que o agente escreve.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Fiz mais de 10 apps com IA em 30 dias: o que deu errado](https://youtu.be/lzTU0cv9Dek)
+**Diolinux** · 31 min · 🇧🇷 português · iniciante · 19 mil views
+
+O Diolinux conta como foi criar mais de dez apps com IA em um mês e por que a maioria ficou ruim. No caminho cita as skills de engenharia de software do Matt Pocock e a configuração de tmux que usou.
+
+**Por que assistir:** Relato em português que ajuda a calibrar o que esperar ao construir apps inteiros com agentes.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Hill climbing com o Claude Code: melhorando um app de IA com evals](https://youtu.be/rjI-Xieb9v8)
+**Claude** · 6 min · 🇺🇸 inglês · intermediário · 156 mil views
+
+Vídeo oficial do Claude que explica o que é um eval, um teste que dá nota ao app de IA, e como usar o Claude Code num loop de hill climbing que sobe essa nota uma mudança por vez.
+
+**Por que assistir:** Mostra em poucos minutos um método repetível para melhorar um app com LLM guiado por testes, e não por impressão.
+
+Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code) · Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Arquitetando com IA: um jornal para Kindle feito em Go](https://youtu.be/xTE8sTVBGi0)
+**Tiago** · 48 min · 🇺🇸 inglês · intermediário · 4 mil views
+
+Em cerca de 48 minutos, Tiago constrói em Go um projeto que monta um jornal para ler no Kindle e mostra como usa a IA para tomar as decisões de arquitetura ao longo do caminho.
+
+**Por que assistir:** Acompanha um projeto pequeno e real do começo ao fim, útil para ver onde a IA ajuda e onde o desenvolvedor decide.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [O bug report no GitHub que escondia uma mensagem para um agente de IA](https://youtu.be/xYiE5qLtfp0)
+**David Bombal** · 9 min · 🇺🇸 inglês · intermediário · 43 mil views
+
+David Bombal analisa um caso de prompt injection em que um bug report no GitHub trazia instruções escondidas para agentes de código, e discute quem está atacando agentes dessa forma.
+
+**Por que assistir:** Deixa concreto o risco de deixar um agente de código ler issues e conteúdo externo sem proteção.
+
+Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [Agentes do PostHog: de 6 mil PRs a features guiadas por dados do produto](https://youtu.be/bQp756z71R0)
+**AI Engineer** · 15/12/2026 · 🇺🇸 inglês · avançado · 7 mil views
+
+Alex Lebedev mostra os agentes do PostHog partindo de rastreamento de erros e session replay para relatórios priorizados, pull requests em sandbox e pedidos de feature, com demo ao vivo. Depois explica a engenharia por trás: scouts, memória persistente, benchmarks e verificações de acompanhamento.
+
+**Por que assistir:** Caso real de agentes que abrem PRs a partir de dados de produção, com o que foi preciso para manter a atenção humana só no que vale entregar.
+
+Repositório relacionado: [PostHog/posthog](https://github.com/PostHog/posthog) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Por que agentes quebram em produção, com o fundador do Inngest](https://youtu.be/doT2Ngir3KA)
+**Cole Medin** · 15/12/2026 · 🇺🇸 inglês · intermediário · 1 mil views
+
+Cole Medin conversa com Tony Holdstock-Brown, fundador do Inngest, sobre evals como testes unitários de agentes e sobre medir o resultado real em produção (o PR foi aceito, o ticket foi resolvido). Falam de quando a execução durável é necessária e de como orquestração e memória do agente se encaixam.
+
+**Por que assistir:** Ajuda a decidir quando um agente precisa de execução durável e como medir se ele funciona depois que vai para produção.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Passenger: a nova IDE .NET gratuita que substituiu as IDEs do Nick Chapsas](https://youtu.be/ntwZ5MrQ1RI)
+**Nick Chapsas** · 15/12/2026 · 🇺🇸 inglês · iniciante · 47 mil views
+
+Nick Chapsas apresenta o Passenger, uma IDE nova para .NET escrita em .NET, rápida e com código no GitHub, e mostra os recursos que o fizeram trocar de ferramenta.
+
+**Por que assistir:** Opção gratuita a conhecer para quem programa em C# e quer uma IDE mais leve.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
 
 ### [NVIDIA Auto Ontology: o mapa open source que explica aos agentes o significado dos seus dados](https://youtu.be/CCjFgIR4xic)
 **Learn-AI-with-Walid** · 8 min · 🇺🇸 inglês · intermediário · 27 mil views
@@ -237,116 +347,6 @@ Apresenta o OpenPencil, editor de design gratuito e com licença MIT que abre e 
 **Por que assistir:** Mostra um caminho aberto para o Claude Code editar arquivos de design direto.
 
 Área: [Design e UI/UX](areas/design-e-ui-ux.md)
-
----
-
-### [Impeccable, TasteSkill e Hallmark: skills contra o design genérico de IA](https://youtu.be/EBX9svjMMPA)
-**Benjamín Cordero** · 11 min · 🇺🇸 inglês · iniciante · 82 mil views
-
-Compara três skills de design para agentes — Impeccable, TasteSkill e Hallmark —, que somam mais de 300 mil estrelas no GitHub e prometem tirar a cara de "AI slop" das interfaces geradas pelo Claude.
-
-**Por que assistir:** Ajuda a escolher uma skill de design para que o agente entregue interfaces menos genéricas.
-
-Repositório relacionado: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · Área: [Design e UI/UX](areas/design-e-ui-ux.md)
-
----
-
-### [Portfólio 3D em estilo diorama com Claude Code, Three.js, Vite+ e Waku](https://youtu.be/_oMiwKisJZU)
-**devaslife** · 29 min · 🇺🇸 inglês · intermediário · 33 mil views
-
-Mostra a construção de um site de portfólio com um diorama 3D, programado com Claude Code usando Three.js, Vite+, Rex e Waku.
-
-**Por que assistir:** Demonstra na prática um agente de código trabalhando em frontend com 3D e ferramentas atuais do ecossistema JavaScript.
-
-Área: [Frontend](areas/frontend.md)
-
----
-
-### [Servidor MCP stateless com Spring AI 2.1](https://youtu.be/af0i5p_dits)
-**Dan Vega** · 21 min · 🇺🇸 inglês · intermediário · 2 mil views
-
-Constrói um servidor MCP sem estado com Spring AI 2.1 que pede informações adicionais ao usuário durante a execução, seguindo a versão 2026-07-28 da especificação do MCP.
-
-**Por que assistir:** Tutorial prático para quem quer expor ferramentas MCP a partir de um backend Java com Spring.
-
-Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Claude Code trabalhando sozinho: o método dos 5 níveis](https://youtu.be/cjLU4JhC0ms)
-**INEMA FTD** · 18 min · 🇧🇷 português · intermediário · 232 views
-
-Apresenta o método dos 5 níveis — começando por configurar, comunicar, gerenciar e escalar — com 50 técnicas para deixar o Claude Code trabalhar com autonomia, sem vigiar cada passo.
-
-**Por que assistir:** Guia em português para sair do uso passo a passo e delegar tarefas maiores ao Claude Code.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [O economizador de tokens do Claude Code que aumentou a conta em 7,6%](https://youtu.be/kkq0W6Pf7_Y)
-**The Hype Kevin** · 10 min · 🇺🇸 inglês · intermediário · 383 views
-
-Analisa um teste da JetBrains com o RTK em 80 tarefas de programação: o contador da própria ferramenta marcou 96,2 milhões de tokens economizados, mas a conta pelo mesmo trabalho subiu 7,6%.
-
-**Por que assistir:** Mostra por que medir o custo real, e não o contador da ferramenta, antes de adotar economizadores de tokens em agentes de código.
-
-Repositório relacionado: [rtk-ai/rtk](https://github.com/rtk-ai/rtk) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [IA generativa no mundo real: Neal Ford e Mark Richards sobre arquitetura e agentes de código](https://youtu.be/l0sGnPnP1Qc)
-**O'Reilly** · 52 min · 🇺🇸 inglês · intermediário · 418 views
-
-Conversa de Ben Lorica com Neal Ford e Mark Richards, autores de livros de arquitetura de software da O'Reilly, sobre como as equipes podem orientar agentes de código no trabalho de arquitetura.
-
-**Por que assistir:** Traz a visão de duas referências em arquitetura de software sobre como adaptar essa prática à programação com IA.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [O que é prompt injection e como esses ataques sequestram apps de IA](https://youtu.be/mBSIgADiyQA)
-**TryHackMe** · 9 min · 🇺🇸 inglês · iniciante · 454 views
-
-Explica o prompt injection, ataque que faz um sistema de IA seguir as instruções do atacante em vez da tarefa e das regras para as quais foi construído.
-
-**Por que assistir:** Base de segurança indispensável para quem coloca LLMs e agentes em produção.
-
-Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [Orca Bots: agentes de longa duração com Claude Code ou OpenCode, open source](https://youtu.be/-GUrusX0tNM)
-**AI Stack Engineer** · 12/12/2026 · 🇺🇸 inglês · intermediário · 868 views
-
-Apresenta o Orca, ambiente open source (MIT) que roda Claude Code, OpenCode e outros agentes em paralelo, cada um em seu próprio git worktree, e os Orca Bots, agentes que recebem tarefas do Slack, GitHub, Linear, agendamentos e webhooks.
-
-**Por que assistir:** Ajuda a entender como paralelizar agentes de código com worktrees e automatizar tarefas recorrentes na própria máquina, usando a assinatura que você já tem.
-
-Repositório relacionado: [stablyai/orca](https://github.com/stablyai/orca) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [O que é preciso para operar uma empresa com enxames de agentes — Karan Vaidya, Composio](https://youtu.be/UexsaUJzmjg)
-**AI Engineer** · 12/12/2026 · 🇺🇸 inglês · avançado · 2 mil views
-
-Karan Vaidya mostra como a Composio usa enxames de agentes em segurança e confiabilidade (SRE), com gatilhos, agentes focados, revisão humana, acesso com escopo limitado e defesas contra prompt injection.
-
-**Por que assistir:** Traz padrões concretos para coordenar agentes em produção, controlar permissões e custos e levar feedback para memória e skills.
-
-Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [100x Engineer: verificação formal do código gerado pelo Claude Code](https://youtu.be/p52w80rcRVo)
-**Better Stack** · 12/12/2026 · 🇺🇸 inglês · intermediário · 16 mil views
-
-Testa a skill 100x Engineer, para Claude Code, Cursor, Codex e Pi, que usa um verificador de modelos limitado (bounded model checker) para checar código gerado por IA, com bugs reais e comandos como o 100x verify.
-
-**Por que assistir:** Avalia de forma crítica se a verificação formal pega o código de agente que parece pronto mas não funciona.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
 
 ---
 

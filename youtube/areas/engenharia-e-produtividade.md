@@ -1,6 +1,44 @@
 # 🎬 Engenharia e produtividade
 
-65 vídeo(s) · atualizado em 15/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+69 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Agentes em paralelo com worktrees: quando a máquina vira o gargalo](https://youtu.be/GyWXLrRptDY)
+**Pedro Nauck** · 17 min · 🇧🇷 português · intermediário · 2 mil views
+
+Pedro Nauck mostra como trabalha com várias specs em paralelo, cada agente na sua própria worktree, e como isso passou a esgotar até um Mac de 128 GB.
+
+**Por que assistir:** Mostra em português um fluxo real de agentes em paralelo e o custo de máquina que ele traz.
+
+---
+
+### [Fiz mais de 10 apps com IA em 30 dias: o que deu errado](https://youtu.be/lzTU0cv9Dek)
+**Diolinux** · 31 min · 🇧🇷 português · iniciante · 19 mil views
+
+O Diolinux conta como foi criar mais de dez apps com IA em um mês e por que a maioria ficou ruim. No caminho cita as skills de engenharia de software do Matt Pocock e a configuração de tmux que usou.
+
+**Por que assistir:** Relato em português que ajuda a calibrar o que esperar ao construir apps inteiros com agentes.
+
+---
+
+### [Agentes do PostHog: de 6 mil PRs a features guiadas por dados do produto](https://youtu.be/bQp756z71R0)
+**AI Engineer** · 15/12/2026 · 🇺🇸 inglês · avançado · 7 mil views
+
+Alex Lebedev mostra os agentes do PostHog partindo de rastreamento de erros e session replay para relatórios priorizados, pull requests em sandbox e pedidos de feature, com demo ao vivo. Depois explica a engenharia por trás: scouts, memória persistente, benchmarks e verificações de acompanhamento.
+
+**Por que assistir:** Caso real de agentes que abrem PRs a partir de dados de produção, com o que foi preciso para manter a atenção humana só no que vale entregar.
+
+Repositório relacionado: [PostHog/posthog](https://github.com/PostHog/posthog)
+
+---
+
+### [Passenger: a nova IDE .NET gratuita que substituiu as IDEs do Nick Chapsas](https://youtu.be/ntwZ5MrQ1RI)
+**Nick Chapsas** · 15/12/2026 · 🇺🇸 inglês · iniciante · 47 mil views
+
+Nick Chapsas apresenta o Passenger, uma IDE nova para .NET escrita em .NET, rápida e com código no GitHub, e mostra os recursos que o fizeram trocar de ferramenta.
+
+**Por que assistir:** Opção gratuita a conhecer para quem programa em C# e quer uma IDE mais leve.
+
+---
 
 ### [BMAD ou GSD: qual método funciona melhor para programar com agentes](https://youtu.be/-Mip_TAht3M)
 **IBM Technology** · 14/12/2026 · 🇺🇸 inglês · intermediário · 45 mil views
