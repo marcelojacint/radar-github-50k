@@ -600,6 +600,18 @@
   ],
   "versao": 2
  },
+ "1027579552": {
+  "categoria": "Modelos, inferência e gateways",
+  "categoria_geral": "Outros",
+  "foco": false,
+  "gerado_em": "2026-12-16",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Wan 2.2: modelos abertos de grande escala para geração de vídeo com IA.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "1028340": {
   "categoria": "Outros",
   "categoria_geral": "Frontend e UI",
@@ -3731,6 +3743,28 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1172781277": {
+  "categoria": "Skills e configurações para agentes",
+  "foco": true,
+  "gerado_em": "2026-12-16",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "",
+  "por_que_importa": "Reduz animações quebradas ou com API desatualizada quando o agente escreve código com GSAP, porque a orientação vem do próprio time da biblioteca. Útil para quem já usa GSAP em sites e interfaces e delega parte do frontend a agentes.",
+  "resumo": "Skills oficiais do GSAP (GreenSock) que ensinam agentes de código a usar a biblioteca de animação corretamente, com boas práticas, padrões comuns e uso dos plugins.",
+  "segmentos": [
+   {
+    "como_usar": "Instalar as skills no Claude Code, Codex ou Cursor para que o agente gere timelines, ScrollTrigger e outros plugins do GSAP seguindo as práticas recomendadas.",
+    "relevancia": "alta",
+    "segmento": "Frontend"
+   },
+   {
+    "como_usar": "Transformar especificações de microinterações e animações de página em código GSAP com menos idas e vindas entre design e implementação.",
+    "relevancia": "média",
+    "segmento": "Design e UI/UX"
+   }
+  ],
+  "versao": 2
+ },
  "11730342": {
   "categoria": "Frontend e UI",
   "gerado_em": "2026-11-26",
@@ -5371,6 +5405,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1235403234": {
+  "categoria": "Agentes de código",
+  "categoria_geral": "Apps prontos e self-hosted",
+  "foco": false,
+  "gerado_em": "2026-12-16",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Estúdio de vídeo com agentes, alternativa aberta ao CapCut, que transforma um vídeo de referência em animações gráficas editáveis para YouTube, Reels e TikTok.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "123572362": {
   "categoria": "Aprendizado de IA",
   "categoria_geral": "Aprendizado e listas de recursos",
@@ -5651,6 +5697,28 @@
   "resumo": "Bluebird: biblioteca completa de promises com alto desempenho.",
   "segmentos": [],
   "traduzido": true
+ },
+ "1267145484": {
+  "categoria": "Modelos, inferência e gateways",
+  "foco": true,
+  "gerado_em": "2026-12-16",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Projeto criado em junho de 2026 com crescimento muito rápido de estrelas; valide desempenho e estabilidade com seus próprios testes antes de adotar.",
+  "por_que_importa": "Permite testar e usar modelos maiores localmente sem comprar GPU com muita memória, o que reduz custo e mantém dados sensíveis na máquina. Vale comparar com llama.cpp e Ollama quando o modelo não cabe inteiro na VRAM.",
+  "resumo": "Motor de inferência open source, escrito em Rust, que distribui o modelo entre GPU, RAM e SSD para rodar LLMs em Macs e PCs comuns. Funciona com Apple Silicon, NVIDIA, AMD, Intel ou só CPU.",
+  "segmentos": [
+   {
+    "como_usar": "Rodar um modelo local maior do que a VRAM disponível para apoiar agentes de código e testes de prompts sem depender de API paga.",
+    "relevancia": "média",
+    "segmento": "Engenharia e produtividade"
+   },
+   {
+    "como_usar": "Avaliar a execução de modelos em máquinas de desenvolvimento ou servidores sem GPU dedicada, medindo a perda de velocidade ao usar RAM e SSD.",
+    "relevancia": "média",
+    "segmento": "DevOps e infraestrutura"
+   }
+  ],
+  "versao": 2
  },
  "1267485499": {
   "categoria": "Outros",
@@ -9388,6 +9456,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Frontend open source dos sites de documentação do GitBook.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "183345962": {
+  "categoria": "Outros",
+  "categoria_geral": "Mobile e Desktop",
+  "foco": false,
+  "gerado_em": "2026-12-16",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Plugin para o WeChat no Mac com recursos extras, como manter mensagens apagadas pelo remetente, abrir várias contas e responder automaticamente.",
   "segmentos": [],
   "traduzido": true
  },
