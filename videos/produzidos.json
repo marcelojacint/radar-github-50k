@@ -565,7 +565,7 @@
   "episodio": 20,
   "repo": "msitarzewski/agency-agents",
   "arquivo": "videos/roteiros/020-agency-agents.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-16",
   "titulo": "Mais de 100 agentes especialistas para o SEU Claude Code | Agency Agents",
   "abertura": "Sua IA sabe de tudo um pouco. E um especialista?",
@@ -573,6 +573,19 @@
    "linha1": "Chame um especialista",
    "linha2": "Mais de 100 agentes prontos"
   },
-  "short_titulo": "Um arquivo de texto e o Claude Code vira REVISOR de código | Agency Agents"
+  "short_titulo": "Um arquivo de texto e o Claude Code vira REVISOR de código | Agency Agents #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-020",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/30",
+  "duracao": 268.9,
+  "renderizado_em": "2026-12-16",
+  "short_pronto": true,
+  "youtube_id": "Rqb5Viild4M",
+  "youtube": "https://youtu.be/Rqb5Viild4M",
+  "agendado_para": "2026-12-16T06:00:00-03:00",
+  "postado_em": "2026-12-16",
+  "capa_ok": true,
+  "short_youtube_id": "cXsC5hBEQJQ",
+  "short_youtube": "https://youtube.com/shorts/cXsC5hBEQJQ",
+  "short_agendado_para": "2026-12-16T18:00:00-03:00"
  }
 }
