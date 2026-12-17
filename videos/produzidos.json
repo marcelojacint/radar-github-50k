@@ -597,7 +597,7 @@
   "episodio": 21,
   "repo": "huggingface/transformers",
   "arquivo": "videos/roteiros/021-transformers.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-17",
   "titulo": "Como usar IA do Hugging Face no seu código SEM pagar API | Transformers",
   "abertura": "Uma IA dentro do seu programa, sem pagar por pergunta",
@@ -605,6 +605,19 @@
    "linha1": "Ponha IA no seu código",
    "linha2": "Sem pagar por pergunta"
   },
-  "short_titulo": "Esse comando faz seu código da OpenAI falar com uma IA LOCAL | Transformers"
+  "short_titulo": "Esse comando faz seu código da OpenAI falar com uma IA LOCAL | Transformers #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-021",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/32",
+  "duracao": 262.8,
+  "renderizado_em": "2026-12-17",
+  "short_pronto": true,
+  "youtube_id": "M9EBc6WP6yo",
+  "youtube": "https://youtu.be/M9EBc6WP6yo",
+  "agendado_para": "2026-12-17T06:00:00-03:00",
+  "postado_em": "2026-12-17",
+  "capa_ok": true,
+  "short_youtube_id": "QOFzGhBjiYY",
+  "short_youtube": "https://youtube.com/shorts/QOFzGhBjiYY",
+  "short_agendado_para": "2026-12-17T18:00:00-03:00"
  }
 }
