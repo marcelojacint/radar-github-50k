@@ -1,6 +1,17 @@
 # 🎬 Backend e APIs
 
-23 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+24 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [FastMCP, parte 2: criando um cliente MCP e ligando-o a um LLM](https://youtu.be/1BtdgYX_DFI)
+**nomadcoder** · 17 min · 🇺🇸 inglês · iniciante · 312 views
+
+Segunda parte da série sobre o FastMCP: constrói um cliente MCP e o conecta a um LLM, explicando como funciona a chamada de ferramentas (tool calling).
+
+**Por que assistir:** Completa o entendimento do MCP pelo lado do cliente, mostrando como o modelo chega às ferramentas do servidor.
+
+Repositório relacionado: [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp)
+
+---
 
 ### [AI SDK 7.1: agentes que recebem mensagens enquanto trabalham](https://youtu.be/auCFO1RJ8J8)
 **Kristian** · 8 min · 🇺🇸 inglês · intermediário · 2 mil views

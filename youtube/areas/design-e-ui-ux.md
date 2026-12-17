@@ -1,6 +1,15 @@
 # 🎬 Design e UI/UX
 
-10 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+11 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [Figma Code Layers para designers: do repositório no GitHub para o vetor e de volta](https://youtu.be/e0GmIKcOQ7Y)
+**AI Design Professor | Nehmat Gereige** · 26 min · 🇺🇸 inglês · iniciante · 431 views
+
+Tutorial do Figma Code Layers: clona o produto real a partir do GitHub para dentro do Figma, edita em vetor com controle total e envia as alterações de volta.
+
+**Por que assistir:** Mostra um fluxo em que design e código partem do mesmo repositório, útil para quem faz a ponte entre designers e desenvolvedores.
+
+---
 
 ### [Quatro skills de design do Claude no mesmo site: o que cada uma fez](https://youtu.be/OPQu-e30Od4)
 **THE AI WAY** · 6 min · 🇺🇸 inglês · iniciante · 3 mil views

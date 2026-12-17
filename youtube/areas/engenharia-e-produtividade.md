@@ -1,6 +1,35 @@
 # 🎬 Engenharia e produtividade
 
-69 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+72 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Poteto e a qualidade do código feito com IA: 3 mil PRs por mês sem virar bagunça](https://youtu.be/oUxt3qG3QvE)
+**Syntax** · 29 min · 🇺🇸 inglês · intermediário · 16 mil views
+
+No Syntax, Scott e CJ conversam com Lauren Tan (Poteto) sobre como entregar 3 mil pull requests por mês com IA sem se afogar em código de baixa qualidade.
+
+**Por que assistir:** Relato de quem usa agentes em volume muito alto e precisa manter a qualidade do código sob controle.
+
+---
+
+### [Workshop: um app Kiro Crew com agentes em paralelo sobre o backlog](https://youtu.be/5jxA7FRxFso)
+**AI Engineer** · 16/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
+
+Arundeep Nagaraj e Dan Kiuna, da AWS, constroem um app Kiro Crew que transforma o backlog num quadro de triagem, reprodução de bugs, correção e revisão, ligando a interface a agentes em paralelo e deixando a decisão de merge com uma pessoa. No fim, mostram como empacotar o fluxo como um app que o time instala e estende.
+
+**Por que assistir:** Mostra uma alternativa ao chat para coordenar agentes de código num fluxo de time, com revisão humana antes do merge.
+
+---
+
+### [Herdr, Orca ou T3 Code: qual workspace usar para vários agentes de código](https://youtu.be/rS8xUeWd3iM)
+**AI Stack Engineer** · 16/12/2026 · 🇺🇸 inglês · intermediário · 454 views
+
+Compara três ferramentas open source para rodar vários agentes de código, como Claude Code e Codex, com as assinaturas que você já tem: o Herdr, um runtime de terminal; o Orca, uma IDE de agentes com worktrees e bots; e o T3 Code, um painel em estilo chat para desktop, web e celular.
+
+**Por que assistir:** Ajuda a escolher entre três projetos do radar com propostas bem diferentes para orquestrar agentes em paralelo.
+
+Repositório relacionado: [herdrdev/herdr](https://github.com/herdrdev/herdr)
+
+---
 
 ### [Agentes em paralelo com worktrees: quando a máquina vira o gargalo](https://youtu.be/GyWXLrRptDY)
 **Pedro Nauck** · 17 min · 🇧🇷 português · intermediário · 2 mil views

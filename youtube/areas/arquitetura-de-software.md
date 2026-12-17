@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-28 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+29 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Desenho de sistema de um app de edição de vídeo com IA (Watch me ship an app, ep. 5)](https://youtu.be/P2TpxgP387k)
+**Philipp Lackner** · 16/12/2026 · 🇺🇸 inglês · intermediário · 1 mil views
+
+Philipp Lackner apresenta o desenho de sistema (system design) do app de edição de vídeo com IA que está construindo e publicando na série Watch me ship an app.
+
+**Por que assistir:** Bom exemplo de como pensar a arquitetura de um produto real com IA, acompanhando um app construído em série.
+
+---
 
 ### [Arquitetando com IA: um jornal para Kindle feito em Go](https://youtu.be/xTE8sTVBGi0)
 **Tiago** · 48 min · 🇺🇸 inglês · intermediário · 4 mil views

@@ -1,6 +1,26 @@
 # 🎬 Testes e QA
 
-21 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+23 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Playwright MCP ou agentes de teste com IA: o executor é só a mão](https://youtu.be/KnwaXXNhdo0)
+**Automation Testing with Joe Colantonio** · 35 min · 🇺🇸 inglês · intermediário · 275 views
+
+Episódio do podcast de Joe Colantonio que compara o Playwright MCP com agentes de teste com IA, partindo da ideia de que a ferramenta que executa os testes é só a “mão” do processo.
+
+**Por que assistir:** Ajuda quem avalia o Playwright MCP para automação de testes a entender o papel dele diante de agentes de teste completos.
+
+Repositório relacionado: [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)
+
+---
+
+### [Programar com IA: 4 regras para provar que o código está certo](https://youtu.be/w8o44Oz8CwQ)
+**Matheus Battisti - Hora de Codar** · 16/12/2026 · 🇧🇷 português · iniciante · 2 mil views
+
+Matheus Battisti cria do zero o Racha, um app para dividir as contas de uma viagem, e prova na tela quatro regras: mostrar o resultado certo antes de pedir, só aceitar “pronto” com print, quem fez não confere e erro que aconteceu uma vez vira alarme. As regras vêm do jeito de trabalhar de uma engenheira do time do Grok, da xAI.
+
+**Por que assistir:** Traz, em português, um método simples para verificar o que o agente entrega em vez de confiar quando ele diz que terminou.
+
+---
 
 ### [Além do revisor de IA: lentes, verificadores e loops de feedback para agentes](https://youtu.be/ULZY5IooSOg)
 **AI Native Dev** · 43 min · 🇺🇸 inglês · avançado · 265 views

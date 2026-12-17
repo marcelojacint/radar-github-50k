@@ -152,6 +152,27 @@
   "url": "https://youtu.be/0q0UbO4oqgQ",
   "views": 20849
  },
+ "1BtdgYX_DFI": {
+  "area": "Backend e APIs",
+  "canal": "nomadcoder",
+  "canal_id": "UC9qYCj-KbQYJ_1fmnuULr4Q",
+  "duracao_s": 994,
+  "entrada": "2026-12-17",
+  "fontes": [
+   "busca \"FastMCP server tutorial\" (repo PrefectHQ/fastmcp)"
+  ],
+  "id": "1BtdgYX_DFI",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Completa o entendimento do MCP pelo lado do cliente, mostrando como o modelo chega às ferramentas do servidor.",
+  "publicado": null,
+  "repo": "PrefectHQ/fastmcp",
+  "resumo": "Segunda parte da série sobre o FastMCP: constrói um cliente MCP e o conecta a um LLM, explicando como funciona a chamada de ferramentas (tool calling).",
+  "titulo": "Learn FastMCP Part 2: Build an MCP Client & Connect It to an LLM | Tool Calling Explained",
+  "titulo_pt": "FastMCP, parte 2: criando um cliente MCP e ligando-o a um LLM",
+  "url": "https://youtu.be/1BtdgYX_DFI",
+  "views": 312
+ },
  "1G38wJ0KWSY": {
   "area": "Arquitetura de software",
   "canal": "CodeOpinion",
@@ -531,6 +552,28 @@
   "url": "https://youtu.be/55tlVUHNdFs",
   "views": 8177
  },
+ "5GwupnWdR_w": {
+  "area": "DevOps e infraestrutura",
+  "canal": "AWS Developers",
+  "canal_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
+  "duracao_s": 310,
+  "entrada": "2026-12-17",
+  "fontes": [
+   "busca \"mcp server tutorial\"",
+   "busca \"OpenAI Codex skills\" (repo openai/skills)"
+  ],
+  "id": "5GwupnWdR_w",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Em cinco minutos, mostra como dar a um agente de código acesso à AWS por meio de MCP e skills.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Vídeo do canal AWS Developers que configura o Codex, agente de código da OpenAI, com o AWS MCP Server e as skills do Agent Toolkit for AWS, e depois faz perguntas ao agente usando essas ferramentas.",
+  "titulo": "Use Codex with AWS MCP Server & Agent Skills",
+  "titulo_pt": "Codex com o servidor MCP da AWS e as skills do Agent Toolkit for AWS",
+  "url": "https://youtu.be/5GwupnWdR_w",
+  "views": 708
+ },
  "5W7cqjtm-9Q": {
   "area": "Engenharia e produtividade",
   "canal": "Repo_AI_Review",
@@ -572,6 +615,27 @@
   "titulo_pt": "Autocomplete de ações da interface ao banco de dados — Scott Roberts (Workday)",
   "url": "https://youtu.be/5hhlNHRVxB4",
   "views": 31644
+ },
+ "5jxA7FRxFso": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-17",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "5jxA7FRxFso",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra uma alternativa ao chat para coordenar agentes de código num fluxo de time, com revisão humana antes do merge.",
+  "publicado": "2026-12-16",
+  "repo": "",
+  "resumo": "Arundeep Nagaraj e Dan Kiuna, da AWS, constroem um app Kiro Crew que transforma o backlog num quadro de triagem, reprodução de bugs, correção e revisão, ligando a interface a agentes em paralelo e deixando a decisão de merge com uma pessoa. No fim, mostram como empacotar o fluxo como um app que o time instala e estende.",
+  "titulo": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+  "titulo_pt": "Workshop: um app Kiro Crew com agentes em paralelo sobre o backlog",
+  "url": "https://youtu.be/5jxA7FRxFso",
+  "views": 2529
  },
  "6RVG04Zzmss": {
   "area": "Engenharia e produtividade",
@@ -1650,6 +1714,27 @@
   "url": "https://youtu.be/KIgVuvexq6Q",
   "views": 21282
  },
+ "KnwaXXNhdo0": {
+  "area": "Testes e QA",
+  "canal": "Automation Testing with Joe Colantonio",
+  "canal_id": "UC1IuOajCAtHvLyZgkIK47dQ",
+  "duracao_s": 2097,
+  "entrada": "2026-12-17",
+  "fontes": [
+   "busca \"ai test automation playwright\""
+  ],
+  "id": "KnwaXXNhdo0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda quem avalia o Playwright MCP para automação de testes a entender o papel dele diante de agentes de teste completos.",
+  "publicado": null,
+  "repo": "microsoft/playwright-mcp",
+  "resumo": "Episódio do podcast de Joe Colantonio que compara o Playwright MCP com agentes de teste com IA, partindo da ideia de que a ferramenta que executa os testes é só a “mão” do processo.",
+  "titulo": "Playwright MCP vs AI Testing Agents: The Runner Is Only the Hands",
+  "titulo_pt": "Playwright MCP ou agentes de teste com IA: o executor é só a mão",
+  "url": "https://youtu.be/KnwaXXNhdo0",
+  "views": 275
+ },
  "L7hEflQAQeg": {
   "area": "Arquitetura de software",
   "canal": "AI Engineer",
@@ -1670,6 +1755,27 @@
   "titulo_pt": "Nem todo passo da automação precisa de um LLM",
   "url": "https://youtu.be/L7hEflQAQeg",
   "views": 7856
+ },
+ "LZrqszuZFuQ": {
+  "area": "Banco de dados e dados",
+  "canal": "WTH is AI",
+  "canal_id": "UCx4p93gZ5zFBqU7ecHodonw",
+  "duracao_s": 559,
+  "entrada": "2026-12-17",
+  "fontes": [
+   "busca \"rag tutorial\""
+  ],
+  "id": "LZrqszuZFuQ",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Foca nos problemas que aparecem quando um RAG sai da demo e encontra perguntas de verdade.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Pega o pipeline de RAG simples do episódio anterior e aplica oito correções para que ele aguente usuários reais, e não só a demonstração.",
+  "titulo": "RAG in Production: 8 Fixes Nobody Shows in Tutorials",
+  "titulo_pt": "RAG em produção: 8 correções que os tutoriais não mostram",
+  "url": "https://youtu.be/LZrqszuZFuQ",
+  "views": 132
  },
  "Ln64NESfgzg": {
   "area": "Engenharia e produtividade",
@@ -1775,6 +1881,27 @@
   "titulo_pt": "Quatro skills de design do Claude no mesmo site: o que cada uma fez",
   "url": "https://youtu.be/OPQu-e30Od4",
   "views": 3390
+ },
+ "P2TpxgP387k": {
+  "area": "Arquitetura de software",
+  "canal": "Philipp Lackner",
+  "canal_id": "UCKNTZMRHPLXfqlbdOI7mCkg",
+  "duracao_s": null,
+  "entrada": "2026-12-17",
+  "fontes": [
+   "canal Philipp Lackner"
+  ],
+  "id": "P2TpxgP387k",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Bom exemplo de como pensar a arquitetura de um produto real com IA, acompanhando um app construído em série.",
+  "publicado": "2026-12-16",
+  "repo": "",
+  "resumo": "Philipp Lackner apresenta o desenho de sistema (system design) do app de edição de vídeo com IA que está construindo e publicando na série Watch me ship an app.",
+  "titulo": "The system design of my AI video editing app - Watch me ship an app #5",
+  "titulo_pt": "Desenho de sistema de um app de edição de vídeo com IA (Watch me ship an app, ep. 5)",
+  "url": "https://youtu.be/P2TpxgP387k",
+  "views": 1464
  },
  "QAG-Ft1JypM": {
   "area": "Segurança e cibersegurança",
@@ -2858,6 +2985,27 @@
   "url": "https://youtu.be/doT2Ngir3KA",
   "views": 1483
  },
+ "e0GmIKcOQ7Y": {
+  "area": "Design e UI/UX",
+  "canal": "AI Design Professor | Nehmat Gereige",
+  "canal_id": "UC9UUS1lPiLjgy9kOczpXN-g",
+  "duracao_s": 1535,
+  "entrada": "2026-12-17",
+  "fontes": [
+   "busca \"figma mcp design to code\""
+  ],
+  "id": "e0GmIKcOQ7Y",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra um fluxo em que design e código partem do mesmo repositório, útil para quem faz a ponte entre designers e desenvolvedores.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Tutorial do Figma Code Layers: clona o produto real a partir do GitHub para dentro do Figma, edita em vetor com controle total e envia as alterações de volta.",
+  "titulo": "The Designer's Guide to Figma Code Layers (GitHub Workflow)",
+  "titulo_pt": "Figma Code Layers para designers: do repositório no GitHub para o vetor e de volta",
+  "url": "https://youtu.be/e0GmIKcOQ7Y",
+  "views": 431
+ },
  "e4fd9cG3N2Q": {
   "area": "Engenharia e produtividade",
   "canal": "The Coding Sloth",
@@ -3519,6 +3667,28 @@
   "url": "https://youtu.be/ntwZ5MrQ1RI",
   "views": 47394
  },
+ "oUxt3qG3QvE": {
+  "area": "Engenharia e produtividade",
+  "canal": "Syntax",
+  "canal_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
+  "duracao_s": 1727,
+  "entrada": "2026-12-17",
+  "fontes": [
+   "busca \"ai coding agent\"",
+   "busca \"cursor ai workflow\""
+  ],
+  "id": "oUxt3qG3QvE",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Relato de quem usa agentes em volume muito alto e precisa manter a qualidade do código sob controle.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "No Syntax, Scott e CJ conversam com Lauren Tan (Poteto) sobre como entregar 3 mil pull requests por mês com IA sem se afogar em código de baixa qualidade.",
+  "titulo": "Poteto's secret to quality AI Code",
+  "titulo_pt": "Poteto e a qualidade do código feito com IA: 3 mil PRs por mês sem virar bagunça",
+  "url": "https://youtu.be/oUxt3qG3QvE",
+  "views": 16374
+ },
  "p14xi3Ea3rA": {
   "area": "Testes e QA",
   "canal": "Rob Conery",
@@ -3689,6 +3859,27 @@
   "titulo_pt": "Hermes 2.0: agentes do PC e de uma VPS no mesmo app",
   "url": "https://youtu.be/rO9JKjZFavw",
   "views": 8214
+ },
+ "rS8xUeWd3iM": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-17",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "rS8xUeWd3iM",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a escolher entre três projetos do radar com propostas bem diferentes para orquestrar agentes em paralelo.",
+  "publicado": "2026-12-16",
+  "repo": "herdrdev/herdr",
+  "resumo": "Compara três ferramentas open source para rodar vários agentes de código, como Claude Code e Codex, com as assinaturas que você já tem: o Herdr, um runtime de terminal; o Orca, uma IDE de agentes com worktrees e bots; e o T3 Code, um painel em estilo chat para desktop, web e celular.",
+  "titulo": "Herdr vs Orca vs T3 Code: Which AI Coding Agent Workspace Should You Use",
+  "titulo_pt": "Herdr, Orca ou T3 Code: qual workspace usar para vários agentes de código",
+  "url": "https://youtu.be/rS8xUeWd3iM",
+  "views": 454
  },
  "rjI-Xieb9v8": {
   "area": "Testes e QA",
@@ -4033,6 +4224,27 @@
   "titulo_pt": "Firecrawl local como raspador web para agentes",
   "url": "https://youtu.be/vbQeG1-kQcM",
   "views": 8943
+ },
+ "w8o44Oz8CwQ": {
+  "area": "Testes e QA",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-17",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "w8o44Oz8CwQ",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Traz, em português, um método simples para verificar o que o agente entrega em vez de confiar quando ele diz que terminou.",
+  "publicado": "2026-12-16",
+  "repo": "",
+  "resumo": "Matheus Battisti cria do zero o Racha, um app para dividir as contas de uma viagem, e prova na tela quatro regras: mostrar o resultado certo antes de pedir, só aceitar “pronto” com print, quem fez não confere e erro que aconteceu uma vez vira alarme. As regras vêm do jeito de trabalhar de uma engenheira do time do Grok, da xAI.",
+  "titulo": "As regras de programar com IA MUDARAM (o jeito da engenheira da SpaceX)",
+  "titulo_pt": "Programar com IA: 4 regras para provar que o código está certo",
+  "url": "https://youtu.be/w8o44Oz8CwQ",
+  "views": 2345
  },
  "wPH87B6AkeA": {
   "area": "Testes e QA",

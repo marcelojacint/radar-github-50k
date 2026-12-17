@@ -100,6 +100,10 @@
    "busca": "shannon ai pentester",
    "desde": "2026-12-07"
   },
+  "Kilo-Org/kilocode": {
+   "busca": "Kilo Code agent",
+   "desde": "2026-12-17"
+  },
   "KnowifyLab/Understand-Anything": {
    "busca": "Understand Anything knowledge graph",
    "desde": "2026-12-16"
@@ -155,6 +159,10 @@
   "OthmanAdi/planning-with-files": {
    "busca": "planning-with-files skill",
    "desde": "2026-12-16"
+  },
+  "OtterMind/Chat2DB": {
+   "busca": "Chat2DB AI SQL",
+   "desde": "2026-12-17"
   },
   "PaddlePaddle/PaddleOCR": {
    "busca": "paddleocr tutorial",
@@ -259,6 +267,10 @@
   "agentscope-ai/agentscope": {
    "busca": "AgentScope multi agent",
    "desde": "2026-12-10"
+  },
+  "agentskills/agentskills": {
+   "busca": "Agent Skills SKILL.md",
+   "desde": "2026-12-17"
   },
   "agno-agi/agno": {
    "busca": "agno agents tutorial",
@@ -412,6 +424,10 @@
    "busca": "claude code templates",
    "desde": "2026-12-12"
   },
+  "deepseek-ai/DeepInfer": {
+   "busca": "DeepSeek DeepInfer",
+   "desde": "2026-12-17"
+  },
   "deepseek-ai/deepseek-harness": {
    "busca": "deepseek harness",
    "desde": "2026-11-27"
@@ -460,6 +476,10 @@
    "busca": "Beads coding agents",
    "desde": "2026-12-15"
   },
+  "getpaseo/paseo": {
+   "busca": "Paseo coding agents",
+   "desde": "2026-12-17"
+  },
   "getzep/graphiti": {
    "busca": "Zep Graphiti knowledge graph",
    "desde": "2026-12-12"
@@ -496,6 +516,10 @@
    "busca": "gradio tutorial",
    "desde": "2026-12-07"
   },
+  "greensock/gsap-skills": {
+   "busca": "GSAP skills Claude Code",
+   "desde": "2026-12-17"
+  },
   "h4ckf0r0day/obscura": {
    "busca": "Obscura headless browser",
    "desde": "2026-12-10"
@@ -523,6 +547,10 @@
   "huggingface/smolagents": {
    "busca": "smolagents tutorial",
    "desde": "2026-12-14"
+  },
+  "humanlayer/12-factor-agents": {
+   "busca": "12 factor agents",
+   "desde": "2026-12-17"
   },
   "iOfficeAI/AionUi": {
    "busca": "AionUi Claude Code",
@@ -588,6 +616,10 @@
    "busca": "AirLLM tutorial",
    "desde": "2026-12-07"
   },
+  "magnitudedev/magnitude": {
+   "busca": "Magnitude local LLM inference",
+   "desde": "2026-12-17"
+  },
   "manaflow-ai/cmux": {
    "busca": "cmux terminal coding agents",
    "desde": "2026-12-16"
@@ -629,8 +661,8 @@
    "desde": "2026-12-11"
   },
   "microsoft/markitdown": {
-   "busca": "markitdown",
-   "desde": "2026-11-27"
+   "busca": "Microsoft MarkItDown Python",
+   "desde": "2026-12-17"
   },
   "microsoft/playwright-mcp": {
    "busca": "Playwright MCP server",
@@ -719,6 +751,10 @@
   "ollama/ollama": {
    "busca": "ollama local llm",
    "desde": "2026-11-28"
+  },
+  "onlook-dev/onlook": {
+   "busca": "Onlook visual editor React",
+   "desde": "2026-12-17"
   },
   "onyx-dot-app/onyx": {
    "busca": "Onyx AI enterprise search",
@@ -968,6 +1004,14 @@
    "busca": "wshobson agents claude code",
    "desde": "2026-12-07"
   },
+  "xai-org/grok-build": {
+   "busca": "xAI Grok Build",
+   "desde": "2026-12-17"
+  },
+  "xerj-org/xerj": {
+   "busca": "Xerj MCP search",
+   "desde": "2026-12-17"
+  },
   "yamadashy/repomix": {
    "busca": "Repomix",
    "desde": "2026-12-15"
@@ -1033,6 +1077,10 @@
   "huggingface/trl",
   "JaidedAI/EasyOCR",
   "dmlc/xgboost",
-  "HumanSignal/label-studio"
+  "HumanSignal/label-studio",
+  "fastai/fastai",
+  "QwenLM/Qwen3",
+  "SYSTRAN/faster-whisper",
+  "Hannibal046/Awesome-LLM"
  ]
 }

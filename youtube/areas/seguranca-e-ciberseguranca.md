@@ -1,6 +1,6 @@
 # 🎬 Segurança e cibersegurança
 
-14 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+14 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
 
 ### [O bug report no GitHub que escondia uma mensagem para um agente de IA](https://youtu.be/xYiE5qLtfp0)
 **David Bombal** · 9 min · 🇺🇸 inglês · intermediário · 43 mil views

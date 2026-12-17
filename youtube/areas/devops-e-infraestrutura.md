@@ -1,6 +1,15 @@
 # 🎬 DevOps e infraestrutura
 
-11 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+12 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Codex com o servidor MCP da AWS e as skills do Agent Toolkit for AWS](https://youtu.be/5GwupnWdR_w)
+**AWS Developers** · 5 min · 🇺🇸 inglês · iniciante · 708 views
+
+Vídeo do canal AWS Developers que configura o Codex, agente de código da OpenAI, com o AWS MCP Server e as skills do Agent Toolkit for AWS, e depois faz perguntas ao agente usando essas ferramentas.
+
+**Por que assistir:** Em cinco minutos, mostra como dar a um agente de código acesso à AWS por meio de MCP e skills.
+
+---
 
 ### [Mantenha o harness e controle a inferência com a vLLM Agentic API](https://youtu.be/8qaJcrhTraA)
 **AI Engineer** · 13/12/2026 · 🇺🇸 inglês · avançado · 7 mil views

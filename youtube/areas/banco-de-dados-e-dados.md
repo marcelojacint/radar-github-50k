@@ -1,6 +1,15 @@
 # 🎬 Banco de dados e dados
 
-15 vídeo(s) · atualizado em 16/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+16 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [RAG em produção: 8 correções que os tutoriais não mostram](https://youtu.be/LZrqszuZFuQ)
+**WTH is AI** · 9 min · 🇺🇸 inglês · intermediário · 132 views
+
+Pega o pipeline de RAG simples do episódio anterior e aplica oito correções para que ele aguente usuários reais, e não só a demonstração.
+
+**Por que assistir:** Foca nos problemas que aparecem quando um RAG sai da demo e encontra perguntas de verdade.
+
+---
 
 ### [NVIDIA Auto Ontology: o mapa open source que explica aos agentes o significado dos seus dados](https://youtu.be/CCjFgIR4xic)
 **Learn-AI-with-Walid** · 8 min · 🇺🇸 inglês · intermediário · 27 mil views

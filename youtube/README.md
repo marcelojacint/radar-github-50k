@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**200 vídeos** no catálogo · atualizado em 16/12/2026 · 33 canais seguidos
+**210 vídeos** no catálogo · atualizado em 17/12/2026 · 35 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 28 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 69 vídeo(s)
-- [Design e UI/UX](areas/design-e-ui-ux.md) — 10 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 29 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 72 vídeo(s)
+- [Design e UI/UX](areas/design-e-ui-ux.md) — 11 vídeo(s)
 - [Frontend](areas/frontend.md) — 9 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 23 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 15 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 24 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 16 vídeo(s)
 - [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 14 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 21 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 11 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 23 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 12 vídeo(s)
 
 ## Últimos que entraram
+
+### [FastMCP, parte 2: criando um cliente MCP e ligando-o a um LLM](https://youtu.be/1BtdgYX_DFI)
+**nomadcoder** · 17 min · 🇺🇸 inglês · iniciante · 312 views
+
+Segunda parte da série sobre o FastMCP: constrói um cliente MCP e o conecta a um LLM, explicando como funciona a chamada de ferramentas (tool calling).
+
+**Por que assistir:** Completa o entendimento do MCP pelo lado do cliente, mostrando como o modelo chega às ferramentas do servidor.
+
+Repositório relacionado: [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) · Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Codex com o servidor MCP da AWS e as skills do Agent Toolkit for AWS](https://youtu.be/5GwupnWdR_w)
+**AWS Developers** · 5 min · 🇺🇸 inglês · iniciante · 708 views
+
+Vídeo do canal AWS Developers que configura o Codex, agente de código da OpenAI, com o AWS MCP Server e as skills do Agent Toolkit for AWS, e depois faz perguntas ao agente usando essas ferramentas.
+
+**Por que assistir:** Em cinco minutos, mostra como dar a um agente de código acesso à AWS por meio de MCP e skills.
+
+Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [Playwright MCP ou agentes de teste com IA: o executor é só a mão](https://youtu.be/KnwaXXNhdo0)
+**Automation Testing with Joe Colantonio** · 35 min · 🇺🇸 inglês · intermediário · 275 views
+
+Episódio do podcast de Joe Colantonio que compara o Playwright MCP com agentes de teste com IA, partindo da ideia de que a ferramenta que executa os testes é só a “mão” do processo.
+
+**Por que assistir:** Ajuda quem avalia o Playwright MCP para automação de testes a entender o papel dele diante de agentes de teste completos.
+
+Repositório relacionado: [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) · Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [RAG em produção: 8 correções que os tutoriais não mostram](https://youtu.be/LZrqszuZFuQ)
+**WTH is AI** · 9 min · 🇺🇸 inglês · intermediário · 132 views
+
+Pega o pipeline de RAG simples do episódio anterior e aplica oito correções para que ele aguente usuários reais, e não só a demonstração.
+
+**Por que assistir:** Foca nos problemas que aparecem quando um RAG sai da demo e encontra perguntas de verdade.
+
+Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Figma Code Layers para designers: do repositório no GitHub para o vetor e de volta](https://youtu.be/e0GmIKcOQ7Y)
+**AI Design Professor | Nehmat Gereige** · 26 min · 🇺🇸 inglês · iniciante · 431 views
+
+Tutorial do Figma Code Layers: clona o produto real a partir do GitHub para dentro do Figma, edita em vetor com controle total e envia as alterações de volta.
+
+**Por que assistir:** Mostra um fluxo em que design e código partem do mesmo repositório, útil para quem faz a ponte entre designers e desenvolvedores.
+
+Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
+
+### [Poteto e a qualidade do código feito com IA: 3 mil PRs por mês sem virar bagunça](https://youtu.be/oUxt3qG3QvE)
+**Syntax** · 29 min · 🇺🇸 inglês · intermediário · 16 mil views
+
+No Syntax, Scott e CJ conversam com Lauren Tan (Poteto) sobre como entregar 3 mil pull requests por mês com IA sem se afogar em código de baixa qualidade.
+
+**Por que assistir:** Relato de quem usa agentes em volume muito alto e precisa manter a qualidade do código sob controle.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Workshop: um app Kiro Crew com agentes em paralelo sobre o backlog](https://youtu.be/5jxA7FRxFso)
+**AI Engineer** · 16/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
+
+Arundeep Nagaraj e Dan Kiuna, da AWS, constroem um app Kiro Crew que transforma o backlog num quadro de triagem, reprodução de bugs, correção e revisão, ligando a interface a agentes em paralelo e deixando a decisão de merge com uma pessoa. No fim, mostram como empacotar o fluxo como um app que o time instala e estende.
+
+**Por que assistir:** Mostra uma alternativa ao chat para coordenar agentes de código num fluxo de time, com revisão humana antes do merge.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Desenho de sistema de um app de edição de vídeo com IA (Watch me ship an app, ep. 5)](https://youtu.be/P2TpxgP387k)
+**Philipp Lackner** · 16/12/2026 · 🇺🇸 inglês · intermediário · 1 mil views
+
+Philipp Lackner apresenta o desenho de sistema (system design) do app de edição de vídeo com IA que está construindo e publicando na série Watch me ship an app.
+
+**Por que assistir:** Bom exemplo de como pensar a arquitetura de um produto real com IA, acompanhando um app construído em série.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Herdr, Orca ou T3 Code: qual workspace usar para vários agentes de código](https://youtu.be/rS8xUeWd3iM)
+**AI Stack Engineer** · 16/12/2026 · 🇺🇸 inglês · intermediário · 454 views
+
+Compara três ferramentas open source para rodar vários agentes de código, como Claude Code e Codex, com as assinaturas que você já tem: o Herdr, um runtime de terminal; o Orca, uma IDE de agentes com worktrees e bots; e o T3 Code, um painel em estilo chat para desktop, web e celular.
+
+**Por que assistir:** Ajuda a escolher entre três projetos do radar com propostas bem diferentes para orquestrar agentes em paralelo.
+
+Repositório relacionado: [herdrdev/herdr](https://github.com/herdrdev/herdr) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Programar com IA: 4 regras para provar que o código está certo](https://youtu.be/w8o44Oz8CwQ)
+**Matheus Battisti - Hora de Codar** · 16/12/2026 · 🇧🇷 português · iniciante · 2 mil views
+
+Matheus Battisti cria do zero o Racha, um app para dividir as contas de uma viagem, e prova na tela quatro regras: mostrar o resultado certo antes de pedir, só aceitar “pronto” com print, quem fez não confere e erro que aconteceu uma vez vira alarme. As regras vêm do jeito de trabalhar de uma engenheira do time do Grok, da xAI.
+
+**Por que assistir:** Traz, em português, um método simples para verificar o que o agente entrega em vez de confiar quando ele diz que terminou.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
 
 ### [Agentes em paralelo com worktrees: quando a máquina vira o gargalo](https://youtu.be/GyWXLrRptDY)
 **Pedro Nauck** · 17 min · 🇧🇷 português · intermediário · 2 mil views
@@ -237,116 +347,6 @@ Mostra o novo app do Hermes Agent, a instalação numa VPS e a ligação com os 
 **Por que assistir:** Demonstração em português de como organizar vários agentes, locais e remotos, trabalhando juntos.
 
 Repositório relacionado: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Curso completo de agentes de IA em produção: agentes duráveis em grafo do zero](https://youtu.be/LoKdPE_-Rhc)
-**The Neural Maze** · 2h39 · 🇺🇸 inglês · avançado · 3 mil views
-
-Curso da The Neural Maze que constrói do zero agentes baseados em grafo e duráveis, pensados para ficar rodando sem supervisão com confiabilidade.
-
-**Por que assistir:** Foca no que separa um agente de demonstração de um agente confiável em produção.
-
-Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [DTCC: modernização de mainframe com desenvolvimento guiado por especificação](https://youtu.be/UbuQ-Imk-0M)
-**AWS Events** · 43 min · 🇺🇸 inglês · avançado · 174 views
-
-Palestra da AWS em que a DTCC conta como usou o Kiro, o Amazon Bedrock AgentCore, o AWS Continuum e o AWS DevOps Agent para repensar a modernização dos seus sistemas de mainframe com especificações.
-
-**Por que assistir:** Caso real de uma grande empresa aplicando agentes e especificações na modernização de sistemas legados.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Tutorial do LangChain Deep Agents: orquestração com cinco agentes especialistas](https://youtu.be/YF2SU6u7cN4)
-**SkillWisor** · 23 min · 🇺🇸 inglês · intermediário · 112 views
-
-Explica a orquestração de agentes desde o básico e depois constrói com o LangChain Deep Agents o Keystone, uma mesa de vendas com cinco agentes especialistas que dividem o trabalho.
-
-**Por que assistir:** Exemplo completo de como dividir uma tarefa entre vários agentes com o Deep Agents.
-
-Repositório relacionado: [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) · Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [20 servidores MCP gratuitos para o Claude Code, em ordem de estrelas no GitHub](https://youtu.be/mqQp9nRMQfQ)
-**Jovem Adulto** · 9 min · 🇧🇷 português · iniciante · 621 views
-
-Contagem regressiva de 20 servidores MCP gratuitos para o Claude Code, do menos ao mais estrelado no GitHub.
-
-**Por que assistir:** Panorama rápido, em português, dos MCPs mais usados para ampliar o Claude Code.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Spec Kit: extensão para corrigir bugs com desenvolvimento guiado por especificação](https://youtu.be/qLnbazimQm0)
-**Joe Maddalone** · 5 min · 🇺🇸 inglês · intermediário · 2 mil views
-
-Guia passo a passo da extensão de bugs do Spec Kit, que automatiza a análise de causa raiz, aplica a correção no código e verifica o resultado.
-
-**Por que assistir:** Mostra como levar o fluxo guiado por especificação também para a correção de bugs.
-
-Repositório relacionado: [github/spec-kit](https://github.com/github/spec-kit) · Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Agente do Copilot Studio ligado a mais de 2.000 apps por uma conexão MCP com o Composio](https://youtu.be/sxMc1qaADPg)
-**Daniel Anderson** · 8 min · 🇺🇸 inglês · intermediário · 3 mil views
-
-Mostra como conectar um agente do Microsoft Copilot Studio ao Composio por uma única conexão MCP para dar a ele acesso a milhares de aplicativos externos, com artigo de apoio.
-
-**Por que assistir:** Mostra na prática como integrar ferramentas externas a um agente corporativo usando o Composio.
-
-Repositório relacionado: [ComposioHQ/composio](https://github.com/ComposioHQ/composio) · Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [DBHub MCP: Claude consultando um banco MySQL em linguagem natural](https://youtu.be/1cKtAiKVM8Q)
-**Java Techie** · 13/12/2026 · 🇺🇸 inglês · iniciante · 3 mil views
-
-Apresenta o servidor MCP DBHub e mostra como conectar o Claude a um banco MySQL para entender o esquema, executar consultas SQL e tirar informações dos dados a partir de prompts.
-
-**Por que assistir:** Mostra, passo a passo, como dar a um agente acesso ao banco de dados por MCP.
-
-Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [Mantenha o harness e controle a inferência com a vLLM Agentic API](https://youtu.be/8qaJcrhTraA)
-**AI Engineer** · 13/12/2026 · 🇺🇸 inglês · avançado · 7 mil views
-
-Francisco Javier Arceo mostra como a vLLM Agentic API liga ferramentas de código conhecidas a modelos abertos, cuidando no servidor do estado da conversa, da execução de ferramentas, da recuperação e da compactação. Ele acompanha uma requisição pelo loop do agente, demonstra uma correção de código e discute serving desagregado para frotas de agentes.
-
-**Por que assistir:** Útil para quem quer rodar agentes de código sobre modelos abertos em infraestrutura própria.
-
-Repositório relacionado: [vllm-project/vllm](https://github.com/vllm-project/vllm) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Seu CLAUDE.md pode estar piorando o Claude, segundo a Anthropic](https://youtu.be/YafF4wKPeJ0)
-**Better Stack** · 13/12/2026 · 🇺🇸 inglês · intermediário · 20 mil views
-
-Explica o post "Unhobbling agent harnesses" da Anthropic: por que regras antigas como "confira seu trabalho" e delegação forçada a subagentes gastam tokens e atrapalham. Depois analisa 90 arquivos CLAUDE.md do GitHub, roda a auditoria de prompt da Anthropic e testa se um CLAUDE.md enxuto muda o resultado.
-
-**Por que assistir:** Ajuda a revisar as instruções do projeto para gastar menos tokens e deixar o agente terminar melhor as tarefas.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [OpenPencil: editor de design open source que abre arquivos do Figma e aceita agentes via MCP](https://youtu.be/uB9e0v1Xz5A)
-**AI Stack Engineer** · 13/12/2026 · 🇺🇸 inglês · iniciante · 822 views
-
-Apresenta o OpenPencil, editor de design gratuito e com licença MIT que abre e salva arquivos .fig do Figma, roda localmente ou no navegador e dá aos agentes acesso de escrita a todas as camadas por MCP, CLI e chat embutido.
-
-**Por que assistir:** Mostra um caminho aberto para o Claude Code editar arquivos de design direto.
-
-Área: [Design e UI/UX](areas/design-e-ui-ux.md)
 
 ---
 
