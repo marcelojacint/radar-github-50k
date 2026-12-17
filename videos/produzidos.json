@@ -592,5 +592,19 @@
   "stats_em": "2026-12-16",
   "short_views": 0,
   "short_curtidas": 0
+ },
+ "huggingface/transformers": {
+  "episodio": 21,
+  "repo": "huggingface/transformers",
+  "arquivo": "videos/roteiros/021-transformers.json",
+  "status": "roteiro",
+  "data": "2026-12-17",
+  "titulo": "Como usar IA do Hugging Face no seu código SEM pagar API | Transformers",
+  "abertura": "Uma IA dentro do seu programa, sem pagar por pergunta",
+  "capa": {
+   "linha1": "Ponha IA no seu código",
+   "linha2": "Sem pagar por pergunta"
+  },
+  "short_titulo": "Esse comando faz seu código da OpenAI falar com uma IA LOCAL | Transformers"
  }
 }

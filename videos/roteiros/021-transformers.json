@@ -1,0 +1,381 @@
+{
+ "repo": "huggingface/transformers",
+ "titulo_youtube": "Como usar IA do Hugging Face no seu código SEM pagar API | Transformers",
+ "descricao_youtube": "Quer colocar inteligência artificial no seu programa sem pagar por cada pergunta a uma API? Veja o Transformers, do Hugging Face, com cerca de 170 mil estrelas no GitHub: a biblioteca Python que roda modelos de IA abertos, como Qwen, Gemma e DeepSeek, no seu próprio computador. Você vai ver como rodar um modelo em poucas linhas, a diferença para o Ollama, quanto de máquina precisa e o recado oficial para o Claude Code não escrever código desatualizado.",
+ "tags": [
+  "Transformers",
+  "Hugging Face",
+  "inteligência artificial",
+  "IA local",
+  "modelos de IA abertos",
+  "Python",
+  "Claude Code",
+  "LLM",
+  "Qwen",
+  "Ollama",
+  "machine learning",
+  "programar com IA"
+ ],
+ "capa": {
+  "linha1": "Ponha IA no seu código",
+  "linha2": "Sem pagar por pergunta"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Uma IA dentro do seu programa, sem pagar por pergunta",
+   "subtitulo": "A biblioteca do Hugging Face para usar modelos abertos com poucas linhas de Python",
+   "falas": [
+    {
+     "texto": "Já pensou em colocar uma IA dentro do seu programa sem pagar a cada pergunta e sem mandar seus dados para fora?",
+     "falado": "Já pensou em colocar uma I A dentro do seu programa sem pagar a cada pergunta e sem mandar seus dados para fora?",
+     "mostra": null
+    },
+    {
+     "texto": "É isso que o Transformers, do Hugging Face, permite. É o número 21 entre os repositórios de IA mais estrelados do GitHub, com cerca de 170 mil estrelas.",
+     "falado": "É isso que o Transfórmers, da Râguin Feis, permite. É o número 21 entre os repositórios de I A mais estrelados do GitHub, com cerca de 170 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver como rodar um modelo em poucas linhas e quanto de máquina precisa. E no final eu mostro o recado oficial para o Claude Code não escrever código desatualizado.",
+     "falado": "Você vai ver como rodar um modelo em poucas linhas e quanto de máquina precisa. E no final eu mostro o recado oficial para o Cláude Code não escrever código desatualizado.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Três peças para entender",
+   "itens": [
+    "Modelo: o cérebro treinado, guardado em arquivos",
+    "Hugging Face: a vitrine onde ficam os modelos abertos",
+    "Transformers: a caixa de ferramentas que abre e roda",
+    "Texto, imagem, áudio e vídeo no mesmo lugar"
+   ],
+   "falas": [
+    {
+     "texto": "Primeiro, um modelo de IA é o cérebro já treinado, guardado em arquivos. É ele que lê o seu pedido e responde.",
+     "falado": "Primeiro, um modelo de I A é o cérebro já treinado, guardado em arquivos. É ele que lê o seu pedido e responde.",
+     "mostra": null
+    },
+    {
+     "texto": "O Hugging Face é como uma loja de aplicativos de modelos. Lá ficam modelos abertos, como o Qwen, o Gemma e o DeepSeek, prontos para baixar.",
+     "falado": "A Râguin Feis é como uma loja de aplicativos de modelos. Lá ficam modelos abertos, como o Quén, o Djéma e o Dípsik, prontos para baixar.",
+     "mostra": null
+    },
+    {
+     "texto": "E o Transformers é a caixa de ferramentas em Python que sabe abrir e rodar esses modelos. Para cada tipo de modelo, ele já tem a receita pronta.",
+     "falado": "E o Transfórmers é a caixa de ferramentas em Páiton que sabe abrir e rodar esses modelos. Para cada tipo de modelo, ele já tem a receita pronta.",
+     "mostra": null
+    },
+    {
+     "texto": "E não é só texto: ele trabalha com imagem, áudio e vídeo também.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Um modelo rodando em poucas linhas",
+   "linhas": [
+    "# Instale a biblioteca junto com o PyTorch:",
+    "$ uv pip install \"transformers[torch]\"",
+    "# No Python, escolha a tarefa e o modelo:",
+    "from transformers import pipeline",
+    "pipe = pipeline(task=\"text-generation\",",
+    "                model=\"Qwen/Qwen3-0.6B\")",
+    "# Ou converse com um modelo direto no terminal:",
+    "$ transformers chat"
+   ],
+   "falas": [
+    {
+     "texto": "Na prática, você instala a biblioteca junto com o PyTorch, o motor de cálculo que faz o modelo funcionar.",
+     "falado": "Na prática, você instala a biblioteca junto com o Pai Tórtch, o motor de cálculo que faz o modelo funcionar.",
+     "mostra": 1
+    },
+    {
+     "texto": "No Python, você cria um pipeline: uma esteira que prepara a sua pergunta, roda o modelo e devolve a resposta pronta.",
+     "falado": "No Páiton, você cria um páipláin: uma esteira que prepara a sua pergunta, roda o modelo e devolve a resposta pronta.",
+     "mostra": 3
+    },
+    {
+     "texto": "No exemplo oficial, a tarefa é gerar texto com um Qwen pequeno, baixado do Hugging Face. Aí é só mandar a mensagem.",
+     "falado": "No exemplo oficial, a tarefa é gerar texto com um Quén pequeno, baixado da Râguin Feis. Aí é só mandar a mensagem.",
+     "mostra": 4
+    },
+    {
+     "texto": "Não quer escrever código? O comando transformers chat abre uma conversa com o modelo direto no terminal.",
+     "falado": "Não quer escrever código? O comando transfórmers tchét abre uma conversa com o modelo direto no terminal.",
+     "mostra": 7
+    },
+    {
+     "texto": "Se você curte descobrir ferramentas assim, se inscreve no canal: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": 7
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Por que tanta gente depende dele",
+   "texto": "Cada modelo novo é escrito uma vez aqui, e outras ferramentas de IA partem dessa mesma definição.",
+   "falas": [
+    {
+     "texto": "Agora, o motivo de tantas estrelas. Quando sai um modelo aberto novo, ele costuma ganhar uma versão no Transformers.",
+     "falado": "Agora, o motivo de tantas estrelas. Quando sai um modelo aberto novo, ele costuma ganhar uma versão no Transfórmers.",
+     "mostra": null
+    },
+    {
+     "texto": "Segundo o projeto, ferramentas como o vLLM e o Unsloth partem dessa definição em vez de escrever a delas.",
+     "falado": "Segundo o projeto, ferramentas como o vê éle éle ême e o Ânslof partem dessa definição em vez de escrever a delas.",
+     "mostra": null
+    },
+    {
+     "texto": "É como uma planta oficial da casa: todo mundo constrói a partir dela, e o modelo novo chega mais rápido em todo lugar.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Ollama ou Transformers?",
+   "esquerda": {
+    "titulo": "Ollama",
+    "itens": [
+     "Programa pronto: um comando e você já conversa",
+     "Não precisa escrever código",
+     "Foco em rodar modelos, não em treinar"
+    ]
+   },
+   "direita": {
+    "titulo": "Transformers",
+    "itens": [
+     "Biblioteca para quem programa em Python",
+     "Usa, treina e ajusta modelos com os seus dados",
+     "Mais trabalho, em troca de mais controle"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Viu o episódio do Ollama? Então, qual a diferença? O Ollama é um programa pronto: um comando e você já conversa.",
+     "falado": "Viu o episódio do Olama? Então, qual a diferença? O Olama é um programa pronto: um comando e você já conversa.",
+     "mostra": 0
+    },
+    {
+     "texto": "Não precisa programar, e o foco é rodar modelos, não treinar.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "O Transformers é uma biblioteca para quem programa em Python. Ele usa modelos e também treina.",
+     "falado": "O Transfórmers é uma biblioteca para quem programa em Páiton. Ele usa modelos e também treina.",
+     "mostra": 3
+    },
+    {
+     "texto": "Dá até para fazer ajuste fino: é como dar um estágio para o modelo aprender o jeito da sua empresa.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "Dá mais trabalho, mas te dá mais controle.",
+     "falado": "",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Antes de usar, saiba disso",
+   "itens": [
+    "Modelo grande pede placa de vídeo e muita memória",
+    "Modelo pequeno roda em PC comum, mas sabe menos",
+    "Cada modelo tem a sua própria licença",
+    "O servidor embutido é para testes, não para produção pesada"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, os cuidados. Sem pagar API, quem paga é o seu computador. Modelo grande pede placa de vídeo e muita memória.",
+     "falado": "Agora, os cuidados. Sem pagar á pê í, quem paga é o seu computador. Modelo grande pede placa de vídeo e muita memória.",
+     "mostra": null
+    },
+    {
+     "texto": "Os pequenos rodam num computador comum, mas sabem bem menos que as IAs pagas famosas.",
+     "falado": "Os pequenos rodam num computador comum, mas sabem bem menos que as I As pagas famosas.",
+     "mostra": null
+    },
+    {
+     "texto": "A biblioteca é Apache 2.0, que permite uso comercial. Mas cada modelo baixado tem a sua licença. Leia antes de usar num produto.",
+     "falado": "A biblioteca é Apache dois ponto zero, que permite uso comercial. Mas cada modelo baixado tem a sua licença. Leia antes de usar num produto.",
+     "mostra": null
+    },
+    {
+     "texto": "E o transformers serve, que liga um servidor local, é para testes e uso moderado. Para muita gente ao mesmo tempo, o projeto indica o vLLM.",
+     "falado": "E o transfórmers sérv, que liga um servidor local, é para testes e uso moderado. Para muita gente ao mesmo tempo, o projeto indica o vê éle éle ême.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O recado oficial para o seu agente",
+   "itens": [
+    "Confira a versão instalada do Transformers",
+    "Leia a documentação dessa versão, não a memória",
+    "Na versão 5 ou mais nova, siga o guia de migração",
+    "Leia o cartão de cada modelo antes de usar"
+   ],
+   "falas": [
+    {
+     "texto": "E o cuidado que eu prometi. Agentes de programação, como o Claude Code, são IAs que escrevem e rodam código para você.",
+     "falado": "E o cuidado que eu prometi. Agentes de programação, como o Cláude Code, são I As que escrevem e rodam código para você.",
+     "mostra": 0
+    },
+    {
+     "texto": "Só que às vezes eles escrevem de memória, de uma versão antiga. Por isso o README traz um recado pronto para colar no agente.",
+     "falado": "Só que às vezes eles escrevem de memória, de uma versão antiga. Por isso o rid-mi traz um recado pronto para colar no agente.",
+     "mostra": 0
+    },
+    {
+     "texto": "Ele pede para conferir a versão instalada e ler a documentação daquela versão, em vez de confiar na memória.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Se for a versão 5 ou mais nova, seguir o guia de migração e não usar comandos antigos.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E ler o cartão de cada modelo no Hugging Face, porque muitos pedem ajustes específicos.",
+     "falado": "E ler o cartão de cada modelo na Râguin Feis, porque muitos pedem ajustes específicos.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha do Transformers",
+   "falas": [
+    {
+     "texto": "Na ficha: feito em Python, criado em 2018 e com o último commit ontem. Ou seja, um projeto antigo e muito vivo.",
+     "falado": "Na ficha: feito em Páiton, criado em 2018 e com o último cómit ontem. Ou seja, um projeto antigo e muito vivo.",
+     "mostra": null
+    },
+    {
+     "texto": "São mais de 35 mil forks, que são cópias que outros devs fazem para mexer do seu jeito.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Biblioteca Python para rodar modelos abertos",
+    "Poucas linhas com o pipeline, ou um chat no terminal",
+    "Base que outras ferramentas de IA usam",
+    "Confira máquina, licença e versão antes de usar"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Transformers roda modelos abertos em Python, em poucas linhas ou num chat no terminal.",
+     "falado": "Resumindo: o Transfórmers roda modelos abertos em Páiton, em poucas linhas ou num chat no terminal.",
+     "mostra": 1
+    },
+    {
+     "texto": "Antes de usar, confira a máquina, a licença do modelo e a versão.",
+     "falado": "Antes de usar, confira a máquina, a licença do modelo e a versão.",
+     "mostra": 3
+    },
+    {
+     "texto": "E você? Rodaria um modelo aberto no seu computador ou prefere pagar uma API? Me conta nos comentários.",
+     "falado": "E você? Rodaria um modelo aberto no seu computador ou prefere pagar uma á pê í? Me conta nos comentários.",
+     "mostra": 3
+    },
+    {
+     "texto": "Amanhã, às seis, vem o UI UX Pro Max Skill: um pacote que ensina design para a sua IA criar telas com cara de profissional. Até amanhã!",
+     "falado": "Amanhã, às seis, vem o Iú Ái Iú Éks Pró Max Squíl: um pacote que ensina design para a sua I A criar telas com cara de profissional. Até amanhã!",
+     "mostra": 3
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Esse comando faz seu código da OpenAI falar com uma IA LOCAL | Transformers",
+  "gancho": "Seu código da OpenAI, numa IA local",
+  "itens": [
+   "transformers serve: servidor local",
+   "Compatível com o SDK da OpenAI",
+   "Para testes e uso moderado"
+  ],
+  "falas": [
+   {
+    "texto": "Seu código chama a API da OpenAI e paga por cada pergunta?",
+    "falado": "Seu código chama a á pê í da Open Ei Ai e paga por cada pergunta?",
+    "mostra": null
+   },
+   {
+    "texto": "O Transformers, do Hugging Face, com 170 mil estrelas no GitHub, tem um comando chamado transformers serve.",
+    "falado": "O Transfórmers, da Râguin Feis, com 170 mil estrelas no GitHub, tem um comando chamado transfórmers sérv.",
+    "mostra": null
+   },
+   {
+    "texto": "Ele liga um servidor no seu computador que entende o SDK da OpenAI, a biblioteca que o seu código já usa.",
+    "falado": "Ele liga um servidor no seu computador que entende o ésse dê cá da Open Ei Ai, a biblioteca que o seu código já usa.",
+    "mostra": null
+   },
+   {
+    "texto": "Aí você aponta o código para esse endereço e testa com um modelo aberto, sem pagar por pergunta. O próprio projeto avisa: é para testes e uso moderado.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo está no canal. Segue o canal, porque todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 21,
+ "rank": 21,
+ "total_fila": 386,
+ "dados": {
+  "nome": "huggingface/transformers",
+  "descricao": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+  "estrelas": 169894,
+  "forks": 35511,
+  "linguagem": "Python",
+  "licenca": "Apache-2.0",
+  "topicos": [
+   "audio",
+   "deep-learning",
+   "deepseek",
+   "gemma",
+   "glm",
+   "hacktoberfest",
+   "llm",
+   "machine-learning",
+   "model-hub",
+   "natural-language-processing",
+   "nlp",
+   "pretrained-models",
+   "python",
+   "pytorch",
+   "pytorch-transformers",
+   "qwen",
+   "speech-recognition",
+   "transformer",
+   "vlm"
+  ],
+  "homepage": "https://huggingface.co/transformers",
+  "criado_em": "2018-10-29",
+  "ultimo_push": "2026-12-16",
+  "url": "https://github.com/huggingface/transformers"
+ },
+ "proximo": "nextlevelbuilder/ui-ux-pro-max-skill",
+ "gerado_em": "2026-12-17",
+ "palavras": 701
+}
