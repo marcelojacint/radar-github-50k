@@ -1,6 +1,6 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 16/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 17/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Atualizado em 16/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [ai/nanoid](https://github.com/ai/nanoid) | 27,1 mil | JavaScript | Gerador minúsculo, seguro e amigável a URLs de IDs únicos para JavaScript. |
 | [elixir-lang/elixir](https://github.com/elixir-lang/elixir) | 26,8 mil | Elixir | Linguagem de programação Elixir. |
 | [google/flatbuffers](https://github.com/google/flatbuffers) | 26,7 mil | C++ | Biblioteca de serialização eficiente em memória. |
-| [bendlang/bend](https://github.com/bendlang/bend) | 26,3 mil | TypeScript | Bend 2: linguagem rápida que bloqueia erros de IA por meio de provas formais. |
+| [bendlang/bend](https://github.com/bendlang/bend) | 26,4 mil | TypeScript | Bend 2: linguagem rápida que bloqueia erros de IA por meio de provas formais. |
 | [fmtlib/fmt](https://github.com/fmtlib/fmt) | 26 mil | C++ | Biblioteca moderna de formatação de texto para C++. |
 | [argotorg/solidity](https://github.com/argotorg/solidity) | 25,8 mil | C++ | Solidity, a linguagem de programação de contratos inteligentes. |
 | [zloirock/core-js](https://github.com/zloirock/core-js) | 25,5 mil | JavaScript | Biblioteca padrão modular de polyfills para JavaScript. |
@@ -45,7 +45,7 @@ Atualizado em 16/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [ramda/ramda](https://github.com/ramda/ramda) | 24 mil | JavaScript | Ramda: biblioteca de programação funcional prática em JavaScript. |
 | [ruby/ruby](https://github.com/ruby/ruby) | 23,9 mil | Ruby | Ruby: a linguagem de programação. |
 | [openjdk/jdk](https://github.com/openjdk/jdk) | 23,6 mil | Java | Desenvolvimento principal do JDK (OpenJDK). |
-| [RustPython/RustPython](https://github.com/RustPython/RustPython) | 22,5 mil | Rust | RustPython: interpretador Python escrito em Rust. |
+| [RustPython/RustPython](https://github.com/RustPython/RustPython) | 22,6 mil | Rust | RustPython: interpretador Python escrito em Rust. |
 | [micropython/micropython](https://github.com/micropython/micropython) | 22,4 mil | C | MicroPython: implementação enxuta do Python para microcontroladores. |
 | [meta/flow](https://github.com/meta/flow) | 22,3 mil | Rust | Flow (Meta): adiciona tipagem estática ao JavaScript. |
 | [gleam-lang/gleam](https://github.com/gleam-lang/gleam) | 22,1 mil | Rust | Gleam: linguagem amigável e com tipagem segura para sistemas escaláveis. |
@@ -58,5 +58,5 @@ Atualizado em 16/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [python/mypy](https://github.com/python/mypy) | 20,8 mil | Python | mypy: verificador de tipos estáticos opcional para Python. |
 | [toml-lang/toml](https://github.com/toml-lang/toml) | 20,7 mil |  | TOML: linguagem de configuração mínima e óbvia. |
 | [crystal-lang/crystal](https://github.com/crystal-lang/crystal) | 20,5 mil | Crystal | Crystal: linguagem de programação com sintaxe inspirada no Ruby e compilação nativa. |
-| [petkaantonov/bluebird](https://github.com/petkaantonov/bluebird) | 20,5 mil | JavaScript | Bluebird: biblioteca completa de promises com alto desempenho. ⚠️ |
+| [petkaantonov/bluebird](https://github.com/petkaantonov/bluebird) | 20,4 mil | JavaScript | Bluebird: biblioteca completa de promises com alto desempenho. ⚠️ |
 | [wenyan-lang/wenyan](https://github.com/wenyan-lang/wenyan) | 20,3 mil | TypeScript | Wenyan: linguagem de programação em chinês clássico. ⚠️ |

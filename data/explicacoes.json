@@ -3858,6 +3858,23 @@
   ],
   "versao": 2
  },
+ "1176129893": {
+  "categoria": "Skills e configurações para agentes",
+  "foco": true,
+  "gerado_em": "2026-12-17",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Sem licença declarada; abordagem humorística cuja eficácia não foi comprovada, e o tom de pressão pode inflar o consumo de tokens.",
+  "por_que_importa": "Ataca um problema comum dos agentes de código — desistir, culpar o ambiente ou pedir para o humano fazer na mão — com um roteiro de persistência e verificação.",
+  "resumo": "Skill para agentes de código (Claude Code, Codex, Cursor e outros) que usa a retórica de pressão corporativa das big techs chinesas (\"seu agente está em plano de melhoria de desempenho\") para que o agente não desista cedo e esgote as alternativas antes de devolver o problema.",
+  "segmentos": [
+   {
+    "como_usar": "Ativar a skill quando o agente travar num bug depois de algumas tentativas, para forçá-lo a ler os erros, buscar e testar hipóteses antes de parar.",
+    "relevancia": "média",
+    "segmento": "Engenharia e produtividade"
+   }
+  ],
+  "versao": 2
+ },
  "1176340473": {
   "categoria": "Outros",
   "categoria_geral": "Outros",
@@ -5367,6 +5384,23 @@
   "segmentos": [
    {
     "como_usar": "Testar em tarefas longas de programação e comparar com o agente de código atual do time",
+    "relevancia": "média",
+    "segmento": "Engenharia e produtividade"
+   }
+  ],
+  "versao": 2
+ },
+ "1232669890": {
+  "categoria": "Skills e configurações para agentes",
+  "foco": true,
+  "gerado_em": "2026-12-17",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Projeto de pesquisa de 2026; a otimização consome muitas chamadas ao modelo e depende de um bom conjunto de validação.",
+  "por_que_importa": "Troca o ajuste manual de SKILL.md e prompts por um ciclo medido de tentativa e validação, útil quando o time já tem tarefas de exemplo para avaliar o agente.",
+  "resumo": "Otimizador da Microsoft que treina skills em linguagem natural para agentes com LLM sem alterar o modelo: edita a skill a partir das trajetórias de execução, só aceita mudanças que passam na validação e gera um best_skill.md pronto para uso.",
+  "segmentos": [
+   {
+    "como_usar": "Melhorar as skills internas do agente de código rodando o otimizador contra um conjunto de tarefas reais do time e adotar o best_skill.md gerado.",
     "relevancia": "média",
     "segmento": "Engenharia e produtividade"
    }
@@ -7021,6 +7055,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1398091865": {
+  "categoria": "Outros",
+  "categoria_geral": "Mobile e Desktop",
+  "foco": false,
+  "gerado_em": "2026-12-17",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Editor de vídeo não linear open source escrito do zero em Rust puro.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "139824423": {
   "categoria": "IA e Machine Learning",
   "foco": false,
@@ -7803,6 +7849,23 @@
   "resumo": "Framework para criar apps desktop, embarcados, mobile e WebAssembly com C# e XAML.",
   "segmentos": [],
   "traduzido": true
+ },
+ "1497050842": {
+  "categoria": "Plataformas de IA e automação",
+  "foco": true,
+  "gerado_em": "2026-12-17",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Criado há 2 dias e já com mais de 22 mil estrelas — crescimento anormal; controla tela, mouse e teclado, então revise permissões antes de usar em máquina de trabalho.",
+  "por_que_importa": "Alternativa open source a assistentes proprietários de uso de computador: automatiza tarefas repetitivas no desktop sem ficar preso a um provedor de modelo.",
+  "resumo": "Agente de voz e tela para o macOS: você fala o que quer e ele enxerga a tela e clica por você, com qualquer modelo (Claude, Gemini, OpenAI) e integração com MCP.",
+  "segmentos": [
+   {
+    "como_usar": "Delegar por voz tarefas repetitivas de desktop (abrir ferramentas, navegar em apps, preencher formulários) usando o modelo que o time já contrata.",
+    "relevancia": "média",
+    "segmento": "Engenharia e produtividade"
+   }
+  ],
+  "versao": 2
  },
  "150042589": {
   "categoria": "Outros",
@@ -27706,6 +27769,18 @@
    }
   ],
   "versao": 2
+ },
+ "926861272": {
+  "categoria": "Frameworks de agentes e orquestração",
+  "categoria_geral": "Outros",
+  "foco": false,
+  "gerado_em": "2026-12-17",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Implementação mínima de um agente de pesquisa aprofundada que combina buscadores, raspagem da web e LLMs para refinar a pesquisa em várias rodadas.",
+  "segmentos": [],
+  "traduzido": true
  },
  "927442": {
   "categoria": "Outros",
