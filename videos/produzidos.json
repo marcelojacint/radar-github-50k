@@ -395,9 +395,9 @@
   "short_youtube_id": "ZWTrn_PRN-o",
   "short_youtube": "https://youtube.com/shorts/ZWTrn_PRN-o",
   "short_agendado_para": "2026-12-10T18:00:00-03:00",
-  "views": 0,
+  "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-16",
+  "stats_em": "2026-12-17",
   "short_views": 32,
   "short_curtidas": 3
  },
@@ -427,10 +427,10 @@
   "short_youtube_id": "9DAGoQyhR1A",
   "short_youtube": "https://youtube.com/shorts/9DAGoQyhR1A",
   "short_agendado_para": "2026-12-11T18:00:00-03:00",
-  "views": 10,
+  "views": 11,
   "curtidas": 0,
-  "stats_em": "2026-12-16",
-  "short_views": 39,
+  "stats_em": "2026-12-17",
+  "short_views": 40,
   "short_curtidas": 0
  },
  "ollama/ollama": {
@@ -461,8 +461,8 @@
   "short_agendado_para": "2026-12-12T18:00:00-03:00",
   "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-16",
-  "short_views": 59,
+  "stats_em": "2026-12-17",
+  "short_views": 60,
   "short_curtidas": 0
  },
  "Significant-Gravitas/AutoGPT": {
@@ -491,10 +491,10 @@
   "short_youtube_id": "WCovBEP2M6Y",
   "short_youtube": "https://youtube.com/shorts/WCovBEP2M6Y",
   "short_agendado_para": "2026-12-13T18:00:00-03:00",
-  "views": 3,
+  "views": 4,
   "curtidas": 0,
-  "stats_em": "2026-12-16",
-  "short_views": 60,
+  "stats_em": "2026-12-17",
+  "short_views": 62,
   "short_curtidas": 1
  },
  "f/prompts.chat": {
@@ -523,9 +523,9 @@
   "short_youtube_id": "u7HATcXeaTQ",
   "short_youtube": "https://youtube.com/shorts/u7HATcXeaTQ",
   "short_agendado_para": "2026-12-14T18:00:00-03:00",
-  "views": 5,
+  "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-16",
+  "stats_em": "2026-12-17",
   "short_views": 10,
   "short_curtidas": 0
  },
@@ -557,8 +557,8 @@
   "short_agendado_para": "2026-12-15T18:00:00-03:00",
   "views": 0,
   "curtidas": 0,
-  "stats_em": "2026-12-16",
-  "short_views": 35,
+  "stats_em": "2026-12-17",
+  "short_views": 47,
   "short_curtidas": 0
  },
  "msitarzewski/agency-agents": {
@@ -589,8 +589,8 @@
   "short_agendado_para": "2026-12-16T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-16",
-  "short_views": 0,
+  "stats_em": "2026-12-17",
+  "short_views": 52,
   "short_curtidas": 0
  },
  "huggingface/transformers": {
@@ -618,6 +618,9 @@
   "capa_ok": true,
   "short_youtube_id": "QOFzGhBjiYY",
   "short_youtube": "https://youtube.com/shorts/QOFzGhBjiYY",
-  "short_agendado_para": "2026-12-17T18:00:00-03:00"
+  "short_agendado_para": "2026-12-17T18:00:00-03:00",
+  "views": 0,
+  "curtidas": 0,
+  "stats_em": "2026-12-17"
  }
 }
