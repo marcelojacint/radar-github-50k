@@ -622,5 +622,19 @@
   "views": 0,
   "curtidas": 0,
   "stats_em": "2026-12-17"
+ },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "episodio": 22,
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "arquivo": "videos/roteiros/022-ui-ux-pro-max-skill.json",
+  "status": "roteiro",
+  "data": "2026-12-18",
+  "titulo": "Site com CARA de IA? Ensine design ao Claude Code | UI UX Pro Max",
+  "abertura": "Seu site tem cara de feito por IA?",
+  "capa": {
+   "linha1": "Site sem cara de IA",
+   "linha2": "Skill de design para sua IA"
+  },
+  "short_titulo": "Peça um site de spa e a skill já indica cores, fontes e o que EVITAR | UI UX Pro Max"
  }
 }

@@ -1,0 +1,378 @@
+{
+ "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+ "titulo_youtube": "Site com CARA de IA? Ensine design ao Claude Code | UI UX Pro Max",
+ "descricao_youtube": "Seu site feito com IA sempre sai com a mesma cara, gradiente roxo e emoji no lugar de ícone? O UI UX Pro Max, com cerca de 165 mil estrelas no GitHub, é uma skill que dá ao Claude Code, ao Cursor e a outros agentes de IA um guia de design com estilos, cores e fontes para cada tipo de negócio. Você vai ver como ele funciona, como instalar e o que ele não faz por você.",
+ "tags": [
+  "UI UX Pro Max",
+  "Claude Code",
+  "inteligência artificial",
+  "design com IA",
+  "criar site com IA",
+  "UI UX",
+  "skills do Claude",
+  "agentes de IA",
+  "Cursor",
+  "landing page",
+  "programar com IA",
+  "frontend"
+ ],
+ "capa": {
+  "linha1": "Site sem cara de IA",
+  "linha2": "Skill de design para sua IA"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Seu site tem cara de feito por IA?",
+   "subtitulo": "Uma skill que dá à sua IA um guia de design para cada tipo de projeto",
+   "falas": [
+    {
+     "texto": "Já pediu um site para a IA e recebeu aquela cara de feito por IA, com gradiente roxo e emoji no lugar de ícone?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O UI UX Pro Max quer resolver isso. É o número 22 entre os repositórios de IA mais estrelados do GitHub, com cerca de 165 mil estrelas.",
+     "falado": "O Iú Ai Iú Éks Pró Méx quer resolver isso. É o número 22 entre os repositórios de IA mais estrelados do GitHub, com cerca de 165 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver como ele funciona e como instalar. E no final eu conto o que essa skill não faz por você, e quase ninguém comenta.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O que é, afinal",
+   "texto": "Um manual de design que a sua IA consulta antes de desenhar qualquer tela.",
+   "falas": [
+    {
+     "texto": "Primeiro, dois termos. Um agente de IA, como o Claude Code ou o Cursor, é um assistente que não só conversa: ele cria arquivos e escreve código.",
+     "falado": "Primeiro, dois termos. Um agente de IA, como o Cláude Code ou o Cârsor, é um assistente que não só conversa: ele cria arquivos e escreve código.",
+     "mostra": null
+    },
+    {
+     "texto": "E uma skill é como um manual de instruções que você entrega para esse agente consultar quando precisar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O UI UX Pro Max é um manual de design: quando você pede uma tela, ele diz à IA quais estilos, cores e fontes combinam com o seu projeto.",
+     "falado": "O Iú Ai Iú Éks Pró Méx é um manual de design: quando você pede uma tela, ele diz à IA quais estilos, cores e fontes combinam com o seu projeto.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "O visual genérico e o que a skill orienta",
+   "esquerda": {
+    "titulo": "O visual genérico de IA",
+    "itens": [
+     "Gradiente roxo e rosa em tudo",
+     "Emoji no lugar de ícone",
+     "Mesmo estilo para qualquer negócio"
+    ]
+   },
+   "direita": {
+    "titulo": "O que a skill orienta",
+    "itens": [
+     "Paleta escolhida pelo tipo de negócio",
+     "Ícones de verdade, em SVG",
+     "Contraste mínimo para ler bem",
+     "Lista de checagem antes de entregar"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Sem um guia, muita IA repete o mesmo visual: gradiente roxo e rosa, emoji fazendo papel de ícone e o mesmo estilo para qualquer negócio.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "A skill traz regras para fugir disso: paleta escolhida pelo tipo de negócio e ícones de verdade, em SVG, um formato de imagem que fica nítido em qualquer tamanho.",
+     "falado": "A skill traz regras para fugir disso: paleta escolhida pelo tipo de negócio e ícones de verdade, em ésse vê gê, um formato de imagem que fica nítido em qualquer tamanho.",
+     "mostra": 4
+    },
+    {
+     "texto": "E pede contraste mínimo, para o texto ser fácil de ler, mais uma lista de checagem antes de entregar.",
+     "falado": "",
+     "mostra": 6
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Como ele monta o seu visual",
+   "itens": [
+    "Você pede: uma página para o meu spa",
+    "Busca em cinco bases ao mesmo tempo",
+    "Regras do setor filtram o que não combina",
+    "Sai um design system completo"
+   ],
+   "falas": [
+    {
+     "texto": "Funciona assim, no exemplo do próprio projeto. Você faz um pedido normal: crie uma página para o meu spa.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "A skill roda um pequeno programa em Python que pesquisa em cinco bases de uma vez: tipo de produto, estilos, paletas, modelos de página e pares de fontes.",
+     "falado": "A skill roda um pequeno programa em Páiton que pesquisa em cinco bases de uma vez: tipo de produto, estilos, paletas, modelos de página e pares de fontes.",
+     "mostra": null
+    },
+    {
+     "texto": "Depois aplica as regras daquele setor e corta o que não combina, como cores neon e animações bruscas num spa.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "No fim, sai um design system, o manual de estilo do projeto. Para o spa: rosa suave, verde-sálvia e dourado, fontes elegantes e a ordem das seções da página.",
+     "falado": "No fim, sai um dizáin sístem, o manual de estilo do projeto. Para o spa: rosa suave, verde-sálvia e dourado, fontes elegantes e a ordem das seções da página.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que tem no acervo",
+   "itens": [
+    "80 estilos de interface pesquisáveis",
+    "194 paletas de cores e 74 pares de fontes",
+    "141 regras de experiência de uso",
+    "194 regras por tipo de negócio",
+    "22 tecnologias, de React a Flutter"
+   ],
+   "falas": [
+    {
+     "texto": "No acervo tem 80 estilos de interface, como vidro fosco, minimalista e brutalista.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Tem 194 paletas de cores e 74 combinações de fontes, já com o link do Google Fonts.",
+     "falado": "Tem 194 paletas de cores e 74 combinações de fontes, já com o link do Gúgou Fônts.",
+     "mostra": null
+    },
+    {
+     "texto": "Tem 141 regras de experiência de uso, ou seja, de como deixar a tela fácil de usar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Tem 194 regras por tipo de negócio, de clínica e banco a restaurante e jogos.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E as dicas se adaptam a 22 tecnologias, como React, Flutter e SwiftUI. O padrão é HTML com Tailwind.",
+     "falado": "E as dicas se adaptam a 22 tecnologias, como Riékt, Flâter e Suífit iú ai. O padrão é agá tê ême éle com Têiluind.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como instalar no Claude Code",
+   "linhas": [
+    "# Dentro do Claude Code:",
+    "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill",
+    "/plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
+    "# Ou pelo terminal (precisa de Node e Python):",
+    "$ npm install -g ui-ux-pro-max-cli",
+    "$ uipro init --ai claude",
+    "# Depois, é só pedir a tela normalmente."
+   ],
+   "falas": [
+    {
+     "texto": "O jeito mais direto é dentro do próprio Claude Code: um comando adiciona o catálogo do projeto, e o outro instala o plugin, que é um pacote de extensão.",
+     "falado": "O jeito mais direto é dentro do próprio Cláude Code: um comando adiciona o catálogo do projeto, e o outro instala o plâguin, que é um pacote de extensão.",
+     "mostra": 2
+    },
+    {
+     "texto": "Outro caminho é o terminal. O NPM é como uma loja de pacotes do Node.js: você instala a ferramenta do projeto e roda o comando de iniciar, dizendo qual IA você usa.",
+     "falado": "Outro caminho é o terminal. O N P M é como uma loja de pacotes do Nôud J S: você instala a ferramenta do projeto e roda o comando de iniciar, dizendo qual IA você usa.",
+     "mostra": 5
+    },
+    {
+     "texto": "Também funciona no Cursor, no Windsurf, no Codex, no Copilot e em outros. Depois disso, você só pede a tela.",
+     "falado": "Também funciona no Cârsor, no Uíndsurf, no Códex, no Côpailot e em outros. Depois disso, você só pede a tela.",
+     "mostra": 6
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do projeto",
+   "falas": [
+    {
+     "texto": "Na ficha: o projeto foi criado no fim de novembro de 2025 e recebeu atualização ontem mesmo. A licença é MIT, que permite usar de graça, inclusive em projetos comerciais.",
+     "falado": "Na ficha: o projeto foi criado no fim de novembro de 2025 e recebeu atualização ontem mesmo. A licença é ême í tê, que permite usar de graça, inclusive em projetos comerciais.",
+     "mostra": null
+    },
+    {
+     "texto": "Serve bem para quem programa com IA e não é designer, ou para quem quer um ponto de partida antes de chamar um designer.",
+     "falado": "Serve bem para quem programa com IA e não é dizáiner, ou para quem quer um ponto de partida antes de chamar um dizáiner.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que a skill não faz por você",
+   "itens": [
+    "Quem escreve o código ainda é a sua IA",
+    "Confira contraste e teclado você mesmo",
+    "Precisa do Python 3 no computador",
+    "A skill é grátis; o assistente pode não ser",
+    "Instale só do repositório oficial"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, o que quase ninguém comenta: a skill orienta, mas quem escreve o código continua sendo a sua IA. E o resultado precisa da sua revisão.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O próprio relatório da skill marca a acessibilidade como ponto a verificar. Confira o contraste e se dá para navegar só com o teclado.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Ela precisa do Python 3 instalado, mas, segundo o projeto, os scripts não acessam a internet.",
+     "falado": "Ela precisa do Páiton 3 instalado, mas, segundo o projeto, os scripts não acessam a internet.",
+     "mostra": null
+    },
+    {
+     "texto": "A skill é gratuita, mas o Claude Code, o Cursor e outros assistentes podem ser pagos.",
+     "falado": "A skill é gratuita, mas o Cláude Code, o Cârsor e outros assistentes podem ser pagos.",
+     "mostra": null
+    },
+    {
+     "texto": "E há cópias do projeto em outros sites. Instale a partir do repositório oficial, o nextlevelbuilder.",
+     "falado": "E há cópias do projeto em outros sites. Instale a partir do repositório oficial, o néxt lével bílder.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Um manual de design para agentes de IA",
+    "Estilo, cores e fontes pelo seu negócio",
+    "Instala no Claude Code em dois comandos",
+    "A revisão final continua sendo sua"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o UI UX Pro Max é um manual de design para a sua IA de programação.",
+     "falado": "Resumindo: o Iú Ai Iú Éks Pró Méx é um manual de design para a sua IA de programação.",
+     "mostra": 0
+    },
+    {
+     "texto": "Ele escolhe estilo, cores e fontes pelo seu tipo de negócio e diz o que evitar.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Instala no Claude Code em dois comandos, mas a revisão final continua sendo sua.",
+     "falado": "Instala no Cláude Code em dois comandos, mas a revisão final continua sendo sua.",
+     "mostra": 3
+    },
+    {
+     "texto": "E para você, qual detalhe mais denuncia um site feito por IA? Me conta nos comentários.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã tem o Dify, uma plataforma para você montar seus próprios agentes e fluxos de IA, na nuvem ou no seu próprio servidor. Te vejo lá!",
+     "falado": "Amanhã tem o Dífai, uma plataforma para você montar seus próprios agentes e fluxos de IA, na nuvem ou no seu próprio servidor. Te vejo lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Peça um site de spa e a skill já indica cores, fontes e o que EVITAR | UI UX Pro Max",
+  "gancho": "Sua IA faz todo site igual?",
+  "itens": [
+   "Um manual de design para a sua IA",
+   "Spa: rosa suave, verde-sálvia e dourado",
+   "Evitar: neon e animação brusca"
+  ],
+  "falas": [
+   {
+    "texto": "Sua IA de programação faz todo site com a mesma cara?",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O UI UX Pro Max é uma skill: um manual de design que você instala no Claude Code ou no Cursor.",
+    "falado": "O Iú Ai Iú Éks Pró Méx é uma skill: um manual de design que você instala no Cláude Code ou no Cârsor.",
+    "mostra": null
+   },
+   {
+    "texto": "No exemplo do próprio projeto, para a página de um spa, ela sugere rosa suave, verde-sálvia e dourado, com fontes elegantes.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "E avisa o que evitar ali: cores neon e animações bruscas. São 194 regras assim, uma para cada tipo de negócio.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo está no canal. Segue o canal, porque todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 22,
+ "rank": 22,
+ "total_fila": 389,
+ "dados": {
+  "nome": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "descricao": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "estrelas": 164749,
+  "forks": 17280,
+  "linguagem": "Python",
+  "licenca": "MIT",
+  "topicos": [
+   "ai-skills",
+   "antigravity",
+   "claude",
+   "claude-code",
+   "codex",
+   "command-line",
+   "copilot",
+   "cursor-ai",
+   "html5",
+   "kiro",
+   "landing-page",
+   "mobile-ui",
+   "qoder",
+   "react",
+   "tailwindcss",
+   "trae",
+   "ui-design",
+   "uikit",
+   "windsurf-ai"
+  ],
+  "homepage": "https://www.uupm.cc/",
+  "criado_em": "2025-11-30",
+  "ultimo_push": "2026-12-17",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+ },
+ "proximo": "langgenius/dify",
+ "gerado_em": "2026-12-18",
+ "palavras": 740
+}
