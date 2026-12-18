@@ -1,6 +1,35 @@
 # 🎬 Engenharia e produtividade
 
-72 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+76 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [As regras do CTO da Picnic para fazer engenharia com agentes de código](https://youtu.be/qUNCUpouHV8)
+**Beyond Coding** · 1h03 · 🇺🇸 inglês · intermediário · 23 mil views
+
+Daniel Gebler, CTO da Picnic, apresenta as regras que segue para fazer engenharia com agentes de código e os pontos em que a liderança técnica não pode abrir mão.
+
+**Por que assistir:** Traz a visão de quem usa agentes de código numa empresa em produção, útil para definir padrões de equipe.
+
+---
+
+### [Por que programar mais rápido com IA não faz entregar mais rápido](https://youtu.be/PZLC3WKuvK8)
+**Cole Medin** · 17/12/2026 · 🇺🇸 inglês · iniciante · 5 mil views
+
+Cole Medin discute por que ainda é tão difícil terminar e lançar uma aplicação mesmo com agentes de código, descreve o que chama de "máquina de slop" e mostra como escolhe o único problema que vale resolver antes de seguir adicionando funcionalidades.
+
+**Por que assistir:** Ajuda a evitar o acúmulo de funcionalidades geradas por agentes que adia o lançamento e a manter o foco no que precisa ser entregue.
+
+---
+
+### [Freefall: agente open source que vê a tela e controla o Mac por voz](https://youtu.be/ldHUe6a5WZU)
+**AI Stack Engineer** · 17/12/2026 · 🇺🇸 inglês · iniciante · 387 views
+
+Apresenta o Freefall, agente open source (MIT) para macOS que enxerga a tela e clica, digita e rola a partir do que você fala, como alternativa ao OpenAI Skydive. Funciona com OpenAI, Claude, Gemini, OpenRouter, DeepSeek ou modelos locais via Ollama e LM Studio; pede macOS 14 com Apple silicon, e Windows e Linux estão em prévia.
+
+**Por que assistir:** Serve de ponto de partida para entender o projeto do radar e testar automação de interface com modelos locais ou da nuvem.
+
+Repositório relacionado: [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+
+---
 
 ### [Poteto e a qualidade do código feito com IA: 3 mil PRs por mês sem virar bagunça](https://youtu.be/oUxt3qG3QvE)
 **Syntax** · 29 min · 🇺🇸 inglês · intermediário · 16 mil views
@@ -8,6 +37,15 @@
 No Syntax, Scott e CJ conversam com Lauren Tan (Poteto) sobre como entregar 3 mil pull requests por mês com IA sem se afogar em código de baixa qualidade.
 
 **Por que assistir:** Relato de quem usa agentes em volume muito alto e precisa manter a qualidade do código sob controle.
+
+---
+
+### [Além da tarefa: prática de programação agêntica, episódio 5](https://youtu.be/PtyXJMDYf9s)
+**Apple Developer** · 16/12/2026 · 🇺🇸 inglês · intermediário · 2 mil views
+
+A Apple mostra como levar o fluxo com agentes de código a tarefas longas e paralelas sem perder o controle do trabalho, quando vale criar uma skill própria e como avaliá-la. Também explica como funciona o servidor MCP do Xcode, seja onde for que o agente rode.
+
+**Por que assistir:** Dá critérios para decidir quando transformar um processo em skill e como medir se ela funciona.
 
 ---
 

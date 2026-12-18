@@ -1,6 +1,17 @@
 # 🎬 DevOps e infraestrutura
 
-12 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+14 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Magnitude: agentes de IA com modelos locais, sem pagar por token](https://youtu.be/Whi51Vg85LY)
+**Vultr Developers and ByteGrad** · 12 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Apresenta o Magnitude, motor open source que ajusta a execução de modelos abertos ao hardware de cada máquina e os conecta a agentes de código.
+
+**Por que assistir:** Ajuda a avaliar se dá para trocar a API paga por um modelo local nos agentes de código usando o hardware que você já tem.
+
+Repositório relacionado: [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+
+---
 
 ### [Codex com o servidor MCP da AWS e as skills do Agent Toolkit for AWS](https://youtu.be/5GwupnWdR_w)
 **AWS Developers** · 5 min · 🇺🇸 inglês · iniciante · 708 views
@@ -37,6 +48,15 @@ Karan Vaidya mostra como a Composio usa enxames de agentes em segurança e confi
 Prachi Modi, da IBM, explica por que agentes em produção falham quando os sistemas ao redor quebram e apresenta tolerância a falhas, recuperação segura, isolamento de carga, observabilidade e alta disponibilidade, incluindo o escalonamento para um humano.
 
 **Por que assistir:** Dá o checklist de infraestrutura que separa um agente de demonstração de um agente que aguenta produção.
+
+---
+
+### [AWS Amplify com Claude Code: app full stack do laptop à produção](https://youtu.be/3i5jiQHALH4)
+**AWS Developers** · 08/12/2026 · 🇺🇸 inglês · intermediário · 8 mil views
+
+Constrói um app de diário em Next.js com Claude Code e a skill do Amplify: backend local com PostgreSQL, migração e row level security, login com verificação de e-mail, bucket S3 para fotos e deploy para preview e produção. Também configura deploy a cada push, testa uma mudança de banco no preview de um pull request e faz rollback da produção depois de uma alteração quebrada.
+
+**Por que assistir:** Cobre o ciclo completo de entrega com um agente de código, incluindo preview por pull request e rollback, etapas que costumam ficar de fora dos tutoriais.
 
 ---
 

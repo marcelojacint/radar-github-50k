@@ -1,6 +1,26 @@
 # 🎬 Segurança e cibersegurança
 
-14 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+16 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [REA na prática: engenharia reversa de um app com IA e Ghidra](https://youtu.be/6EtIUNOgpUM)
+**CodexSecura** · 9 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Demonstração ao vivo do REA, servidor MCP que deixa um agente de IA controlar o Ghidra, o IDA e o Hopper, aplicado para tentar entender a lógica de um aplicativo.
+
+**Por que assistir:** Mostra o projeto do radar em uso real e ajuda a avaliar até onde um agente consegue ler a lógica de um binário.
+
+Repositório relacionado: [morluto/rea](https://github.com/morluto/rea)
+
+---
+
+### [Malware guiado por especificação: quando markdown vira ameaça](https://youtu.be/VnUX2Y5Xvnw)
+**Virus Bulletin** · 26 min · 🇺🇸 inglês · intermediário · 207 views
+
+Palestra da Virus Bulletin sobre como fluxos de desenvolvimento agêntico, como o desenvolvimento guiado por especificação (SDD), reduziram bastante o custo de escrever malware.
+
+**Por que assistir:** Ajuda times de segurança a entender como o mesmo fluxo de specs e agentes usado para entregar software está sendo aproveitado por atacantes.
+
+---
 
 ### [O bug report no GitHub que escondia uma mensagem para um agente de IA](https://youtu.be/xYiE5qLtfp0)
 **David Bombal** · 9 min · 🇺🇸 inglês · intermediário · 43 mil views

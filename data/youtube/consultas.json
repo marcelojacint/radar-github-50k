@@ -52,6 +52,10 @@
    "busca": "understand anything codebase",
    "desde": "2026-11-30"
   },
+  "EveryInc/compound-engineering-plugin": {
+   "busca": "compound engineering plugin",
+   "desde": "2026-12-18"
+  },
   "Fission-AI/OpenSpec": {
    "busca": "openspec spec driven development",
    "desde": "2026-12-02"
@@ -228,6 +232,10 @@
    "busca": "PageIndex vectorless RAG",
    "desde": "2026-12-09"
   },
+  "VoltAgent/awesome-claude-code-subagents": {
+   "busca": "Claude Code subagents VoltAgent",
+   "desde": "2026-12-18"
+  },
   "VoltAgent/awesome-design-md": {
    "busca": "awesome design md",
    "desde": "2026-11-29"
@@ -243,6 +251,10 @@
   "Yeachan-Heo/oh-my-codex": {
    "busca": "oh my codex",
    "desde": "2026-12-12"
+  },
+  "a2aproject/A2A": {
+   "busca": "A2A protocol agents",
+   "desde": "2026-12-18"
   },
   "aaif-goose/goose": {
    "busca": "goose ai agent",
@@ -344,6 +356,10 @@
    "busca": "browser use agent",
    "desde": "2026-11-29"
   },
+  "browserbase/stagehand": {
+   "busca": "Stagehand Browserbase",
+   "desde": "2026-12-18"
+  },
   "bytedance/deer-flow": {
    "busca": "deerflow bytedance agent",
    "desde": "2026-12-01"
@@ -432,6 +448,10 @@
    "busca": "deepseek harness",
    "desde": "2026-11-27"
   },
+  "deepset-ai/haystack": {
+   "busca": "Haystack deepset RAG",
+   "desde": "2026-12-18"
+  },
   "docling-project/docling": {
    "busca": "docling tutorial",
    "desde": "2026-12-03"
@@ -507,6 +527,10 @@
   "google-labs-code/design.md": {
    "busca": "DESIGN.md coding agents",
    "desde": "2026-12-15"
+  },
+  "google/elephant-goldfish-model": {
+   "busca": "elephant goldfish model Google",
+   "desde": "2026-12-18"
   },
   "google/langextract": {
    "busca": "Google LangExtract",
@@ -616,6 +640,10 @@
    "busca": "AirLLM tutorial",
    "desde": "2026-12-07"
   },
+  "m-bain/whisperX": {
+   "busca": "WhisperX diarization",
+   "desde": "2026-12-18"
+  },
   "magnitudedev/magnitude": {
    "busca": "Magnitude local LLM inference",
    "desde": "2026-12-17"
@@ -647,6 +675,10 @@
   "microsoft/BitNet": {
    "busca": "BitNet 1-bit LLM",
    "desde": "2026-12-08"
+  },
+  "microsoft/SkillOpt": {
+   "busca": "Microsoft SkillOpt",
+   "desde": "2026-12-18"
   },
   "microsoft/ai-agents-for-beginners": {
    "busca": "microsoft ai agents for beginners",
@@ -695,6 +727,10 @@
   "morluto/rea": {
    "busca": "ai agent reverse engineering",
    "desde": "2026-11-27"
+  },
+  "mozilla-ai/llamafile": {
+   "busca": "llamafile local LLM",
+   "desde": "2026-12-18"
   },
   "msitarzewski/agency-agents": {
    "busca": "agency agents claude code",
@@ -936,6 +972,10 @@
    "busca": "archify claude code",
    "desde": "2026-11-30"
   },
+  "typesense/typesense": {
+   "busca": "Typesense vector search",
+   "desde": "2026-12-18"
+  },
   "unclecode/crawl4ai": {
    "busca": "crawl4ai tutorial",
    "desde": "2026-12-01"
@@ -991,6 +1031,14 @@
   "vxcontrol/pentagi": {
    "busca": "PentAGI pentest",
    "desde": "2026-12-11"
+  },
+  "walidboulanouar/freefall": {
+   "busca": "Freefall AI agent Mac",
+   "desde": "2026-12-18"
+  },
+  "walkinglabs/learn-harness-engineering": {
+   "busca": "learn harness engineering",
+   "desde": "2026-12-18"
   },
   "wanshuiyin/Auto-claude-code-research-in-sleep": {
    "busca": "auto research in sleep",
@@ -1081,6 +1129,9 @@
   "fastai/fastai",
   "QwenLM/Qwen3",
   "SYSTRAN/faster-whisper",
-  "Hannibal046/Awesome-LLM"
+  "Hannibal046/Awesome-LLM",
+  "tanweai/pua",
+  "karpathy/nn-zero-to-hero",
+  "google/skills"
  ]
 }

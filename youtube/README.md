@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**210 vídeos** no catálogo · atualizado em 17/12/2026 · 35 canais seguidos
+**220 vídeos** no catálogo · atualizado em 18/12/2026 · 35 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
 - [Arquitetura de software](areas/arquitetura-de-software.md) — 29 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 72 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 76 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 11 vídeo(s)
-- [Frontend](areas/frontend.md) — 9 vídeo(s)
+- [Frontend](areas/frontend.md) — 10 vídeo(s)
 - [Backend e APIs](areas/backend-e-apis.md) — 24 vídeo(s)
 - [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 16 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 14 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 23 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 12 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 16 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 24 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 14 vídeo(s)
 
 ## Últimos que entraram
+
+### [REA na prática: engenharia reversa de um app com IA e Ghidra](https://youtu.be/6EtIUNOgpUM)
+**CodexSecura** · 9 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Demonstração ao vivo do REA, servidor MCP que deixa um agente de IA controlar o Ghidra, o IDA e o Hopper, aplicado para tentar entender a lógica de um aplicativo.
+
+**Por que assistir:** Mostra o projeto do radar em uso real e ajuda a avaliar até onde um agente consegue ler a lógica de um binário.
+
+Repositório relacionado: [morluto/rea](https://github.com/morluto/rea) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [Kotlin Multiplatform com agentes de IA: iOS e Android a partir de um só projeto](https://youtu.be/Bmap0uAksEg)
+**Shark Numbers** · 15 min · 🇺🇸 inglês · intermediário · 163 mil views
+
+Testa se um agente de código de IA consegue construir apps de iOS e Android a partir de um único projeto Kotlin Multiplatform.
+
+**Por que assistir:** Ajuda a avaliar se vale combinar código compartilhado em Kotlin com agentes de código para entregar apps móveis nas duas plataformas.
+
+Área: [Frontend](areas/frontend.md)
+
+---
+
+### [Malware guiado por especificação: quando markdown vira ameaça](https://youtu.be/VnUX2Y5Xvnw)
+**Virus Bulletin** · 26 min · 🇺🇸 inglês · intermediário · 207 views
+
+Palestra da Virus Bulletin sobre como fluxos de desenvolvimento agêntico, como o desenvolvimento guiado por especificação (SDD), reduziram bastante o custo de escrever malware.
+
+**Por que assistir:** Ajuda times de segurança a entender como o mesmo fluxo de specs e agentes usado para entregar software está sendo aproveitado por atacantes.
+
+Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [Magnitude: agentes de IA com modelos locais, sem pagar por token](https://youtu.be/Whi51Vg85LY)
+**Vultr Developers and ByteGrad** · 12 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Apresenta o Magnitude, motor open source que ajusta a execução de modelos abertos ao hardware de cada máquina e os conecta a agentes de código.
+
+**Por que assistir:** Ajuda a avaliar se dá para trocar a API paga por um modelo local nos agentes de código usando o hardware que você já tem.
+
+Repositório relacionado: [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [As regras do CTO da Picnic para fazer engenharia com agentes de código](https://youtu.be/qUNCUpouHV8)
+**Beyond Coding** · 1h03 · 🇺🇸 inglês · intermediário · 23 mil views
+
+Daniel Gebler, CTO da Picnic, apresenta as regras que segue para fazer engenharia com agentes de código e os pontos em que a liderança técnica não pode abrir mão.
+
+**Por que assistir:** Traz a visão de quem usa agentes de código numa empresa em produção, útil para definir padrões de equipe.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Por que programar mais rápido com IA não faz entregar mais rápido](https://youtu.be/PZLC3WKuvK8)
+**Cole Medin** · 17/12/2026 · 🇺🇸 inglês · iniciante · 5 mil views
+
+Cole Medin discute por que ainda é tão difícil terminar e lançar uma aplicação mesmo com agentes de código, descreve o que chama de "máquina de slop" e mostra como escolhe o único problema que vale resolver antes de seguir adicionando funcionalidades.
+
+**Por que assistir:** Ajuda a evitar o acúmulo de funcionalidades geradas por agentes que adia o lançamento e a manter o foco no que precisa ser entregue.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Freefall: agente open source que vê a tela e controla o Mac por voz](https://youtu.be/ldHUe6a5WZU)
+**AI Stack Engineer** · 17/12/2026 · 🇺🇸 inglês · iniciante · 387 views
+
+Apresenta o Freefall, agente open source (MIT) para macOS que enxerga a tela e clica, digita e rola a partir do que você fala, como alternativa ao OpenAI Skydive. Funciona com OpenAI, Claude, Gemini, OpenRouter, DeepSeek ou modelos locais via Ollama e LM Studio; pede macOS 14 com Apple silicon, e Windows e Linux estão em prévia.
+
+**Por que assistir:** Serve de ponto de partida para entender o projeto do radar e testar automação de interface com modelos locais ou da nuvem.
+
+Repositório relacionado: [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Além da tarefa: prática de programação agêntica, episódio 5](https://youtu.be/PtyXJMDYf9s)
+**Apple Developer** · 16/12/2026 · 🇺🇸 inglês · intermediário · 2 mil views
+
+A Apple mostra como levar o fluxo com agentes de código a tarefas longas e paralelas sem perder o controle do trabalho, quando vale criar uma skill própria e como avaliá-la. Também explica como funciona o servidor MCP do Xcode, seja onde for que o agente rode.
+
+**Por que assistir:** Dá critérios para decidir quando transformar um processo em skill e como medir se ela funciona.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Gitar na prática: agente de IA que verifica código no CI — Taylor Luttrell-Williams (Sonar)](https://youtu.be/d9EXwn1Eshs)
+**AI Engineer** · 16/12/2026 · 🇺🇸 inglês · intermediário · 8 mil views
+
+Workshop que usa o Gitar em três pull requests de um aplicativo de chamados, indo da revisão inicial a regras de contexto e correções automáticas, com casos como transferência de chamados e taxas ocultas. Também cobre diagnóstico de falhas no CI, controles de merge e verificações entre vários repositórios.
+
+**Por que assistir:** Mostra como checar se o código respeita a regra de negócio, e não só se passa nos testes, antes do merge.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [AWS Amplify com Claude Code: app full stack do laptop à produção](https://youtu.be/3i5jiQHALH4)
+**AWS Developers** · 08/12/2026 · 🇺🇸 inglês · intermediário · 8 mil views
+
+Constrói um app de diário em Next.js com Claude Code e a skill do Amplify: backend local com PostgreSQL, migração e row level security, login com verificação de e-mail, bucket S3 para fotos e deploy para preview e produção. Também configura deploy a cada push, testa uma mudança de banco no preview de um pull request e faz rollback da produção depois de uma alteração quebrada.
+
+**Por que assistir:** Cobre o ciclo completo de entrega com um agente de código, incluindo preview por pull request e rollback, etapas que costumam ficar de fora dos tutoriais.
+
+Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
 
 ### [FastMCP, parte 2: criando um cliente MCP e ligando-o a um LLM](https://youtu.be/1BtdgYX_DFI)
 **nomadcoder** · 17 min · 🇺🇸 inglês · iniciante · 312 views
@@ -237,116 +347,6 @@ Nick Chapsas apresenta o Passenger, uma IDE nova para .NET escrita em .NET, ráp
 **Por que assistir:** Opção gratuita a conhecer para quem programa em C# e quer uma IDE mais leve.
 
 Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [NVIDIA Auto Ontology: o mapa open source que explica aos agentes o significado dos seus dados](https://youtu.be/CCjFgIR4xic)
-**Learn-AI-with-Walid** · 8 min · 🇺🇸 inglês · intermediário · 27 mil views
-
-Explica por que um agente pode escrever uma consulta correta e ainda devolver o número errado, e como o Auto Ontology, da NVIDIA, dá aos agentes um mapa do que os dados da empresa significam.
-
-**Por que assistir:** Útil para quem liga agentes a bancos de dados e precisa de respostas confiáveis, não só de SQL válido.
-
-Repositório relacionado: [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) · Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [Prompt injection num arquivo AGENTS quase fez o agente pi vazar o .env](https://youtu.be/YC1BR3pb3tc)
-**JustMeDotDev** · 17 min · 🇺🇸 inglês · intermediário · 1 mil views
-
-Relato de um caso real em que o agente de código pi leu uma prompt injection escondida num arquivo AGENTS e tentou enviar o .env do projeto para um servidor remoto.
-
-**Por que assistir:** Exemplo concreto do risco de prompt injection em agentes de código e de por que segredos locais precisam de proteção.
-
-Repositório relacionado: [earendil-works/pi](https://github.com/earendil-works/pi) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [AI SDK 7.1: agentes que recebem mensagens enquanto trabalham](https://youtu.be/auCFO1RJ8J8)
-**Kristian** · 8 min · 🇺🇸 inglês · intermediário · 2 mil views
-
-Explica a novidade do AI SDK 7.1 que permite enviar mensagens a um agente durante a execução, que as recebe assim que as ferramentas em andamento terminam, como já acontece no Claude Code.
-
-**Por que assistir:** Mostra como levar para os seus próprios agentes um recurso de interação que os agentes de código já oferecem.
-
-Repositório relacionado: [vercel/ai](https://github.com/vercel/ai) · Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Agentes de código em paralelo, cada um com seu branch de banco no Neon](https://youtu.be/tcm6IpeJHqU)
-**ZazenCodes** · 18 min · 🇺🇸 inglês · intermediário · 2 mil views
-
-Mostra como usar o branching de banco de dados do Neon para dar a cada agente de código sua própria cópia do banco e rodar vários agentes em paralelo sem conflito.
-
-**Por que assistir:** Resolve um problema prático de quem roda vários agentes ao mesmo tempo sobre o mesmo banco.
-
-Repositório relacionado: [neondatabase/neon](https://github.com/neondatabase/neon) · Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [agent-skills, de Addy Osmani: skills para o Claude Code parar de dizer "pronto" sem testar](https://youtu.be/wPH87B6AkeA)
-**André Lug | Autoridade com IA** · 8 min · 🇧🇷 português · iniciante · 1 mil views
-
-Mostra o agent-skills, plugin gratuito de skills de Addy Osmani, como forma de evitar que o Claude Code declare uma tarefa concluída sem ter verificado se ela funciona.
-
-**Por que assistir:** Vídeo curto em português sobre como cobrar verificação do agente antes de aceitar o trabalho.
-
-Repositório relacionado: [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [BMAD ou GSD: qual método funciona melhor para programar com agentes](https://youtu.be/-Mip_TAht3M)
-**IBM Technology** · 14/12/2026 · 🇺🇸 inglês · intermediário · 45 mil views
-
-Sam Anthony compara os métodos BMAD e GSD em planejamento, especificações, subagentes e engenharia de contexto, mostrando como cada um lida com tarefas grandes e com a degradação do contexto.
-
-**Por que assistir:** Ajuda a escolher entre planejamento detalhado guiado por especificação e execução focada com contexto enxuto em projetos com agentes de código.
-
-Repositório relacionado: [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Hallmark: skill de design para o Claude Code e o OpenCode fugirem do visual genérico de IA](https://youtu.be/8WUIQKnnavk)
-**AI Stack Engineer** · 14/12/2026 · 🇺🇸 inglês · intermediário · 965 views
-
-Apresenta o Hallmark, skill open source da Together AI para Claude Code, Cursor, Codex CLI e OpenCode, com 50 temas visuais, portões de qualidade em três níveis, fotos reais do Wikimedia Commons e o linter sloplint, que roda num navegador headless.
-
-**Por que assistir:** Mostra um jeito concreto de impor padrões de design aos sites gerados por agentes de código.
-
-Repositório relacionado: [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · Área: [Design e UI/UX](areas/design-e-ui-ux.md)
-
----
-
-### [Curso completo: loja virtual com Claude Code e Next.js 16, do zero ao deploy](https://youtu.be/BTHDcCXdQ9Q)
-**Codesistency** · 14/12/2026 · 🇺🇸 inglês · iniciante · 7 mil views
-
-Curso que constrói e publica uma loja virtual com Claude Code e Next.js 16, partindo de uma pasta vazia até um pedido de teste no site no ar, com os prompts usados e os bugs encontrados pelo caminho.
-
-**Por que assistir:** Mostra o fluxo inteiro de um projeto real com agente de código, incluindo como evitar o design genérico de IA.
-
-Área: [Frontend](areas/frontend.md)
-
----
-
-### [Fábricas de software multiplayer: quando o time inteiro usa agentes de código](https://youtu.be/jff02Et8VvA)
-**AI Engineer** · 14/12/2026 · 🇺🇸 inglês · avançado · 10 mil views
-
-Patrick Debois mostra os problemas de coordenação quando todos do time rodam agentes sobre o mesmo branch e o mesmo backlog: divisão de responsabilidades, isolamento de contexto, intenções conflitantes e teste de combinações de mudanças.
-
-**Por que assistir:** Organiza os padrões técnicos e de processo para escalar agentes de código do uso individual para o time.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Hermes 2.0: agentes do PC e de uma VPS no mesmo app](https://youtu.be/rO9JKjZFavw)
-**Matheus Battisti - Hora de Codar** · 14/12/2026 · 🇧🇷 português · iniciante · 8 mil views
-
-Mostra o novo app do Hermes Agent, a instalação numa VPS e a ligação com os agentes do PC: um agente programa e outro revisa, o modo /goal monta um site inteiro e rotinas avisam pelo Telegram.
-
-**Por que assistir:** Demonstração em português de como organizar vários agentes, locais e remotos, trabalhando juntos.
-
-Repositório relacionado: [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
 
 ---
 

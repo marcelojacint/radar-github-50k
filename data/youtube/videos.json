@@ -447,6 +447,27 @@
   "url": "https://youtu.be/366n1_4WQ9s",
   "views": 10351
  },
+ "3i5jiQHALH4": {
+  "area": "DevOps e infraestrutura",
+  "canal": "AWS Developers",
+  "canal_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
+  "duracao_s": null,
+  "entrada": "2026-12-18",
+  "fontes": [
+   "canal AWS Developers"
+  ],
+  "id": "3i5jiQHALH4",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Cobre o ciclo completo de entrega com um agente de código, incluindo preview por pull request e rollback, etapas que costumam ficar de fora dos tutoriais.",
+  "publicado": "2026-12-08",
+  "repo": "",
+  "resumo": "Constrói um app de diário em Next.js com Claude Code e a skill do Amplify: backend local com PostgreSQL, migração e row level security, login com verificação de e-mail, bucket S3 para fotos e deploy para preview e produção. Também configura deploy a cada push, testa uma mudança de banco no preview de um pull request e faz rollback da produção depois de uma alteração quebrada.",
+  "titulo": "AWS Amplify Tutorial: Build and Deploy a Full Stack App",
+  "titulo_pt": "AWS Amplify com Claude Code: app full stack do laptop à produção",
+  "url": "https://youtu.be/3i5jiQHALH4",
+  "views": 8472
+ },
  "438fSpJ-FjE": {
   "area": "Arquitetura de software",
   "canal": "AI Engineer",
@@ -636,6 +657,27 @@
   "titulo_pt": "Workshop: um app Kiro Crew com agentes em paralelo sobre o backlog",
   "url": "https://youtu.be/5jxA7FRxFso",
   "views": 2529
+ },
+ "6EtIUNOgpUM": {
+  "area": "Segurança e cibersegurança",
+  "canal": "CodexSecura",
+  "canal_id": "UCmQLGrWCRlzDds2cmMMsaVg",
+  "duracao_s": 556,
+  "entrada": "2026-12-18",
+  "fontes": [
+   "busca \"ai agent reverse engineering\" (repo morluto/rea)"
+  ],
+  "id": "6EtIUNOgpUM",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra o projeto do radar em uso real e ajuda a avaliar até onde um agente consegue ler a lógica de um binário.",
+  "publicado": null,
+  "repo": "morluto/rea",
+  "resumo": "Demonstração ao vivo do REA, servidor MCP que deixa um agente de IA controlar o Ghidra, o IDA e o Hopper, aplicado para tentar entender a lógica de um aplicativo.",
+  "titulo": "I Used AI to Reverse Engineer an App (REA + Ghidra, Live Demo)",
+  "titulo_pt": "REA na prática: engenharia reversa de um app com IA e Ghidra",
+  "url": "https://youtu.be/6EtIUNOgpUM",
+  "views": 1150
  },
  "6RVG04Zzmss": {
   "area": "Engenharia e produtividade",
@@ -1120,6 +1162,27 @@
   "titulo_pt": "Curso completo: loja virtual com Claude Code e Next.js 16, do zero ao deploy",
   "url": "https://youtu.be/BTHDcCXdQ9Q",
   "views": 6841
+ },
+ "Bmap0uAksEg": {
+  "area": "Frontend",
+  "canal": "Shark Numbers",
+  "canal_id": "UCSnhAS-Tcjw45OgpOtS5sUw",
+  "duracao_s": 897,
+  "entrada": "2026-12-18",
+  "fontes": [
+   "busca \"ai coding agent\""
+  ],
+  "id": "Bmap0uAksEg",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a avaliar se vale combinar código compartilhado em Kotlin com agentes de código para entregar apps móveis nas duas plataformas.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Testa se um agente de código de IA consegue construir apps de iOS e Android a partir de um único projeto Kotlin Multiplatform.",
+  "titulo": "Kotlin Multiplatform + AI Agents: Building iOS and Android From One Project",
+  "titulo_pt": "Kotlin Multiplatform com agentes de IA: iOS e Android a partir de um só projeto",
+  "url": "https://youtu.be/Bmap0uAksEg",
+  "views": 163154
  },
  "BrbSt579BP4": {
   "area": "Backend e APIs",
@@ -1903,6 +1966,49 @@
   "url": "https://youtu.be/P2TpxgP387k",
   "views": 1464
  },
+ "PZLC3WKuvK8": {
+  "area": "Engenharia e produtividade",
+  "canal": "Cole Medin",
+  "canal_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+  "duracao_s": null,
+  "entrada": "2026-12-18",
+  "fontes": [
+   "canal @ColeMedin"
+  ],
+  "id": "PZLC3WKuvK8",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ajuda a evitar o acúmulo de funcionalidades geradas por agentes que adia o lançamento e a manter o foco no que precisa ser entregue.",
+  "publicado": "2026-12-17",
+  "repo": "",
+  "resumo": "Cole Medin discute por que ainda é tão difícil terminar e lançar uma aplicação mesmo com agentes de código, descreve o que chama de \"máquina de slop\" e mostra como escolhe o único problema que vale resolver antes de seguir adicionando funcionalidades.",
+  "titulo": "If We Can Code \"100x\" Faster With AI, Why Don’t We Ship 100x Faster?",
+  "titulo_pt": "Por que programar mais rápido com IA não faz entregar mais rápido",
+  "url": "https://youtu.be/PZLC3WKuvK8",
+  "views": 4572
+ },
+ "PtyXJMDYf9s": {
+  "area": "Engenharia e produtividade",
+  "canal": "Apple Developer",
+  "canal_id": "UCwrVwiJllwhJUKXKmjLcckQ",
+  "duracao_s": null,
+  "entrada": "2026-12-18",
+  "fontes": [
+   "canal Apple Developer",
+   "busca \"agentic coding workflow\""
+  ],
+  "id": "PtyXJMDYf9s",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Dá critérios para decidir quando transformar um processo em skill e como medir se ela funciona.",
+  "publicado": "2026-12-16",
+  "repo": "",
+  "resumo": "A Apple mostra como levar o fluxo com agentes de código a tarefas longas e paralelas sem perder o controle do trabalho, quando vale criar uma skill própria e como avaliá-la. Também explica como funciona o servidor MCP do Xcode, seja onde for que o agente rode.",
+  "titulo": "Beyond the task | Agentic coding practice (Episode 5)",
+  "titulo_pt": "Além da tarefa: prática de programação agêntica, episódio 5",
+  "url": "https://youtu.be/PtyXJMDYf9s",
+  "views": 2263
+ },
  "QAG-Ft1JypM": {
   "area": "Segurança e cibersegurança",
   "canal": "Merill Fernando",
@@ -2284,6 +2390,27 @@
   "url": "https://youtu.be/VL5UchzbXyA",
   "views": 9092
  },
+ "VnUX2Y5Xvnw": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Virus Bulletin",
+  "canal_id": "UCrWiEssvRxkygN3nYgNUP4g",
+  "duracao_s": 1553,
+  "entrada": "2026-12-18",
+  "fontes": [
+   "busca \"spec driven development ai\""
+  ],
+  "id": "VnUX2Y5Xvnw",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda times de segurança a entender como o mesmo fluxo de specs e agentes usado para entregar software está sendo aproveitado por atacantes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Palestra da Virus Bulletin sobre como fluxos de desenvolvimento agêntico, como o desenvolvimento guiado por especificação (SDD), reduziram bastante o custo de escrever malware.",
+  "titulo": "Spec-driven malware: turning markdown into threats",
+  "titulo_pt": "Malware guiado por especificação: quando markdown vira ameaça",
+  "url": "https://youtu.be/VnUX2Y5Xvnw",
+  "views": 207
+ },
  "VpTGjtykbYs": {
   "area": "Engenharia e produtividade",
   "canal": "AI Stack Engineer",
@@ -2369,6 +2496,27 @@
   "titulo_pt": "Pare de rodar o Claude Code no seu notebook",
   "url": "https://youtu.be/Wg9l-ObI90w",
   "views": 16754
+ },
+ "Whi51Vg85LY": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Vultr Developers and ByteGrad",
+  "canal_id": "",
+  "duracao_s": 747,
+  "entrada": "2026-12-18",
+  "fontes": [
+   "busca \"Magnitude local LLM inference\" (repo magnitudedev/magnitude)"
+  ],
+  "id": "Whi51Vg85LY",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a avaliar se dá para trocar a API paga por um modelo local nos agentes de código usando o hardware que você já tem.",
+  "publicado": null,
+  "repo": "magnitudedev/magnitude",
+  "resumo": "Apresenta o Magnitude, motor open source que ajusta a execução de modelos abertos ao hardware de cada máquina e os conecta a agentes de código.",
+  "titulo": "Magnitude: Run Your AI Agents Locally Without Paying per Token",
+  "titulo_pt": "Magnitude: agentes de IA com modelos locais, sem pagar por token",
+  "url": "https://youtu.be/Whi51Vg85LY",
+  "views": 1594
  },
  "X3mhSd_97Ys": {
   "area": "Engenharia e produtividade",
@@ -2942,6 +3090,27 @@
   "url": "https://youtu.be/cjLU4JhC0ms",
   "views": 232
  },
+ "d9EXwn1Eshs": {
+  "area": "Testes e QA",
+  "canal": "AI Engineer",
+  "canal_id": "UCLKPca3kwwd-B59HNr-_lvA",
+  "duracao_s": null,
+  "entrada": "2026-12-18",
+  "fontes": [
+   "canal @aiDotEngineer"
+  ],
+  "id": "d9EXwn1Eshs",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como checar se o código respeita a regra de negócio, e não só se passa nos testes, antes do merge.",
+  "publicado": "2026-12-16",
+  "repo": "",
+  "resumo": "Workshop que usa o Gitar em três pull requests de um aplicativo de chamados, indo da revisão inicial a regras de contexto e correções automáticas, com casos como transferência de chamados e taxas ocultas. Também cobre diagnóstico de falhas no CI, controles de merge e verificações entre vários repositórios.",
+  "titulo": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+  "titulo_pt": "Gitar na prática: agente de IA que verifica código no CI — Taylor Luttrell-Williams (Sonar)",
+  "url": "https://youtu.be/d9EXwn1Eshs",
+  "views": 8072
+ },
  "dYtydVLu3fw": {
   "area": "Segurança e cibersegurança",
   "canal": "Cybersegurançanapratica",
@@ -3475,6 +3644,27 @@
   "url": "https://youtu.be/lOqIh3iZy6U",
   "views": 214145
  },
+ "ldHUe6a5WZU": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-18",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "ldHUe6a5WZU",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Serve de ponto de partida para entender o projeto do radar e testar automação de interface com modelos locais ou da nuvem.",
+  "publicado": "2026-12-17",
+  "repo": "walidboulanouar/freefall",
+  "resumo": "Apresenta o Freefall, agente open source (MIT) para macOS que enxerga a tela e clica, digita e rola a partir do que você fala, como alternativa ao OpenAI Skydive. Funciona com OpenAI, Claude, Gemini, OpenRouter, DeepSeek ou modelos locais via Ollama e LM Studio; pede macOS 14 com Apple silicon, e Windows e Linux estão em prévia.",
+  "titulo": "Freefall: A 100% FREE Open Source Alternative to OpenAI Skydive for Mac",
+  "titulo_pt": "Freefall: agente open source que vê a tela e controla o Mac por voz",
+  "url": "https://youtu.be/ldHUe6a5WZU",
+  "views": 387
+ },
  "lpfenT47boI": {
   "area": "Arquitetura de software",
   "canal": "LangChain",
@@ -3796,6 +3986,27 @@
   "titulo_pt": "Spec Kit: extensão para corrigir bugs com desenvolvimento guiado por especificação",
   "url": "https://youtu.be/qLnbazimQm0",
   "views": 2106
+ },
+ "qUNCUpouHV8": {
+  "area": "Engenharia e produtividade",
+  "canal": "Beyond Coding",
+  "canal_id": "UCdMz6KKEDW_1Qqas-ya7S6w",
+  "duracao_s": 3772,
+  "entrada": "2026-12-18",
+  "fontes": [
+   "busca \"12 factor agents\" (repo humanlayer/12-factor-agents)"
+  ],
+  "id": "qUNCUpouHV8",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Traz a visão de quem usa agentes de código numa empresa em produção, útil para definir padrões de equipe.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Daniel Gebler, CTO da Picnic, apresenta as regras que segue para fazer engenharia com agentes de código e os pontos em que a liderança técnica não pode abrir mão.",
+  "titulo": "Picnic CTO's Rules for Engineering With Coding Agents",
+  "titulo_pt": "As regras do CTO da Picnic para fazer engenharia com agentes de código",
+  "url": "https://youtu.be/qUNCUpouHV8",
+  "views": 22734
  },
  "quH2_AX1wDs": {
   "area": "Engenharia e produtividade",

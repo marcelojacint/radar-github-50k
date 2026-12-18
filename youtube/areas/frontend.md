@@ -1,6 +1,15 @@
 # 🎬 Frontend
 
-9 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+10 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [Kotlin Multiplatform com agentes de IA: iOS e Android a partir de um só projeto](https://youtu.be/Bmap0uAksEg)
+**Shark Numbers** · 15 min · 🇺🇸 inglês · intermediário · 163 mil views
+
+Testa se um agente de código de IA consegue construir apps de iOS e Android a partir de um único projeto Kotlin Multiplatform.
+
+**Por que assistir:** Ajuda a avaliar se vale combinar código compartilhado em Kotlin com agentes de código para entregar apps móveis nas duas plataformas.
+
+---
 
 ### [Curso completo: loja virtual com Claude Code e Next.js 16, do zero ao deploy](https://youtu.be/BTHDcCXdQ9Q)
 **Codesistency** · 14/12/2026 · 🇺🇸 inglês · iniciante · 7 mil views

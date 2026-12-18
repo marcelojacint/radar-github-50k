@@ -1,6 +1,6 @@
 # 🎬 Backend e APIs
 
-24 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+24 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
 
 ### [FastMCP, parte 2: criando um cliente MCP e ligando-o a um LLM](https://youtu.be/1BtdgYX_DFI)
 **nomadcoder** · 17 min · 🇺🇸 inglês · iniciante · 312 views

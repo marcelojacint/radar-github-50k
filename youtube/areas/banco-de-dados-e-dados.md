@@ -1,6 +1,6 @@
 # 🎬 Banco de dados e dados
 
-16 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+16 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
 
 ### [RAG em produção: 8 correções que os tutoriais não mostram](https://youtu.be/LZrqszuZFuQ)
 **WTH is AI** · 9 min · 🇺🇸 inglês · intermediário · 132 views

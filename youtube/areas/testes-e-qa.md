@@ -1,6 +1,6 @@
 # 🎬 Testes e QA
 
-23 vídeo(s) · atualizado em 17/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+24 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
 
 ### [Playwright MCP ou agentes de teste com IA: o executor é só a mão](https://youtu.be/KnwaXXNhdo0)
 **Automation Testing with Joe Colantonio** · 35 min · 🇺🇸 inglês · intermediário · 275 views
@@ -10,6 +10,15 @@ Episódio do podcast de Joe Colantonio que compara o Playwright MCP com agentes 
 **Por que assistir:** Ajuda quem avalia o Playwright MCP para automação de testes a entender o papel dele diante de agentes de teste completos.
 
 Repositório relacionado: [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)
+
+---
+
+### [Gitar na prática: agente de IA que verifica código no CI — Taylor Luttrell-Williams (Sonar)](https://youtu.be/d9EXwn1Eshs)
+**AI Engineer** · 16/12/2026 · 🇺🇸 inglês · intermediário · 8 mil views
+
+Workshop que usa o Gitar em três pull requests de um aplicativo de chamados, indo da revisão inicial a regras de contexto e correções automáticas, com casos como transferência de chamados e taxas ocultas. Também cobre diagnóstico de falhas no CI, controles de merge e verificações entre vários repositórios.
+
+**Por que assistir:** Mostra como checar se o código respeita a regra de negócio, e não só se passa nos testes, antes do merge.
 
 ---
 
