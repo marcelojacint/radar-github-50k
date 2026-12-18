@@ -590,7 +590,7 @@
   "views": 1,
   "curtidas": 0,
   "stats_em": "2026-12-18",
-  "short_views": 60,
+  "short_views": 59,
   "short_curtidas": 0
  },
  "huggingface/transformers": {
@@ -619,10 +619,10 @@
   "short_youtube_id": "QOFzGhBjiYY",
   "short_youtube": "https://youtube.com/shorts/QOFzGhBjiYY",
   "short_agendado_para": "2026-12-17T18:00:00-03:00",
-  "views": 0,
+  "views": 1,
   "curtidas": 0,
   "stats_em": "2026-12-18",
-  "short_views": 15,
+  "short_views": 16,
   "short_curtidas": 0
  },
  "nextlevelbuilder/ui-ux-pro-max-skill": {
@@ -650,6 +650,9 @@
   "capa_ok": true,
   "short_youtube_id": "JF4rXTpUO1U",
   "short_youtube": "https://youtube.com/shorts/JF4rXTpUO1U",
-  "short_agendado_para": "2026-12-18T18:00:00-03:00"
+  "short_agendado_para": "2026-12-18T18:00:00-03:00",
+  "views": 1,
+  "curtidas": 0,
+  "stats_em": "2026-12-18"
  }
 }
