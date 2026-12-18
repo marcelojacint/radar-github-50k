@@ -7475,6 +7475,18 @@
   ],
   "versao": 2
  },
+ "1438661890": {
+  "categoria": "Agentes de código",
+  "categoria_geral": "Outros",
+  "foco": false,
+  "gerado_em": "2026-12-18",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Ferramenta e skill para agentes que faz engenharia reversa de vídeos cena a cena (filmado, gerado por IA ou feito com código) e explica como recriá-los, com relatórios no formato VIDEO.md.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "1440705679": {
   "categoria": "Frameworks de agentes e orquestração",
   "categoria_geral": "Outros",
@@ -7507,6 +7519,23 @@
   "resumo": "Série de livros sobre a linguagem JavaScript (duas edições publicadas).",
   "segmentos": [],
   "traduzido": true
+ },
+ "1444573070": {
+  "categoria": "Skills e configurações para agentes",
+  "foco": true,
+  "gerado_em": "2026-12-18",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Projeto muito novo (criado em nov/2026) com crescimento de estrelas muito rápido e descrição mínima; revise o conteúdo antes de adotar.",
+  "por_que_importa": "Serve de referência sobre como uma empresa de engenharia madura empacota instruções e skills para seus agentes, útil para quem está montando o próprio conjunto de skills.",
+  "resumo": "Coleção de skills para agentes de IA publicada pela Jane Street; a descrição oficial diz apenas \"Agent skills\" e não detalha quais habilidades estão incluídas.",
+  "segmentos": [
+   {
+    "como_usar": "Usar as skills como modelo para escrever, organizar e versionar as skills de agentes do próprio time.",
+    "relevancia": "média",
+    "segmento": "Engenharia e produtividade"
+   }
+  ],
+  "versao": 2
  },
  "144590939": {
   "categoria": "Outros",
