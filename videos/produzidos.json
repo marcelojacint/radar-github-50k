@@ -397,7 +397,7 @@
   "short_agendado_para": "2026-12-10T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-17",
+  "stats_em": "2026-12-18",
   "short_views": 32,
   "short_curtidas": 3
  },
@@ -427,10 +427,10 @@
   "short_youtube_id": "9DAGoQyhR1A",
   "short_youtube": "https://youtube.com/shorts/9DAGoQyhR1A",
   "short_agendado_para": "2026-12-11T18:00:00-03:00",
-  "views": 11,
+  "views": 12,
   "curtidas": 0,
-  "stats_em": "2026-12-17",
-  "short_views": 40,
+  "stats_em": "2026-12-18",
+  "short_views": 41,
   "short_curtidas": 0
  },
  "ollama/ollama": {
@@ -461,8 +461,8 @@
   "short_agendado_para": "2026-12-12T18:00:00-03:00",
   "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-17",
-  "short_views": 60,
+  "stats_em": "2026-12-18",
+  "short_views": 61,
   "short_curtidas": 0
  },
  "Significant-Gravitas/AutoGPT": {
@@ -493,7 +493,7 @@
   "short_agendado_para": "2026-12-13T18:00:00-03:00",
   "views": 4,
   "curtidas": 0,
-  "stats_em": "2026-12-17",
+  "stats_em": "2026-12-18",
   "short_views": 62,
   "short_curtidas": 1
  },
@@ -525,7 +525,7 @@
   "short_agendado_para": "2026-12-14T18:00:00-03:00",
   "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-17",
+  "stats_em": "2026-12-18",
   "short_views": 10,
   "short_curtidas": 0
  },
@@ -557,7 +557,7 @@
   "short_agendado_para": "2026-12-15T18:00:00-03:00",
   "views": 0,
   "curtidas": 0,
-  "stats_em": "2026-12-17",
+  "stats_em": "2026-12-18",
   "short_views": 47,
   "short_curtidas": 0
  },
@@ -589,8 +589,8 @@
   "short_agendado_para": "2026-12-16T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-17",
-  "short_views": 52,
+  "stats_em": "2026-12-18",
+  "short_views": 60,
   "short_curtidas": 0
  },
  "huggingface/transformers": {
@@ -621,13 +621,15 @@
   "short_agendado_para": "2026-12-17T18:00:00-03:00",
   "views": 0,
   "curtidas": 0,
-  "stats_em": "2026-12-17"
+  "stats_em": "2026-12-18",
+  "short_views": 15,
+  "short_curtidas": 0
  },
  "nextlevelbuilder/ui-ux-pro-max-skill": {
   "episodio": 22,
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
   "arquivo": "videos/roteiros/022-ui-ux-pro-max-skill.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-18",
   "titulo": "Site com CARA de IA? Ensine design ao Claude Code | UI UX Pro Max",
   "abertura": "Seu site tem cara de feito por IA?",
@@ -635,6 +637,19 @@
    "linha1": "Site sem cara de IA",
    "linha2": "Skill de design para sua IA"
   },
-  "short_titulo": "Peça um site de spa e a skill já indica cores, fontes e o que EVITAR | UI UX Pro Max"
+  "short_titulo": "Peça um site de spa e a skill já indica cores, fontes e o que EVITAR | UI UX Pro Max #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-022",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/34",
+  "duracao": 285.0,
+  "renderizado_em": "2026-12-18",
+  "short_pronto": true,
+  "youtube_id": "M2QL3pBhHF8",
+  "youtube": "https://youtu.be/M2QL3pBhHF8",
+  "agendado_para": "2026-12-18T06:00:00-03:00",
+  "postado_em": "2026-12-18",
+  "capa_ok": true,
+  "short_youtube_id": "JF4rXTpUO1U",
+  "short_youtube": "https://youtube.com/shorts/JF4rXTpUO1U",
+  "short_agendado_para": "2026-12-18T18:00:00-03:00"
  }
 }
