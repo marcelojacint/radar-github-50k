@@ -28,6 +28,10 @@
    "busca": "chrome devtools mcp",
    "desde": "2026-12-05"
   },
+  "Cinnamon/kotaemon": {
+   "busca": "Kotaemon RAG",
+   "desde": "2026-12-19"
+  },
   "ComposioHQ/awesome-claude-skills": {
    "busca": "awesome claude skills",
    "desde": "2026-12-02"
@@ -88,6 +92,10 @@
    "busca": "LightRAG tutorial",
    "desde": "2026-12-09"
   },
+  "HKUDS/RAG-Anything": {
+   "busca": "RAG-Anything multimodal",
+   "desde": "2026-12-19"
+  },
   "HKUDS/nanobot": {
    "busca": "HKUDS nanobot agent",
    "desde": "2026-12-07"
@@ -139,6 +147,10 @@
   "NVIDIA/auto-ontology": {
    "busca": "NVIDIA auto-ontology",
    "desde": "2026-12-14"
+  },
+  "NirDiamant/GenAI_Agents": {
+   "busca": "Nir Diamant GenAI agents",
+   "desde": "2026-12-19"
   },
   "NirDiamant/RAG_Techniques": {
    "busca": "Nir Diamant RAG Techniques",
@@ -268,6 +280,10 @@
    "busca": "screenshot to code ai",
    "desde": "2026-12-01"
   },
+  "activepieces/activepieces": {
+   "busca": "Activepieces AI agents",
+   "desde": "2026-12-19"
+  },
   "addyosmani/agent-skills": {
    "busca": "addy osmani agent skills",
    "desde": "2026-11-29"
@@ -283,6 +299,10 @@
   "agentskills/agentskills": {
    "busca": "Agent Skills SKILL.md",
    "desde": "2026-12-17"
+  },
+  "agentsmd/agents.md": {
+   "busca": "AGENTS.md coding agents",
+   "desde": "2026-12-19"
   },
   "agno-agi/agno": {
    "busca": "agno agents tutorial",
@@ -331,6 +351,10 @@
   "anthropics/skills": {
    "busca": "anthropic agent skills",
    "desde": "2026-11-27"
+  },
+  "antirez/ds4": {
+   "busca": "antirez ds4 DeepSeek",
+   "desde": "2026-12-19"
   },
   "apify/apify-mcp-server": {
    "busca": "apify mcp server",
@@ -443,6 +467,10 @@
   "deepseek-ai/DeepInfer": {
    "busca": "DeepSeek DeepInfer",
    "desde": "2026-12-17"
+  },
+  "deepseek-ai/DeepSeek-OCR": {
+   "busca": "DeepSeek OCR",
+   "desde": "2026-12-19"
   },
   "deepseek-ai/deepseek-harness": {
    "busca": "deepseek harness",
@@ -592,6 +620,10 @@
    "busca": "OpenCLI browser agent",
    "desde": "2026-12-13"
   },
+  "janestreet/agent_skills": {
+   "busca": "Jane Street agent skills",
+   "desde": "2026-12-19"
+  },
   "jarrodwatts/claude-hud": {
    "busca": "claude-hud Claude Code",
    "desde": "2026-12-15"
@@ -627,6 +659,10 @@
   "langgenius/dify": {
    "busca": "dify ai tutorial",
    "desde": "2026-11-28"
+  },
+  "letta-ai/letta": {
+   "busca": "Letta stateful agents",
+   "desde": "2026-12-19"
   },
   "lightpanda-io/browser": {
    "busca": "Lightpanda headless browser",
@@ -676,6 +712,10 @@
    "busca": "BitNet 1-bit LLM",
    "desde": "2026-12-08"
   },
+  "microsoft/OmniParser": {
+   "busca": "Microsoft OmniParser",
+   "desde": "2026-12-19"
+  },
   "microsoft/SkillOpt": {
    "busca": "Microsoft SkillOpt",
    "desde": "2026-12-18"
@@ -715,6 +755,10 @@
   "mlflow/mlflow": {
    "busca": "MLflow agent tracing",
    "desde": "2026-12-16"
+  },
+  "modelcontextprotocol/python-sdk": {
+   "busca": "MCP Python SDK",
+   "desde": "2026-12-19"
   },
   "modelcontextprotocol/servers": {
    "busca": "mcp servers tutorial",
@@ -771,6 +815,10 @@
   "nexu-io/open-design": {
    "busca": "nexu open design",
    "desde": "2026-11-30"
+  },
+  "nocobase/nocobase": {
+   "busca": "NocoBase low code",
+   "desde": "2026-12-19"
   },
   "nomic-ai/gpt4all": {
    "busca": "gpt4all local llm",
@@ -924,6 +972,10 @@
    "busca": "Sim Studio AI agents",
    "desde": "2026-12-14"
   },
+  "slopus/happy": {
+   "busca": "Happy Coder Claude Code",
+   "desde": "2026-12-19"
+  },
   "stablyai/orca": {
    "busca": "stably orca agents",
    "desde": "2026-11-29"
@@ -959,6 +1011,10 @@
   "tirth8205/code-review-graph": {
    "busca": "code review graph MCP",
    "desde": "2026-12-13"
+  },
+  "toon-format/toon": {
+   "busca": "TOON format LLM tokens",
+   "desde": "2026-12-19"
   },
   "topoteretes/cognee": {
    "busca": "cognee AI memory",
@@ -1132,6 +1188,7 @@
   "Hannibal046/Awesome-LLM",
   "tanweai/pua",
   "karpathy/nn-zero-to-hero",
-  "google/skills"
+  "google/skills",
+  "shap/shap"
  ]
 }

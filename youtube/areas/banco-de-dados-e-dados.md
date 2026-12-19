@@ -1,6 +1,17 @@
 # 🎬 Banco de dados e dados
 
-16 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+17 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [Meilisearch, Typesense ou OpenSearch: qual motor de busca self-hosted usar](https://youtu.be/VmHqlveKkVE)
+**StackWhiz** · 10 min · 🇺🇸 inglês · intermediário · 136 views
+
+Compara os três motores de busca auto-hospedados com seis critérios de sim ou não e termina com o Typesense na frente.
+
+**Por que assistir:** Ajuda a escolher a busca do próprio sistema com critérios objetivos e serve de base para falar do Typesense.
+
+Repositório relacionado: [typesense/typesense](https://github.com/typesense/typesense)
+
+---
 
 ### [RAG em produção: 8 correções que os tutoriais não mostram](https://youtu.be/LZrqszuZFuQ)
 **WTH is AI** · 9 min · 🇺🇸 inglês · intermediário · 132 views

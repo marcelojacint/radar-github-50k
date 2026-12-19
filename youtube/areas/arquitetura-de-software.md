@@ -1,6 +1,6 @@
 # 🎬 Arquitetura de software
 
-29 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+29 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
 
 ### [Desenho de sistema de um app de edição de vídeo com IA (Watch me ship an app, ep. 5)](https://youtu.be/P2TpxgP387k)
 **Philipp Lackner** · 16/12/2026 · 🇺🇸 inglês · intermediário · 1 mil views

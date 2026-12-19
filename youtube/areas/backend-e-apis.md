@@ -1,6 +1,24 @@
 # 🎬 Backend e APIs
 
-24 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+26 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Agente em C# com Agent Framework e Microsoft Foundry para gerar notas de episódio](https://youtu.be/hkdGH2gNrfs)
+**The Dev Talk Show** · 58 min · 🇺🇸 inglês · intermediário · 114 views
+
+Constrói um agente em C# que lê a transcrição de um programa gravado e escreve as notas do episódio, com descrição, capítulos, participantes e tags.
+
+**Por que assistir:** Exemplo .NET completo de um agente feito com Agent Framework aplicado a uma tarefa concreta.
+
+---
+
+### [Apps .NET inteligentes: de recursos de IA a sistemas com agentes](https://youtu.be/F8kaY_y5oqs)
+**dotnet** · 17/12/2026 · 🇺🇸 inglês · intermediário · 4 mil views
+
+Sessão do Visual Studio Live! em que Jon Galloway mostra como colocar IA dentro de aplicações .NET com Microsoft.Extensions.AI, busca vetorial, RAG e agentes, expondo ferramentas via MCP.
+
+**Por que assistir:** Visão prática, com demos, das peças que um desenvolvedor .NET precisa para levar IA, RAG e MCP para dentro da própria aplicação.
+
+---
 
 ### [FastMCP, parte 2: criando um cliente MCP e ligando-o a um LLM](https://youtu.be/1BtdgYX_DFI)
 **nomadcoder** · 17 min · 🇺🇸 inglês · iniciante · 312 views

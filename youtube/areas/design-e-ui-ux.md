@@ -1,6 +1,6 @@
 # 🎬 Design e UI/UX
 
-11 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+11 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
 
 ### [Figma Code Layers para designers: do repositório no GitHub para o vetor e de volta](https://youtu.be/e0GmIKcOQ7Y)
 **AI Design Professor | Nehmat Gereige** · 26 min · 🇺🇸 inglês · iniciante · 431 views

@@ -1,6 +1,46 @@
 # 🎬 Engenharia e produtividade
 
-76 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+80 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Freefall por dentro: do comando de voz ao clique no Mac](https://youtu.be/JyeQ3-q8rE4)
+**Mr. Cloud Book** · 9 min · 🇺🇸 inglês · iniciante · 6 mil views
+
+Explicação ilustrada que acompanha um pedido simples ao Freefall, agente open source que controla o Mac, desde o comando falado até o clique na tela.
+
+**Por que assistir:** Mostra de forma visual as etapas internas do projeto, material útil para explicar como funciona um agente que usa o computador.
+
+Repositório relacionado: [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+
+---
+
+### [Por dentro do pstack: como as skills orquestram agentes de código](https://youtu.be/MN89dfYgvIU)
+**AI With Atoms** · 43 min · 🇺🇸 inglês · avançado · 230 views
+
+O autor lê os mais de 70 prompts e skills do pstack, pacote open source de skills para agentes de código, e explica como ele funciona por dentro e como coordena os agentes.
+
+**Por que assistir:** Leitura detalhada de um conjunto real de skills, boa referência para quem escreve as próprias skills e fluxos de agentes.
+
+---
+
+### [Agente de navegador com Stagehand para automatizar tarefas repetitivas na web](https://youtu.be/_Exaxtb34Uc)
+**Hitesh Choudhary** · 32 min · 🇺🇸 inglês · intermediário · 72 mil views
+
+Hitesh Choudhary constrói um agente que opera o navegador usando o Stagehand, da Browserbase, para assumir tarefas manuais e repetitivas na web.
+
+**Por que assistir:** Tutorial longo e prático de um projeto do radar, útil para entender como usar o Stagehand em um agente real.
+
+Repositório relacionado: [browserbase/stagehand](https://github.com/browserbase/stagehand)
+
+---
+
+### [As 12 leis de engenheiros sênior para programar com IA](https://youtu.be/ij3yt5rBbyM)
+**Kantan Coding** · 23 min · 🇺🇸 inglês · avançado · 8 mil views
+
+Análise técnica de 12 regras que engenheiros sênior usam para colocar em produção código gerado por IA sem revisá-lo linha a linha.
+
+**Por que assistir:** Útil para quem quer um processo seguro para entregar código de agentes sem que a revisão manual vire o gargalo.
+
+---
 
 ### [As regras do CTO da Picnic para fazer engenharia com agentes de código](https://youtu.be/qUNCUpouHV8)
 **Beyond Coding** · 1h03 · 🇺🇸 inglês · intermediário · 23 mil views

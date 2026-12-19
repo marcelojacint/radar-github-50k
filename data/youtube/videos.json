@@ -743,6 +743,27 @@
   "url": "https://youtu.be/7DiQulxI1IE",
   "views": 20684
  },
+ "7SAENCs2nq4": {
+  "area": "Testes e QA",
+  "canal": "The Testing Academy",
+  "canal_id": "UC2TpiJFaC0f4_5GopyMkDdQ",
+  "duracao_s": 698,
+  "entrada": "2026-12-19",
+  "fontes": [
+   "busca \"ai test automation playwright\""
+  ],
+  "id": "7SAENCs2nq4",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo direto de como transformar casos de teste em linguagem natural em execução automatizada no navegador.",
+  "publicado": null,
+  "repo": "langchain-ai/langchain",
+  "resumo": "Constrói em Python um agente que recebe um teste escrito em linguagem natural e opera um Chromium real usando ferramentas do Playwright.",
+  "titulo": "Build a LangChain Agent That Tests a Website with Playwright",
+  "titulo_pt": "Agente em LangChain que testa um site com Playwright",
+  "url": "https://youtu.be/7SAENCs2nq4",
+  "views": 1650
+ },
  "7gGMPFzQXl0": {
   "area": "Testes e QA",
   "canal": "Automation Testing with Joe Colantonio",
@@ -1036,6 +1057,27 @@
   "titulo_pt": "Sete práticas recomendadas pela Anthropic para usar o Claude Code, sem terminal",
   "url": "https://youtu.be/A7gTve1Cgr0",
   "views": 2137
+ },
+ "AZbMCi57VBM": {
+  "area": "Frontend",
+  "canal": "Eric Tech",
+  "canal_id": "UCOXRjenlq9PmlTqd_JhAbMQ",
+  "duracao_s": null,
+  "entrada": "2026-12-19",
+  "fontes": [
+   "canal Eric Tech"
+  ],
+  "id": "AZbMCi57VBM",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Cada lição vira uma regra em um arquivo frontend-design.md que o agente passa a seguir, o que dá para aplicar direto no seu projeto.",
+  "publicado": "2026-12-18",
+  "repo": "",
+  "resumo": "Um app de notas criado com Claude Code é corrigido em sete lições: primeiro carregamento rápido, interações instantâneas, dados em um só lugar com respostas de IA via SSE, proteção de chaves, limites no código para os agentes e quando usar monorepo ou microfrontends.",
+  "titulo": "Give Me 18 Minutes, I'll Teach You Frontend System Design",
+  "titulo_pt": "Design de sistemas no frontend em 7 lições, a partir de um app feito com Claude Code",
+  "url": "https://youtu.be/AZbMCi57VBM",
+  "views": 108
  },
  "AekKS44xBhI": {
   "area": "Arquitetura de software",
@@ -1439,6 +1481,27 @@
   "url": "https://youtu.be/EQHbmhPT4oY",
   "views": 4019
  },
+ "F8kaY_y5oqs": {
+  "area": "Backend e APIs",
+  "canal": "dotnet",
+  "canal_id": "UCvtT19MZW8dq5Wwfu6B0oxw",
+  "duracao_s": null,
+  "entrada": "2026-12-19",
+  "fontes": [
+   "canal @dotnet"
+  ],
+  "id": "F8kaY_y5oqs",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Visão prática, com demos, das peças que um desenvolvedor .NET precisa para levar IA, RAG e MCP para dentro da própria aplicação.",
+  "publicado": "2026-12-17",
+  "repo": "",
+  "resumo": "Sessão do Visual Studio Live! em que Jon Galloway mostra como colocar IA dentro de aplicações .NET com Microsoft.Extensions.AI, busca vetorial, RAG e agentes, expondo ferramentas via MCP.",
+  "titulo": "Building Intelligent .NET Applications: From AI Features to Agentic System | Live! 360 Orlando 2026",
+  "titulo_pt": "Apps .NET inteligentes: de recursos de IA a sistemas com agentes",
+  "url": "https://youtu.be/F8kaY_y5oqs",
+  "views": 3613
+ },
  "FJs-1vonFlQ": {
   "area": "Engenharia e produtividade",
   "canal": "Matheus Battisti - Hora de Codar",
@@ -1756,6 +1819,27 @@
   "url": "https://youtu.be/JSC8eVojIWY",
   "views": 5875
  },
+ "JyeQ3-q8rE4": {
+  "area": "Engenharia e produtividade",
+  "canal": "Mr. Cloud Book",
+  "canal_id": "UCsjd8PGoJUfi5xP5KXUV2gQ",
+  "duracao_s": 552,
+  "entrada": "2026-12-19",
+  "fontes": [
+   "busca \"Freefall AI agent Mac\" (repo walidboulanouar/freefall)"
+  ],
+  "id": "JyeQ3-q8rE4",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra de forma visual as etapas internas do projeto, material útil para explicar como funciona um agente que usa o computador.",
+  "publicado": null,
+  "repo": "walidboulanouar/freefall",
+  "resumo": "Explicação ilustrada que acompanha um pedido simples ao Freefall, agente open source que controla o Mac, desde o comando falado até o clique na tela.",
+  "titulo": "Freefall Explained: The Open-Source AI Agent That Controls Your Mac",
+  "titulo_pt": "Freefall por dentro: do comando de voz ao clique no Mac",
+  "url": "https://youtu.be/JyeQ3-q8rE4",
+  "views": 5553
+ },
  "KIgVuvexq6Q": {
   "area": "Engenharia e produtividade",
   "canal": "Better Stack",
@@ -1881,6 +1965,27 @@
   "titulo_pt": "Curso completo de agentes de IA em produção: agentes duráveis em grafo do zero",
   "url": "https://youtu.be/LoKdPE_-Rhc",
   "views": 3240
+ },
+ "MN89dfYgvIU": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI With Atoms",
+  "canal_id": "UCkEmURnbGfsLLuxuUGbGr-A",
+  "duracao_s": 2579,
+  "entrada": "2026-12-19",
+  "fontes": [
+   "busca \"understand anything codebase\" (repo Egonex-AI/Understand-Anything)"
+  ],
+  "id": "MN89dfYgvIU",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Leitura detalhada de um conjunto real de skills, boa referência para quem escreve as próprias skills e fluxos de agentes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "O autor lê os mais de 70 prompts e skills do pstack, pacote open source de skills para agentes de código, e explica como ele funciona por dentro e como coordena os agentes.",
+  "titulo": "I Read Every Prompt in pstack And Here's How It Actually Works",
+  "titulo_pt": "Por dentro do pstack: como as skills orquestram agentes de código",
+  "url": "https://youtu.be/MN89dfYgvIU",
+  "views": 230
  },
  "MsIAIIO_5GU": {
   "area": "Engenharia e produtividade",
@@ -2072,6 +2177,27 @@
   "titulo_pt": "Formatos de agentes: de tarefas longas a sistemas abertos",
   "url": "https://youtu.be/QMtY2ZVLyUY",
   "views": 15608
+ },
+ "QqsvqfN2fYE": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Microsoft Reactor",
+  "canal_id": "UCkm6luGCS3hD25jcEhvRMIA",
+  "duracao_s": 2906,
+  "entrada": "2026-12-19",
+  "fontes": [
+   "busca \"microsoft agent framework\""
+  ],
+  "id": "QqsvqfN2fYE",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Aborda um problema concreto de agentes em produção: tarefas longas, caras e com estado que precisam sobreviver a falhas.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Mostra como dar execução durável a agentes do Microsoft Agent Framework rodando no AKS, para que um agente longo e com estado não perca o progresso quando falha no meio de uma tarefa de várias etapas.",
+  "titulo": "Durable Execution for Microsoft Agent Framework on AKS",
+  "titulo_pt": "Execução durável para agentes do Microsoft Agent Framework no AKS",
+  "url": "https://youtu.be/QqsvqfN2fYE",
+  "views": 489
  },
  "SgXsRUeIzxs": {
   "area": "Frontend",
@@ -2389,6 +2515,27 @@
   "titulo_pt": "Multiagente ou agente único: qual escolher",
   "url": "https://youtu.be/VL5UchzbXyA",
   "views": 9092
+ },
+ "VmHqlveKkVE": {
+  "area": "Banco de dados e dados",
+  "canal": "StackWhiz",
+  "canal_id": "UCm0-thT9F1NVYH23dn2YBzA",
+  "duracao_s": 611,
+  "entrada": "2026-12-19",
+  "fontes": [
+   "busca \"Typesense vector search\" (repo typesense/typesense)"
+  ],
+  "id": "VmHqlveKkVE",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a escolher a busca do próprio sistema com critérios objetivos e serve de base para falar do Typesense.",
+  "publicado": null,
+  "repo": "typesense/typesense",
+  "resumo": "Compara os três motores de busca auto-hospedados com seis critérios de sim ou não e termina com o Typesense na frente.",
+  "titulo": "Meilisearch vs Typesense vs OpenSearch: Best Self-Hosted Search Engine (Typesense Wins)",
+  "titulo_pt": "Meilisearch, Typesense ou OpenSearch: qual motor de busca self-hosted usar",
+  "url": "https://youtu.be/VmHqlveKkVE",
+  "views": 136
  },
  "VnUX2Y5Xvnw": {
   "area": "Segurança e cibersegurança",
@@ -2709,6 +2856,27 @@
   "titulo_pt": "App de imóveis do zero ao deploy com OpenCode e Appwrite",
   "url": "https://youtu.be/ZvmDxJQebFo",
   "views": 968
+ },
+ "_Exaxtb34Uc": {
+  "area": "Engenharia e produtividade",
+  "canal": "Hitesh Choudhary",
+  "canal_id": "UCXgGY0wkgOzynnHvSEVmE3A",
+  "duracao_s": 1918,
+  "entrada": "2026-12-19",
+  "fontes": [
+   "busca \"Stagehand Browserbase\" (repo browserbase/stagehand)"
+  ],
+  "id": "_Exaxtb34Uc",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Tutorial longo e prático de um projeto do radar, útil para entender como usar o Stagehand em um agente real.",
+  "publicado": null,
+  "repo": "browserbase/stagehand",
+  "resumo": "Hitesh Choudhary constrói um agente que opera o navegador usando o Stagehand, da Browserbase, para assumir tarefas manuais e repetitivas na web.",
+  "titulo": "Stop Doing Boring Browser Work: Build a Browser Agent with Stagehand",
+  "titulo_pt": "Agente de navegador com Stagehand para automatizar tarefas repetitivas na web",
+  "url": "https://youtu.be/_Exaxtb34Uc",
+  "views": 71904
  },
  "_GnVs7SvYOA": {
   "area": "Engenharia e produtividade",
@@ -3433,6 +3601,27 @@
   "url": "https://youtu.be/hUCn9ZnXujQ",
   "views": 29804
  },
+ "hkdGH2gNrfs": {
+  "area": "Backend e APIs",
+  "canal": "The Dev Talk Show",
+  "canal_id": "UC2iybVI2TE2LQ6straknrnA",
+  "duracao_s": 3463,
+  "entrada": "2026-12-19",
+  "fontes": [
+   "busca \"microsoft agent framework\""
+  ],
+  "id": "hkdGH2gNrfs",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo .NET completo de um agente feito com Agent Framework aplicado a uma tarefa concreta.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Constrói um agente em C# que lê a transcrição de um programa gravado e escreve as notas do episódio, com descrição, capítulos, participantes e tags.",
+  "titulo": "Agent Framework in C# | Microsoft Foundry for Video Production",
+  "titulo_pt": "Agente em C# com Agent Framework e Microsoft Foundry para gerar notas de episódio",
+  "url": "https://youtu.be/hkdGH2gNrfs",
+  "views": 114
+ },
  "iMHmJ11AUNA": {
   "area": "Engenharia e produtividade",
   "canal": "LangChain",
@@ -3453,6 +3642,27 @@
   "titulo_pt": "Como montar um agente de código com o LangSmith Managed Agents",
   "url": "https://youtu.be/iMHmJ11AUNA",
   "views": 477
+ },
+ "ij3yt5rBbyM": {
+  "area": "Engenharia e produtividade",
+  "canal": "Kantan Coding",
+  "canal_id": "UC5UgemAz061hkjTFHOfxNpg",
+  "duracao_s": 1395,
+  "entrada": "2026-12-19",
+  "fontes": [
+   "busca \"ai code review\""
+  ],
+  "id": "ij3yt5rBbyM",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Útil para quem quer um processo seguro para entregar código de agentes sem que a revisão manual vire o gargalo.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Análise técnica de 12 regras que engenheiros sênior usam para colocar em produção código gerado por IA sem revisá-lo linha a linha.",
+  "titulo": "The Senior Engineer's 12 Laws of AI Coding",
+  "titulo_pt": "As 12 leis de engenheiros sênior para programar com IA",
+  "url": "https://youtu.be/ij3yt5rBbyM",
+  "views": 7559
  },
  "jHnQycWHW-s": {
   "area": "DevOps e infraestrutura",

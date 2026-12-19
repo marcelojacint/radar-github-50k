@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**220 vídeos** no catálogo · atualizado em 18/12/2026 · 35 canais seguidos
+**230 vídeos** no catálogo · atualizado em 19/12/2026 · 35 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
 - [Arquitetura de software](areas/arquitetura-de-software.md) — 29 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 76 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 80 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 11 vídeo(s)
-- [Frontend](areas/frontend.md) — 10 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 24 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 16 vídeo(s)
+- [Frontend](areas/frontend.md) — 11 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 26 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 17 vídeo(s)
 - [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 16 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 24 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 14 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 25 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 15 vídeo(s)
 
 ## Últimos que entraram
+
+### [Agente em LangChain que testa um site com Playwright](https://youtu.be/7SAENCs2nq4)
+**The Testing Academy** · 12 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Constrói em Python um agente que recebe um teste escrito em linguagem natural e opera um Chromium real usando ferramentas do Playwright.
+
+**Por que assistir:** Exemplo direto de como transformar casos de teste em linguagem natural em execução automatizada no navegador.
+
+Repositório relacionado: [langchain-ai/langchain](https://github.com/langchain-ai/langchain) · Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Freefall por dentro: do comando de voz ao clique no Mac](https://youtu.be/JyeQ3-q8rE4)
+**Mr. Cloud Book** · 9 min · 🇺🇸 inglês · iniciante · 6 mil views
+
+Explicação ilustrada que acompanha um pedido simples ao Freefall, agente open source que controla o Mac, desde o comando falado até o clique na tela.
+
+**Por que assistir:** Mostra de forma visual as etapas internas do projeto, material útil para explicar como funciona um agente que usa o computador.
+
+Repositório relacionado: [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Por dentro do pstack: como as skills orquestram agentes de código](https://youtu.be/MN89dfYgvIU)
+**AI With Atoms** · 43 min · 🇺🇸 inglês · avançado · 230 views
+
+O autor lê os mais de 70 prompts e skills do pstack, pacote open source de skills para agentes de código, e explica como ele funciona por dentro e como coordena os agentes.
+
+**Por que assistir:** Leitura detalhada de um conjunto real de skills, boa referência para quem escreve as próprias skills e fluxos de agentes.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Execução durável para agentes do Microsoft Agent Framework no AKS](https://youtu.be/QqsvqfN2fYE)
+**Microsoft Reactor** · 48 min · 🇺🇸 inglês · avançado · 489 views
+
+Mostra como dar execução durável a agentes do Microsoft Agent Framework rodando no AKS, para que um agente longo e com estado não perca o progresso quando falha no meio de uma tarefa de várias etapas.
+
+**Por que assistir:** Aborda um problema concreto de agentes em produção: tarefas longas, caras e com estado que precisam sobreviver a falhas.
+
+Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [Meilisearch, Typesense ou OpenSearch: qual motor de busca self-hosted usar](https://youtu.be/VmHqlveKkVE)
+**StackWhiz** · 10 min · 🇺🇸 inglês · intermediário · 136 views
+
+Compara os três motores de busca auto-hospedados com seis critérios de sim ou não e termina com o Typesense na frente.
+
+**Por que assistir:** Ajuda a escolher a busca do próprio sistema com critérios objetivos e serve de base para falar do Typesense.
+
+Repositório relacionado: [typesense/typesense](https://github.com/typesense/typesense) · Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Agente de navegador com Stagehand para automatizar tarefas repetitivas na web](https://youtu.be/_Exaxtb34Uc)
+**Hitesh Choudhary** · 32 min · 🇺🇸 inglês · intermediário · 72 mil views
+
+Hitesh Choudhary constrói um agente que opera o navegador usando o Stagehand, da Browserbase, para assumir tarefas manuais e repetitivas na web.
+
+**Por que assistir:** Tutorial longo e prático de um projeto do radar, útil para entender como usar o Stagehand em um agente real.
+
+Repositório relacionado: [browserbase/stagehand](https://github.com/browserbase/stagehand) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Agente em C# com Agent Framework e Microsoft Foundry para gerar notas de episódio](https://youtu.be/hkdGH2gNrfs)
+**The Dev Talk Show** · 58 min · 🇺🇸 inglês · intermediário · 114 views
+
+Constrói um agente em C# que lê a transcrição de um programa gravado e escreve as notas do episódio, com descrição, capítulos, participantes e tags.
+
+**Por que assistir:** Exemplo .NET completo de um agente feito com Agent Framework aplicado a uma tarefa concreta.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [As 12 leis de engenheiros sênior para programar com IA](https://youtu.be/ij3yt5rBbyM)
+**Kantan Coding** · 23 min · 🇺🇸 inglês · avançado · 8 mil views
+
+Análise técnica de 12 regras que engenheiros sênior usam para colocar em produção código gerado por IA sem revisá-lo linha a linha.
+
+**Por que assistir:** Útil para quem quer um processo seguro para entregar código de agentes sem que a revisão manual vire o gargalo.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Design de sistemas no frontend em 7 lições, a partir de um app feito com Claude Code](https://youtu.be/AZbMCi57VBM)
+**Eric Tech** · 18/12/2026 · 🇺🇸 inglês · intermediário · 108 views
+
+Um app de notas criado com Claude Code é corrigido em sete lições: primeiro carregamento rápido, interações instantâneas, dados em um só lugar com respostas de IA via SSE, proteção de chaves, limites no código para os agentes e quando usar monorepo ou microfrontends.
+
+**Por que assistir:** Cada lição vira uma regra em um arquivo frontend-design.md que o agente passa a seguir, o que dá para aplicar direto no seu projeto.
+
+Área: [Frontend](areas/frontend.md)
+
+---
+
+### [Apps .NET inteligentes: de recursos de IA a sistemas com agentes](https://youtu.be/F8kaY_y5oqs)
+**dotnet** · 17/12/2026 · 🇺🇸 inglês · intermediário · 4 mil views
+
+Sessão do Visual Studio Live! em que Jon Galloway mostra como colocar IA dentro de aplicações .NET com Microsoft.Extensions.AI, busca vetorial, RAG e agentes, expondo ferramentas via MCP.
+
+**Por que assistir:** Visão prática, com demos, das peças que um desenvolvedor .NET precisa para levar IA, RAG e MCP para dentro da própria aplicação.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
 
 ### [REA na prática: engenharia reversa de um app com IA e Ghidra](https://youtu.be/6EtIUNOgpUM)
 **CodexSecura** · 9 min · 🇺🇸 inglês · intermediário · 1 mil views
@@ -237,116 +347,6 @@ Matheus Battisti cria do zero o Racha, um app para dividir as contas de uma viag
 **Por que assistir:** Traz, em português, um método simples para verificar o que o agente entrega em vez de confiar quando ele diz que terminou.
 
 Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Agentes em paralelo com worktrees: quando a máquina vira o gargalo](https://youtu.be/GyWXLrRptDY)
-**Pedro Nauck** · 17 min · 🇧🇷 português · intermediário · 2 mil views
-
-Pedro Nauck mostra como trabalha com várias specs em paralelo, cada agente na sua própria worktree, e como isso passou a esgotar até um Mac de 128 GB.
-
-**Por que assistir:** Mostra em português um fluxo real de agentes em paralelo e o custo de máquina que ele traz.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Quatro skills de design do Claude no mesmo site: o que cada uma fez](https://youtu.be/OPQu-e30Od4)
-**THE AI WAY** · 6 min · 🇺🇸 inglês · iniciante · 3 mil views
-
-O vídeo dá o mesmo briefing de landing page a quatro skills de design do Claude e compara o resultado que cada uma entregou.
-
-**Por que assistir:** Comparação lado a lado que ajuda a escolher uma skill para melhorar o visual de interfaces feitas com agentes.
-
-Área: [Design e UI/UX](areas/design-e-ui-ux.md)
-
----
-
-### [Além do revisor de IA: lentes, verificadores e loops de feedback para agentes](https://youtu.be/ULZY5IooSOg)
-**AI Native Dev** · 43 min · 🇺🇸 inglês · avançado · 265 views
-
-Amy Heineike explica por que a revisão de código com IA pega um bug só uma vez e como loops de feedback, com lentes e verificadores, fazem os agentes de código pararem de escrever o mesmo erro.
-
-**Por que assistir:** Leva a revisão de código com IA de um filtro no fim do processo para um mecanismo que melhora o que o agente escreve.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Fiz mais de 10 apps com IA em 30 dias: o que deu errado](https://youtu.be/lzTU0cv9Dek)
-**Diolinux** · 31 min · 🇧🇷 português · iniciante · 19 mil views
-
-O Diolinux conta como foi criar mais de dez apps com IA em um mês e por que a maioria ficou ruim. No caminho cita as skills de engenharia de software do Matt Pocock e a configuração de tmux que usou.
-
-**Por que assistir:** Relato em português que ajuda a calibrar o que esperar ao construir apps inteiros com agentes.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Hill climbing com o Claude Code: melhorando um app de IA com evals](https://youtu.be/rjI-Xieb9v8)
-**Claude** · 6 min · 🇺🇸 inglês · intermediário · 156 mil views
-
-Vídeo oficial do Claude que explica o que é um eval, um teste que dá nota ao app de IA, e como usar o Claude Code num loop de hill climbing que sobe essa nota uma mudança por vez.
-
-**Por que assistir:** Mostra em poucos minutos um método repetível para melhorar um app com LLM guiado por testes, e não por impressão.
-
-Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code) · Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Arquitetando com IA: um jornal para Kindle feito em Go](https://youtu.be/xTE8sTVBGi0)
-**Tiago** · 48 min · 🇺🇸 inglês · intermediário · 4 mil views
-
-Em cerca de 48 minutos, Tiago constrói em Go um projeto que monta um jornal para ler no Kindle e mostra como usa a IA para tomar as decisões de arquitetura ao longo do caminho.
-
-**Por que assistir:** Acompanha um projeto pequeno e real do começo ao fim, útil para ver onde a IA ajuda e onde o desenvolvedor decide.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [O bug report no GitHub que escondia uma mensagem para um agente de IA](https://youtu.be/xYiE5qLtfp0)
-**David Bombal** · 9 min · 🇺🇸 inglês · intermediário · 43 mil views
-
-David Bombal analisa um caso de prompt injection em que um bug report no GitHub trazia instruções escondidas para agentes de código, e discute quem está atacando agentes dessa forma.
-
-**Por que assistir:** Deixa concreto o risco de deixar um agente de código ler issues e conteúdo externo sem proteção.
-
-Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [Agentes do PostHog: de 6 mil PRs a features guiadas por dados do produto](https://youtu.be/bQp756z71R0)
-**AI Engineer** · 15/12/2026 · 🇺🇸 inglês · avançado · 7 mil views
-
-Alex Lebedev mostra os agentes do PostHog partindo de rastreamento de erros e session replay para relatórios priorizados, pull requests em sandbox e pedidos de feature, com demo ao vivo. Depois explica a engenharia por trás: scouts, memória persistente, benchmarks e verificações de acompanhamento.
-
-**Por que assistir:** Caso real de agentes que abrem PRs a partir de dados de produção, com o que foi preciso para manter a atenção humana só no que vale entregar.
-
-Repositório relacionado: [PostHog/posthog](https://github.com/PostHog/posthog) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Por que agentes quebram em produção, com o fundador do Inngest](https://youtu.be/doT2Ngir3KA)
-**Cole Medin** · 15/12/2026 · 🇺🇸 inglês · intermediário · 1 mil views
-
-Cole Medin conversa com Tony Holdstock-Brown, fundador do Inngest, sobre evals como testes unitários de agentes e sobre medir o resultado real em produção (o PR foi aceito, o ticket foi resolvido). Falam de quando a execução durável é necessária e de como orquestração e memória do agente se encaixam.
-
-**Por que assistir:** Ajuda a decidir quando um agente precisa de execução durável e como medir se ele funciona depois que vai para produção.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Passenger: a nova IDE .NET gratuita que substituiu as IDEs do Nick Chapsas](https://youtu.be/ntwZ5MrQ1RI)
-**Nick Chapsas** · 15/12/2026 · 🇺🇸 inglês · iniciante · 47 mil views
-
-Nick Chapsas apresenta o Passenger, uma IDE nova para .NET escrita em .NET, rápida e com código no GitHub, e mostra os recursos que o fizeram trocar de ferramenta.
-
-**Por que assistir:** Opção gratuita a conhecer para quem programa em C# e quer uma IDE mais leve.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
 
 ---
 

@@ -1,6 +1,15 @@
 # 🎬 Frontend
 
-10 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+11 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [Design de sistemas no frontend em 7 lições, a partir de um app feito com Claude Code](https://youtu.be/AZbMCi57VBM)
+**Eric Tech** · 18/12/2026 · 🇺🇸 inglês · intermediário · 108 views
+
+Um app de notas criado com Claude Code é corrigido em sete lições: primeiro carregamento rápido, interações instantâneas, dados em um só lugar com respostas de IA via SSE, proteção de chaves, limites no código para os agentes e quando usar monorepo ou microfrontends.
+
+**Por que assistir:** Cada lição vira uma regra em um arquivo frontend-design.md que o agente passa a seguir, o que dá para aplicar direto no seu projeto.
+
+---
 
 ### [Kotlin Multiplatform com agentes de IA: iOS e Android a partir de um só projeto](https://youtu.be/Bmap0uAksEg)
 **Shark Numbers** · 15 min · 🇺🇸 inglês · intermediário · 163 mil views

@@ -1,6 +1,17 @@
 # 🎬 Testes e QA
 
-24 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+25 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Agente em LangChain que testa um site com Playwright](https://youtu.be/7SAENCs2nq4)
+**The Testing Academy** · 12 min · 🇺🇸 inglês · intermediário · 2 mil views
+
+Constrói em Python um agente que recebe um teste escrito em linguagem natural e opera um Chromium real usando ferramentas do Playwright.
+
+**Por que assistir:** Exemplo direto de como transformar casos de teste em linguagem natural em execução automatizada no navegador.
+
+Repositório relacionado: [langchain-ai/langchain](https://github.com/langchain-ai/langchain)
+
+---
 
 ### [Playwright MCP ou agentes de teste com IA: o executor é só a mão](https://youtu.be/KnwaXXNhdo0)
 **Automation Testing with Joe Colantonio** · 35 min · 🇺🇸 inglês · intermediário · 275 views

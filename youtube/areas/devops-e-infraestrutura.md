@@ -1,6 +1,15 @@
 # 🎬 DevOps e infraestrutura
 
-14 vídeo(s) · atualizado em 18/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+15 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Execução durável para agentes do Microsoft Agent Framework no AKS](https://youtu.be/QqsvqfN2fYE)
+**Microsoft Reactor** · 48 min · 🇺🇸 inglês · avançado · 489 views
+
+Mostra como dar execução durável a agentes do Microsoft Agent Framework rodando no AKS, para que um agente longo e com estado não perca o progresso quando falha no meio de uma tarefa de várias etapas.
+
+**Por que assistir:** Aborda um problema concreto de agentes em produção: tarefas longas, caras e com estado que precisam sobreviver a falhas.
+
+---
 
 ### [Magnitude: agentes de IA com modelos locais, sem pagar por token](https://youtu.be/Whi51Vg85LY)
 **Vultr Developers and ByteGrad** · 12 min · 🇺🇸 inglês · intermediário · 2 mil views
