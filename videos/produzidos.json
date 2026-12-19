@@ -429,7 +429,7 @@
   "short_agendado_para": "2026-12-11T18:00:00-03:00",
   "views": 12,
   "curtidas": 0,
-  "stats_em": "2026-12-18",
+  "stats_em": "2026-12-19",
   "short_views": 41,
   "short_curtidas": 0
  },
@@ -459,10 +459,10 @@
   "short_youtube_id": "zQWOWe0o3ao",
   "short_youtube": "https://youtube.com/shorts/zQWOWe0o3ao",
   "short_agendado_para": "2026-12-12T18:00:00-03:00",
-  "views": 7,
+  "views": 8,
   "curtidas": 0,
-  "stats_em": "2026-12-18",
-  "short_views": 61,
+  "stats_em": "2026-12-19",
+  "short_views": 62,
   "short_curtidas": 0
  },
  "Significant-Gravitas/AutoGPT": {
@@ -493,7 +493,7 @@
   "short_agendado_para": "2026-12-13T18:00:00-03:00",
   "views": 4,
   "curtidas": 0,
-  "stats_em": "2026-12-18",
+  "stats_em": "2026-12-19",
   "short_views": 62,
   "short_curtidas": 1
  },
@@ -525,7 +525,7 @@
   "short_agendado_para": "2026-12-14T18:00:00-03:00",
   "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-18",
+  "stats_em": "2026-12-19",
   "short_views": 10,
   "short_curtidas": 0
  },
@@ -557,7 +557,7 @@
   "short_agendado_para": "2026-12-15T18:00:00-03:00",
   "views": 0,
   "curtidas": 0,
-  "stats_em": "2026-12-18",
+  "stats_em": "2026-12-19",
   "short_views": 47,
   "short_curtidas": 0
  },
@@ -587,9 +587,9 @@
   "short_youtube_id": "cXsC5hBEQJQ",
   "short_youtube": "https://youtube.com/shorts/cXsC5hBEQJQ",
   "short_agendado_para": "2026-12-16T18:00:00-03:00",
-  "views": 1,
+  "views": 5,
   "curtidas": 0,
-  "stats_em": "2026-12-18",
+  "stats_em": "2026-12-19",
   "short_views": 59,
   "short_curtidas": 0
  },
@@ -621,8 +621,8 @@
   "short_agendado_para": "2026-12-17T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-18",
-  "short_views": 16,
+  "stats_em": "2026-12-19",
+  "short_views": 25,
   "short_curtidas": 0
  },
  "nextlevelbuilder/ui-ux-pro-max-skill": {
@@ -651,15 +651,17 @@
   "short_youtube_id": "JF4rXTpUO1U",
   "short_youtube": "https://youtube.com/shorts/JF4rXTpUO1U",
   "short_agendado_para": "2026-12-18T18:00:00-03:00",
-  "views": 1,
+  "views": 6,
   "curtidas": 0,
-  "stats_em": "2026-12-18"
+  "stats_em": "2026-12-19",
+  "short_views": 20,
+  "short_curtidas": 0
  },
  "langgenius/dify": {
   "episodio": 23,
   "repo": "langgenius/dify",
   "arquivo": "videos/roteiros/023-dify.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-19",
   "titulo": "Crie um agente de IA ARRASTANDO blocos, sem programar: conheça o Dify",
   "abertura": "Um assistente que lê seus manuais, sem código?",
@@ -667,6 +669,19 @@
    "linha1": "Monte IA sem programar",
    "linha2": "Arrastando blocos no Dify"
   },
-  "short_titulo": "Seus manuais viram um ATENDENTE que responde perguntas, sem programar | Dify"
+  "short_titulo": "Seus manuais viram um ATENDENTE que responde perguntas, sem programar | Dify #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-023",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/36",
+  "duracao": 282.8,
+  "renderizado_em": "2026-12-19",
+  "short_pronto": true,
+  "youtube_id": "QdkImxSZGP4",
+  "youtube": "https://youtu.be/QdkImxSZGP4",
+  "agendado_para": "2026-12-19T06:00:00-03:00",
+  "postado_em": "2026-12-19",
+  "capa_ok": true,
+  "short_youtube_id": "xHdBN_faHGI",
+  "short_youtube": "https://youtube.com/shorts/xHdBN_faHGI",
+  "short_agendado_para": "2026-12-19T18:00:00-03:00"
  }
 }
