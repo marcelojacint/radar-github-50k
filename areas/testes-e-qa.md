@@ -1,13 +1,13 @@
 # Testes e QA — IA aplicada (repositórios 20 mil+ estrelas)
 
-Atualizado em 18/12/2026 · 11 de relevância alta · 31 de relevância média · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 19/12/2026 · 11 de relevância alta · 32 de relevância média · [voltar ao catálogo](../CATALOGO.md)
 
 ## Relevância alta
 
 | Repositório | ⭐ | Categoria | Como usar nesta área |
 |---|---|---|---|
-| [obra/superpowers](https://github.com/obra/superpowers) | 340 mil | Skills e configurações para agentes | Forçar o agente a escrever testes antes do código (TDD) |
-| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 123,8 mil | MCP, ferramentas e integrações | Criar testes exploratórios em que o agente percorre a aplicação |
+| [obra/superpowers](https://github.com/obra/superpowers) | 340,6 mil | Skills e configurações para agentes | Forçar o agente a escrever testes antes do código (TDD) |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 123,9 mil | MCP, ferramentas e integrações | Criar testes exploratórios em que o agente percorre a aplicação |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,9 mil | MCP, ferramentas e integrações | Verificar no navegador se a tela funciona depois da mudança |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 56,5 mil | MCP, ferramentas e integrações | Deixar o agente navegar e validar fluxos da aplicação |
 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 41,2 mil | MCP, ferramentas e integrações | Pedir ao agente que execute e verifique fluxos de ponta a ponta no navegador |
@@ -22,29 +22,29 @@ Atualizado em 18/12/2026 · 11 de relevância alta · 31 de relevância média �
 
 | Repositório | ⭐ | Categoria | Como usar nesta área |
 |---|---|---|---|
-| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 176,7 mil | Skills e configurações para agentes | Ter um agente revisor/testador dedicado para cada entrega |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 159,6 mil | Agentes de código | Gerar e rodar testes automatizados e corrigir os que falham |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 144,7 mil | Skills e configurações para agentes | Adicionar uma etapa automática de QA antes do release |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 88,7 mil | Segurança com IA | Gerar relatório de achados verificados para correção |
-| [usestrix/strix](https://github.com/usestrix/strix) | 80,9 mil | Segurança com IA | Incluir verificação de segurança no ciclo de testes |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59,6 mil | Agentes de código | Reduzir bugs que chegam ao QA |
+| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 176,9 mil | Skills e configurações para agentes | Ter um agente revisor/testador dedicado para cada entrega |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | 159,7 mil | Agentes de código | Gerar e rodar testes automatizados e corrigir os que falham |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | 144,9 mil | Skills e configurações para agentes | Adicionar uma etapa automática de QA antes do release |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 88,9 mil | Segurança com IA | Gerar relatório de achados verificados para correção |
+| [usestrix/strix](https://github.com/usestrix/strix) | 81,1 mil | Segurança com IA | Incluir verificação de segurança no ciclo de testes |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59,7 mil | Agentes de código | Reduzir bugs que chegam ao QA |
 | [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | 57 mil | Skills e configurações para agentes | Incluir o papel de QA no fluxo dos agentes |
-| [GokuMohandas/Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) | 50,4 mil | Aprendizado de IA | Testar dados e modelos de ML |
-| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 50,1 mil | Conhecimento do código e diagramas | Selecionar só os testes afetados por uma alteração |
+| [GokuMohandas/Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) | 50,5 mil | Aprendizado de IA | Testar dados e modelos de ML |
+| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 50,2 mil | Conhecimento do código e diagramas | Selecionar só os testes afetados por uma alteração |
 | [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 47,5 mil | Segurança com IA | Rodar a auditoria como etapa de verificação antes de liberar uma nova versão de um agente |
 | [wshobson/agents](https://github.com/wshobson/agents) | 43,9 mil | Skills e configurações para agentes | Acionar os agentes de testes para gerar e revisar testes automatizados |
 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | 43,5 mil | MCP, ferramentas e integrações | Rodar automações de navegador com Playwright ou Puppeteer usando menos recursos |
 | [PostHog/posthog](https://github.com/PostHog/posthog) | 41,6 mil | Plataformas de IA e automação | Liberar funcionalidades com feature flags e medir o efeito com experimentos A/B |
 | [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,6 mil | Frameworks de agentes e orquestração | Definir métricas e conjuntos de avaliação para otimizar e comparar versões do pipeline |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 39,3 mil | Segurança com IA | Revisar a própria aplicação contra classes de vulnerabilidade comuns antes do lançamento |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 39,6 mil | Segurança com IA | Revisar a própria aplicação contra classes de vulnerabilidade comuns antes do lançamento |
 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 36,5 mil | Segurança com IA | Incluir varreduras ofensivas automatizadas nos ambientes de homologação |
-| [trycua/cua](https://github.com/trycua/cua) | 36,3 mil | Frameworks de agentes e orquestração | Automatizar testes ponta a ponta de apps desktop com agentes rodando em sandbox |
+| [trycua/cua](https://github.com/trycua/cua) | 36,4 mil | Frameworks de agentes e orquestração | Automatizar testes ponta a ponta de apps desktop com agentes rodando em sandbox |
 | [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | 36 mil | Agentes de código | Usar a revisão cruzada entre modelos para pegar bugs antes do PR |
 | [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 31,5 mil | Agentes de código | Pedir ao agente para escrever e rodar testes do projeto |
 | [mastra-ai/mastra](https://github.com/mastra-ai/mastra) | 30,3 mil | Frameworks de agentes e orquestração | Avaliar a qualidade das respostas dos agentes com as evals embutidas |
 | [alibaba/page-agent](https://github.com/alibaba/page-agent) | 29,8 mil | Design e interfaces com IA | Experimentar fluxos de interface descritos em linguagem natural |
 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | 29,3 mil | Treino e frameworks de ML | Avaliar respostas de LLMs e agentes com métricas e juízes automatizados |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 29,2 mil | MCP, ferramentas e integrações | Automatizar testes de apps desktop conduzidos por agentes |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 29,3 mil | MCP, ferramentas e integrações | Automatizar testes de apps desktop conduzidos por agentes |
 | [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) | 29,1 mil | MCP, ferramentas e integrações | Testar servidores MCP com o cliente em memória |
 | [HumanSignal/label-studio](https://github.com/HumanSignal/label-studio) | 28,9 mil | Treino e frameworks de ML | Criar conjuntos de referência rotulados por humanos para avaliar modelos |
 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 27,4 mil | Skills e configurações para agentes | Usar subagentes especializados em testes e QA |
@@ -53,3 +53,4 @@ Atualizado em 18/12/2026 · 11 de relevância alta · 31 de relevância média �
 | [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) | 23,7 mil | Plataformas de IA e automação | Executar fluxos de navegação descritos em linguagem natural para validar jornadas |
 | [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 21,8 mil | Frameworks de agentes e orquestração | Testar agentes com modelos simulados e avaliações automatizadas |
 | [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21 mil | Agentes de código | Usar o agente para reproduzir bugs relatados e propor correções validadas por testes |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 20,2 mil | Segurança com IA | Incluir uma rodada de teste de invasão automatizado na validação de segurança antes de grandes lançamentos. |

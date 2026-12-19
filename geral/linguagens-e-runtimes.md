@@ -1,6 +1,6 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 18/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 19/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
@@ -8,17 +8,17 @@ Atualizado em 18/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [rust-lang/rust](https://github.com/rust-lang/rust) | 121,7 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,1 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
 | [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
-| [python/cpython](https://github.com/python/cpython) | 76,8 mil | Python | A linguagem de programação Python (CPython). |
+| [python/cpython](https://github.com/python/cpython) | 76,9 mil | Python | A linguagem de programação Python (CPython). |
 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,7 mil | Swift | A linguagem de programação Swift. |
 | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 67,2 mil | Python | Coleção de acessos a modelos de linguagem sem custo, por meio de provedores de terceiros. |
 | [FuelLabs/sway](https://github.com/FuelLabs/sway) | 61,3 mil | Rust | Linguagem para escrever contratos inteligentes confiáveis e eficientes. |
-| [typst/typst](https://github.com/typst/typst) | 57,9 mil | Rust | Typst: sistema de composição de documentos baseado em marcação, poderoso e fácil de aprender. |
+| [typst/typst](https://github.com/typst/typst) | 58 mil | Rust | Typst: sistema de composição de documentos baseado em marcação, poderoso e fácil de aprender. |
 | [JetBrains/kotlin](https://github.com/JetBrains/kotlin) | 53,8 mil | Kotlin | A linguagem de programação Kotlin. |
 | [charlax/professional-programming](https://github.com/charlax/professional-programming) | 51,7 mil | Python | Coleção de recursos de aprendizado para engenheiros de software curiosos. |
 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49,3 mil | Julia | A linguagem de programação Julia, voltada a computação numérica de alto desempenho. |
 | [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava) | 48,1 mil | Java | Extensões reativas para a JVM: biblioteca para programas assíncronos baseados em eventos com sequências observáveis. |
 | [ziglang/zig](https://github.com/ziglang/zig) | 43,5 mil | Zig | A linguagem Zig; o repositório principal migrou para o Codeberg. |
-| [php/php-src](https://github.com/php/php-src) | 41,9 mil | C | O interpretador da linguagem PHP. |
+| [php/php-src](https://github.com/php/php-src) | 42 mil | C | O interpretador da linguagem PHP. |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | 41,9 mil | LLVM | Coleção de tecnologias modulares de compiladores e toolchain (LLVM). |
 | [vlang/v](https://github.com/vlang/v) | 38,3 mil | V | Linguagem compilada simples, rápida e segura para software de fácil manutenção. |
 | [raysan5/raylib](https://github.com/raysan5/raylib) | 36 mil | C | Biblioteca simples e fácil para programar videogames em C. |
@@ -58,5 +58,5 @@ Atualizado em 18/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [python/mypy](https://github.com/python/mypy) | 20,8 mil | Python | mypy: verificador de tipos estáticos opcional para Python. |
 | [toml-lang/toml](https://github.com/toml-lang/toml) | 20,7 mil |  | TOML: linguagem de configuração mínima e óbvia. |
 | [crystal-lang/crystal](https://github.com/crystal-lang/crystal) | 20,5 mil | Crystal | Crystal: linguagem de programação com sintaxe inspirada no Ruby e compilação nativa. |
-| [petkaantonov/bluebird](https://github.com/petkaantonov/bluebird) | 20,5 mil | JavaScript | Bluebird: biblioteca completa de promises com alto desempenho. ⚠️ |
+| [petkaantonov/bluebird](https://github.com/petkaantonov/bluebird) | 20,4 mil | JavaScript | Bluebird: biblioteca completa de promises com alto desempenho. ⚠️ |
 | [wenyan-lang/wenyan](https://github.com/wenyan-lang/wenyan) | 20,3 mil | TypeScript | Wenyan: linguagem de programação em chinês clássico. ⚠️ |

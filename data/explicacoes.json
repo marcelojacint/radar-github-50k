@@ -7218,6 +7218,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1413906275": {
+  "categoria": "Outros",
+  "categoria_geral": "Apps prontos e self-hosted",
+  "foco": false,
+  "gerado_em": "2026-12-19",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Cliente multiplataforma que agrega conteúdo adulto (imagens, vídeos, áudios, romances e jogos), com busca unificada, downloads offline e controles de privacidade.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "1415551131": {
   "categoria": "Outros",
   "categoria_geral": "Sistemas operacionais e infraestrutura",
@@ -7271,6 +7283,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Guzzle: cliente HTTP extensível para PHP.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "1421822085": {
+  "categoria": "Modelos, inferência e gateways",
+  "categoria_geral": "Outros",
+  "foco": false,
+  "gerado_em": "2026-12-19",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Versão mantida pela comunidade do dsh-purge, plugin para o DeepSeek Harness com diagnóstico, gerenciamento de prompts e backup com rollback, voltado a jailbreak e injeção de prompt.",
   "segmentos": [],
   "traduzido": true
  },
@@ -29152,6 +29176,28 @@
     "como_usar": "Usar como motor de recuperação de um assistente sobre documentos técnicos",
     "relevancia": "média",
     "segmento": "Backend e APIs"
+   }
+  ],
+  "versao": 2
+ },
+ "997390194": {
+  "categoria": "Segurança com IA",
+  "foco": true,
+  "gerado_em": "2026-12-19",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Ferramenta ofensiva: use só em sistemas próprios ou com autorização expressa e rode em ambiente isolado.",
+  "por_que_importa": "Automatiza exercícios de red team e testes de invasão autorizados, ajudando a achar falhas exploráveis antes de atacantes reais; vale para equipes que querem simular ataques com frequência sem depender só de pentest manual.",
+  "resumo": "Agente autônomo de hacking para red team, construído com LangChain e LangGraph, que usa LLMs para planejar e executar as etapas de um teste de invasão.",
+  "segmentos": [
+   {
+    "como_usar": "Simular ataques de red team contra a própria infraestrutura e aplicações, com autorização, para priorizar correções.",
+    "relevancia": "alta",
+    "segmento": "Segurança e cibersegurança"
+   },
+   {
+    "como_usar": "Incluir uma rodada de teste de invasão automatizado na validação de segurança antes de grandes lançamentos.",
+    "relevancia": "média",
+    "segmento": "Testes e QA"
    }
   ],
   "versao": 2
