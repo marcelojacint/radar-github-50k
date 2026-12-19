@@ -654,5 +654,19 @@
   "views": 1,
   "curtidas": 0,
   "stats_em": "2026-12-18"
+ },
+ "langgenius/dify": {
+  "episodio": 23,
+  "repo": "langgenius/dify",
+  "arquivo": "videos/roteiros/023-dify.json",
+  "status": "roteiro",
+  "data": "2026-12-19",
+  "titulo": "Crie um agente de IA ARRASTANDO blocos, sem programar: conheça o Dify",
+  "abertura": "Um assistente que lê seus manuais, sem código?",
+  "capa": {
+   "linha1": "Monte IA sem programar",
+   "linha2": "Arrastando blocos no Dify"
+  },
+  "short_titulo": "Seus manuais viram um ATENDENTE que responde perguntas, sem programar | Dify"
  }
 }

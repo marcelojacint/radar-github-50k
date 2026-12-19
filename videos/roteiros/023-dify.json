@@ -1,0 +1,369 @@
+{
+ "repo": "langgenius/dify",
+ "titulo_youtube": "Crie um agente de IA ARRASTANDO blocos, sem programar: conheça o Dify",
+ "descricao_youtube": "Já pensou em ter um assistente que responde com base nos manuais da sua empresa, montado arrastando blocos numa tela? O Dify, com cerca de 163 mil estrelas no GitHub, é uma plataforma de código aberto para criar agentes de IA, chatbots com RAG e automações com IA, sem começar do zero. Neste vídeo você vê o que dá para montar, como começar com Docker e a regra da licença que vale conhecer antes de usar comercialmente.",
+ "tags": [
+  "Dify",
+  "agentes de IA",
+  "inteligência artificial",
+  "chatbot com IA",
+  "RAG",
+  "automação com IA",
+  "no-code",
+  "low-code",
+  "MCP",
+  "workflow",
+  "open source",
+  "Docker"
+ ],
+ "capa": {
+  "linha1": "Monte IA sem programar",
+  "linha2": "Arrastando blocos no Dify"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Um assistente que lê seus manuais, sem código?",
+   "subtitulo": "Dify: um editor visual para montar agentes, chatbots e automações com IA",
+   "falas": [
+    {
+     "texto": "Imagine um assistente que lê o manual da sua empresa e responde os clientes sozinho. Quanto código você acha que isso exige?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Com o Dify, dá para montar isso ligando blocos numa tela. É o número 23 entre os repositórios de IA mais estrelados do GitHub, com cerca de 163 mil estrelas.",
+     "falado": "Com o Dífai, dá para montar isso ligando blocos numa tela. É o número 23 entre os repositórios de IA mais estrelados do GitHub, com cerca de 163 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que ele faz, como começar e para quem vale a pena. E no final mostro uma regra da licença que muita gente só descobre depois.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Em uma frase",
+   "texto": "Uma bancada visual onde você liga modelos de IA, ferramentas e seus documentos, e publica tudo como site ou API.",
+   "falas": [
+    {
+     "texto": "O Dify é uma plataforma de código aberto para criar aplicativos com IA sem começar do zero.",
+     "falado": "O Dífai é uma plataforma de código aberto para criar aplicativos com IA sem começar do zero.",
+     "mostra": null
+    },
+    {
+     "texto": "É como montar com peças de Lego: cada bloco faz uma tarefa, como chamar a IA, buscar num documento ou enviar um resultado.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Modelo é o cérebro da IA, como o GPT ou o Claude. O Dify não traz um cérebro próprio: você escolhe qual ligar.",
+     "falado": "Modelo é o cérebro da IA, como o G P T ou o Cláude. O Dífai não traz um cérebro próprio: você escolhe qual ligar.",
+     "mostra": null
+    },
+    {
+     "texto": "No fim, o que você montou vira um site, um chat para a sua página ou uma API, que é uma porta para outros sistemas usarem.",
+     "falado": "No fim, o que você montou vira um site, um chat para a sua página ou uma A P I, que é uma porta para outros sistemas usarem.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que dá para montar",
+   "itens": [
+    "Automação: um chamado de suporte vira rascunho de resposta",
+    "Chatbot que responde com base nos seus manuais",
+    "Agente que usa ferramentas, servidores MCP e suas APIs",
+    "Conversa que lembra o que o cliente já falou"
+   ],
+   "falas": [
+    {
+     "texto": "Primeiro, automações: um chamado de suporte chega, a IA escreve um rascunho de resposta e alguém do time revisa antes de enviar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Segundo, um chatbot que responde usando seus manuais. Isso se chama RAG: a IA consulta seus arquivos antes de responder, como um atendente que confere o manual.",
+     "falado": "Segundo, um chatbot que responde usando seus manuais. Isso se chama Rág: a IA consulta seus arquivos antes de responder, como um atendente que confere o manual.",
+     "mostra": null
+    },
+    {
+     "texto": "Terceiro, agentes: uma IA que não só responde, mas age. Você pode ligar servidores MCP, que são como tomadas padrão para plugar ferramentas na IA.",
+     "falado": "Terceiro, agentes: uma IA que não só responde, mas age. Você pode ligar servidores M C P, que são como tomadas padrão para plugar ferramentas na IA.",
+     "mostra": null
+    },
+    {
+     "texto": "E quarto, conversas com memória: o cliente consulta um pedido e depois pergunta quando chega, sem repetir o número.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Para quem vale a pena",
+   "itens": [
+    "Dev que precisa pôr um chatbot com documentos no ar",
+    "Time que quer tirar tarefas repetidas da frente",
+    "Quem prefere hospedar tudo na própria estrutura",
+    "Quem quer comparar modelos antes de escolher um"
+   ],
+   "falas": [
+    {
+     "texto": "Ele faz sentido para quem programa e precisa pôr no ar um chatbot com documentos, sem montar tudo na mão.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Para times de suporte e operação que querem automatizar tarefas repetidas.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Para quem prefere hospedar no próprio servidor. Só lembre: se o modelo for de outra empresa, as perguntas ainda vão para ela.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E para quem quer testar o mesmo pedido em vários modelos.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Agora, se você só quer conversar com uma IA no dia a dia, o ChatGPT ou o Claude já resolvem. O Dify é para construir algo.",
+     "falado": "Agora, se você só quer conversar com uma IA no dia a dia, o Tchat G P T ou o Cláude já resolvem. O Dífai é para construir algo.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Na prática: no seu servidor",
+   "linhas": [
+    "# precisa: Docker, 2 núcleos de CPU e 4 GiB de RAM",
+    "$ cd docker",
+    "$ cp .env.example .env",
+    "$ openssl rand -hex 32",
+    "# cole em DIFY_AGENT_LOCAL_SANDBOX_AUTH_TOKEN no .env",
+    "$ docker compose up -d",
+    "# abra http://localhost/install no navegador"
+   ],
+   "falas": [
+    {
+     "texto": "Para rodar no seu servidor, você precisa do Docker, um programa que empacota sistemas inteiros, e de pelo menos 2 núcleos e 4 gigas de memória.",
+     "falado": "Para rodar no seu servidor, você precisa do Dóquer, um programa que empacota sistemas inteiros, e de pelo menos 2 núcleos e 4 gigas de memória.",
+     "mostra": 0
+    },
+    {
+     "texto": "Dentro do projeto, você entra na pasta docker e copia o arquivo de configuração de exemplo.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Depois gera uma senha aleatória com esse comando e cola no campo indicado. É a chave da área isolada onde os agentes rodam comandos.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "Um comando liga todos os serviços.",
+     "falado": "",
+     "mostra": 5
+    },
+    {
+     "texto": "Aí é só abrir esse endereço no navegador. Sem servidor? Dá para testar no Dify Cloud, sem instalar nada.",
+     "falado": "Aí é só abrir esse endereço no navegador. Sem servidor? Dá para testar no Dífai Cláud, sem instalar nada.",
+     "mostra": 6
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "A regra da licença",
+   "texto": "Uso comercial pode. Mas rodar o Dify com vários espaços de trabalho exige autorização por escrito.",
+   "falas": [
+    {
+     "texto": "Agora, a promessa do começo: a licença do Dify é baseada na Apache 2.0, mas tem condições extras.",
+     "falado": "Agora, a promessa do começo: a licença do Dífai é baseada na Apáche 2.0, mas tem condições extras.",
+     "mostra": null
+    },
+    {
+     "texto": "A principal: sem autorização por escrito, você não pode operar um ambiente com vários inquilinos. E cada espaço de trabalho conta como um inquilino.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Ou seja, montar uma plataforma com um espaço para cada cliente exige licença comercial.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E se você usa a interface do Dify, não pode remover nem trocar a logo e os créditos dela.",
+     "falado": "E se você usa a interface do Dífai, não pode remover nem trocar a logo e os créditos dela.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Outros cuidados",
+   "itens": [
+    "O modelo de IA é cobrado à parte",
+    "Servidor próprio pede atualização e backup",
+    "Login único e controle de acesso: versão paga"
+   ],
+   "falas": [
+    {
+     "texto": "Hospedar o Dify é gratuito, mas o modelo não. Se você usa GPT ou Claude, paga o uso para a empresa do modelo. A versão na nuvem tem planos próprios.",
+     "falado": "Hospedar o Dífai é gratuito, mas o modelo não. Se você usa G P T ou Cláude, paga o uso para a empresa do modelo. A versão na nuvem tem planos próprios.",
+     "mostra": null
+    },
+    {
+     "texto": "Servidor próprio também quer dizer cuidar de atualizações, backup e segurança.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Login único, o tal SSO, controle de acesso e suporte dedicado ficam no Dify Enterprise, que é pago.",
+     "falado": "Login único, o tal S S O, controle de acesso e suporte dedicado ficam no Dífai Enterpraise, que é pago.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha técnica",
+   "falas": [
+    {
+     "texto": "Os números: cerca de 163 mil estrelas e quase 26 mil forks, que são cópias do projeto.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O projeto existe desde abril de 2023, é escrito principalmente em Python e recebeu atualização ontem: está bem vivo.",
+     "falado": "O projeto existe desde abril de 2023, é escrito principalmente em Páiton e recebeu atualização ontem: está bem vivo.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Editor visual para montar apps com IA",
+    "Automações, chatbots com documentos e agentes",
+    "Na nuvem ou no seu servidor com Docker",
+    "Licença com regras extras e modelo pago à parte"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Dify é um editor visual para montar aplicativos com IA ligando blocos.",
+     "falado": "Resumindo: o Dífai é um editor visual para montar aplicativos com IA ligando blocos.",
+     "mostra": 0
+    },
+    {
+     "texto": "Serve para automações, chatbots com seus documentos e agentes com ferramentas.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Roda na nuvem ou no seu servidor. Mas leia a licença e lembre que o modelo é pago à parte.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E você: que tarefa repetida do seu trabalho entregaria para um fluxo como esse? Me conta nos comentários.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã tem o CC Switch, um aplicativo para gerenciar o Claude Code, o Codex e outras IAs de programação num lugar só. Se você usa mais de uma, não perde. Até amanhã!",
+     "falado": "Amanhã tem o Cê Cê Suítch, um aplicativo para gerenciar o Cláude Côude, o Códex e outras IAs de programação num lugar só. Se você usa mais de uma, não perde. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Seus manuais viram um ATENDENTE que responde perguntas, sem programar | Dify",
+  "gancho": "Seu manual pode virar um atendente",
+  "itens": [
+   "Importa arquivos ou páginas da web",
+   "A IA consulta antes de responder",
+   "Vira um chat no seu site ou API"
+  ],
+  "falas": [
+   {
+    "texto": "E se o manual da sua empresa respondesse os clientes sozinho?",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "No Dify, você importa arquivos ou páginas da web e escolhe como eles são divididos e organizados.",
+    "falado": "No Dífai, você importa arquivos ou páginas da web e escolhe como eles são divididos e organizados.",
+    "mostra": null
+   },
+   {
+    "texto": "Quando alguém pergunta, a IA busca os trechos certos nos seus documentos antes de responder. E você pode testar quais trechos a busca encontra.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Depois, publica como um chat no seu site ou como uma API, montando tudo com blocos visuais.",
+    "falado": "Depois, publica como um chat no seu site ou como uma A P I, montando tudo com blocos visuais.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com a regra da licença que pouca gente lê, está no canal. Segue o canal, porque todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 23,
+ "rank": 23,
+ "total_fila": 390,
+ "dados": {
+  "nome": "langgenius/dify",
+  "descricao": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+  "estrelas": 163264,
+  "forks": 25882,
+  "linguagem": "Python",
+  "licenca": "outra",
+  "topicos": [
+   "agent",
+   "agentic-ai",
+   "agentic-framework",
+   "agentic-workflow",
+   "ai",
+   "automation",
+   "claude",
+   "deepseek",
+   "genai",
+   "gpt",
+   "llm",
+   "low-code",
+   "mcp",
+   "nextjs",
+   "no-code",
+   "openai",
+   "python",
+   "skills",
+   "workflow"
+  ],
+  "homepage": "https://dify.ai",
+  "criado_em": "2023-04-12",
+  "ultimo_push": "2026-12-18",
+  "url": "https://github.com/langgenius/dify"
+ },
+ "proximo": "farion1231/cc-switch",
+ "gerado_em": "2026-12-19",
+ "palavras": 726
+}
