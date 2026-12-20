@@ -7600,6 +7600,18 @@
   ],
   "versao": 2
  },
+ "1450525814": {
+  "categoria": "Outros",
+  "categoria_geral": "Mobile e Desktop",
+  "foco": false,
+  "gerado_em": "2026-12-20",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Arke: explorador de arquivos rápido para Windows, feito em Rust com a biblioteca de interface GPUI.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "1451352": {
   "categoria": "Outros",
   "categoria_geral": "Ferramentas de desenvolvimento",
@@ -7941,6 +7953,33 @@
   "resumo": "50 implementações essenciais de estruturas de dados e algoritmos.",
   "segmentos": [],
   "traduzido": true
+ },
+ "1500835946": {
+  "categoria": "Outros",
+  "foco": true,
+  "gerado_em": "2026-12-20",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Prévia de pesquisa criada em dez/2026, com crescimento de estrelas fora do comum; sem manutenção, não aceita contribuições, não passou por auditoria de segurança e não é indicada para produção nem para verificar código não confiável. Compilar do zero exige máquina robusta (Linux x86-64).",
+  "por_que_importa": "Aponta um caminho para confiar em código escrito por IA sem depender só de revisão e testes: o agente escreve o programa e a prova, e o compilador verifica. Hoje serve para estudar e experimentar verificação formal com agentes, não para produção.",
+  "resumo": "Rattle: linguagem experimental da Anthropic, com sintaxe parecida com Rust, em que os contratos das funções (pré e pós-condições) são provados formalmente até o código de máquina x86 gerado; vem com o assistente de provas AnTT e duas Agent Skills para que modelos de código escrevam programas e provas.",
+  "segmentos": [
+   {
+    "como_usar": "Experimentar em módulos críticos e pequenos a troca de parte dos testes por contratos provados, deixando o agente escrever código e prova com as skills incluídas.",
+    "relevancia": "média",
+    "segmento": "Testes e QA"
+   },
+   {
+    "como_usar": "Avaliar em laboratório como um agente de código lida com especificações formais antes de adotar verificação em projetos reais.",
+    "relevancia": "média",
+    "segmento": "Engenharia e produtividade"
+   },
+   {
+    "como_usar": "Estudar como provas de segurança de memória e de contratos podem reduzir classes inteiras de falhas em código de baixo nível gerado por IA.",
+    "relevancia": "média",
+    "segmento": "Segurança e cibersegurança"
+   }
+  ],
+  "versao": 2
  },
  "15019962": {
   "categoria": "Mobile e Desktop",

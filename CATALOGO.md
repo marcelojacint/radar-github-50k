@@ -1,6 +1,6 @@
 # Radar de IA para entregar software — repositórios com 20 mil+ estrelas
 
-Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ estrelas) · com explicação completa: 391/391
+Atualizado em 20/12/2026 · **392** repositórios no foco (de 2335 com 20 mil+ estrelas) · com explicação completa: 392/392
 
 **Foco:** IA para construir e entregar software melhor: agentes, skills, agentes de código, MCP, LLMs, RAG e ferramentas de IA para arquitetura, engenharia, design, frontend, backend, banco de dados, segurança, testes e DevOps.
 
@@ -22,23 +22,23 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - [Segurança com IA](#segurança-com-ia) (15)
 - [Gestão de agentes e produtividade](#gestão-de-agentes-e-produtividade) (19)
 - [Aprendizado de IA](#aprendizado-de-ia) (38)
-- [Outros](#outros) (1)
+- [Outros](#outros) (2)
 
 ## Agentes de código
 
-**[anomalyco/opencode](https://github.com/anomalyco/opencode)** · ⭐ 234,3 mil · Rust · MIT
+**[anomalyco/opencode](https://github.com/anomalyco/opencode)** · ⭐ 234,6 mil · Rust · MIT
 
 - **O que é:** Agente de programação open source.
 - **Por que importa:** Agente de código open source que funciona com vários provedores de modelo; evita ficar preso a um fornecedor.
 - **Áreas:** **Engenharia e produtividade** (alta) — Usar o mesmo fluxo de agente de código trocando entre modelos pagos e locais
 
-**[anthropics/claude-code](https://github.com/anthropics/claude-code)** · ⭐ 159,7 mil · TypeScript
+**[anthropics/claude-code](https://github.com/anthropics/claude-code)** · ⭐ 159,8 mil · TypeScript
 
 - **O que é:** Claude Code: ferramenta de programação com agente que roda no terminal, entende seu código e executa tarefas, explica código e cuida do Git em linguagem natural.
 - **Por que importa:** Agente de código no terminal que lê o projeto inteiro, edita arquivos, roda testes e cuida do Git; acelera features, refatorações e correções com supervisão humana.
 - **Áreas:** **Engenharia e produtividade** (alta) — Implementar features e refatorações em vários arquivos de uma vez, com plano e revisão; **Backend e APIs** (alta) — Criar endpoints, migrations e testes a partir de uma descrição da regra de negócio; **Testes e QA** (média) — Gerar e rodar testes automatizados e corrigir os que falham
 
-**[openai/codex](https://github.com/openai/codex)** · ⭐ 139,1 mil · Rust · Apache-2.0
+**[openai/codex](https://github.com/openai/codex)** · ⭐ 139,3 mil · Rust · Apache-2.0
 
 - **O que é:** Agente de programação leve que roda no terminal (OpenAI Codex).
 - **Por que importa:** Agente de código leve da OpenAI para o terminal; boa alternativa ou complemento ao Claude Code para tarefas de implementação e revisão.
@@ -56,7 +56,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Plataforma open source de desenvolvimento com agentes que executam tarefas completas em sandbox; referência para automatizar issues e PRs.
 - **Áreas:** **Engenharia e produtividade** (alta) — Atribuir issues simples a um agente que abre o PR em ambiente isolado; **DevOps e infraestrutura** (média) — Rodar agentes de manutenção em sandbox dentro da sua infraestrutura
 
-**[cline/cline](https://github.com/cline/cline)** · ⭐ 72,2 mil · TypeScript · Apache-2.0
+**[cline/cline](https://github.com/cline/cline)** · ⭐ 72,3 mil · TypeScript · Apache-2.0
 
 - **O que é:** Agente de código autônomo, disponível como SDK, extensão de IDE ou CLI.
 - **Por que importa:** Agente autônomo dentro do VS Code (também SDK e CLI) que planeja, edita e executa comandos com aprovação passo a passo.
@@ -86,7 +86,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Programação em par com IA no terminal, integrada ao Git (cada mudança vira commit); muito bom para mudanças incrementais e rastreáveis.
 - **Áreas:** **Engenharia e produtividade** (alta) — Fazer mudanças pequenas e rastreáveis com commits automáticos por alteração
 
-**[can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)** · ⭐ 41,4 mil · TypeScript · MIT
+**[can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)** · ⭐ 41,5 mil · TypeScript · MIT
 
 - **O que é:** Agente de código de terminal com recursos de IDE integrados, vários provedores de modelos e MCP, da Stencil Labs.
 - **Por que importa:** Opção aberta e multiprovedor para quem quer um agente de terminal com mais contexto da IDE ao editar código.
@@ -153,7 +153,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Engenharia e produtividade** (alta) — Usar o modo agente para editar vários arquivos, refatorar e gerar código a partir de instruções, revisando as mudanças antes de aceitar; **Frontend** (média) — Pedir componentes e ajustes de interface no próprio editor, aproveitando as extensões do VS Code que o time já usa; **Segurança e cibersegurança** (média) — Rodar o assistente com modelos locais quando o código não pode sair da máquina ou da rede da empresa
 - ⚠️ A equipe chegou a anunciar pausa no desenvolvimento do IDE em 2025; confira a atividade recente e as releases antes de adotar como editor principal.
 
-**[Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode)** · ⭐ 28,3 mil · TypeScript · MIT
+**[Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode)** · ⭐ 28,4 mil · TypeScript · MIT
 
 - **O que é:** Plataforma de engenharia com agentes: agente de código open source para VS Code, JetBrains e CLI, com acesso a centenas de modelos.
 - **Por que importa:** Alternativa open source ao Cursor e ao Copilot dentro da IDE, com modos (arquiteto, código, depuração) e liberdade para escolher o modelo.
@@ -173,7 +173,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Engenharia e produtividade** (média) — Testar em tarefas longas de programação e comparar com o agente de código atual do time
 - ⚠️ Projeto recente (mai/2026) com licença não padrão; confira os termos.
 
-**[1jehuang/jcode](https://github.com/1jehuang/jcode)** · ⭐ 22,7 mil · Rust · MIT
+**[1jehuang/jcode](https://github.com/1jehuang/jcode)** · ⭐ 22,8 mil · Rust · MIT
 
 - **O que é:** Jcode: harness de agente de código de alto desempenho escrito em Rust, feito para fluxos pesados com vários agentes.
 - **Por que importa:** Alternativa leve e rápida para rodar vários agentes de código em paralelo, com suporte a MCP.
@@ -197,80 +197,80 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## Skills e configurações para agentes
 
-**[mattpocock/skills](https://github.com/mattpocock/skills)** · ⭐ 352,4 mil · Shell · MIT
+**[mattpocock/skills](https://github.com/mattpocock/skills)** · ⭐ 353,3 mil · Shell · MIT
 
 - **O que é:** Coleção de skills para agentes de IA voltadas a engenheiros, tiradas do diretório .agents do autor.
 - **Por que importa:** Skills práticas de um engenheiro experiente para agentes de código; bons exemplos de como ensinar o agente a seguir boas práticas.
 - **Áreas:** **Engenharia e produtividade** (alta) — Adotar skills prontas de engenharia e adaptá-las ao padrão do projeto; **Frontend** (média) — Melhorar o código TypeScript gerado pelo agente
 
-**[obra/superpowers](https://github.com/obra/superpowers)** · ⭐ 340,6 mil · Shell · MIT
+**[obra/superpowers](https://github.com/obra/superpowers)** · ⭐ 341 mil · Shell · MIT
 
 - **O que é:** Framework de skills para agentes de IA e metodologia de desenvolvimento de software.
 - **Por que importa:** Conjunto de skills e metodologia que faz o agente trabalhar com brainstorming, plano, TDD e revisão; melhora a qualidade das entregas com IA.
 - **Áreas:** **Engenharia e produtividade** (alta) — Dar ao agente um processo disciplinado: planejar, testar primeiro e revisar; **Testes e QA** (alta) — Forçar o agente a escrever testes antes do código (TDD)
 
-**[affaan-m/ECC](https://github.com/affaan-m/ECC)** · ⭐ 324,8 mil · JavaScript · MIT
+**[affaan-m/ECC](https://github.com/affaan-m/ECC)** · ⭐ 325,3 mil · JavaScript · MIT
 
 - **O que é:** Sistema para otimizar o desempenho de agentes de código (Claude Code, Codex, Cursor etc.) com skills, memória, segurança e desenvolvimento guiado por pesquisa.
 - **Por que importa:** Sistema completo de skills, memória, segurança e regras para agentes de código; acelera a configuração de um ambiente de agente robusto.
 - **Áreas:** **Engenharia e produtividade** (alta) — Montar rapidamente uma configuração madura de agente para o time; **Segurança e cibersegurança** (média) — Reaproveitar regras de segurança para limitar o que o agente pode fazer
 - ⚠️ Projeto recente e grande; adote por partes.
 
-**[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)** · ⭐ 242 mil
+**[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)** · ⭐ 242,1 mil
 
 - **O que é:** Arquivo CLAUDE.md único para melhorar o comportamento do Claude Code, baseado nas observações de Andrej Karpathy sobre erros comuns de LLMs ao programar.
 - **Por que importa:** Um único CLAUDE.md com regras contra os erros mais comuns de LLMs ao programar; ganho rápido de qualidade com custo zero.
 - **Áreas:** **Engenharia e produtividade** (alta) — Copiar e adaptar o CLAUDE.md para reduzir erros do agente no projeto
 
-**[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** · ⭐ 216,2 mil · JavaScript · MIT
+**[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** · ⭐ 216,9 mil · JavaScript · MIT
 
 - **O que é:** Faz o agente de IA pensar como o dev sênior mais preguiçoso da sala: o melhor código é o que você não escreveu.
 - **Por que importa:** Skill que empurra o agente a escrever menos código e preferir soluções simples; combate excesso de complexidade gerada por IA.
 - **Áreas:** **Engenharia e produtividade** (alta) — Evitar que o agente crie abstrações e código desnecessários; **Arquitetura de software** (média) — Manter a arquitetura enxuta em projetos feitos com IA
 
-**[anthropics/skills](https://github.com/anthropics/skills)** · ⭐ 209,6 mil · Python
+**[anthropics/skills](https://github.com/anthropics/skills)** · ⭐ 210 mil · Python
 
 - **O que é:** Repositório público de Agent Skills da Anthropic.
 - **Por que importa:** Repositório oficial de Agent Skills da Anthropic: exemplos e padrão de como empacotar instruções e scripts para agentes; base para criar as suas.
 - **Áreas:** **Engenharia e produtividade** (alta) — Usar como modelo para criar skills próprias do time (padrões de código, revisão, deploy); **Arquitetura de software** (média) — Documentar decisões e padrões de arquitetura como skills reutilizáveis pelo agente
 
-**[f/prompts.chat](https://github.com/f/prompts.chat)** · ⭐ 180,3 mil · MDX · outra
+**[f/prompts.chat](https://github.com/f/prompts.chat)** · ⭐ 180,4 mil · MDX · outra
 
 - **O que é:** Antigo Awesome ChatGPT Prompts: compartilhe, descubra e organize prompts da comunidade; pode ser auto-hospedado.
 - **Por que importa:** Coleção comunitária de prompts (antigo Awesome ChatGPT Prompts), auto-hospedável para o time.
 - **Áreas:** **Engenharia e produtividade** (média) — Montar uma biblioteca interna de prompts reutilizáveis
 
-**[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** · ⭐ 176,9 mil · Shell · MIT
+**[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** · ⭐ 177 mil · Shell · MIT
 
 - **O que é:** Agência de IA completa: agentes especializados (frontend, comunidade, revisão etc.) com personalidade, processos e entregas definidos.
 - **Por que importa:** Coleção de agentes especializados (frontend, backend, QA, produto etc.) com personalidade e processos definidos; pronto para montar um 'time' de IA.
 - **Áreas:** **Engenharia e produtividade** (média) — Usar papéis prontos (revisor, QA, arquiteto) como subagentes; **Testes e QA** (média) — Ter um agente revisor/testador dedicado para cada entrega
 
-**[github/spec-kit](https://github.com/github/spec-kit)** · ⭐ 156,2 mil · Python · MIT
+**[github/spec-kit](https://github.com/github/spec-kit)** · ⭐ 156,3 mil · Python · MIT
 
 - **O que é:** Kit para começar com desenvolvimento guiado por especificação (SDD) ou outro processo.
 - **Por que importa:** Kit do GitHub para desenvolvimento guiado por especificação: você escreve a spec, o agente planeja e implementa; reduz ambiguidade nas entregas com IA.
 - **Áreas:** **Arquitetura de software** (alta) — Transformar requisitos em especificação e plano técnico antes do código; **Engenharia e produtividade** (alta) — Padronizar como o time pede features aos agentes
 
-**[garrytan/gstack](https://github.com/garrytan/gstack)** · ⭐ 144,9 mil · TypeScript · MIT
+**[garrytan/gstack](https://github.com/garrytan/gstack)** · ⭐ 145,1 mil · TypeScript · MIT
 
 - **O que é:** Configuração do Claude Code usada por Garry Tan: 23 ferramentas que atuam como CEO, designer, gerente de engenharia, release, documentação e QA.
 - **Por que importa:** Configuração opinativa do Claude Code com ferramentas que fazem papel de designer, gerente de engenharia, QA e release; mostra como cobrir o ciclo todo com agentes.
 - **Áreas:** **Engenharia e produtividade** (média) — Inspirar um fluxo completo de entrega com papéis definidos para o agente; **Testes e QA** (média) — Adicionar uma etapa automática de QA antes do release
 
-**[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** · ⭐ 125,7 mil · JavaScript · MIT
+**[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** · ⭐ 125,8 mil · JavaScript · MIT
 
 - **O que é:** Skills de engenharia de nível produção para agentes de programação com IA.
 - **Por que importa:** Skills de engenharia em nível de produção para agentes de código (performance, acessibilidade, qualidade).
 - **Áreas:** **Engenharia e produtividade** (alta) — Aplicar boas práticas de produção no código gerado por agentes; **Frontend** (média) — Revisar performance e acessibilidade de páginas com ajuda do agente
 
-**[Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)** · ⭐ 77,4 mil · TypeScript · MIT
+**[Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)** · ⭐ 77,5 mil · TypeScript · MIT
 
 - **O que é:** Desenvolvimento guiado por especificação (SDD) para assistentes de código com IA.
 - **Por que importa:** Desenvolvimento guiado por especificação para assistentes de código; mantém specs e mudanças versionadas junto do código.
 - **Áreas:** **Arquitetura de software** (alta) — Registrar e evoluir especificações do sistema junto com o código; **Engenharia e produtividade** (média) — Revisar mudanças de comportamento antes de o agente implementar
 
-**[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** · ⭐ 73,9 mil · HTML · MIT
+**[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** · ⭐ 74,2 mil · HTML · MIT
 
 - **O que é:** Boas práticas para usar o Claude Code, do "vibe coding" à engenharia com agentes.
 - **Por que importa:** Boas práticas para sair do 'vibe coding' e usar o Claude Code de forma profissional e previsível.
@@ -283,32 +283,32 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Engenharia e produtividade** (média) — Ativar fluxos de orquestração prontos no agente de código
 - ⚠️ Projeto recente; teste antes de padronizar no time.
 
-**[ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)** · ⭐ 67,1 mil · Python · MIT
+**[ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)** · ⭐ 67,2 mil · Python · MIT
 
 - **O que é:** Skill que impede o agente de código de esconder a resposta: saídas diretas e fáceis de ler.
 - **Por que importa:** Skill que obriga o agente a responder de forma direta, com a resposta primeiro; reduz tempo de leitura e retrabalho.
 - **Áreas:** **Engenharia e produtividade** (média) — Deixar as respostas do agente mais objetivas no dia a dia
 
-**[emilkowalski/skills](https://github.com/emilkowalski/skills)** · ⭐ 66,7 mil · Markdown · MIT
+**[emilkowalski/skills](https://github.com/emilkowalski/skills)** · ⭐ 66,9 mil · Markdown · MIT
 
 - **O que é:** Skills para designers e engenheiros.
 - **Por que importa:** Skills para designers e engenheiros, de um autor conhecido por componentes de UI bem acabados; melhora a qualidade visual do que o agente gera.
 - **Áreas:** **Design e UI/UX** (alta) — Ensinar o agente a seguir detalhes de interação e acabamento visual; **Frontend** (alta) — Gerar componentes com animações e microinterações de qualidade
 
-**[bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)** · ⭐ 57 mil · Python · outra
+**[bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)** · ⭐ 57,1 mil · Python · outra
 
 - **O que é:** Método BMAD: desenvolvimento ágil guiado por agentes de IA.
 - **Por que importa:** Método ágil guiado por agentes de IA, com papéis (analista, PM, arquiteto, dev, QA) e artefatos definidos; estrutura projetos inteiros feitos com IA.
 - **Áreas:** **Arquitetura de software** (alta) — Gerar PRD e documento de arquitetura antes de o agente codar; **Engenharia e produtividade** (alta) — Organizar o desenvolvimento com IA em fases e papéis claros; **Testes e QA** (média) — Incluir o papel de QA no fluxo dos agentes
 
-**[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** · ⭐ 51,8 mil · Python · MIT
+**[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** · ⭐ 52,4 mil · Python · MIT
 
 - **O que é:** Mais de 3.000 skills reutilizáveis para agentes de IA, com catálogo local, CLI, MCP e plugins.
 - **Por que importa:** Milhares de skills reutilizáveis com catálogo local, CLI e MCP; útil para encontrar e instalar skills por tarefa.
 - **Áreas:** **Engenharia e produtividade** (média) — Buscar e instalar skills prontas por tipo de tarefa
 - ⚠️ Qualidade varia entre as skills; revise antes de usar.
 
-**[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** · ⭐ 50,2 mil · Python · Apache-2.0
+**[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** · ⭐ 50,3 mil · Python · Apache-2.0
 
 - **O que é:** Diretório oficial, mantido pela Anthropic, de plugins de alta qualidade para o Claude Code.
 - **Por que importa:** Fonte confiável de plugins (skills, comandos, agentes e MCP) para estender o Claude Code sem depender de repositórios de terceiros sem curadoria.
@@ -320,20 +320,20 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Reaproveita prompts testados pela comunidade para resumir, extrair e analisar conteúdo, e se encaixa bem em scripts e pipes do terminal.
 - **Áreas:** **Engenharia e produtividade** (média) — Encadear padrões prontos em scripts de terminal para resumir documentos, logs ou discussões técnicas
 
-**[vercel-labs/skills](https://github.com/vercel-labs/skills)** · ⭐ 44,2 mil · TypeScript · MIT
+**[vercel-labs/skills](https://github.com/vercel-labs/skills)** · ⭐ 44,3 mil · TypeScript · MIT
 
 - **O que é:** Ferramenta de linha de comando da Vercel (npx skills) para instalar e gerenciar skills abertas de agentes.
 - **Por que importa:** Simplifica adicionar e atualizar skills em vários agentes de código com um comando, em vez de copiar pastas manualmente.
 - **Áreas:** **Engenharia e produtividade** (alta) — Instalar e atualizar as skills do time nos agentes de código com um único comando
 - ⚠️ Projeto recente.
 
-**[wshobson/agents](https://github.com/wshobson/agents)** · ⭐ 43,9 mil · Python · MIT
+**[wshobson/agents](https://github.com/wshobson/agents)** · ⭐ 44 mil · Python · MIT
 
 - **O que é:** Coleção de plugins, agentes, skills e comandos para Claude Code, Codex CLI, Cursor, OpenCode, Copilot e outros, escritos uma vez em Markdown e adaptados a cada ferramenta.
 - **Por que importa:** Dá ao time agentes especialistas prontos (backend, segurança, testes, infraestrutura) e mantém a mesma configuração funcionando em vários agentes de código.
 - **Áreas:** **Engenharia e produtividade** (alta) — Instalar agentes especialistas prontos e padronizá-los entre Claude Code, Codex e Cursor; **Arquitetura de software** (média) — Usar os agentes de arquitetura para revisar desenhos e decisões técnicas; **Testes e QA** (média) — Acionar os agentes de testes para gerar e revisar testes automatizados
 
-**[linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)** · ⭐ 43,8 mil · TypeScript · outra
+**[linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)** · ⭐ 43,9 mil · TypeScript · outra
 
 - **O que é:** Ferramenta para escrever e otimizar prompts de IA, comparando o resultado antes e depois da otimização.
 - **Por que importa:** Ajuda a melhorar prompts de sistema e de produto de forma iterativa, testando versões lado a lado antes de colocá-las em produção.
@@ -389,7 +389,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Engenharia e produtividade** (média) — Adicionar hooks e times de agentes ao fluxo de trabalho com o Codex
 - ⚠️ Projeto recente; teste antes de padronizar no time.
 
-**[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)** · ⭐ 31,4 mil · Python · MIT
+**[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)** · ⭐ 31,5 mil · Python · MIT
 
 - **O que é:** Coleção com mais de 400 skills, 120 agentes, comandos e plugins para Claude Code, Codex, Gemini CLI, Cursor e outros agentes, cobrindo engenharia, marketing, produto e mais.
 - **Por que importa:** Atalho para encontrar skills prontas e adaptá-las ao seu fluxo, em vez de escrever tudo do zero.
@@ -422,7 +422,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Referência oficial do formato de skills adotado pelo Claude, pelo Codex e por outros agentes, útil para escrever skills portáveis.
 - **Áreas:** **Engenharia e produtividade** (alta) — Seguir a especificação para criar skills do time que funcionem em vários agentes
 
-**[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** · ⭐ 27,6 mil · Python · Apache-2.0
+**[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** · ⭐ 27,7 mil · Python · Apache-2.0
 
 - **O que é:** Plugin open source do Google para projetar e revisar software com agentes de código, como Claude Code, Codex e Antigravity.
 - **Por que importa:** Leva ao agente um fluxo estruturado de desenho e revisão de software, para que ele planeje antes de codar.
@@ -442,7 +442,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Faz cada tarefa deixar a próxima mais fácil, transformando revisões e erros em regras e conhecimento que o agente reaproveita.
 - **Áreas:** **Engenharia e produtividade** (alta) — Adotar o ciclo planejar → executar → revisar → aprender com comandos prontos; **Testes e QA** (média) — Usar os agentes de revisão para checar qualidade antes do merge
 
-**[cursor/plugins](https://github.com/cursor/plugins)** · ⭐ 26,3 mil · TypeScript
+**[cursor/plugins](https://github.com/cursor/plugins)** · ⭐ 26,5 mil · TypeScript
 
 - **O que é:** Especificação do formato de plugins do Cursor e a coleção de plugins oficiais do editor.
 - **Por que importa:** Mostra como empacotar e distribuir extensões de IA para o Cursor; útil para padronizar as configurações do time ou publicar um plugin próprio.
@@ -474,14 +474,14 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Engenharia e produtividade** (média) — Adaptar o ciclo de revisão entre modelos para que um agente revise o trabalho do outro antes do merge
 - ⚠️ Projeto recente e voltado a pesquisa em ML; adapte antes de usar em entregas de software.
 
-**[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** · ⭐ 20,6 mil · MIT
+**[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** · ⭐ 20,7 mil · MIT
 
 - **O que é:** Coleção de skills para agentes de IA publicada pela Jane Street; a descrição oficial diz apenas "Agent skills" e não detalha quais habilidades estão incluídas.
 - **Por que importa:** Serve de referência sobre como uma empresa de engenharia madura empacota instruções e skills para seus agentes, útil para quem está montando o próprio conjunto de skills.
 - **Áreas:** **Engenharia e produtividade** (média) — Usar as skills como modelo para escrever, organizar e versionar as skills de agentes do próprio time
 - ⚠️ Projeto muito novo (criado em nov/2026) com crescimento de estrelas muito rápido e descrição mínima; revise o conteúdo antes de adotar.
 
-**[greensock/gsap-skills](https://github.com/greensock/gsap-skills)** · ⭐ 20,1 mil · MIT
+**[greensock/gsap-skills](https://github.com/greensock/gsap-skills)** · ⭐ 20,2 mil · MIT
 
 - **O que é:** Skills oficiais do GSAP (GreenSock) que ensinam agentes de código a usar a biblioteca de animação corretamente, com boas práticas, padrões comuns e uso dos plugins.
 - **Por que importa:** Reduz animações quebradas ou com API desatualizada quando o agente escreve código com GSAP, porque a orientação vem do próprio time da biblioteca. Útil para quem já usa GSAP em sites e interfaces e delega parte do frontend a agentes.
@@ -504,21 +504,21 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## Frameworks de agentes e orquestração
 
-**[openclaw/openclaw](https://github.com/openclaw/openclaw)** · ⭐ 396,4 mil · TypeScript · MIT
+**[openclaw/openclaw](https://github.com/openclaw/openclaw)** · ⭐ 396,5 mil · TypeScript · MIT
 
 - **O que é:** Assistente pessoal de IA que roda na sua própria máquina e executa tarefas de verdade (mensagens, arquivos, automações), conversando por apps como WhatsApp e Telegram.
 - **Por que importa:** Plataforma de agente pessoal auto-hospedado que executa tarefas reais e conversa por WhatsApp/Telegram; referência para automações com agentes.
 - **Áreas:** **Backend e APIs** (média) — Base para um assistente que integra mensagens e sistemas internos; **Segurança e cibersegurança** (média) — Exige revisão de permissões: o agente tem acesso amplo à máquina
 - ⚠️ Projeto recente e de evolução rápida; revise a segurança antes de usar com dados de clientes.
 
-**[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** · ⭐ 297,4 mil · TypeScript · MIT
+**[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** · ⭐ 297,8 mil · TypeScript · MIT
 
 - **O que é:** DeepSeek Harness: ambiente para agentes de IA em que tudo é plugin.
 - **Por que importa:** Ambiente de agente da DeepSeek baseado em plugins; alternativa aberta para rodar agentes com modelos DeepSeek.
 - **Áreas:** **Engenharia e produtividade** (média) — Rodar agentes de código com modelos DeepSeek e plugins próprios
 - ⚠️ Projeto muito recente.
 
-**[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** · ⭐ 274,4 mil · Python · outra
+**[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** · ⭐ 274,7 mil · Python · outra
 
 - **O que é:** Agente de IA que aprende e evolui com o uso.
 - **Por que importa:** Agente open source que aprende e acumula habilidades com o uso; interessante para assistentes de longo prazo.
@@ -531,13 +531,13 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Plataforma pioneira de agentes autônomos, hoje com construtor visual de agentes e fluxos.
 - **Áreas:** **Backend e APIs** (média) — Prototipar agentes que executam fluxos de negócio de ponta a ponta
 
-**[langchain-ai/langchain](https://github.com/langchain-ai/langchain)** · ⭐ 150,9 mil · Python · MIT
+**[langchain-ai/langchain](https://github.com/langchain-ai/langchain)** · ⭐ 151 mil · Python · MIT
 
 - **O que é:** Plataforma de engenharia de agentes de IA.
 - **Por que importa:** Plataforma de engenharia de agentes: integrações com modelos, ferramentas, memória e RAG; base de muitos produtos de IA.
 - **Áreas:** **Backend e APIs** (alta) — Construir funcionalidades com LLM (chat, RAG, agentes) no backend; **Arquitetura de software** (média) — Padronizar integrações com vários provedores de modelo
 
-**[earendil-works/pi](https://github.com/earendil-works/pi)** · ⭐ 127,7 mil · TypeScript · MIT
+**[earendil-works/pi](https://github.com/earendil-works/pi)** · ⭐ 127,8 mil · TypeScript · MIT
 
 - **O que é:** Kit para agentes de IA: API unificada de LLMs, loop de agente, interface de terminal e agente de código.
 - **Por que importa:** Kit para construir agentes: API unificada de LLMs, loop de agente e CLI de código; base enxuta para criar seu próprio agente.
@@ -549,7 +549,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Superagente para tarefas longas de pesquisa e código com sandbox, memória e subagentes; referência de arquitetura de agentes complexos.
 - **Áreas:** **Arquitetura de software** (média) — Estudar arquitetura de agentes com sandbox, memória e subagentes; **Backend e APIs** (média) — Montar fluxos de pesquisa e geração de relatórios automatizados
 
-**[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** · ⭐ 84,7 mil · TypeScript · MIT
+**[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** · ⭐ 84,8 mil · TypeScript · MIT
 
 - **O que é:** Ambiente para agentes: enxames multiagente, fluxos autônomos e IA conversacional, com memória adaptativa e RAG.
 - **Por que importa:** Ambiente para enxames de agentes e fluxos autônomos com memória e RAG, integrado a Claude Code e Codex.
@@ -562,7 +562,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Framework multiagente que simula uma empresa de software (PM, arquiteto, dev, QA); mostra como dividir uma entrega entre agentes.
 - **Áreas:** **Arquitetura de software** (média) — Gerar requisitos e desenho técnico com agentes em papéis definidos; **Engenharia e produtividade** (média) — Estudar orquestração de vários agentes em um fluxo de desenvolvimento
 
-**[crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)** · ⭐ 62 mil · Python · MIT
+**[crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)** · ⭐ 62,1 mil · Python · MIT
 
 - **O que é:** CrewAI: framework para orquestrar agentes de IA autônomos que colaboram em tarefas complexas.
 - **Por que importa:** Framework Python para orquestrar agentes com papéis e tarefas; um dos mais usados para fluxos multiagente em produção.
@@ -631,7 +631,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Foca em transparência e controle: dá para acompanhar e depurar o que cada agente faz, o que ajuda a levar sistemas multiagente para produção.
 - **Áreas:** **Backend e APIs** (média) — Construir serviços multiagente em Python com ferramentas MCP; **Arquitetura de software** (média) — Desenhar fluxos multiagente com papéis e comunicação explícitos
 
-**[trycua/cua](https://github.com/trycua/cua)** · ⭐ 36,4 mil · Rust · MIT
+**[trycua/cua](https://github.com/trycua/cua)** · ⭐ 36,5 mil · Rust · MIT
 
 - **O que é:** Infraestrutura open source para agentes de uso de computador (computer use): drivers, sandboxes em vários sistemas operacionais e benchmarks para treinar e avaliar agentes.
 - **Por que importa:** Permite rodar agentes que operam desktops em máquinas virtuais ou containers isolados, sem arriscar a máquina real, e medir a qualidade deles com benchmarks.
@@ -683,7 +683,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Backend e APIs** (alta) — Adicionar recursos de LLM e agentes a serviços .NET ou Java; **Arquitetura de software** (média) — Organizar as capacidades de IA como plugins reaproveitáveis
 - ⚠️ A Microsoft está unificando o projeto com o AutoGen no Microsoft Agent Framework; avalie o caminho de migração em projetos novos.
 
-**[vercel/ai](https://github.com/vercel/ai)** · ⭐ 28,6 mil · TypeScript · outra
+**[vercel/ai](https://github.com/vercel/ai)** · ⭐ 28,7 mil · TypeScript · outra
 
 - **O que é:** AI SDK da Vercel: biblioteca TypeScript para construir aplicações e agentes com IA, com interface unificada para vários provedores e UI generativa.
 - **Por que importa:** Padrão de fato no ecossistema JavaScript para streaming de respostas, chamadas de ferramenta e troca de provedor sem reescrever o código.
@@ -695,18 +695,18 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Torna o trabalho dos agentes de código mais previsível, com etapas definidas em vez de prompts soltos.
 - **Áreas:** **Engenharia e produtividade** (alta) — Definir fluxos fixos (planejar, implementar, validar) para os agentes de código do time
 
-**[google/adk-python](https://github.com/google/adk-python)** · ⭐ 22,7 mil · Python · Apache-2.0
-
-- **O que é:** ADK (Agent Development Kit): kit open source do Google, em Python, para construir, avaliar e publicar agentes de IA.
-- **Por que importa:** Oferece estrutura completa de agentes com ferramentas, multiagentes, avaliação e deploy, bem integrada ao Gemini e ao Google Cloud mas aberta a outros modelos.
-- **Áreas:** **Backend e APIs** (alta) — Construir agentes em Python com ferramentas próprias e publicá-los como serviço; **Arquitetura de software** (média) — Modelar sistemas com vários agentes especializados e orquestração explícita
-
-**[open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** · ⭐ 22,7 mil · Python · Apache-2.0
+**[open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** · ⭐ 22,9 mil · Python · Apache-2.0
 
 - **O que é:** Framework de Stanford para agentes de IA pessoais que rodam localmente no próprio dispositivo e só recorrem a APIs na nuvem quando necessário, com agentes prontos, catálogo de skills, CLI e interface desktop.
 - **Por que importa:** Ajuda a decidir quando um modelo local basta e quando vale pagar pela nuvem, porque mede energia, latência, FLOPs e custo junto com a precisão; útil para quem precisa de agentes com dados sensíveis fora de APIs externas ou quer reduzir custo de inferência.
 - **Áreas:** **Arquitetura de software** (média) — Avaliar uma arquitetura híbrida local + nuvem para um agente, usando os benchmarks de custo e latência do framework antes de escolher onde cada tarefa roda; **DevOps e infraestrutura** (média) — Rodar agentes em máquinas da equipe com Ollama para tarefas internas que não podem mandar dados para fora
 - ⚠️ Projeto de pesquisa acadêmica (Stanford, artigo aceito na NeurIPS 2026) com menos de um ano; a API ainda pode mudar entre versões.
+
+**[google/adk-python](https://github.com/google/adk-python)** · ⭐ 22,7 mil · Python · Apache-2.0
+
+- **O que é:** ADK (Agent Development Kit): kit open source do Google, em Python, para construir, avaliar e publicar agentes de IA.
+- **Por que importa:** Oferece estrutura completa de agentes com ferramentas, multiagentes, avaliação e deploy, bem integrada ao Gemini e ao Google Cloud mas aberta a outros modelos.
+- **Áreas:** **Backend e APIs** (alta) — Construir agentes em Python com ferramentas próprias e publicá-los como serviço; **Arquitetura de software** (média) — Modelar sistemas com vários agentes especializados e orquestração explícita
 
 **[snarktank/ralph](https://github.com/snarktank/ralph)** · ⭐ 22,5 mil · TypeScript · MIT
 
@@ -745,19 +745,19 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## Plataformas de IA e automação
 
-**[n8n-io/n8n](https://github.com/n8n-io/n8n)** · ⭐ 214,6 mil · TypeScript · outra
+**[n8n-io/n8n](https://github.com/n8n-io/n8n)** · ⭐ 214,7 mil · TypeScript · outra
 
 - **O que é:** Plataforma de automação de fluxos de trabalho com IA nativa: combina construção visual e código, roda na nuvem ou auto-hospedada, com mais de 400 integrações.
 - **Por que importa:** Automação de fluxos com IA nativa, mais de 400 integrações e opção auto-hospedada; resolve integrações e automações sem escrever um backend inteiro.
 - **Áreas:** **Backend e APIs** (alta) — Orquestrar integrações entre sistemas (CRM, WhatsApp, e-mail, ERP) com etapas de IA; **DevOps e infraestrutura** (média) — Automatizar rotinas operacionais e alertas; **Banco de dados e dados** (média) — Sincronizar e transformar dados entre bancos e planilhas
 
-**[langgenius/dify](https://github.com/langgenius/dify)** · ⭐ 163,3 mil · Python · outra
+**[langgenius/dify](https://github.com/langgenius/dify)** · ⭐ 163,4 mil · Python · outra
 
 - **O que é:** Plataforma para criar fluxos com agentes, pipelines de RAG e ferramentas de IA, na nuvem ou auto-hospedada.
 - **Por que importa:** Plataforma para criar apps de IA, agentes e pipelines de RAG com interface visual e deploy auto-hospedado.
 - **Áreas:** **Backend e APIs** (alta) — Publicar rapidamente um chatbot ou agente com RAG sobre documentos da empresa; **Arquitetura de software** (média) — Separar a camada de IA do sistema principal via APIs da plataforma
 
-**[open-webui/open-webui](https://github.com/open-webui/open-webui)** · ⭐ 161,5 mil · Svelte · outra
+**[open-webui/open-webui](https://github.com/open-webui/open-webui)** · ⭐ 161,6 mil · Svelte · outra
 
 - **O que é:** Interface amigável para IA, compatível com Ollama, API da OpenAI e outros.
 - **Por que importa:** Interface web auto-hospedada para usar modelos locais ou via API, com RAG e controle de usuários; 'ChatGPT interno' da empresa.
@@ -800,7 +800,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Dá à empresa um chat interno com vários modelos, autenticação multiusuário e controle dos dados, sem depender de uma assinatura por pessoa.
 - **Áreas:** **DevOps e infraestrutura** (média) — Hospedar um portal de IA interno com login corporativo e vários provedores; **Engenharia e produtividade** (média) — Oferecer ao time agentes com MCP e interpretador de código num só lugar
 
-**[PostHog/posthog](https://github.com/PostHog/posthog)** · ⭐ 41,6 mil · Python · outra
+**[PostHog/posthog](https://github.com/PostHog/posthog)** · ⭐ 41,7 mil · Python · outra
 
 - **O que é:** Plataforma de produto com analytics, replay de sessões, feature flags, experimentos, rastreio de erros, logs e observabilidade de IA, controlável por MCP.
 - **Por que importa:** Reúne num lugar o contexto que times e agentes precisam para diagnosticar problemas e validar entregas, incluindo custo e qualidade das chamadas a LLMs.
@@ -821,7 +821,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **DevOps e infraestrutura** (alta) — Rastrear chamadas a LLMs e agentes em produção com custo e latência; **Testes e QA** (alta) — Rodar avaliações e comparar versões de prompts antes de publicar
 - ⚠️ Licença mista (parte do código é enterprise); confira os termos.
 
-**[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** · ⭐ 31,8 mil · Python · MIT
+**[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** · ⭐ 34,7 mil · Python · MIT
 
 - **O que é:** Agente de voz e tela para o macOS: você fala o que quer e ele enxerga a tela e clica por você, com qualquer modelo (Claude, Gemini, OpenAI) e integração com MCP.
 - **Por que importa:** Alternativa open source a assistentes proprietários de uso de computador: automatiza tarefas repetitivas no desktop sem ficar preso a um provedor de modelo.
@@ -855,7 +855,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Backend e APIs** (média) — Integrar sistemas internos e APIs em fluxos automatizados sem escrever código de cola; **Engenharia e produtividade** (média) — Dar aos agentes acesso a ferramentas do dia a dia pelos servidores MCP da plataforma
 - ⚠️ Núcleo com licença aberta, mas parte dos recursos fica na edição comercial.
 
-**[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** · ⭐ 25,9 mil · Python · Apache-2.0
+**[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** · ⭐ 26,2 mil · Python · Apache-2.0
 
 - **O que é:** LangBot: plataforma open source para criar bots com LLM e agentes em canais de mensagem como Discord, Slack, Telegram, LINE, WeChat, Feishu, DingTalk e QQ, com painel web, base de conhecimento (RAG) e sistema de plugins.
 - **Por que importa:** Evita escrever a integração de cada plataforma de chat: conecta modelos (OpenAI, Claude, Gemini, DeepSeek, Ollama) ou agentes já prontos em Dify, n8n, Langflow e Coze aos canais onde o time ou os clientes já conversam.
@@ -881,14 +881,14 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Mostra o que cada chamada de LLM fez e mede a qualidade das respostas, o que é essencial para levar apps de IA a produção com segurança.
 - **Áreas:** **Testes e QA** (alta) — Criar avaliações automáticas de respostas e rodá-las a cada mudança de prompt ou modelo; **DevOps e infraestrutura** (média) — Monitorar traces, custo e latência de apps com LLM em produção
 
-**[1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB)** · ⭐ 23,4 mil · Python · GPL-3.0
+**[1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB)** · ⭐ 23,6 mil · Python · GPL-3.0
 
 - **O que é:** MaxKB: plataforma open source para construir agentes e bases de conhecimento empresariais, com RAG e fluxos visuais.
 - **Por que importa:** Entrega pronta a infraestrutura de um assistente corporativo sobre documentos internos, com fluxos e integração a vários modelos.
 - **Áreas:** **Backend e APIs** (média) — Publicar assistentes sobre a base de conhecimento interna e integrá-los por API
 - ⚠️ Licença GPL-3.0; parte dos recursos fica na edição comercial.
 
-**[livekit/livekit](https://github.com/livekit/livekit)** · ⭐ 22,7 mil · Go · Apache-2.0
+**[livekit/livekit](https://github.com/livekit/livekit)** · ⭐ 22,8 mil · Go · Apache-2.0
 
 - **O que é:** LiveKit: servidor de mídia em tempo real (WebRTC) para áudio e vídeo, base de agentes de voz e vídeo com IA.
 - **Por que importa:** Resolve a parte difícil de transporte de áudio e vídeo com baixa latência quando o produto precisa de agentes de voz ou chamadas com IA.
@@ -922,7 +922,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## MCP, ferramentas e integrações
 
-**[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** · ⭐ 221,8 mil · TypeScript · AGPL-3.0
+**[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** · ⭐ 222,1 mil · TypeScript · AGPL-3.0
 
 - **O que é:** Infraestrutura de dados para agentes de IA: busca, raspagem e acesso a mais de 550 fontes de dados por uma única API.
 - **Por que importa:** Transforma sites em dados limpos (Markdown/JSON) para agentes e RAG, com busca e raspagem por uma API.
@@ -946,7 +946,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Crawler open source pensado para LLMs; extrai conteúdo pronto para RAG e pode ser auto-hospedado sem custo.
 - **Áreas:** **Backend e APIs** (alta) — Montar coleta de conteúdo para bases de conhecimento de IA; **Banco de dados e dados** (média) — Extrair dados estruturados de páginas para alimentar o banco
 
-**[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** · ⭐ 74,7 mil · Python · Apache-2.0
+**[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** · ⭐ 74,9 mil · Python · Apache-2.0
 
 - **O que é:** Torna qualquer software "nativo para agentes" por meio de interfaces de linha de comando.
 - **Por que importa:** Cria interfaces de linha de comando para softwares existentes, para que agentes consigam operá-los.
@@ -959,13 +959,13 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Entrega ao agente a documentação atualizada das bibliotecas; evita código baseado em APIs antigas.
 - **Áreas:** **Engenharia e produtividade** (alta) — Reduzir erros do agente com versões novas de frameworks; **Frontend** (média) — Gerar código com a API atual de bibliotecas de frontend; **Backend e APIs** (média) — Usar a documentação correta de frameworks de backend
 
-**[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** · ⭐ 63,9 mil · TypeScript · BSD-3-Clause
+**[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** · ⭐ 64 mil · TypeScript · BSD-3-Clause
 
 - **O que é:** Chrome DevTools para agentes de código (servidor MCP).
 - **Por que importa:** Dá ao agente de código acesso ao Chrome DevTools (console, rede, performance); o agente passa a enxergar e depurar a página de verdade.
 - **Áreas:** **Frontend** (alta) — Deixar o agente depurar erros de console e rede da aplicação web; **Testes e QA** (alta) — Verificar no navegador se a tela funciona depois da mudança
 
-**[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · ⭐ 56,5 mil · Rust · Apache-2.0
+**[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · ⭐ 56,6 mil · Rust · Apache-2.0
 
 - **O que é:** CLI de automação de navegador para agentes de IA.
 - **Por que importa:** CLI de automação de navegador feita para agentes de IA; leve e fácil de integrar a fluxos de teste e verificação.
@@ -978,13 +978,13 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Testes e QA** (média) — Rodar automações de navegador com Playwright ou Puppeteer usando menos recursos; **DevOps e infraestrutura** (média) — Reduzir o custo de infraestrutura de agentes que navegam em muitas páginas
 - ⚠️ Ainda não suporta todas as APIs da web; licença AGPL.
 
-**[h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)** · ⭐ 41,9 mil · Rust · Apache-2.0
+**[h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)** · ⭐ 42,1 mil · Rust · Apache-2.0
 
 - **O que é:** Navegador headless em Rust para agentes de IA e raspagem web, compatível com Playwright e Puppeteer, com recursos anti-detecção.
 - **Por que importa:** Opção leve para agentes que precisam navegar e coletar dados em muitas páginas.
 - ⚠️ Projeto muito recente com crescimento de estrelas fora do comum e foco em anti-detecção; avalie os riscos legais antes de usar.
 
-**[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** · ⭐ 41,2 mil · TypeScript · Apache-2.0
+**[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** · ⭐ 41,3 mil · TypeScript · Apache-2.0
 
 - **O que é:** Servidor MCP oficial da Microsoft que deixa agentes de IA controlarem um navegador via Playwright, usando a árvore de acessibilidade da página.
 - **Por que importa:** Dá ao agente de código olhos e mãos no navegador para testar fluxos, reproduzir bugs e conferir o frontend que ele mesmo alterou.
@@ -1036,7 +1036,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Banco de dados e dados** (alta) — Gerar e explicar SQL a partir de linguagem natural em dezenas de bancos
 - ⚠️ Licença não padrão e versão comercial separada; verifique os termos.
 
-**[xerj-org/xerj](https://github.com/xerj-org/xerj)** · ⭐ 27,6 mil · Rust · Apache-2.0
+**[xerj-org/xerj](https://github.com/xerj-org/xerj)** · ⭐ 27,8 mil · Rust · Apache-2.0
 
 - **O que é:** Xerj: motor de busca e servidor MCP para agentes, num único binário em Rust, que indexa código, documentação, logs e PDFs com busca textual, vetorial e híbrida.
 - **Por que importa:** Dá ao agente busca rápida em código e documentos, além de memória, sem montar uma pilha de Elasticsearch e banco vetorial.
@@ -1080,7 +1080,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Padroniza como o agente envia eventos, estado e chamadas de ferramenta para a interface, evitando integrações sob medida para cada framework.
 - **Áreas:** **Frontend** (alta) — Conectar a interface do app a agentes de qualquer framework por um protocolo de eventos comum; **Arquitetura de software** (média) — Definir o contrato entre backend de agentes e frontend com um padrão aberto
 
-**[apify/apify-mcp-server](https://github.com/apify/apify-mcp-server)** · ⭐ 21,5 mil · TypeScript · MIT
+**[apify/apify-mcp-server](https://github.com/apify/apify-mcp-server)** · ⭐ 21,7 mil · TypeScript · MIT
 
 - **O que é:** Servidor MCP oficial da Apify que dá a agentes de IA acesso a milhares de raspadores, crawlers e automações prontas (os Actors da Apify Store) para extrair dados de sites, buscadores, mapas, redes sociais e e-commerce.
 - **Por que importa:** Evita escrever e manter raspadores próprios: o agente chama um Actor pronto e recebe dados estruturados da web. Vale quando o produto ou o fluxo do agente precisa de dados externos atualizados e você aceita depender de um serviço pago por uso.
@@ -1090,31 +1090,31 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## Memória, contexto e economia de tokens
 
-**[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)** · ⭐ 127,5 mil · Go · Apache-2.0
+**[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)** · ⭐ 127,7 mil · Go · Apache-2.0
 
 - **O que é:** Skill e proxy local para agentes de código que encurtam respostas e saídas de ferramentas, economizando tokens.
 - **Por que importa:** Skill e proxy que encurtam respostas e saídas de ferramentas dos agentes, economizando tokens sem perder informação.
 - **Áreas:** **Engenharia e produtividade** (média) — Deixar o agente mais econômico e direto
 
-**[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** · ⭐ 123,4 mil · TypeScript · Apache-2.0
+**[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** · ⭐ 123,5 mil · TypeScript · Apache-2.0
 
 - **O que é:** Memória persistente entre sessões para agentes de IA: registra, comprime e reaproveita o contexto em sessões futuras.
 - **Por que importa:** Memória persistente entre sessões para agentes de código: o agente lembra do que já fez no projeto.
 - **Áreas:** **Engenharia e produtividade** (alta) — Evitar que o agente esqueça decisões e contexto entre sessões
 
-**[rtk-ai/rtk](https://github.com/rtk-ai/rtk)** · ⭐ 90,3 mil · Rust · Apache-2.0
+**[rtk-ai/rtk](https://github.com/rtk-ai/rtk)** · ⭐ 90,4 mil · Rust · Apache-2.0
 
 - **O que é:** Proxy de linha de comando que reduz em 60–90% o consumo de tokens de LLMs em comandos comuns de desenvolvimento.
 - **Por que importa:** Proxy de linha de comando que reduz de 60% a 90% os tokens em comandos comuns de desenvolvimento.
 - **Áreas:** **Engenharia e produtividade** (alta) — Economizar tokens e limite de uso dos agentes de código
 
-**[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)** · ⭐ 82,3 mil · Python · Apache-2.0
+**[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)** · ⭐ 82,4 mil · Python · Apache-2.0
 
 - **O que é:** Comprime saídas de ferramentas, logs e trechos de RAG antes de enviar ao LLM, reduzindo tokens sem mudar as respostas.
 - **Por que importa:** Comprime saídas de ferramentas, logs e trechos de RAG antes do LLM; reduz custo e mantém as respostas.
 - **Áreas:** **Engenharia e produtividade** (alta) — Reduzir tokens gastos por agentes de código; **Backend e APIs** (média) — Baixar o custo de chamadas de IA no produto
 
-**[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** · ⭐ 74,9 mil · Python · MIT
+**[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** · ⭐ 75,2 mil · Python · MIT
 
 - **O que é:** Memória para agentes de IA que aprende com o uso.
 - **Por que importa:** Memória para agentes que aprende com as interações; alternativa a soluções de memória mais simples.
@@ -1134,14 +1134,14 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Backend e APIs** (média) — Testar memória de longo prazo para agentes sem custo de licença
 - ⚠️ Projeto recente.
 
-**[volcengine/OpenViking](https://github.com/volcengine/OpenViking)** · ⭐ 43,8 mil · Python · AGPL-3.0
+**[volcengine/OpenViking](https://github.com/volcengine/OpenViking)** · ⭐ 43,9 mil · Python · AGPL-3.0
 
 - **O que é:** Banco de contexto para agentes de IA, da Volcengine (ByteDance), que unifica memória, base de conhecimento para RAG e skills e evolui com o uso.
 - **Por que importa:** Organiza num só lugar o que o agente precisa lembrar e consultar, evitando montar banco vetorial, memória e skills separadamente.
 - **Áreas:** **Arquitetura de software** (média) — Centralizar memória e conhecimento dos agentes em uma camada única de contexto; **Banco de dados e dados** (média) — Substituir a combinação de banco vetorial e armazenamento de memória por um serviço só
 - ⚠️ Projeto recente; licença AGPL.
 
-**[mksglu/context-mode](https://github.com/mksglu/context-mode)** · ⭐ 42,7 mil · JavaScript · outra
+**[mksglu/context-mode](https://github.com/mksglu/context-mode)** · ⭐ 43 mil · JavaScript · outra
 
 - **O que é:** Plugin local e gratuito que tira a saída das ferramentas da janela de contexto do agente de código, guardando-a em sandbox com busca SQLite FTS5.
 - **Por que importa:** Reduz muito os tokens gastos com saídas longas de comandos, deixando as sessões mais longas e baratas no Claude Code, Codex e outros.
@@ -1160,13 +1160,13 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Resolve a memória de agentes que muda com o tempo: registra fatos com validade temporal e permite consultas híbridas (semântica, palavra-chave e grafo) sem reprocessar tudo.
 - **Áreas:** **Banco de dados e dados** (alta) — Modelar o histórico de usuários e entidades como grafo temporal em Neo4j ou FalkorDB para consulta por agentes; **Backend e APIs** (média) — Servir a memória dos agentes pelo servidor MCP ou pela API REST incluídos
 
-**[supermemoryai/supermemory](https://github.com/supermemoryai/supermemory)** · ⭐ 32,2 mil · TypeScript · MIT
+**[supermemoryai/supermemory](https://github.com/supermemoryai/supermemory)** · ⭐ 32,3 mil · TypeScript · MIT
 
 - **O que é:** Motor de memória e contexto rápido e escalável, com app próprio e uma API de memória, que pode rodar totalmente local.
 - **Por que importa:** Oferece uma API pronta para guardar e recuperar memórias e documentos de usuários, evitando montar do zero a camada de memória de um app com IA.
 - **Áreas:** **Backend e APIs** (alta) — Chamar a API de memória para personalizar as respostas de assistentes por usuário; **Banco de dados e dados** (média) — Centralizar documentos e notas indexados para recuperação semântica
 
-**[TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)** · ⭐ 31,5 mil · TypeScript · outra
+**[TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)** · ⭐ 31,6 mil · TypeScript · outra
 
 - **O que é:** Hub de memória para times de agentes que transforma conversas, documentos e código em quatro tipos de memória reutilizável (chat, skills, wiki e grafo de código), com governança e compartilhamento.
 - **Por que importa:** Permite que vários agentes e pessoas de um time compartilhem a mesma memória e o mesmo conhecimento, em vez de cada agente começar do zero.
@@ -1196,31 +1196,31 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## Conhecimento do código e diagramas
 
-**[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** · ⭐ 162,6 mil · Python · Apache-2.0
+**[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** · ⭐ 163 mil · Python · Apache-2.0
 
 - **O que é:** Transforma qualquer base de código (com docs, esquemas SQL, configs e PDFs) em um grafo de conhecimento consultável; skill para Claude Code, Cursor, Codex e Gemini CLI.
 - **Por que importa:** Transforma o código, docs, esquemas SQL e configs em um grafo de conhecimento consultável pelo agente; melhora respostas sobre sistemas grandes.
 - **Áreas:** **Arquitetura de software** (alta) — Mapear dependências e responsabilidades de um sistema legado; **Banco de dados e dados** (média) — Relacionar esquemas SQL com o código que os usa; **Engenharia e produtividade** (média) — Reduzir o tempo do agente procurando contexto em bases grandes
 
-**[tt-a1i/archify](https://github.com/tt-a1i/archify)** · ⭐ 112,2 mil · JavaScript · Apache-2.0
+**[tt-a1i/archify](https://github.com/tt-a1i/archify)** · ⭐ 112,5 mil · JavaScript · Apache-2.0
 
 - **O que é:** Transforma ideias, planos ou código em diagramas interativos ou respostas de uma página; skill para Claude Code, Codex, Cursor e outros.
 - **Por que importa:** Skill que transforma ideias, planos ou código em diagramas interativos e diagnóstico de arquitetura; ajuda a explicar e revisar sistemas.
 - **Áreas:** **Arquitetura de software** (alta) — Gerar diagnóstico e diagramas da arquitetura atual de um sistema; **Engenharia e produtividade** (média) — Explicar PRs e mudanças com diagramas para revisão
 
-**[KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)** · ⭐ 97 mil · TypeScript · MIT
+**[KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)** · ⭐ 97,1 mil · TypeScript · MIT
 
 - **O que é:** Transforma qualquer código em um grafo de conhecimento interativo para explorar, buscar e fazer perguntas.
 - **Por que importa:** Grafo de conhecimento interativo do código para explorar, buscar e perguntar; ótimo para onboarding em projetos desconhecidos.
 - **Áreas:** **Arquitetura de software** (alta) — Entender a estrutura de um projeto novo antes de mexer nele; **Engenharia e produtividade** (média) — Acelerar o onboarding de devs em sistemas grandes
 
-**[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** · ⭐ 82,9 mil · HTML · MIT
+**[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** · ⭐ 83,1 mil · HTML · MIT
 
 - **O que é:** Skill de design de diagramas editoriais para agentes de código: 52 tipos, em HTML + SVG autocontido.
 - **Por que importa:** Skill que ensina o agente a gerar diagramas editoriais limpos (52 tipos) em HTML + SVG; melhor que diagramas genéricos em Mermaid.
 - **Áreas:** **Arquitetura de software** (alta) — Gerar diagramas de arquitetura e fluxos com visual profissional; **Design e UI/UX** (média) — Produzir diagramas para documentação e apresentações
 
-**[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)** · ⭐ 80,4 mil · TypeScript · MIT
+**[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)** · ⭐ 80,5 mil · TypeScript · MIT
 
 - **O que é:** Grafo de conhecimento do código pré-indexado e sincronizado, para agentes gastarem menos tokens; roda 100% local.
 - **Por que importa:** Grafo do código pré-indexado e sincronizado para agentes; menos tokens e menos chamadas de ferramenta, tudo local.
@@ -1259,7 +1259,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Resolve rápido o problema de dar o contexto do código a um LLM, com contagem de tokens, filtros, compressão e checagem de segredos.
 - **Áreas:** **Engenharia e produtividade** (alta) — Gerar um arquivo do repositório para revisão ou documentação num chat com LLM; **Arquitetura de software** (média) — Enviar o código completo para análise de arquitetura por um modelo de contexto longo
 
-**[ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram)** · ⭐ 20,3 mil · TypeScript · MIT
+**[ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram)** · ⭐ 20,4 mil · TypeScript · MIT
 
 - **O que é:** GitDiagram: transforma qualquer repositório do GitHub em um diagrama de arquitetura interativo gerado por LLM (em Mermaid), além de vídeos curtos explicando o código; basta trocar 'hub' por 'diagram' na URL.
 - **Por que importa:** Dá em segundos uma visão da estrutura de um repositório desconhecido, o que acelera o onboarding, a avaliação de dependências e a revisão de arquitetura sem desenhar nada à mão.
@@ -1269,7 +1269,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## RAG e processamento de documentos
 
-**[microsoft/markitdown](https://github.com/microsoft/markitdown)** · ⭐ 202,7 mil · Python · MIT
+**[microsoft/markitdown](https://github.com/microsoft/markitdown)** · ⭐ 203 mil · Python · MIT
 
 - **O que é:** Ferramenta em Python para converter arquivos e documentos do Office em Markdown.
 - **Por que importa:** Converte PDF, Word, Excel, PowerPoint e outros em Markdown, o formato que LLMs entendem melhor; peça simples e muito útil em pipelines de IA.
@@ -1287,7 +1287,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Kit de OCR leve e preciso que transforma imagens e PDFs escaneados em dados estruturados, com mais de 100 idiomas.
 - **Áreas:** **Backend e APIs** (alta) — Ler documentos escaneados (notas, formulários) e extrair campos; **Banco de dados e dados** (média) — Digitalizar documentos em papel para o banco de dados
 
-**[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** · ⭐ 85,4 mil · Python · outra
+**[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** · ⭐ 85,5 mil · Python · outra
 
 - **O que é:** Converte documentos complexos (PDF, Office) em Markdown/JSON prontos para LLMs.
 - **Por que importa:** Converte PDFs e documentos complexos em Markdown/JSON prontos para LLMs, preservando fórmulas e tabelas.
@@ -1385,13 +1385,6 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Facilita extrair campos de documentos sabendo de onde cada informação veio, o que ajuda a auditar e corrigir erros do modelo.
 - **Áreas:** **Banco de dados e dados** (alta) — Extrair campos estruturados de textos e documentos para alimentar tabelas; **Backend e APIs** (média) — Criar um serviço de extração de dados de documentos com referência à fonte
 
-**[The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr)** · ⭐ 39,7 mil · Go · MIT
-
-- **O que é:** Motor open source que transforma fluxos contínuos de conteúdo em busca e monitoramento, com ingestão durável, busca híbrida, alertas e plugins.
-- **Por que importa:** Útil para indexar fontes que mudam o tempo todo e disparar alertas, combinando busca por palavras e busca semântica.
-- **Áreas:** **Banco de dados e dados** (média) — Ingerir e indexar fontes de conteúdo contínuas com busca híbrida; **Backend e APIs** (média) — Configurar alertas e regras de negócio sobre o conteúdo indexado
-- ⚠️ O projeto mudou de proposta (antes era um assistente de segundo cérebro com RAG); confira a documentação atual.
-
 **[Tencent/WeKnora](https://github.com/Tencent/WeKnora)** · ⭐ 39,7 mil · Go · outra
 
 - **O que é:** Plataforma de conhecimento com LLM da Tencent que transforma documentos em RAG consultável, agente de raciocínio e wiki que se mantém sozinha.
@@ -1399,13 +1392,20 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Banco de dados e dados** (média) — Transformar a documentação interna em base consultável por RAG; **Backend e APIs** (média) — Integrar perguntas à base de conhecimento ao produto por API
 - ⚠️ Licença não padrão; confira os termos.
 
+**[The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr)** · ⭐ 39,7 mil · Go · MIT
+
+- **O que é:** Motor open source que transforma fluxos contínuos de conteúdo em busca e monitoramento, com ingestão durável, busca híbrida, alertas e plugins.
+- **Por que importa:** Útil para indexar fontes que mudam o tempo todo e disparar alertas, combinando busca por palavras e busca semântica.
+- **Áreas:** **Banco de dados e dados** (média) — Ingerir e indexar fontes de conteúdo contínuas com busca híbrida; **Backend e APIs** (média) — Configurar alertas e regras de negócio sobre o conteúdo indexado
+- ⚠️ O projeto mudou de proposta (antes era um assistente de segundo cérebro com RAG); confira a documentação atual.
+
 **[naptha/tesseract.js](https://github.com/naptha/tesseract.js)** · ⭐ 38,9 mil · JavaScript · Apache-2.0
 
 - **O que é:** OCR em JavaScript puro, via WebAssembly, para mais de 100 idiomas, no navegador ou no Node.
 - **Por que importa:** Permite extrair texto de imagens direto no navegador ou no Node, sem um servidor de OCR dedicado.
 - **Áreas:** **Frontend** (média) — Ler o texto de imagens enviadas pelo usuário direto no navegador
 
-**[microsoft/graphrag](https://github.com/microsoft/graphrag)** · ⭐ 37,1 mil · Python · MIT
+**[microsoft/graphrag](https://github.com/microsoft/graphrag)** · ⭐ 37,2 mil · Python · MIT
 
 - **O que é:** Sistema modular de RAG baseado em grafos de conhecimento, da Microsoft.
 - **Por que importa:** Responde bem a perguntas amplas sobre um acervo inteiro (temas, relações, resumos), onde o RAG vetorial comum falha.
@@ -1445,7 +1445,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Banco de dados e dados** (média) — Extrair dados estruturados de sites para alimentar bases ou pipelines de RAG; **Backend e APIs** (média) — Criar integrações com sites que não oferecem API pública
 - ⚠️ Cada extração consome chamadas de LLM; avalie o custo e respeite os termos de uso dos sites.
 
-**[opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)** · ⭐ 30,5 mil · Java · Apache-2.0
+**[opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)** · ⭐ 30,7 mil · Java · Apache-2.0
 
 - **O que é:** Parser de PDF que gera dados prontos para IA (Markdown, JSON com coordenadas, HTML) e ajuda a automatizar a acessibilidade de PDFs.
 - **Por que importa:** Extrai texto, tabelas e layout de PDFs localmente, com caixas delimitadoras para citar a fonte no RAG, e ajuda em conformidade de acessibilidade.
@@ -1529,7 +1529,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Banco de dados e dados** (média) — Converter documentos escaneados em texto estruturado antes de indexar
 - ⚠️ Confira a licença dos pesos do modelo antes de uso comercial.
 
-**[NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology)** · ⭐ 20,5 mil · Python · Apache-2.0
+**[NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology)** · ⭐ 20,6 mil · Python · Apache-2.0
 
 - **O que é:** Framework Python da NVIDIA para construir camadas semânticas de raciocínio em grafo (ontologias) sobre os dados, com geração determinística de consultas e recuperação de contexto para LLMs e agentes.
 - **Por que importa:** Dá ao agente um mapa explícito do significado dos dados, o que torna as consultas geradas mais previsíveis e as respostas mais fáceis de explicar do que em um RAG só com busca vetorial; vale considerar quando o agente precisa consultar bases estruturadas com precisão.
@@ -1546,37 +1546,37 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## Modelos, inferência e gateways
 
-**[ollama/ollama](https://github.com/ollama/ollama)** · ⭐ 190,7 mil · Go · MIT
+**[ollama/ollama](https://github.com/ollama/ollama)** · ⭐ 190,8 mil · Go · MIT
 
 - **O que é:** Roda modelos de IA localmente (Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma e outros).
 - **Por que importa:** Forma mais simples de rodar LLMs abertos localmente com uma API; ideal para desenvolvimento, privacidade e reduzir custo.
 - **Áreas:** **Backend e APIs** (alta) — Integrar o sistema a um LLM local via API compatível; **Segurança e cibersegurança** (média) — Processar dados sensíveis sem enviá-los a provedores externos; **DevOps e infraestrutura** (média) — Servir modelos internos em servidores próprios
 
-**[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)** · ⭐ 152 mil · Python · GPL-3.0
+**[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)** · ⭐ 152,1 mil · Python · GPL-3.0
 
 - **O que é:** Interface, API e backend modulares para modelos de difusão (imagens com IA) em formato de grafo de nós.
 - **Por que importa:** Interface e backend em nós para modelos de difusão (imagem e vídeo); permite montar pipelines de geração reproduzíveis e expor como API.
 - **Áreas:** **Design e UI/UX** (média) — Gerar imagens e variações de assets com pipelines controlados; **Backend e APIs** (média) — Expor geração de imagens como serviço para o produto
 
-**[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** · ⭐ 139,8 mil · C++ · MIT
+**[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** · ⭐ 139,9 mil · C++ · MIT
 
 - **O que é:** Inferência de LLMs em C/C++.
 - **Por que importa:** Motor de inferência de LLMs em C/C++ que roda até em CPU; base do Ollama e de muitas ferramentas locais.
 - **Áreas:** **Backend e APIs** (média) — Embutir inferência local eficiente em aplicações; **DevOps e infraestrutura** (média) — Rodar modelos em hardware modesto ou na borda
 
-**[openai/whisper](https://github.com/openai/whisper)** · ⭐ 115,1 mil · Python · MIT
+**[openai/whisper](https://github.com/openai/whisper)** · ⭐ 115,2 mil · Python · MIT
 
 - **O que é:** Whisper: reconhecimento de fala robusto da OpenAI.
 - **Por que importa:** Modelo de reconhecimento de fala robusto e multilíngue (inclui português); base para transcrição em produtos.
 - **Áreas:** **Backend e APIs** (alta) — Transcrever áudios e reuniões dentro do sistema
 
-**[deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3)** · ⭐ 105 mil · Python · MIT
+**[deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3)** · ⭐ 105,1 mil · Python · MIT
 
 - **O que é:** Modelo de linguagem DeepSeek-V3.
 - **Por que importa:** Modelo de linguagem aberto de alto desempenho; opção para rodar ou contratar IA com custo menor.
 - **Áreas:** **Backend e APIs** (média) — Usar um modelo aberto forte em funcionalidades de texto e código
 
-**[vllm-project/vllm](https://github.com/vllm-project/vllm)** · ⭐ 99,1 mil · Python · Apache-2.0
+**[vllm-project/vllm](https://github.com/vllm-project/vllm)** · ⭐ 99,2 mil · Python · Apache-2.0
 
 - **O que é:** Motor de inferência e serving de LLMs com alta vazão e uso eficiente de memória.
 - **Por que importa:** Servidor de inferência de LLMs com alta vazão e uso eficiente de GPU; padrão para servir modelos abertos em produção.
@@ -1594,13 +1594,13 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Roda LLMs localmente em qualquer computador, com app desktop e SDK; liberado para uso comercial.
 - **Áreas:** **Backend e APIs** (média) — Adicionar IA local a aplicações desktop ou internas
 
-**[BerriAI/litellm](https://github.com/BerriAI/litellm)** · ⭐ 65,3 mil · Python · outra
+**[BerriAI/litellm](https://github.com/BerriAI/litellm)** · ⭐ 65,4 mil · Python · outra
 
 - **O que é:** Gateway de IA: chame mais de 100 APIs de LLM no formato da OpenAI, com controle de custo, guardrails, balanceamento e logs.
 - **Por que importa:** Gateway que chama mais de 100 APIs de LLM no mesmo formato, com controle de custos, limites, fallback e logs.
 - **Áreas:** **Backend e APIs** (alta) — Centralizar chamadas de IA do sistema com troca fácil de provedor; **Arquitetura de software** (alta) — Desacoplar o produto de um fornecedor de modelo específico; **DevOps e infraestrutura** (média) — Monitorar custo e uso de IA por time ou cliente
 
-**[ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)** · ⭐ 56,2 mil · C++ · MIT
+**[ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)** · ⭐ 56,3 mil · C++ · MIT
 
 - **O que é:** Versão em C/C++ do modelo Whisper da OpenAI (transcrição de fala).
 - **Por que importa:** Versão eficiente do Whisper em C/C++ que roda localmente até em CPU e dispositivos menores.
@@ -1649,7 +1649,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Mostra como rodar modelos quantizados ao extremo em CPU comum, com bem menos memória e energia, útil para IA local ou embarcada.
 - ⚠️ Funciona só com modelos treinados no formato de 1 bit, que ainda são poucos.
 
-**[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** · ⭐ 41,6 mil · Rust · MIT
+**[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** · ⭐ 41,7 mil · Rust · MIT
 
 - **O que é:** Ferramenta de linha de comando que descobre, com um comando, quais modelos e provedores rodam bem no seu hardware.
 - **Por que importa:** Evita tentativa e erro ao escolher um modelo local, indicando o que cabe na memória e no processador disponíveis.
@@ -1721,7 +1721,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Torna viável transcrever áudio localmente e em escala, com quantização para CPU e GPU.
 - **Áreas:** **Backend e APIs** (alta) — Criar um serviço próprio de transcrição de áudio
 
-**[m-bain/whisperX](https://github.com/m-bain/whisperX)** · ⭐ 26,9 mil · Python · BSD-2-Clause
+**[m-bain/whisperX](https://github.com/m-bain/whisperX)** · ⭐ 27 mil · Python · BSD-2-Clause
 
 - **O que é:** Reconhecimento automático de fala sobre o Whisper, com marcação de tempo por palavra e identificação de quem fala (diarização).
 - **Por que importa:** Entrega transcrições com tempos precisos e separação de falantes, úteis para legendas, atas e busca em gravações.
@@ -1734,14 +1734,14 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Facilita levar um modelo local para qualquer máquina sem instalação, com servidor compatível com a API da OpenAI.
 - **Áreas:** **DevOps e infraestrutura** (média) — Distribuir um modelo local como binário único para ambientes isolados; **Backend e APIs** (média) — Subir um endpoint compatível com a OpenAI para testes locais
 
-**[antirez/ds4](https://github.com/antirez/ds4)** · ⭐ 24,7 mil · C · MIT
+**[antirez/ds4](https://github.com/antirez/ds4)** · ⭐ 24,9 mil · C · MIT
 
 - **O que é:** Motor de inferência local dos modelos DeepSeek 4 (Flash e PRO), criado por antirez, para Metal, CUDA e ROCm.
 - **Por que importa:** Permite rodar os modelos DeepSeek 4 em hardware próprio, útil quando dados não podem sair da empresa.
 - **Áreas:** **DevOps e infraestrutura** (média) — Testar a hospedagem local do DeepSeek 4 em GPUs próprias ou em Macs
 - ⚠️ Projeto recente (mai/2026) e voltado a uma única família de modelos.
 
-**[experientiallabs/experiential](https://github.com/experientiallabs/experiential)** · ⭐ 24,4 mil · Python · Apache-2.0
+**[experientiallabs/experiential](https://github.com/experientiallabs/experiential)** · ⭐ 24,8 mil · Python · Apache-2.0
 
 - **O que é:** Gateway open source para modelos de IA, sem taxa sobre o preço, que atende chaves próprias (BYOK), modelos auto-hospedados e mais de mil modelos de marketplace; aprende com o tráfego para reduzir custos e recomendar modelos.
 - **Por que importa:** Centraliza o acesso a vários provedores de LLM num só ponto e promete cortar custo escolhendo o modelo certo para cada chamada, inclusive treinando um modelo próprio a partir do uso.
@@ -1754,7 +1754,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Permite levar o mesmo modelo para plataformas muito diferentes (iOS, Android, WebGPU, servidores) com bom desempenho.
 - **Áreas:** **DevOps e infraestrutura** (média) — Compilar e servir modelos abertos em hardware variado, inclusive dispositivos móveis
 
-**[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** · ⭐ 22,6 mil · Rust · Apache-2.0
+**[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** · ⭐ 23,1 mil · Rust · Apache-2.0
 
 - **O que é:** Motor de inferência open source, escrito em Rust, que distribui o modelo entre GPU, RAM e SSD para rodar LLMs em Macs e PCs comuns. Funciona com Apple Silicon, NVIDIA, AMD, Intel ou só CPU.
 - **Por que importa:** Permite testar e usar modelos maiores localmente sem comprar GPU com muita memória, o que reduz custo e mantém dados sensíveis na máquina. Vale comparar com llama.cpp e Ollama quando o modelo não cabe inteiro na VRAM.
@@ -1953,44 +1953,44 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## Design e interfaces com IA
 
-**[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** · ⭐ 165,5 mil · Python · MIT
+**[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** · ⭐ 165,8 mil · Python · MIT
 
 - **O que é:** Skill de IA com conhecimento de design para criar UI/UX profissional em várias plataformas.
 - **Por que importa:** Skill com conhecimento de design (estilos, paletas, tipografia, padrões de UX) para o agente criar interfaces profissionais.
 - **Áreas:** **Design e UI/UX** (alta) — Dar ao agente referências de estilo e UX ao criar telas; **Frontend** (alta) — Gerar páginas e componentes com visual consistente
 
-**[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** · ⭐ 142,6 mil · MIT
+**[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** · ⭐ 143 mil · MIT
 
 - **O que é:** Coleção de arquivos DESIGN.md com análises de design systems de marcas famosas, para agentes de código gerarem interfaces no mesmo estilo.
 - **Por que importa:** Arquivos DESIGN.md baseados em design systems de marcas conhecidas; você coloca um no projeto e o agente gera UI coerente com aquele estilo.
 - **Áreas:** **Design e UI/UX** (alta) — Dar ao agente um design system de referência em um único arquivo; **Frontend** (alta) — Gerar interfaces consistentes com o estilo escolhido
 
-**[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** · ⭐ 131,1 mil · JavaScript · MIT
+**[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** · ⭐ 131,5 mil · JavaScript · MIT
 
 - **O que é:** Skills que dão "bom gosto" visual a agentes de código: direção de arte, imagens de referência e checagem no navegador.
 - **Por que importa:** Skills que dão direção de arte ao agente e conferem o resultado no navegador; evita páginas com cara de 'gerado por IA'.
 - **Áreas:** **Design e UI/UX** (alta) — Definir direção de arte e referências antes de o agente criar a interface; **Frontend** (média) — Checar visualmente no navegador o que foi gerado
 
-**[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** · ⭐ 128,3 mil · Rust · Apache-2.0
+**[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** · ⭐ 128,7 mil · Rust · Apache-2.0
 
 - **O que é:** Vocabulário de design para agentes de código: refinar, revisar, auditar e barrar interfaces genéricas de IA.
 - **Por que importa:** Vocabulário de design para agentes de código: comandos para refinar, revisar e auditar interfaces.
 - **Áreas:** **Design e UI/UX** (alta) — Revisar e polir interfaces geradas com comandos de crítica e auditoria; **Frontend** (média) — Ajustar hierarquia visual e espaçamentos com o agente
 
-**[nexu-io/open-design](https://github.com/nexu-io/open-design)** · ⭐ 112,8 mil · TypeScript · Apache-2.0
+**[nexu-io/open-design](https://github.com/nexu-io/open-design)** · ⭐ 112,9 mil · TypeScript · Apache-2.0
 
 - **O que é:** Workspace colaborativo de design com agentes de IA, local e open source: protótipos, sites, apps, dashboards, apresentações, imagens e vídeos.
 - **Por que importa:** Workspace colaborativo de design com agentes de IA para protótipos, sites, apps e dashboards; local e open source.
 - **Áreas:** **Design e UI/UX** (alta) — Prototipar telas e fluxos com IA junto com o time; **Frontend** (média) — Transformar protótipos em páginas e componentes
 - ⚠️ Projeto recente; avalie estabilidade.
 
-**[abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)** · ⭐ 81,8 mil · Python · MIT
+**[abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)** · ⭐ 81,9 mil · Python · MIT
 
 - **O que é:** Converte uma captura de tela em código limpo (HTML/Tailwind/React/Vue).
 - **Por que importa:** Transforma uma captura de tela ou mockup em código HTML/Tailwind/React/Vue; acelera a passagem do design para o front.
 - **Áreas:** **Frontend** (alta) — Gerar a primeira versão de uma tela a partir de um print ou layout; **Design e UI/UX** (média) — Validar rapidamente um layout transformando-o em protótipo navegável
 
-**[Nutlope/hallmark](https://github.com/Nutlope/hallmark)** · ⭐ 71,4 mil · CSS · MIT
+**[Nutlope/hallmark](https://github.com/Nutlope/hallmark)** · ⭐ 71,6 mil · CSS · MIT
 
 - **O que é:** Skill de design contra interfaces genéricas geradas por IA, para Claude Code, Cursor e Codex.
 - **Por que importa:** Skill de design contra interfaces genéricas de IA para Claude Code, Cursor e Codex.
@@ -2014,21 +2014,21 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Economiza o trabalho de construir chat, estado compartilhado e componentes gerados por agentes dentro do app, ligando o frontend a qualquer backend de agentes.
 - **Áreas:** **Frontend** (alta) — Embutir um copiloto ou agente no app React com componentes e estado compartilhado; **Design e UI/UX** (média) — Criar interfaces generativas em que o agente monta componentes na tela
 
-**[meta/astryx](https://github.com/meta/astryx)** · ⭐ 36,7 mil · TypeScript · MIT
+**[meta/astryx](https://github.com/meta/astryx)** · ⭐ 36,8 mil · TypeScript · MIT
 
 - **O que é:** Sistema de design open source da Meta, totalmente personalizável e preparado para ser usado por agentes de IA.
 - **Por que importa:** Dá aos agentes de código componentes e tokens bem definidos para gerar interfaces consistentes, reduzindo retrabalho visual.
 - **Áreas:** **Design e UI/UX** (alta) — Adotar como base de componentes e tokens e deixar o agente montar telas dentro do padrão; **Frontend** (alta) — Usar os componentes em TypeScript para gerar interfaces com agentes sem fugir do design system
 - ⚠️ Projeto lançado em 2026; confira a estabilidade da API dos componentes antes de adotar em produção.
 
-**[alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)** · ⭐ 32,5 mil · HTML · MIT
+**[alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)** · ⭐ 32,6 mil · HTML · MIT
 
 - **O que é:** Skill de design para agentes (Claude Code, Codex, Cursor): a partir de uma frase, gera protótipos de sites e apps, imagens de divulgação, PPTX editáveis, animações e infográficos em HTML, com biblioteca de 92 estilos.
 - **Por que importa:** Faz o agente entregar design pronto para apresentar, com várias direções visuais, útil para protótipos rápidos sem designer dedicado.
 - **Áreas:** **Design e UI/UX** (alta) — Gerar protótipos de telas e comparar três direções visuais a partir de uma descrição; **Frontend** (média) — Partir do HTML gerado como base para páginas e protótipos
 - ⚠️ Documentação principalmente em chinês e parte voltada a conteúdo para redes sociais; projeto de 2026 com crescimento de estrelas muito rápido.
 
-**[heydamir/unslop](https://github.com/heydamir/unslop)** · ⭐ 31,7 mil · JavaScript · CC-BY-4.0
+**[heydamir/unslop](https://github.com/heydamir/unslop)** · ⭐ 32,1 mil · JavaScript · CC-BY-4.0
 
 - **O que é:** Unslop: skill do Claude que transforma interfaces com cara de "feitas por IA" em interfaces com design mais cuidadoso.
 - **Por que importa:** Ataca o visual genérico das telas geradas por agentes, orientando ajustes de tipografia, espaçamento e hierarquia.
@@ -2054,14 +2054,14 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Aproxima design e código: designers ajustam a interface visualmente e o resultado já sai no código do projeto, sem handoff.
 - **Áreas:** **Design e UI/UX** (alta) — Ajustar layout e estilos visualmente num app real em vez de em mockups; **Frontend** (alta) — Gerar e editar componentes React com Tailwind por prompt ou edição visual
 
-**[thesysdev/openui](https://github.com/thesysdev/openui)** · ⭐ 24,5 mil · TypeScript · MIT
+**[thesysdev/openui](https://github.com/thesysdev/openui)** · ⭐ 24,6 mil · TypeScript · MIT
 
 - **O que é:** Padrão aberto de UI generativa da Thesys: define como agentes e LLMs devolvem componentes de interface (em React) em vez de só texto, com integração a frameworks como LangChain, Mastra e o protocolo AG-UI.
 - **Por que importa:** Evita que cada equipe invente seu próprio formato para o modelo gerar telas, formulários e gráficos; vale considerar quando o produto tem um agente que precisa responder com interface interativa e não apenas markdown.
 - **Áreas:** **Frontend** (alta) — Renderizar as respostas do agente como componentes React interativos (cards, tabelas, formulários) a partir de uma especificação padronizada; **Design e UI/UX** (média) — Definir o conjunto de componentes que o modelo pode usar, mantendo a interface gerada coerente com o design system do produto; **Backend e APIs** (média) — Fazer o backend do agente (LangChain, Mastra ou AG-UI) emitir UI estruturada em streaming para o cliente
 - ⚠️ Padrão recente e conduzido por uma empresa (Thesys); especificação e ecossistema ainda em consolidação — confira a estabilidade da API antes de adotar.
 
-**[wandb/openui](https://github.com/wandb/openui)** · ⭐ 23 mil · TypeScript · Apache-2.0
+**[wandb/openui](https://github.com/wandb/openui)** · ⭐ 23,1 mil · TypeScript · Apache-2.0
 
 - **O que é:** OpenUI (Weights & Biases): descreva uma interface em texto e veja ela renderizada ao vivo, com código em HTML, React e outros.
 - **Por que importa:** Agiliza protótipos de tela a partir de descrições, útil para explorar ideias antes do design final.
@@ -2084,20 +2084,20 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## Segurança com IA
 
-**[morluto/rea](https://github.com/morluto/rea)** · ⭐ 504,3 mil · TypeScript · MIT
+**[morluto/rea](https://github.com/morluto/rea)** · ⭐ 505,1 mil · TypeScript · MIT
 
 - **O que é:** Ferramenta com agentes de IA para engenharia reversa, do comportamento de aplicativos até binários nativos, com integração a assistentes de código como o Claude Code.
 - **Por que importa:** Agentes de IA para engenharia reversa de apps e binários; pode acelerar auditorias de segurança e análise de integrações sem documentação.
 - **Áreas:** **Segurança e cibersegurança** (média) — Analisar binários e comportamento de apps em auditorias
 - ⚠️ Projeto muito recente com crescimento de estrelas fora do comum; avalie maturidade e implicações legais.
 
-**[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** · ⭐ 88,9 mil · JavaScript · MIT
+**[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** · ⭐ 89,1 mil · JavaScript · MIT
 
 - **O que é:** Skill para agentes de código fazerem auditorias de segurança em várias fases, com achados verificados.
 - **Por que importa:** Skill da Cloudflare para auditorias de segurança em várias fases com achados verificados; leva revisão de segurança para dentro do agente de código.
 - **Áreas:** **Segurança e cibersegurança** (alta) — Fazer auditoria de segurança do código com o próprio agente; **Testes e QA** (média) — Gerar relatório de achados verificados para correção
 
-**[usestrix/strix](https://github.com/usestrix/strix)** · ⭐ 81,1 mil · Python · Apache-2.0
+**[usestrix/strix](https://github.com/usestrix/strix)** · ⭐ 81,3 mil · Python · Apache-2.0
 
 - **O que é:** Ferramenta open source de pentest com IA para encontrar e corrigir vulnerabilidades da sua aplicação.
 - **Por que importa:** Pentest com IA open source: agentes que encontram e ajudam a corrigir vulnerabilidades da aplicação.
@@ -2117,6 +2117,13 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Testes e QA** (média) — Rodar a auditoria como etapa de verificação antes de liberar uma nova versão de um agente; **Segurança e cibersegurança** (média) — Levantar riscos de governança e segurança dos agentes em uso
 - ⚠️ Projeto muito recente com crescimento de estrelas fora do comum; valide os resultados antes de confiar neles.
 
+**[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** · ⭐ 47,1 mil · Go · AGPL-3.0
+
+- **O que é:** ARTEX: sistema autônomo de teste de invasão (pentest) com IA, auto-hospedado e independente de modelo, que registra evidências de cada achado.
+- **Por que importa:** Automatiza parte do reconhecimento e da exploração em testes de segurança, gerando achados com evidências para o time validar.
+- **Áreas:** **Segurança e cibersegurança** (alta) — Rodar testes de invasão automatizados contra ambientes de homologação próprios e revisar os achados
+- ⚠️ Projeto muito novo (out/2026), com crescimento anormal de estrelas e continuação comunitária de outro repositório; ferramenta ofensiva, use só em ambientes autorizados. Licença AGPL-3.0.
+
 **[zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)** · ⭐ 46,6 mil · PowerShell · MIT
 
 - **O que é:** Pacote de skills para engenharia reversa, pentest autorizado e pesquisa de segurança, com roteamento por IA e instalação de ferramentas sob demanda para Claude Code, Cursor e outros.
@@ -2124,14 +2131,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Segurança e cibersegurança** (média) — Apoiar análises de engenharia reversa e pentest autorizado com um agente de código
 - ⚠️ Projeto muito recente com crescimento de estrelas fora do comum; use só com autorização e revise as ferramentas que ele baixa e executa.
 
-**[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** · ⭐ 46,4 mil · Go · AGPL-3.0
-
-- **O que é:** ARTEX: sistema autônomo de teste de invasão (pentest) com IA, auto-hospedado e independente de modelo, que registra evidências de cada achado.
-- **Por que importa:** Automatiza parte do reconhecimento e da exploração em testes de segurança, gerando achados com evidências para o time validar.
-- **Áreas:** **Segurança e cibersegurança** (alta) — Rodar testes de invasão automatizados contra ambientes de homologação próprios e revisar os achados
-- ⚠️ Projeto muito novo (out/2026), com crescimento anormal de estrelas e continuação comunitária de outro repositório; ferramenta ofensiva, use só em ambientes autorizados. Licença AGPL-3.0.
-
-**[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** · ⭐ 39,6 mil · Python · MIT
+**[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** · ⭐ 39,8 mil · Python · MIT
 
 - **O que é:** Pacote de skills para Claude Code voltado a caça de bugs (bug bounty) e red team externo: 85 skills, 16 comandos e padrões de 681 relatórios públicos em 24 classes de vulnerabilidade.
 - **Por que importa:** Pode acelerar testes de segurança autorizados, guiando o agente por técnicas conhecidas para cada classe de vulnerabilidade.
@@ -2145,14 +2145,14 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Segurança e cibersegurança** (alta) — Instalar skills de resposta a incidentes e análise de ameaças no agente do time de segurança; **DevOps e infraestrutura** (média) — Apoiar revisões de segurança em nuvem e DevSecOps com skills mapeadas ao NIST
 - ⚠️ Não é um projeto oficial da Anthropic, apesar do nome; revise as skills antes de usar.
 
-**[vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)** · ⭐ 36,5 mil · Go · MIT
+**[vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)** · ⭐ 36,6 mil · Go · MIT
 
 - **O que é:** Sistema de agentes de IA totalmente autônomos para executar tarefas complexas de teste de invasão.
 - **Por que importa:** Automatiza etapas de pentest com vários agentes e ferramentas de segurança em ambiente isolado, ajudando a achar falhas antes dos atacantes.
 - **Áreas:** **Segurança e cibersegurança** (alta) — Rodar testes de invasão automatizados em ambientes próprios; **Testes e QA** (média) — Incluir varreduras ofensivas automatizadas nos ambientes de homologação
 - ⚠️ Use só em sistemas próprios ou com autorização.
 
-**[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)** · ⭐ 30 mil · Python · Apache-2.0
+**[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)** · ⭐ 30,1 mil · Python · Apache-2.0
 
 - **O que é:** Scanner de segurança da NVIDIA para skills de agentes: detecta vulnerabilidades, padrões maliciosos, prompt injection, exfiltração de dados e riscos de cadeia de suprimentos em skills de Claude Code, Codex e MCP antes da instalação.
 - **Por que importa:** Skills e servidores MCP de terceiros rodam com as permissões do seu agente; checá-los antes de instalar reduz o risco de ataques pela cadeia de suprimentos.
@@ -2179,7 +2179,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Segurança e cibersegurança** (alta) — Isolar agentes autônomos com políticas de acesso a arquivos, rede e credenciais; **DevOps e infraestrutura** (média) — Padronizar o ambiente de execução de agentes em servidores e estações
 - ⚠️ Projeto recente (fev/2026); acompanhe a evolução antes de usar em produção.
 
-**[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · ⭐ 20,2 mil · Python · Apache-2.0
+**[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · ⭐ 20,7 mil · Python · Apache-2.0
 
 - **O que é:** Agente autônomo de hacking para red team, construído com LangChain e LangGraph, que usa LLMs para planejar e executar as etapas de um teste de invasão.
 - **Por que importa:** Automatiza exercícios de red team e testes de invasão autorizados, ajudando a achar falhas exploráveis antes de atacantes reais; vale para equipes que querem simular ataques com frequência sem depender só de pentest manual.
@@ -2189,27 +2189,27 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## Gestão de agentes e produtividade
 
-**[stablyai/orca](https://github.com/stablyai/orca)** · ⭐ 195,3 mil · TypeScript · MIT
+**[stablyai/orca](https://github.com/stablyai/orca)** · ⭐ 197,6 mil · TypeScript · MIT
 
 - **O que é:** Roda uma frota de bots usando sua própria assinatura (Claude Code, Grok, Codex etc.), no desktop, no celular ou remoto.
 - **Por que importa:** Roda uma frota de agentes de código usando suas assinaturas, no desktop, celular ou remoto.
 - **Áreas:** **Engenharia e produtividade** (média) — Paralelizar tarefas entre vários agentes de código
 - ⚠️ Projeto recente.
 
-**[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** · ⭐ 162,5 mil · Rust · MIT
+**[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** · ⭐ 162,7 mil · Rust · MIT
 
 - **O que é:** Assistente de desktop multiplataforma para gerenciar Claude Code, Codex, OpenCode, DeepSeek Harness e outros.
 - **Por que importa:** Assistente desktop para alternar e configurar Claude Code, Codex, OpenCode e outros num só lugar.
 - **Áreas:** **Engenharia e produtividade** (média) — Gerenciar configurações e provedores de vários agentes de código
 
-**[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** · ⭐ 123 mil · TypeScript · MIT
+**[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** · ⭐ 123,2 mil · TypeScript · MIT
 
 - **O que é:** App open source para gerenciar agentes de IA no trabalho.
 - **Por que importa:** App open source para gerenciar agentes de IA no trabalho: tarefas, papéis e acompanhamento.
 - **Áreas:** **Engenharia e produtividade** (média) — Organizar o trabalho de vários agentes como se fossem membros do time
 - ⚠️ Projeto recente.
 
-**[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · ⭐ 105,2 mil · TypeScript · MIT
+**[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · ⭐ 106,1 mil · TypeScript · MIT
 
 - **O que é:** Controle o Claude Code, o Codex e outros a partir de qualquer computador ou celular.
 - **Por que importa:** Controla Claude Code, Codex e outros a partir de qualquer computador ou celular.
@@ -2222,7 +2222,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Engenharia e produtividade** (média) — Distribuir tarefas entre devs e agentes no mesmo quadro
 - ⚠️ Licença source-available; confira os termos.
 
-**[herdrdev/herdr](https://github.com/herdrdev/herdr)** · ⭐ 55,9 mil · Rust · Apache-2.0
+**[herdrdev/herdr](https://github.com/herdrdev/herdr)** · ⭐ 56 mil · Rust · Apache-2.0
 
 - **O que é:** Runtime onde seus agentes de código rodam.
 - **Por que importa:** Runtime para hospedar e gerenciar agentes de código em execução.
@@ -2253,7 +2253,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Dá visibilidade do consumo de contexto e da atividade do agente na barra de status, ajudando a evitar estouro de contexto e a acompanhar subagentes.
 - **Áreas:** **Engenharia e produtividade** (média) — Acompanhar o uso de contexto e as tarefas do Claude Code em sessões longas
 
-**[manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)** · ⭐ 29,2 mil · Swift · outra
+**[manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)** · ⭐ 29,3 mil · Swift · outra
 
 - **O que é:** Terminal para macOS baseado no Ghostty, com abas verticais e notificações, pensado para trabalhar com vários agentes de código ao mesmo tempo.
 - **Por que importa:** Facilita acompanhar várias sessões de Claude Code, Codex ou Gemini em paralelo, avisando quando um agente precisa de atenção.
@@ -2280,7 +2280,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Engenharia e produtividade** (média) — Despachar tarefas do backlog para execuções autônomas de agentes e revisar os resultados
 - ⚠️ Implementação de referência em Elixir, sem commits desde setembro de 2026; avalie a maturidade antes de usar em produção.
 
-**[getpaseo/paseo](https://github.com/getpaseo/paseo)** · ⭐ 28,4 mil · TypeScript · outra
+**[getpaseo/paseo](https://github.com/getpaseo/paseo)** · ⭐ 28,5 mil · TypeScript · outra
 
 - **O que é:** Orquestrador de vários agentes de código (Claude Code, Codex, Copilot e outros) pelo desktop e pelo celular.
 - **Por que importa:** Permite acompanhar e comandar agentes em execução de qualquer lugar, útil para tarefas longas em paralelo.
@@ -2300,7 +2300,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Segurança e cibersegurança** (alta) — Usar o coworker de segurança para revisar vulnerabilidades de um repositório ou auditar a postura de nuvem, mantendo a aprovação manual para qualquer ação de escrita; **Engenharia e produtividade** (média) — Agendar relatórios recorrentes que cruzam GitHub, Jira ou Linear e Slack, como o resumo semanal de PRs abertos e tickets travados; **Arquitetura de software** (média) — Estudar o desenho de permissões em camadas, sandbox e trilha de auditoria como referência ao projetar um agente interno
 - ⚠️ Criado em julho de 2026 e ainda em beta aberto, com crescimento de estrelas muito rápido; o build de Windows não é assinado e a autoaprovação por modelo revisor é um julgamento, não uma garantia.
 
-**[wavetermdev/waveterm](https://github.com/wavetermdev/waveterm)** · ⭐ 22,8 mil · Go · Apache-2.0
+**[wavetermdev/waveterm](https://github.com/wavetermdev/waveterm)** · ⭐ 22,9 mil · Go · Apache-2.0
 
 - **O que é:** Wave Terminal: terminal open source e multiplataforma com IA integrada, blocos de arquivos, prévias e conexões remotas.
 - **Por que importa:** Junta terminal, assistente de IA, editor e visualização de arquivos numa só janela, reduzindo a troca de ferramentas.
@@ -2316,7 +2316,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## Aprendizado de IA
 
-**[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** · ⭐ 148,5 mil · Python · Apache-2.0
+**[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** · ⭐ 148,6 mil · Python · Apache-2.0
 
 - **O que é:** Mais de 100 agentes de IA, skills e apps de RAG gratuitos e open source.
 - **Por que importa:** Mais de 100 exemplos de agentes, skills e apps de RAG com código; ótimo catálogo de ideias e referências de implementação.
@@ -2347,20 +2347,20 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Curso de 12 semanas da Microsoft sobre machine learning clássico.
 - **Áreas:** **Banco de dados e dados** (média) — Aprender a criar modelos simples com dados do negócio
 
-**[mlabonne/llm-course](https://github.com/mlabonne/llm-course)** · ⭐ 85,8 mil · Apache-2.0
+**[mlabonne/llm-course](https://github.com/mlabonne/llm-course)** · ⭐ 85,9 mil · Apache-2.0
 
 - **O que é:** Curso para aprender LLMs, com roteiros e notebooks no Colab.
 - **Por que importa:** Curso com roteiros e notebooks sobre LLMs: fundamentos, ajuste fino e engenharia de aplicações.
 - **Áreas:** **Backend e APIs** (média) — Estudar desde fundamentos até deploy de aplicações com LLM
 
-**[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** · ⭐ 83,6 mil · Python · MIT
+**[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** · ⭐ 83,7 mil · Python · MIT
 
 - **O que é:** Aprenda engenharia de IA do zero: estude, construa e publique.
 - **Por que importa:** Trilha prática de engenharia de IA: aprender, construir e publicar aplicações.
 - **Áreas:** **Backend e APIs** (média) — Aprender a levar funcionalidades de IA até produção
 - ⚠️ Projeto recente.
 
-**[microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners)** · ⭐ 83,5 mil · Jupyter Notebook · MIT
+**[microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners)** · ⭐ 83,6 mil · Jupyter Notebook · MIT
 
 - **O que é:** 18 aulas para começar a construir agentes de IA (Microsoft).
 - **Por que importa:** Curso gratuito da Microsoft em 18 aulas sobre como construir agentes de IA.
@@ -2398,7 +2398,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Backend e APIs** (média) — Encontrar bibliotecas de ML para a linguagem do projeto
 - ⚠️ É uma lista de links, não um software.
 
-**[microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners)** · ⭐ 72 mil · Jupyter Notebook · MIT
+**[microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners)** · ⭐ 72,1 mil · Jupyter Notebook · MIT
 
 - **O que é:** Curso de IA em 12 semanas e 24 aulas (Microsoft).
 - **Por que importa:** Curso de 12 semanas da Microsoft com os fundamentos de IA.
@@ -2410,7 +2410,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Implementação completa e enxuta de um ChatGPT (treino, ajuste e interface) para estudo.
 - **Áreas:** **Backend e APIs** (média) — Entender o ciclo completo de um LLM de ponta a ponta
 
-**[hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)** · ⭐ 60,3 mil · Python · outra
+**[hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)** · ⭐ 60,4 mil · Python · outra
 
 - **O que é:** Coleção selecionada de recursos para o Claude Code: skills, agentes, status lines, ferramentas e plugins.
 - **Por que importa:** Coleção selecionada de skills, agentes, hooks e plugins para o Claude Code; boa vitrine do que a comunidade usa.
@@ -2455,7 +2455,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Por que importa:** Serve de inspiração para mapear onde agentes podem ajudar no produto, com ponteiros para código de referência.
 - ⚠️ É uma lista de links, não um software.
 
-**[anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial)** · ⭐ 40,8 mil · Jupyter Notebook
+**[anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial)** · ⭐ 40,9 mil · Jupyter Notebook
 
 - **O que é:** Tutorial interativo da Anthropic de engenharia de prompts, em notebooks com exercícios.
 - **Por que importa:** Base sólida para o time escrever prompts melhores para o Claude, com técnicas testadas e exercícios práticos.
@@ -2469,7 +2469,7 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 - **Áreas:** **Engenharia e produtividade** (média) — Procurar skills prontas para a stack do time antes de criar uma do zero
 - ⚠️ É uma lista de links; revise cada skill antes de instalar.
 
-**[huggingface/agents-course](https://github.com/huggingface/agents-course)** · ⭐ 36,7 mil · MDX · Apache-2.0
+**[huggingface/agents-course](https://github.com/huggingface/agents-course)** · ⭐ 36,8 mil · MDX · Apache-2.0
 
 - **O que é:** Curso gratuito do Hugging Face sobre agentes de IA, com smolagents, LangGraph e LlamaIndex.
 - **Por que importa:** Caminho estruturado para o time aprender conceitos e frameworks de agentes com exercícios práticos.
@@ -2565,6 +2565,13 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## Outros
 
+**[anthropics/rattle](https://github.com/anthropics/rattle)** · ⭐ 22,7 mil · Rust · Apache-2.0
+
+- **O que é:** Rattle: linguagem experimental da Anthropic, com sintaxe parecida com Rust, em que os contratos das funções (pré e pós-condições) são provados formalmente até o código de máquina x86 gerado; vem com o assistente de provas AnTT e duas Agent Skills para que modelos de código escrevam programas e provas.
+- **Por que importa:** Aponta um caminho para confiar em código escrito por IA sem depender só de revisão e testes: o agente escreve o programa e a prova, e o compilador verifica. Hoje serve para estudar e experimentar verificação formal com agentes, não para produção.
+- **Áreas:** **Testes e QA** (média) — Experimentar em módulos críticos e pequenos a troca de parte dos testes por contratos provados, deixando o agente escrever código e prova com as skills incluídas; **Engenharia e produtividade** (média) — Avaliar em laboratório como um agente de código lida com especificações formais antes de adotar verificação em projetos reais; **Segurança e cibersegurança** (média) — Estudar como provas de segurança de memória e de contratos podem reduzir classes inteiras de falhas em código de baixo nível gerado por IA
+- ⚠️ Prévia de pesquisa criada em dez/2026, com crescimento de estrelas fora do comum; sem manutenção, não aceita contribuições, não passou por auditoria de segurança e não é indicada para produção nem para verificar código não confiável. Compilar do zero exige máquina robusta (Linux x86-64).
+
 **[keploy/keploy](https://github.com/keploy/keploy)** · ⭐ 20,3 mil · Go · Apache-2.0
 
 - **O que é:** Keploy: gera testes de API e integração a partir do tráfego real e cria ambientes isolados com mocks, com geração de testes por IA.
@@ -2574,17 +2581,17 @@ Atualizado em 19/12/2026 · **391** repositórios no foco (de 2333 com 20 mil+ e
 
 ## Demais repositórios com 20 mil+ estrelas
 
-Os outros 1942 repositórios, fora do foco de IA, ficam em páginas por categoria técnica:
+Os outros 1943 repositórios, fora do foco de IA, ficam em páginas por categoria técnica:
 
 - [Frontend e UI](geral/frontend-e-ui.md) (243)
 - [Backend e APIs](geral/backend-e-apis.md) (142)
-- [Mobile e Desktop](geral/mobile-e-desktop.md) (175)
+- [Mobile e Desktop](geral/mobile-e-desktop.md) (176)
 - [DevOps e Cloud](geral/devops-e-cloud.md) (93)
 - [Dados e Bancos de dados](geral/dados-e-bancos-de-dados.md) (90)
 - [Segurança](geral/seguranca.md) (90)
-- [Ferramentas de desenvolvimento](geral/ferramentas-de-desenvolvimento.md) (211)
+- [Ferramentas de desenvolvimento](geral/ferramentas-de-desenvolvimento.md) (210)
 - [Linguagens e runtimes](geral/linguagens-e-runtimes.md) (56)
 - [Sistemas operacionais e infraestrutura](geral/sistemas-operacionais-e-infraestrutura.md) (30)
 - [Aprendizado e listas de recursos](geral/aprendizado-e-listas-de-recursos.md) (345)
-- [Apps prontos e self-hosted](geral/apps-prontos-e-self-hosted.md) (162)
+- [Apps prontos e self-hosted](geral/apps-prontos-e-self-hosted.md) (163)
 - [Outros](geral/outros.md) (305)

@@ -1,6 +1,6 @@
 # Frontend e UI — repositórios com 20 mil+ estrelas
 
-Atualizado em 19/12/2026 · 243 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 20/12/2026 · 243 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
@@ -9,11 +9,11 @@ Atualizado em 19/12/2026 · 243 repositórios · [voltar ao catálogo](../CATALO
 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 175,2 mil | JavaScript | Framework HTML, CSS e JavaScript mais popular para sites responsivos e mobile first. |
 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165,4 mil | Python | Interface web para o Stable Diffusion (geração de imagens com IA). |
 | [vercel/next.js](https://github.com/vercel/next.js) | 144,1 mil | JavaScript | O framework React (Next.js). |
-| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 131 mil | TypeScript | Componentes de interface acessíveis e personalizáveis para montar sua própria biblioteca de UI (shadcn/ui). |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 131,1 mil | TypeScript | Componentes de interface acessíveis e personalizáveis para montar sua própria biblioteca de UI (shadcn/ui). |
 | [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | 129,8 mil | JavaScript | Artigos curtos de programação para evoluir suas habilidades. |
 | [electron/electron](https://github.com/electron/electron) | 124,4 mil | C++ | Electron: crie apps de desktop multiplataforma com JavaScript, HTML e CSS. |
 | [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) | 119,9 mil |  | Livros gratuitos de programação em chinês. |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 110,3 mil | TypeScript | Editor de vídeo open source com IA: edite suas gravações ou crie vídeos com Claude Code ou Codex escrevendo HTML e renderizando MP4. |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 110,7 mil | TypeScript | Editor de vídeo open source com IA: edite suas gravações ou crie vídeos com Claude Code ou Codex escrevendo HTML e renderizando MP4. |
 | [react/create-react-app](https://github.com/react/create-react-app) | 103,2 mil | JavaScript | Cria um app web React moderno com um único comando. |
 | [angular/angular](https://github.com/angular/angular) | 101,6 mil | TypeScript | Angular: framework para aplicações web. |
 | [ant-design/ant-design](https://github.com/ant-design/ant-design) | 100,7 mil | TypeScript | Linguagem de design corporativa e biblioteca de componentes React. |
@@ -23,19 +23,19 @@ Atualizado em 19/12/2026 · 243 repositórios · [voltar ao catálogo](../CATALO
 | [3b1b/manim](https://github.com/3b1b/manim) | 97,9 mil | Python | Motor de animação para vídeos explicativos de matemática. |
 | [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) | 97,3 mil | JavaScript | 24 aulas em 12 semanas para começar como desenvolvedor web (Microsoft). |
 | [storybookjs/storybook](https://github.com/storybookjs/storybook) | 92 mil | TypeScript | Storybook: ambiente para criar, documentar e testar componentes de interface isoladamente. |
-| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90,2 mil | JavaScript | Svelte: framework de desenvolvimento web. |
+| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90,3 mil | JavaScript | Svelte: framework de desenvolvimento web. |
 | [PanJiaChen/vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) | 90 mil | Vue | Painel administrativo pronto feito em Vue. ⚠️ |
-| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 89,6 mil | Python | Sistema open source de produção de vídeo com agentes: pipelines, ferramentas e skills que transformam o assistente de código em estúdio de vídeo. |
-| [vitejs/vite](https://github.com/vitejs/vite) | 84,5 mil | TypeScript | Vite: ferramenta de build para frontend, muito rápida. |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 89,8 mil | Python | Sistema open source de produção de vídeo com agentes: pipelines, ferramentas e skills que transformam o assistente de código em estúdio de vídeo. |
+| [vitejs/vite](https://github.com/vitejs/vite) | 84,6 mil | TypeScript | Vite: ferramenta de build para frontend, muito rápida. |
 | [realworld-apps/realworld](https://github.com/realworld-apps/realworld) | 84,5 mil | TypeScript | "Mãe de todos os apps de demonstração": clone do Medium implementado em React, Angular, Node, Django e muitas outras stacks. |
-| [animate-css/animate.css](https://github.com/animate-css/animate.css) | 83,1 mil | CSS | Biblioteca de animações CSS compatível com vários navegadores. ⚠️ |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 80,3 mil | TypeScript | Crie vídeos programaticamente com React. |
-| [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 79,6 mil | HTML | Guia de vida "custo-benefício": saúde, primeiros socorros, finanças, direitos e carreira, com fontes oficiais (em chinês). |
-| [ocornut/imgui](https://github.com/ocornut/imgui) | 77,5 mil | C++ | Dear ImGui: biblioteca de interface gráfica leve para C++. |
+| [animate-css/animate.css](https://github.com/animate-css/animate.css) | 83,2 mil | CSS | Biblioteca de animações CSS compatível com vários navegadores. ⚠️ |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 80,5 mil | TypeScript | Crie vídeos programaticamente com React. |
+| [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 79,7 mil | HTML | Guia de vida "custo-benefício": saúde, primeiros socorros, finanças, direitos e carreira, com fontes oficiais (em chinês). |
+| [ocornut/imgui](https://github.com/ocornut/imgui) | 77,6 mil | C++ | Dear ImGui: biblioteca de interface gráfica leve para C++. |
 | [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) | 77,1 mil | HTML | Guia de autoestudo de Ciência da Computação (em chinês). |
 | [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | 77,1 mil | JavaScript | Font Awesome: kit de ícones em SVG, fonte e CSS. |
 | [MisterBooo/LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation) | 76,7 mil | Java | Soluções de exercícios do LeetCode explicadas com animações. |
-| [juliangarnier/anime](https://github.com/juliangarnier/anime) | 76,1 mil | JavaScript | Motor de animação em JavaScript. |
+| [juliangarnier/anime](https://github.com/juliangarnier/anime) | 76,2 mil | JavaScript | Motor de animação em JavaScript. |
 | [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | 75,1 mil | MDX | Checklist essencial para desenvolvimento web moderno, para pessoas e agentes de IA. |
 | [unionlabs/union](https://github.com/unionlabs/union) | 73,7 mil | Rust | Protocolo de ponte entre blockchains com provas de conhecimento zero, para finanças descentralizadas. |
 | [hakimel/reveal.js](https://github.com/hakimel/reveal.js) | 72,8 mil | JavaScript | reveal.js: framework de apresentações em HTML. |
@@ -46,14 +46,14 @@ Atualizado em 19/12/2026 · 243 repositórios · [voltar ao catálogo](../CATALO
 | [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) | 65,3 mil | Zig | Ghostty: emulador de terminal rápido e multiplataforma, com interface nativa e aceleração por GPU. |
 | [withastro/astro](https://github.com/withastro/astro) | 64,7 mil | TypeScript | Astro: framework web para sites focados em conteúdo. |
 | [penpot/penpot](https://github.com/penpot/penpot) | 63,6 mil | Clojure | Penpot: plataforma de design open source para times de produto colaborarem. |
-| [twentyhq/twenty](https://github.com/twentyhq/twenty) | 62,4 mil | TypeScript | Twenty: CRM open source, alternativa ao Salesforce, pensado para IA. |
+| [twentyhq/twenty](https://github.com/twentyhq/twenty) | 62,5 mil | TypeScript | Twenty: CRM open source, alternativa ao Salesforce, pensado para IA. |
 | [nuxt/nuxt](https://github.com/nuxt/nuxt) | 61,1 mil | TypeScript | Nuxt: framework full-stack para Vue. |
 | [pmndrs/zustand](https://github.com/pmndrs/zustand) | 59,1 mil | TypeScript | Zustand: gerenciamento de estado simples para React. |
 | [h5bp/html5-boilerplate](https://github.com/h5bp/html5-boilerplate) | 57,7 mil | JavaScript | Template profissional de front-end para criar sites e apps web rápidos e robustos. |
 | [remix-run/react-router](https://github.com/remix-run/react-router) | 56,7 mil | TypeScript | React Router: roteamento declarativo para React. |
 | [gatsbyjs/gatsby](https://github.com/gatsbyjs/gatsby) | 55,9 mil | JavaScript | Gatsby: framework baseado em React com desempenho, escalabilidade e segurança. |
 | [vuejs/core](https://github.com/vuejs/core) | 55,3 mil | TypeScript | Vue.js: framework JavaScript progressivo para criar interfaces web. |
-| [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | 54,5 mil | JavaScript | Maior biblioteca open source de componentes animados e interativos para React e Next.js. |
+| [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | 54,6 mil | JavaScript | Maior biblioteca open source de componentes animados e interativos para React e Next.js. |
 | [ElemeFE/element](https://github.com/ElemeFE/element) | 53,9 mil | Vue | Element: kit de componentes de UI para Vue.js 2. ⚠️ |
 | [necolas/normalize.css](https://github.com/necolas/normalize.css) | 53,5 mil | CSS | normalize.css: alternativa moderna aos resets de CSS. ⚠️ |
 | [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) | 52,8 mil | TypeScript | Ionic: kit de UI multiplataforma para apps iOS, Android e PWA com HTML, CSS e JavaScript. |
@@ -61,7 +61,7 @@ Atualizado em 19/12/2026 · 243 repositórios · [voltar ao catálogo](../CATALO
 | [tldraw/tldraw](https://github.com/tldraw/tldraw) | 51,9 mil | TypeScript | SDK do tldraw para criar apps de canvas infinito em React. |
 | [Semantic-Org/Semantic-UI](https://github.com/Semantic-Org/Semantic-UI) | 51 mil | JavaScript | Semantic UI: framework de componentes de interface baseado em linguagem natural. |
 | [calcom/cal.diy](https://github.com/calcom/cal.diy) | 51 mil | TypeScript | Infraestrutura de agendamento open source para todos (base do Cal.com). |
-| [TanStack/query](https://github.com/TanStack/query) | 50,7 mil | TypeScript | TanStack Query: gerenciamento de estado assíncrono e busca de dados para web (React, Vue, Svelte, Solid). |
+| [TanStack/query](https://github.com/TanStack/query) | 50,8 mil | TypeScript | TanStack Query: gerenciamento de estado assíncrono e busca de dados para web (React, Vue, Svelte, Solid). |
 | [jgthms/bulma](https://github.com/jgthms/bulma) | 50 mil | CSS | Bulma: framework CSS moderno baseado em Flexbox. |
 | [bigskysoftware/htmx](https://github.com/bigskysoftware/htmx) | 49,7 mil | JavaScript | Biblioteca que dá ao HTML recursos de AJAX, transições e atualizações parciais usando apenas atributos. |
 | [pixijs/pixijs](https://github.com/pixijs/pixijs) | 49,2 mil | TypeScript | Motor de renderização 2D em WebGL para criar conteúdo digital e jogos no navegador. |
@@ -78,7 +78,7 @@ Atualizado em 19/12/2026 · 243 repositórios · [voltar ao catálogo](../CATALO
 | [tabler/tabler](https://github.com/tabler/tabler) | 42,3 mil | TypeScript | Kit de UI gratuito para painéis administrativos baseado em Bootstrap. |
 | [nolimits4web/swiper](https://github.com/nolimits4web/swiper) | 41,9 mil | TypeScript | Carrossel deslizante moderno para telas sensíveis ao toque. |
 | [hexojs/hexo](https://github.com/hexojs/hexo) | 41,8 mil | TypeScript | Framework rápido e simples de blogs, feito em Node.js. |
-| [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | 41,5 mil | JavaScript | Plugin que traduz a interface do GitHub para chinês. |
+| [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | 41,6 mil | JavaScript | Plugin que traduz a interface do GitHub para chinês. |
 | [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) | 41,4 mil | TypeScript | Plataforma para criar painéis administrativos, ferramentas internas e dashboards integrados a bancos e APIs. |
 | [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 41,3 mil | TypeScript | Template para clonar sites com um comando usando agentes de código com IA. |
 | [phaserjs/phaser](https://github.com/phaserjs/phaser) | 41,1 mil | JavaScript | Framework para criar jogos 2D em HTML5 para navegador, com Canvas e WebGL. |
@@ -113,7 +113,7 @@ Atualizado em 19/12/2026 · 243 repositórios · [voltar ao catálogo](../CATALO
 | [emilk/egui](https://github.com/emilk/egui) | 32,9 mil | Rust | Biblioteca de interface gráfica em Rust no modo imediato, para web e nativo. |
 | [yewstack/yew](https://github.com/yewstack/yew) | 32,9 mil | Rust | Framework em Rust e WebAssembly para aplicações web confiáveis e eficientes. |
 | [dream-num/univer](https://github.com/dream-num/univer) | 32,7 mil | TypeScript | SDK de escritório para incluir edição, cálculo e colaboração em documentos no seu produto. |
-| [greensock/GSAP](https://github.com/greensock/GSAP) | 32,5 mil | JavaScript | Biblioteca de animação em JavaScript para a web moderna (GSAP). |
+| [greensock/GSAP](https://github.com/greensock/GSAP) | 32,6 mil | JavaScript | Biblioteca de animação em JavaScript para a web moderna (GSAP). |
 | [vercel/swr](https://github.com/vercel/swr) | 32,5 mil | TypeScript | Hooks React para busca de dados. |
 | [iced-rs/iced](https://github.com/iced-rs/iced) | 32,3 mil | Rust | Biblioteca de interface gráfica multiplataforma para Rust, inspirada no Elm. |
 | [google/material-design-lite](https://github.com/google/material-design-lite) | 32,2 mil | HTML | Componentes do Material Design em HTML, CSS e JavaScript. |
@@ -204,8 +204,8 @@ Atualizado em 19/12/2026 · 243 repositórios · [voltar ao catálogo](../CATALO
 | [js-cookie/js-cookie](https://github.com/js-cookie/js-cookie) | 22,6 mil | JavaScript | js-cookie: API JavaScript simples e leve para manipular cookies. |
 | [react-grid-layout/react-grid-layout](https://github.com/react-grid-layout/react-grid-layout) | 22,5 mil | TypeScript | React Grid Layout: grade arrastável e redimensionável com breakpoints responsivos para React. |
 | [jlmakes/scrollreveal](https://github.com/jlmakes/scrollreveal) | 22,5 mil | JavaScript | ScrollReveal: anima elementos quando eles entram na tela durante a rolagem. |
-| [redux-saga/redux-saga](https://github.com/redux-saga/redux-saga) | 22,4 mil | JavaScript | Redux-Saga: modelo alternativo de efeitos colaterais para apps Redux. |
 | [vueuse/vueuse](https://github.com/vueuse/vueuse) | 22,4 mil | TypeScript | VueUse: coleção de utilitários de Composition API para Vue 3. |
+| [redux-saga/redux-saga](https://github.com/redux-saga/redux-saga) | 22,4 mil | JavaScript | Redux-Saga: modelo alternativo de efeitos colaterais para apps Redux. |
 | [palantir/blueprint](https://github.com/palantir/blueprint) | 22,3 mil | TypeScript | Blueprint (Palantir): kit de componentes de interface para web em React. |
 | [t4t5/sweetalert](https://github.com/t4t5/sweetalert) | 22,2 mil | TypeScript | SweetAlert: substituto bonito para o alert do JavaScript. ⚠️ |
 | [react/react-native-web](https://github.com/react/react-native-web) | 22,2 mil | TypeScript | React Native for Web: componentes do React Native rodando na web. |
@@ -222,13 +222,13 @@ Atualizado em 19/12/2026 · 243 repositórios · [voltar ao catálogo](../CATALO
 | [aidenybai/react-scan](https://github.com/aidenybai/react-scan) | 21,9 mil | TypeScript | React Scan: encontra e corrige problemas de desempenho em apps React. |
 | [nostalgic-css/NES.css](https://github.com/nostalgic-css/NES.css) | 21,9 mil | SCSS | NES.css: framework CSS com estilo de jogos de 8 bits. ⚠️ |
 | [vueComponent/ant-design-vue](https://github.com/vueComponent/ant-design-vue) | 21,8 mil | Vue | Ant Design Vue: componentes de interface corporativos baseados no Ant Design para Vue. |
-| [rough-stuff/rough](https://github.com/rough-stuff/rough) | 21,6 mil | HTML | Rough.js: cria gráficos com aparência de desenho à mão. ⚠️ |
+| [rough-stuff/rough](https://github.com/rough-stuff/rough) | 21,7 mil | HTML | Rough.js: cria gráficos com aparência de desenho à mão. ⚠️ |
 | [leptos-rs/leptos](https://github.com/leptos-rs/leptos) | 21,6 mil | Rust | Leptos: framework para criar aplicações web rápidas em Rust. |
 | [react-dnd/react-dnd](https://github.com/react-dnd/react-dnd) | 21,6 mil | TypeScript | React DnD: arrastar e soltar para React. |
 | [ColorlibHQ/gentelella](https://github.com/ColorlibHQ/gentelella) | 21,6 mil | HTML | Gentelella: template gratuito de painel administrativo com JavaScript puro, SCSS e Vite. |
 | [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js) | 21,4 mil | TypeScript | xterm.js: terminal para a web. |
-| [pmndrs/jotai](https://github.com/pmndrs/jotai) | 21,4 mil | TypeScript | Jotai: gerenciamento de estado primitivo e flexível para React. |
 | [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | 21,4 mil | TypeScript | Motion Canvas: crie animações e apresentações com código. |
+| [pmndrs/jotai](https://github.com/pmndrs/jotai) | 21,4 mil | TypeScript | Jotai: gerenciamento de estado primitivo e flexível para React. |
 | [airbnb/visx](https://github.com/airbnb/visx) | 21,1 mil | TypeScript | visx (Airbnb): componentes de visualização de dados para React. |
 | [sveltejs/kit](https://github.com/sveltejs/kit) | 21 mil | JavaScript | SvelteKit: framework de desenvolvimento web com Svelte. |
 | [google/fonts](https://github.com/google/fonts) | 20,9 mil | HTML | Arquivos de fontes do Google Fonts. |

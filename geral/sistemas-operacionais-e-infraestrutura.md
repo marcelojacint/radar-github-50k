@@ -1,14 +1,14 @@
 # Sistemas operacionais e infraestrutura — repositórios com 20 mil+ estrelas
 
-Atualizado em 19/12/2026 · 30 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 20/12/2026 · 30 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [torvalds/linux](https://github.com/torvalds/linux) | 257,2 mil | C | Código-fonte do kernel do Linux. |
-| [omacom/omarchy](https://github.com/omacom/omarchy) | 48,7 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
-| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 41,1 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
+| [torvalds/linux](https://github.com/torvalds/linux) | 257,3 mil | C | Código-fonte do kernel do Linux. |
+| [omacom/omarchy](https://github.com/omacom/omarchy) | 48,8 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 41,2 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
 | [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 41 mil | C++ | Compositor Wayland com janelas lado a lado, dinâmico e muito personalizável. |
-| [pbatard/rufus](https://github.com/pbatard/rufus) | 38,7 mil | C | Utilitário confiável para formatar pendrives e criar mídias de boot. |
+| [pbatard/rufus](https://github.com/pbatard/rufus) | 38,8 mil | C | Utilitário confiável para formatar pendrives e criar mídias de boot. |
 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) | 38,6 mil | Rust | MicroVMs seguras e rápidas para computação serverless. |
 | [aristocratos/btop](https://github.com/aristocratos/btop) | 35,8 mil | C++ | Monitor de recursos do sistema no terminal. |
 | [microsoft/WSL](https://github.com/microsoft/WSL) | 34,7 mil | C++ | Subsistema do Windows para Linux (WSL). |
@@ -19,8 +19,8 @@ Atualizado em 19/12/2026 · 30 repositórios · [voltar ao catálogo](../CATALOG
 | [coolsnowwolf/lede](https://github.com/coolsnowwolf/lede) | 31,6 mil | C | Código-fonte do LEDE mantido por Lean, firmware baseado em OpenWrt para roteadores. |
 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | 29,7 mil | C | Espelho do repositório do OpenWrt, sistema operacional para roteadores (apenas para referência). |
 | [niri-wm/niri](https://github.com/niri-wm/niri) | 29,6 mil | Rust | Compositor Wayland com mosaico rolável. |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 28,2 mil | Rust | Gerenciador de tarefas moderno para Windows, feito em Rust com a biblioteca de interface GPUI. |
 | [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) | 27,2 mil | Nix | Coleção de pacotes do Nix e o NixOS. |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 26,7 mil | Rust | Gerenciador de tarefas moderno para Windows, feito em Rust com a biblioteca de interface GPUI. |
 | [arendst/Tasmota](https://github.com/arendst/Tasmota) | 25,1 mil | C | Firmware alternativo para dispositivos ESP8266 e ESP32, com interface web, atualização OTA e automação. |
 | [uutils/coreutils](https://github.com/uutils/coreutils) | 24,5 mil | Rust | Reescrita multiplataforma em Rust dos GNU coreutils. |
 | [kholia/OSX-KVM](https://github.com/kholia/OSX-KVM) | 23,9 mil | Shell | Roda o macOS sobre QEMU/KVM. |
@@ -31,6 +31,6 @@ Atualizado em 19/12/2026 · 30 repositórios · [voltar ao catálogo](../CATALOG
 | [iovisor/bcc](https://github.com/iovisor/bcc) | 22,8 mil | C | BCC: ferramentas baseadas em BPF para análise de I/O, rede e monitoramento no Linux. |
 | [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22,7 mil | PowerShell | Atlas: modificação leve e aberta do Windows para melhorar desempenho, privacidade e usabilidade. |
 | [dockur/macos](https://github.com/dockur/macos) | 22,1 mil | Shell | macOS rodando dentro de um contêiner Docker. |
-| [Chuyu-Team/Dism-Multi-language](https://github.com/Chuyu-Team/Dism-Multi-language) | 20,9 mil | HTML | Dism++: suporte multilíngue e relatórios de bugs da ferramenta de manutenção do Windows. |
+| [Chuyu-Team/Dism-Multi-language](https://github.com/Chuyu-Team/Dism-Multi-language) | 21 mil | HTML | Dism++: suporte multilíngue e relatórios de bugs da ferramenta de manutenção do Windows. |
 | [BluePointLilac/ContextMenuManager](https://github.com/BluePointLilac/ContextMenuManager) | 20,6 mil | C# | Gerenciador do menu de contexto (botão direito) do Windows. ⚠️ |
-| [gvisor/gvisor](https://github.com/gvisor/gvisor) | 20,3 mil | Go | Kernel de aplicação que isola containers com uma camada de sandbox entre o app e o kernel do Linux. |
+| [gvisor/gvisor](https://github.com/gvisor/gvisor) | 20,4 mil | Go | Kernel de aplicação que isola containers com uma camada de sandbox entre o app e o kernel do Linux. |
