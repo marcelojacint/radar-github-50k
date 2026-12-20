@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-29 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+30 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Arquitetura de software na era da IA, por Chuck Severance](https://youtu.be/yrrp50yYonc)
+**Chuck Severance** · 40 min · 🇺🇸 inglês · intermediário · 425 views
+
+Palestra de 40 minutos de Chuck Severance sobre arquitetura de software com IA, contada como uma trajetória de caminhos errados até entender qual era o caminho certo.
+
+**Por que assistir:** Traz a experiência de um professor e desenvolvedor veterano sobre como a IA muda as decisões de arquitetura.
+
+---
 
 ### [Desenho de sistema de um app de edição de vídeo com IA (Watch me ship an app, ep. 5)](https://youtu.be/P2TpxgP387k)
 **Philipp Lackner** · 16/12/2026 · 🇺🇸 inglês · intermediário · 1 mil views

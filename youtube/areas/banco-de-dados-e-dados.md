@@ -1,6 +1,6 @@
 # 🎬 Banco de dados e dados
 
-17 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+17 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
 
 ### [Meilisearch, Typesense ou OpenSearch: qual motor de busca self-hosted usar](https://youtu.be/VmHqlveKkVE)
 **StackWhiz** · 10 min · 🇺🇸 inglês · intermediário · 136 views

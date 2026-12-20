@@ -1,5 +1,9 @@
 {
  "repos": {
+  "1Panel-dev/MaxKB": {
+   "busca": "MaxKB RAG",
+   "desde": "2026-12-20"
+  },
   "Aider-AI/aider": {
    "busca": "aider ai coding",
    "desde": "2026-12-07"
@@ -15,6 +19,10 @@
   "BerriAI/litellm": {
    "busca": "litellm tutorial",
    "desde": "2026-12-05"
+  },
+  "BitterSecurity/Decepticon": {
+   "busca": "Decepticon red team agent",
+   "desde": "2026-12-20"
   },
   "BloopAI/vibe-kanban": {
    "busca": "Vibe Kanban",
@@ -140,6 +148,10 @@
    "busca": "anythingllm tutorial",
    "desde": "2026-12-03"
   },
+  "NVIDIA/NemoClaw": {
+   "busca": "NVIDIA NemoClaw",
+   "desde": "2026-12-20"
+  },
   "NVIDIA/SkillSpector": {
    "busca": "NVIDIA SkillSpector",
    "desde": "2026-12-15"
@@ -196,6 +208,10 @@
    "busca": "FastMCP server tutorial",
    "desde": "2026-12-16"
   },
+  "PrimeIntellect-ai/prime-agent": {
+   "busca": "Prime Intellect agent",
+   "desde": "2026-12-20"
+  },
   "Pythagora-io/gpt-pilot": {
    "busca": "GPT Pilot Pythagora",
    "desde": "2026-12-12"
@@ -219,6 +235,14 @@
   "Significant-Gravitas/AutoGPT": {
    "busca": "autogpt platform tutorial",
    "desde": "2026-11-28"
+  },
+  "Skyvern-AI/skyvern": {
+   "busca": "Skyvern browser automation",
+   "desde": "2026-12-20"
+  },
+  "SuperClaude-Org/SuperClaude_Framework": {
+   "busca": "SuperClaude framework",
+   "desde": "2026-12-20"
   },
   "TabbyML/tabby": {
    "busca": "TabbyML self-hosted coding",
@@ -291,6 +315,10 @@
   "affaan-m/ECC": {
    "busca": "everything claude code",
    "desde": "2026-11-27"
+  },
+  "ag-ui-protocol/ag-ui": {
+   "busca": "AG-UI protocol",
+   "desde": "2026-12-20"
   },
   "agentscope-ai/agentscope": {
    "busca": "AgentScope multi agent",
@@ -424,6 +452,14 @@
    "busca": "codegraph claude code",
    "desde": "2026-12-02"
   },
+  "coleam00/Archon": {
+   "busca": "Archon AI coding harness",
+   "desde": "2026-12-20"
+  },
+  "comet-ml/opik": {
+   "busca": "Opik LLM evaluation",
+   "desde": "2026-12-20"
+  },
   "conductor-oss/conductor": {
    "busca": "Conductor OSS orchestration",
    "desde": "2026-12-13"
@@ -447,6 +483,10 @@
   "cursor/plugins": {
    "busca": "cursor plugins tutorial",
    "desde": "2026-12-05"
+  },
+  "czlonkowski/n8n-mcp": {
+   "busca": "n8n MCP server",
+   "desde": "2026-12-20"
   },
   "dair-ai/Prompt-Engineering-Guide": {
    "busca": "dair-ai prompt engineering guide",
@@ -752,6 +792,10 @@
    "busca": "context mode claude code",
    "desde": "2026-12-11"
   },
+  "mlc-ai/mlc-llm": {
+   "busca": "MLC LLM",
+   "desde": "2026-12-20"
+  },
   "mlflow/mlflow": {
    "busca": "MLflow agent tracing",
    "desde": "2026-12-16"
@@ -916,6 +960,10 @@
    "busca": "impeccable design skill",
    "desde": "2026-11-29"
   },
+  "pgvector/pgvector": {
+   "busca": "pgvector postgres",
+   "desde": "2026-12-20"
+  },
   "pingcap/tidb": {
    "busca": "TiDB vector search",
    "desde": "2026-12-09"
@@ -971,6 +1019,10 @@
   "simstudioai/sim": {
    "busca": "Sim Studio AI agents",
    "desde": "2026-12-14"
+  },
+  "sinaptik-ai/pandas-ai": {
+   "busca": "PandasAI tutorial",
+   "desde": "2026-12-20"
   },
   "slopus/happy": {
    "busca": "Happy Coder Claude Code",
@@ -1096,6 +1148,10 @@
    "busca": "learn harness engineering",
    "desde": "2026-12-18"
   },
+  "wandb/openui": {
+   "busca": "wandb OpenUI",
+   "desde": "2026-12-20"
+  },
   "wanshuiyin/Auto-claude-code-research-in-sleep": {
    "busca": "auto research in sleep",
    "desde": "2026-12-05"
@@ -1189,6 +1245,7 @@
   "tanweai/pua",
   "karpathy/nn-zero-to-hero",
   "google/skills",
-  "shap/shap"
+  "shap/shap",
+  "lukasmasuch/best-of-ml-python"
  ]
 }

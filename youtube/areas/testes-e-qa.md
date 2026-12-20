@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-25 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+27 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Como delegar tarefas de código a agentes de IA sem perder o controle](https://youtu.be/2triWodq0kw)
+**AI with Lena Hall** · 13 min · 🇺🇸 inglês · intermediário · 51 mil views
+
+Lena Hall discute como delegar tarefas de programação a agentes de IA e como decidir se uma correção está pronta para produção quando o próprio agente escreveu o código e os testes.
+
+**Por que assistir:** Ajuda a definir critérios de verificação antes de aceitar código e testes gerados por agentes.
+
+---
 
 ### [Agente em LangChain que testa um site com Playwright](https://youtu.be/7SAENCs2nq4)
 **The Testing Academy** · 12 min · 🇺🇸 inglês · intermediário · 2 mil views
@@ -10,6 +19,15 @@ Constrói em Python um agente que recebe um teste escrito em linguagem natural e
 **Por que assistir:** Exemplo direto de como transformar casos de teste em linguagem natural em execução automatizada no navegador.
 
 Repositório relacionado: [langchain-ai/langchain](https://github.com/langchain-ai/langchain)
+
+---
+
+### [O que é um benchmark de agentes e como montar o seu](https://youtu.be/uAgMfRIM4Wg)
+**LangChain** · 18/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
+
+Divya Santhanam, da LangChain, monta uma tarefa de benchmark no Harbor (o harness open source por trás do Terminal-Bench) com um assistente de viagens, mostra como o teste confere o estado final do ambiente e como transformar execuções que falharam nos traces em um benchmark próprio.
+
+**Por que assistir:** Dá um método concreto para comparar modelos e versões de um agente com tarefas fixas, em vez de avaliar no olho.
 
 ---
 

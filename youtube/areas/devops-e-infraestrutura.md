@@ -1,6 +1,6 @@
 # 🎬 DevOps e infraestrutura
 
-15 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+15 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
 
 ### [Execução durável para agentes do Microsoft Agent Framework no AKS](https://youtu.be/QqsvqfN2fYE)
 **Microsoft Reactor** · 48 min · 🇺🇸 inglês · avançado · 489 views

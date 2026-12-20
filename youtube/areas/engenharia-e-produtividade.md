@@ -1,6 +1,39 @@
 # 🎬 Engenharia e produtividade
 
-80 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+84 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Grok Build 101: workshop do agente de código da xAI](https://youtu.be/P-boUImLOAk)
+**Grok Build** · 57 min · 🇺🇸 inglês · iniciante · 14 mil views
+
+Workshop de quase uma hora em que Hallie Ricci e Noopur Inani, da SpaceXSI, mostram como usar o Grok Build, o harness de agente de código com interface de terminal.
+
+**Por que assistir:** É um ponto de partida guiado pela própria equipe para quem quer testar o Grok Build no dia a dia.
+
+Repositório relacionado: [xai-org/grok-build](https://github.com/xai-org/grok-build)
+
+---
+
+### [CLAUDE.md, AGENTS.md e SKILL.md: para que serve cada arquivo](https://youtu.be/vEoWZKTOzJs)
+**InsiderForce** · 11 min · 🇺🇸 inglês · iniciante · 15 mil views
+
+Explica o que fazem os arquivos CLAUDE.md, AGENTS.md e SKILL.md, quando usar cada um e o erro que faz a IA ignorar essas instruções.
+
+**Por que assistir:** Ajuda a organizar as instruções do repositório para que o agente de código siga as regras do projeto.
+
+Repositório relacionado: [agentsmd/agents.md](https://github.com/agentsmd/agents.md)
+
+---
+
+### [As skills de Matt Pocock comparadas a GSD, BMAD e Spec Kit](https://youtu.be/Epzs7kyUYW8)
+**AI Stack Engineer** · 19/12/2026 · 🇺🇸 inglês · intermediário · 300 views
+
+Percorre o repositório de skills de Matt Pocock instalado no OpenCode: Grill Me, Grill With Docs, spec e tickets, code review, Wayfinder, Implement Spec, Retro, PR e arquitetura, além das skills beta EA e Software Factory.
+
+**Por que assistir:** Mostra skills pequenas e editáveis para trabalho de engenharia real com agentes, e como elas se comparam a métodos como BMAD e Spec Kit.
+
+Repositório relacionado: [mattpocock/skills](https://github.com/mattpocock/skills)
+
+---
 
 ### [Freefall por dentro: do comando de voz ao clique no Mac](https://youtu.be/JyeQ3-q8rE4)
 **Mr. Cloud Book** · 9 min · 🇺🇸 inglês · iniciante · 6 mil views
@@ -39,6 +72,15 @@ Repositório relacionado: [browserbase/stagehand](https://github.com/browserbase
 Análise técnica de 12 regras que engenheiros sênior usam para colocar em produção código gerado por IA sem revisá-lo linha a linha.
 
 **Por que assistir:** Útil para quem quer um processo seguro para entregar código de agentes sem que a revisão manual vire o gargalo.
+
+---
+
+### [Copilot Memory e Dreaming: como o GitHub Copilot organiza o contexto](https://youtu.be/rPeyJ_l7L3k)
+**GitHub** · 18/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
+
+Meera Haridasa, do GitHub, explica como o Copilot Memory e o Copilot Dreaming trabalham juntos, com demo de customização do repositório e do Dreaming encontrando uma API divergente num arquivo de instruções e abrindo um pull request para corrigir.
+
+**Por que assistir:** Mostra como contexto curado mantém agentes de código no caminho e compartilha convenções do repositório com o time.
 
 ---
 

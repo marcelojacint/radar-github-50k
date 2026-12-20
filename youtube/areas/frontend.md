@@ -1,6 +1,15 @@
 # 🎬 Frontend
 
-11 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+12 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [De um frame do Figma a um app funcionando com Claude Code e Figma MCP](https://youtu.be/MJ1MMKzzNnI)
+**nikitisza** · 13 min · 🇺🇸 inglês · intermediário · 265 views
+
+Mostra como sair de um frame do Figma para um app no ar com Claude Code e o Figma MCP, partindo da ideia de que telas genéricas e espaçamento quebrado vêm da falta de especificação e de contexto de design.
+
+**Por que assistir:** Ensina a passar o contexto de design certo para o agente gerar interfaces fiéis ao layout.
+
+---
 
 ### [Design de sistemas no frontend em 7 lições, a partir de um app feito com Claude Code](https://youtu.be/AZbMCi57VBM)
 **Eric Tech** · 18/12/2026 · 🇺🇸 inglês · intermediário · 108 views

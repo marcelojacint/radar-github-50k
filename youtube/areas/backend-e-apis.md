@@ -1,6 +1,6 @@
 # 🎬 Backend e APIs
 
-26 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+27 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
 
 ### [Agente em C# com Agent Framework e Microsoft Foundry para gerar notas de episódio](https://youtu.be/hkdGH2gNrfs)
 **The Dev Talk Show** · 58 min · 🇺🇸 inglês · intermediário · 114 views
@@ -8,6 +8,15 @@
 Constrói um agente em C# que lê a transcrição de um programa gravado e escreve as notas do episódio, com descrição, capítulos, participantes e tags.
 
 **Por que assistir:** Exemplo .NET completo de um agente feito com Agent Framework aplicado a uma tarefa concreta.
+
+---
+
+### [Novidades do C# 15 e recursos modernos da linguagem](https://youtu.be/ML2ltqtjn8Q)
+**dotnet** · 18/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
+
+Sessão do Visual Studio Live! (Live! 360 Orlando 2026) em que Jason Bock demonstra recursos modernos do C#, source generators, analyzers e o que chega no C# 15.
+
+**Por que assistir:** Mostra com demos quais recursos novos do C# deixam o código mais limpo, seguro e fácil de manter.
 
 ---
 

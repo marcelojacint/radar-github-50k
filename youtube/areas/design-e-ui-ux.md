@@ -1,6 +1,15 @@
 # 🎬 Design e UI/UX
 
-11 vídeo(s) · atualizado em 19/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+12 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [Gui: app open source para ajustar o design do app real com agentes de IA](https://youtu.be/y2VNHRp9Q8s)
+**Bridger Tower** · 10 min · 🇺🇸 inglês · intermediário · 15 mil views
+
+Bridger Tower apresenta o Gui, app desktop open source que ele criou para refinar o visual de apps e sites reais usando os próprios agentes de código, como o Claude Code.
+
+**Por que assistir:** Mostra um fluxo de design feito direto na aplicação em produção, sem passar por mockups separados.
+
+---
 
 ### [Figma Code Layers para designers: do repositório no GitHub para o vetor e de volta](https://youtu.be/e0GmIKcOQ7Y)
 **AI Design Professor | Nehmat Gereige** · 26 min · 🇺🇸 inglês · iniciante · 431 views

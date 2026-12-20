@@ -426,6 +426,27 @@
   "url": "https://youtu.be/2qkPF8EAMgo",
   "views": 788
  },
+ "2triWodq0kw": {
+  "area": "Testes e QA",
+  "canal": "AI with Lena Hall",
+  "canal_id": "UC93BPd533EKzu_L3LeMo6Gw",
+  "duracao_s": 801,
+  "entrada": "2026-12-20",
+  "fontes": [
+   "busca \"agentes de ia programação\""
+  ],
+  "id": "2triWodq0kw",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a definir critérios de verificação antes de aceitar código e testes gerados por agentes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Lena Hall discute como delegar tarefas de programação a agentes de IA e como decidir se uma correção está pronta para produção quando o próprio agente escreveu o código e os testes.",
+  "titulo": "How to Delegate Coding Tasks to AI Agents (Without Losing Control)",
+  "titulo_pt": "Como delegar tarefas de código a agentes de IA sem perder o controle",
+  "url": "https://youtu.be/2triWodq0kw",
+  "views": 50714
+ },
  "366n1_4WQ9s": {
   "area": "Engenharia e produtividade",
   "canal": "lustoykov",
@@ -1481,6 +1502,27 @@
   "url": "https://youtu.be/EQHbmhPT4oY",
   "views": 4019
  },
+ "Epzs7kyUYW8": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-20",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "Epzs7kyUYW8",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra skills pequenas e editáveis para trabalho de engenharia real com agentes, e como elas se comparam a métodos como BMAD e Spec Kit.",
+  "publicado": "2026-12-19",
+  "repo": "mattpocock/skills",
+  "resumo": "Percorre o repositório de skills de Matt Pocock instalado no OpenCode: Grill Me, Grill With Docs, spec e tickets, code review, Wayfinder, Implement Spec, Retro, PR e arquitetura, além das skills beta EA e Software Factory.",
+  "titulo": "Matt Pocock's Skills vs GSD, BMAD and Spec Kit: Grill Me, Wayfinder and Implement Spec",
+  "titulo_pt": "As skills de Matt Pocock comparadas a GSD, BMAD e Spec Kit",
+  "url": "https://youtu.be/Epzs7kyUYW8",
+  "views": 300
+ },
  "F8kaY_y5oqs": {
   "area": "Backend e APIs",
   "canal": "dotnet",
@@ -1966,6 +2008,48 @@
   "url": "https://youtu.be/LoKdPE_-Rhc",
   "views": 3240
  },
+ "MJ1MMKzzNnI": {
+  "area": "Frontend",
+  "canal": "nikitisza",
+  "canal_id": "UCJQqF6pb2xj3yekYpc1QkZQ",
+  "duracao_s": 767,
+  "entrada": "2026-12-20",
+  "fontes": [
+   "busca \"figma mcp design to code\""
+  ],
+  "id": "MJ1MMKzzNnI",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ensina a passar o contexto de design certo para o agente gerar interfaces fiéis ao layout.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Mostra como sair de um frame do Figma para um app no ar com Claude Code e o Figma MCP, partindo da ideia de que telas genéricas e espaçamento quebrado vêm da falta de especificação e de contexto de design.",
+  "titulo": "1 Figma Frame to a Live App with Claude Code (Figma MCP)",
+  "titulo_pt": "De um frame do Figma a um app funcionando com Claude Code e Figma MCP",
+  "url": "https://youtu.be/MJ1MMKzzNnI",
+  "views": 265
+ },
+ "ML2ltqtjn8Q": {
+  "area": "Backend e APIs",
+  "canal": "dotnet",
+  "canal_id": "UCvtT19MZW8dq5Wwfu6B0oxw",
+  "duracao_s": null,
+  "entrada": "2026-12-20",
+  "fontes": [
+   "canal @dotnet"
+  ],
+  "id": "ML2ltqtjn8Q",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra com demos quais recursos novos do C# deixam o código mais limpo, seguro e fácil de manter.",
+  "publicado": "2026-12-18",
+  "repo": "",
+  "resumo": "Sessão do Visual Studio Live! (Live! 360 Orlando 2026) em que Jason Bock demonstra recursos modernos do C#, source generators, analyzers e o que chega no C# 15.",
+  "titulo": "What's New in C# | Live! 360 Orlando 2026",
+  "titulo_pt": "Novidades do C# 15 e recursos modernos da linguagem",
+  "url": "https://youtu.be/ML2ltqtjn8Q",
+  "views": 3344
+ },
  "MN89dfYgvIU": {
   "area": "Engenharia e produtividade",
   "canal": "AI With Atoms",
@@ -2049,6 +2133,27 @@
   "titulo_pt": "Quatro skills de design do Claude no mesmo site: o que cada uma fez",
   "url": "https://youtu.be/OPQu-e30Od4",
   "views": 3390
+ },
+ "P-boUImLOAk": {
+  "area": "Engenharia e produtividade",
+  "canal": "Grok Build",
+  "canal_id": "UC6YYHJzM6PhZ2Yey9BQiUaw",
+  "duracao_s": 3394,
+  "entrada": "2026-12-20",
+  "fontes": [
+   "busca \"Jane Street agent skills\" (repo janestreet/agent_skills)"
+  ],
+  "id": "P-boUImLOAk",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "É um ponto de partida guiado pela própria equipe para quem quer testar o Grok Build no dia a dia.",
+  "publicado": null,
+  "repo": "xai-org/grok-build",
+  "resumo": "Workshop de quase uma hora em que Hallie Ricci e Noopur Inani, da SpaceXSI, mostram como usar o Grok Build, o harness de agente de código com interface de terminal.",
+  "titulo": "Grok Build 101",
+  "titulo_pt": "Grok Build 101: workshop do agente de código da xAI",
+  "url": "https://youtu.be/P-boUImLOAk",
+  "views": 14439
  },
  "P2TpxgP387k": {
   "area": "Arquitetura de software",
@@ -4281,6 +4386,27 @@
   "url": "https://youtu.be/rO9JKjZFavw",
   "views": 8214
  },
+ "rPeyJ_l7L3k": {
+  "area": "Engenharia e produtividade",
+  "canal": "GitHub",
+  "canal_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
+  "duracao_s": null,
+  "entrada": "2026-12-20",
+  "fontes": [
+   "canal @GitHub"
+  ],
+  "id": "rPeyJ_l7L3k",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como contexto curado mantém agentes de código no caminho e compartilha convenções do repositório com o time.",
+  "publicado": "2026-12-18",
+  "repo": "",
+  "resumo": "Meera Haridasa, do GitHub, explica como o Copilot Memory e o Copilot Dreaming trabalham juntos, com demo de customização do repositório e do Dreaming encontrando uma API divergente num arquivo de instruções e abrindo um pull request para corrigir.",
+  "titulo": "Inside GitHub Copilot Memory and Dreaming: how Copilot curates context",
+  "titulo_pt": "Copilot Memory e Dreaming: como o GitHub Copilot organiza o contexto",
+  "url": "https://youtu.be/rPeyJ_l7L3k",
+  "views": 3190
+ },
  "rS8xUeWd3iM": {
   "area": "Engenharia e produtividade",
   "canal": "AI Stack Engineer",
@@ -4535,6 +4661,27 @@
   "url": "https://youtu.be/u9r8tN5r5WQ",
   "views": 1649
  },
+ "uAgMfRIM4Wg": {
+  "area": "Testes e QA",
+  "canal": "LangChain",
+  "canal_id": "UCC-lyoTfSrcJzA1ab3APAgw",
+  "duracao_s": null,
+  "entrada": "2026-12-20",
+  "fontes": [
+   "canal @LangChain"
+  ],
+  "id": "uAgMfRIM4Wg",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Dá um método concreto para comparar modelos e versões de um agente com tarefas fixas, em vez de avaliar no olho.",
+  "publicado": "2026-12-18",
+  "repo": "",
+  "resumo": "Divya Santhanam, da LangChain, monta uma tarefa de benchmark no Harbor (o harness open source por trás do Terminal-Bench) com um assistente de viagens, mostra como o teste confere o estado final do ambiente e como transformar execuções que falharam nos traces em um benchmark próprio.",
+  "titulo": "What Is An Agent Benchmark?",
+  "titulo_pt": "O que é um benchmark de agentes e como montar o seu",
+  "url": "https://youtu.be/uAgMfRIM4Wg",
+  "views": 2699
+ },
  "uB9e0v1Xz5A": {
   "area": "Design e UI/UX",
   "canal": "AI Stack Engineer",
@@ -4624,6 +4771,27 @@
   "titulo_pt": "Design de sistemas: as ideias de Designing Data-Intensive Applications em 11 lições",
   "url": "https://youtu.be/v3yiCJl77U8",
   "views": 14673
+ },
+ "vEoWZKTOzJs": {
+  "area": "Engenharia e produtividade",
+  "canal": "InsiderForce",
+  "canal_id": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+  "duracao_s": 644,
+  "entrada": "2026-12-20",
+  "fontes": [
+   "busca \"AGENTS.md coding agents\" (repo agentsmd/agents.md)"
+  ],
+  "id": "vEoWZKTOzJs",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ajuda a organizar as instruções do repositório para que o agente de código siga as regras do projeto.",
+  "publicado": null,
+  "repo": "agentsmd/agents.md",
+  "resumo": "Explica o que fazem os arquivos CLAUDE.md, AGENTS.md e SKILL.md, quando usar cada um e o erro que faz a IA ignorar essas instruções.",
+  "titulo": "The 3 Files Claude Needs to Do Its Best Work",
+  "titulo_pt": "CLAUDE.md, AGENTS.md e SKILL.md: para que serve cada arquivo",
+  "url": "https://youtu.be/vEoWZKTOzJs",
+  "views": 15384
  },
  "vbQeG1-kQcM": {
   "area": "Backend e APIs",
@@ -4793,6 +4961,27 @@
   "url": "https://youtu.be/xwVZkI4fp6o",
   "views": 364
  },
+ "y2VNHRp9Q8s": {
+  "area": "Design e UI/UX",
+  "canal": "Bridger Tower",
+  "canal_id": "UCEQ_1FqbnchqZcJZoIKKBtg",
+  "duracao_s": 579,
+  "entrada": "2026-12-20",
+  "fontes": [
+   "busca \"ai coding agent\""
+  ],
+  "id": "y2VNHRp9Q8s",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra um fluxo de design feito direto na aplicação em produção, sem passar por mockups separados.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Bridger Tower apresenta o Gui, app desktop open source que ele criou para refinar o visual de apps e sites reais usando os próprios agentes de código, como o Claude Code.",
+  "titulo": "Gui — Design on Your Real App with AI Agents (Open Source)",
+  "titulo_pt": "Gui: app open source para ajustar o design do app real com agentes de IA",
+  "url": "https://youtu.be/y2VNHRp9Q8s",
+  "views": 15098
+ },
  "yL16rbBMpYk": {
   "area": "Banco de dados e dados",
   "canal": "Yash Patil",
@@ -4855,6 +5044,27 @@
   "titulo_pt": "Em vez de treinar o modelo, evolua o harness",
   "url": "https://youtu.be/yZS9o1nhwBw",
   "views": 116533
+ },
+ "yrrp50yYonc": {
+  "area": "Arquitetura de software",
+  "canal": "Chuck Severance",
+  "canal_id": "UChYfrRp_CWyqOt-ZYJGOgmA",
+  "duracao_s": 2375,
+  "entrada": "2026-12-20",
+  "fontes": [
+   "busca \"ai software architecture\""
+  ],
+  "id": "yrrp50yYonc",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Traz a experiência de um professor e desenvolvedor veterano sobre como a IA muda as decisões de arquitetura.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Palestra de 40 minutos de Chuck Severance sobre arquitetura de software com IA, contada como uma trajetória de caminhos errados até entender qual era o caminho certo.",
+  "titulo": "The Confusion Arc: Software Architecture in the Age of AI",
+  "titulo_pt": "Arquitetura de software na era da IA, por Chuck Severance",
+  "url": "https://youtu.be/yrrp50yYonc",
+  "views": 425
  },
  "zGwX09sGVK8": {
   "area": "Backend e APIs",

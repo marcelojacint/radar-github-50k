@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**230 vídeos** no catálogo · atualizado em 19/12/2026 · 35 canais seguidos
+**240 vídeos** no catálogo · atualizado em 20/12/2026 · 36 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 29 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 80 vídeo(s)
-- [Design e UI/UX](areas/design-e-ui-ux.md) — 11 vídeo(s)
-- [Frontend](areas/frontend.md) — 11 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 26 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 30 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 84 vídeo(s)
+- [Design e UI/UX](areas/design-e-ui-ux.md) — 12 vídeo(s)
+- [Frontend](areas/frontend.md) — 12 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 27 vídeo(s)
 - [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 17 vídeo(s)
 - [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 16 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 25 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 27 vídeo(s)
 - [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 15 vídeo(s)
 
 ## Últimos que entraram
+
+### [Como delegar tarefas de código a agentes de IA sem perder o controle](https://youtu.be/2triWodq0kw)
+**AI with Lena Hall** · 13 min · 🇺🇸 inglês · intermediário · 51 mil views
+
+Lena Hall discute como delegar tarefas de programação a agentes de IA e como decidir se uma correção está pronta para produção quando o próprio agente escreveu o código e os testes.
+
+**Por que assistir:** Ajuda a definir critérios de verificação antes de aceitar código e testes gerados por agentes.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [De um frame do Figma a um app funcionando com Claude Code e Figma MCP](https://youtu.be/MJ1MMKzzNnI)
+**nikitisza** · 13 min · 🇺🇸 inglês · intermediário · 265 views
+
+Mostra como sair de um frame do Figma para um app no ar com Claude Code e o Figma MCP, partindo da ideia de que telas genéricas e espaçamento quebrado vêm da falta de especificação e de contexto de design.
+
+**Por que assistir:** Ensina a passar o contexto de design certo para o agente gerar interfaces fiéis ao layout.
+
+Área: [Frontend](areas/frontend.md)
+
+---
+
+### [Grok Build 101: workshop do agente de código da xAI](https://youtu.be/P-boUImLOAk)
+**Grok Build** · 57 min · 🇺🇸 inglês · iniciante · 14 mil views
+
+Workshop de quase uma hora em que Hallie Ricci e Noopur Inani, da SpaceXSI, mostram como usar o Grok Build, o harness de agente de código com interface de terminal.
+
+**Por que assistir:** É um ponto de partida guiado pela própria equipe para quem quer testar o Grok Build no dia a dia.
+
+Repositório relacionado: [xai-org/grok-build](https://github.com/xai-org/grok-build) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [CLAUDE.md, AGENTS.md e SKILL.md: para que serve cada arquivo](https://youtu.be/vEoWZKTOzJs)
+**InsiderForce** · 11 min · 🇺🇸 inglês · iniciante · 15 mil views
+
+Explica o que fazem os arquivos CLAUDE.md, AGENTS.md e SKILL.md, quando usar cada um e o erro que faz a IA ignorar essas instruções.
+
+**Por que assistir:** Ajuda a organizar as instruções do repositório para que o agente de código siga as regras do projeto.
+
+Repositório relacionado: [agentsmd/agents.md](https://github.com/agentsmd/agents.md) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Gui: app open source para ajustar o design do app real com agentes de IA](https://youtu.be/y2VNHRp9Q8s)
+**Bridger Tower** · 10 min · 🇺🇸 inglês · intermediário · 15 mil views
+
+Bridger Tower apresenta o Gui, app desktop open source que ele criou para refinar o visual de apps e sites reais usando os próprios agentes de código, como o Claude Code.
+
+**Por que assistir:** Mostra um fluxo de design feito direto na aplicação em produção, sem passar por mockups separados.
+
+Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
+
+### [Arquitetura de software na era da IA, por Chuck Severance](https://youtu.be/yrrp50yYonc)
+**Chuck Severance** · 40 min · 🇺🇸 inglês · intermediário · 425 views
+
+Palestra de 40 minutos de Chuck Severance sobre arquitetura de software com IA, contada como uma trajetória de caminhos errados até entender qual era o caminho certo.
+
+**Por que assistir:** Traz a experiência de um professor e desenvolvedor veterano sobre como a IA muda as decisões de arquitetura.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [As skills de Matt Pocock comparadas a GSD, BMAD e Spec Kit](https://youtu.be/Epzs7kyUYW8)
+**AI Stack Engineer** · 19/12/2026 · 🇺🇸 inglês · intermediário · 300 views
+
+Percorre o repositório de skills de Matt Pocock instalado no OpenCode: Grill Me, Grill With Docs, spec e tickets, code review, Wayfinder, Implement Spec, Retro, PR e arquitetura, além das skills beta EA e Software Factory.
+
+**Por que assistir:** Mostra skills pequenas e editáveis para trabalho de engenharia real com agentes, e como elas se comparam a métodos como BMAD e Spec Kit.
+
+Repositório relacionado: [mattpocock/skills](https://github.com/mattpocock/skills) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Novidades do C# 15 e recursos modernos da linguagem](https://youtu.be/ML2ltqtjn8Q)
+**dotnet** · 18/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
+
+Sessão do Visual Studio Live! (Live! 360 Orlando 2026) em que Jason Bock demonstra recursos modernos do C#, source generators, analyzers e o que chega no C# 15.
+
+**Por que assistir:** Mostra com demos quais recursos novos do C# deixam o código mais limpo, seguro e fácil de manter.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Copilot Memory e Dreaming: como o GitHub Copilot organiza o contexto](https://youtu.be/rPeyJ_l7L3k)
+**GitHub** · 18/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
+
+Meera Haridasa, do GitHub, explica como o Copilot Memory e o Copilot Dreaming trabalham juntos, com demo de customização do repositório e do Dreaming encontrando uma API divergente num arquivo de instruções e abrindo um pull request para corrigir.
+
+**Por que assistir:** Mostra como contexto curado mantém agentes de código no caminho e compartilha convenções do repositório com o time.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [O que é um benchmark de agentes e como montar o seu](https://youtu.be/uAgMfRIM4Wg)
+**LangChain** · 18/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
+
+Divya Santhanam, da LangChain, monta uma tarefa de benchmark no Harbor (o harness open source por trás do Terminal-Bench) com um assistente de viagens, mostra como o teste confere o estado final do ambiente e como transformar execuções que falharam nos traces em um benchmark próprio.
+
+**Por que assistir:** Dá um método concreto para comparar modelos e versões de um agente com tarefas fixas, em vez de avaliar no olho.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
 
 ### [Agente em LangChain que testa um site com Playwright](https://youtu.be/7SAENCs2nq4)
 **The Testing Academy** · 12 min · 🇺🇸 inglês · intermediário · 2 mil views
@@ -237,116 +347,6 @@ Constrói um app de diário em Next.js com Claude Code e a skill do Amplify: bac
 **Por que assistir:** Cobre o ciclo completo de entrega com um agente de código, incluindo preview por pull request e rollback, etapas que costumam ficar de fora dos tutoriais.
 
 Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [FastMCP, parte 2: criando um cliente MCP e ligando-o a um LLM](https://youtu.be/1BtdgYX_DFI)
-**nomadcoder** · 17 min · 🇺🇸 inglês · iniciante · 312 views
-
-Segunda parte da série sobre o FastMCP: constrói um cliente MCP e o conecta a um LLM, explicando como funciona a chamada de ferramentas (tool calling).
-
-**Por que assistir:** Completa o entendimento do MCP pelo lado do cliente, mostrando como o modelo chega às ferramentas do servidor.
-
-Repositório relacionado: [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) · Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Codex com o servidor MCP da AWS e as skills do Agent Toolkit for AWS](https://youtu.be/5GwupnWdR_w)
-**AWS Developers** · 5 min · 🇺🇸 inglês · iniciante · 708 views
-
-Vídeo do canal AWS Developers que configura o Codex, agente de código da OpenAI, com o AWS MCP Server e as skills do Agent Toolkit for AWS, e depois faz perguntas ao agente usando essas ferramentas.
-
-**Por que assistir:** Em cinco minutos, mostra como dar a um agente de código acesso à AWS por meio de MCP e skills.
-
-Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Playwright MCP ou agentes de teste com IA: o executor é só a mão](https://youtu.be/KnwaXXNhdo0)
-**Automation Testing with Joe Colantonio** · 35 min · 🇺🇸 inglês · intermediário · 275 views
-
-Episódio do podcast de Joe Colantonio que compara o Playwright MCP com agentes de teste com IA, partindo da ideia de que a ferramenta que executa os testes é só a “mão” do processo.
-
-**Por que assistir:** Ajuda quem avalia o Playwright MCP para automação de testes a entender o papel dele diante de agentes de teste completos.
-
-Repositório relacionado: [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) · Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [RAG em produção: 8 correções que os tutoriais não mostram](https://youtu.be/LZrqszuZFuQ)
-**WTH is AI** · 9 min · 🇺🇸 inglês · intermediário · 132 views
-
-Pega o pipeline de RAG simples do episódio anterior e aplica oito correções para que ele aguente usuários reais, e não só a demonstração.
-
-**Por que assistir:** Foca nos problemas que aparecem quando um RAG sai da demo e encontra perguntas de verdade.
-
-Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [Figma Code Layers para designers: do repositório no GitHub para o vetor e de volta](https://youtu.be/e0GmIKcOQ7Y)
-**AI Design Professor | Nehmat Gereige** · 26 min · 🇺🇸 inglês · iniciante · 431 views
-
-Tutorial do Figma Code Layers: clona o produto real a partir do GitHub para dentro do Figma, edita em vetor com controle total e envia as alterações de volta.
-
-**Por que assistir:** Mostra um fluxo em que design e código partem do mesmo repositório, útil para quem faz a ponte entre designers e desenvolvedores.
-
-Área: [Design e UI/UX](areas/design-e-ui-ux.md)
-
----
-
-### [Poteto e a qualidade do código feito com IA: 3 mil PRs por mês sem virar bagunça](https://youtu.be/oUxt3qG3QvE)
-**Syntax** · 29 min · 🇺🇸 inglês · intermediário · 16 mil views
-
-No Syntax, Scott e CJ conversam com Lauren Tan (Poteto) sobre como entregar 3 mil pull requests por mês com IA sem se afogar em código de baixa qualidade.
-
-**Por que assistir:** Relato de quem usa agentes em volume muito alto e precisa manter a qualidade do código sob controle.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Workshop: um app Kiro Crew com agentes em paralelo sobre o backlog](https://youtu.be/5jxA7FRxFso)
-**AI Engineer** · 16/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
-
-Arundeep Nagaraj e Dan Kiuna, da AWS, constroem um app Kiro Crew que transforma o backlog num quadro de triagem, reprodução de bugs, correção e revisão, ligando a interface a agentes em paralelo e deixando a decisão de merge com uma pessoa. No fim, mostram como empacotar o fluxo como um app que o time instala e estende.
-
-**Por que assistir:** Mostra uma alternativa ao chat para coordenar agentes de código num fluxo de time, com revisão humana antes do merge.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Desenho de sistema de um app de edição de vídeo com IA (Watch me ship an app, ep. 5)](https://youtu.be/P2TpxgP387k)
-**Philipp Lackner** · 16/12/2026 · 🇺🇸 inglês · intermediário · 1 mil views
-
-Philipp Lackner apresenta o desenho de sistema (system design) do app de edição de vídeo com IA que está construindo e publicando na série Watch me ship an app.
-
-**Por que assistir:** Bom exemplo de como pensar a arquitetura de um produto real com IA, acompanhando um app construído em série.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Herdr, Orca ou T3 Code: qual workspace usar para vários agentes de código](https://youtu.be/rS8xUeWd3iM)
-**AI Stack Engineer** · 16/12/2026 · 🇺🇸 inglês · intermediário · 454 views
-
-Compara três ferramentas open source para rodar vários agentes de código, como Claude Code e Codex, com as assinaturas que você já tem: o Herdr, um runtime de terminal; o Orca, uma IDE de agentes com worktrees e bots; e o T3 Code, um painel em estilo chat para desktop, web e celular.
-
-**Por que assistir:** Ajuda a escolher entre três projetos do radar com propostas bem diferentes para orquestrar agentes em paralelo.
-
-Repositório relacionado: [herdrdev/herdr](https://github.com/herdrdev/herdr) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Programar com IA: 4 regras para provar que o código está certo](https://youtu.be/w8o44Oz8CwQ)
-**Matheus Battisti - Hora de Codar** · 16/12/2026 · 🇧🇷 português · iniciante · 2 mil views
-
-Matheus Battisti cria do zero o Racha, um app para dividir as contas de uma viagem, e prova na tela quatro regras: mostrar o resultado certo antes de pedir, só aceitar “pronto” com print, quem fez não confere e erro que aconteceu uma vez vira alarme. As regras vêm do jeito de trabalhar de uma engenheira do time do Grok, da xAI.
-
-**Por que assistir:** Traz, em português, um método simples para verificar o que o agente entrega em vez de confiar quando ele diz que terminou.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
 
 ---
 
