@@ -493,7 +493,7 @@
   "short_agendado_para": "2026-12-13T18:00:00-03:00",
   "views": 5,
   "curtidas": 0,
-  "stats_em": "2026-12-19",
+  "stats_em": "2026-12-20",
   "short_views": 62,
   "short_curtidas": 1
  },
@@ -525,7 +525,7 @@
   "short_agendado_para": "2026-12-14T18:00:00-03:00",
   "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-19",
+  "stats_em": "2026-12-20",
   "short_views": 10,
   "short_curtidas": 0
  },
@@ -555,9 +555,9 @@
   "short_youtube_id": "buAn4i6pm74",
   "short_youtube": "https://youtube.com/shorts/buAn4i6pm74",
   "short_agendado_para": "2026-12-15T18:00:00-03:00",
-  "views": 0,
+  "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-19",
+  "stats_em": "2026-12-20",
   "short_views": 48,
   "short_curtidas": 0
  },
@@ -587,9 +587,9 @@
   "short_youtube_id": "cXsC5hBEQJQ",
   "short_youtube": "https://youtube.com/shorts/cXsC5hBEQJQ",
   "short_agendado_para": "2026-12-16T18:00:00-03:00",
-  "views": 6,
+  "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-19",
+  "stats_em": "2026-12-20",
   "short_views": 59,
   "short_curtidas": 0
  },
@@ -621,7 +621,7 @@
   "short_agendado_para": "2026-12-17T18:00:00-03:00",
   "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-19",
+  "stats_em": "2026-12-20",
   "short_views": 26,
   "short_curtidas": 0
  },
@@ -651,10 +651,10 @@
   "short_youtube_id": "JF4rXTpUO1U",
   "short_youtube": "https://youtube.com/shorts/JF4rXTpUO1U",
   "short_agendado_para": "2026-12-18T18:00:00-03:00",
-  "views": 6,
+  "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-19",
-  "short_views": 22,
+  "stats_em": "2026-12-20",
+  "short_views": 29,
   "short_curtidas": 0
  },
  "langgenius/dify": {
@@ -683,9 +683,11 @@
   "short_youtube_id": "xHdBN_faHGI",
   "short_youtube": "https://youtube.com/shorts/xHdBN_faHGI",
   "short_agendado_para": "2026-12-19T18:00:00-03:00",
-  "views": 0,
+  "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-19"
+  "stats_em": "2026-12-20",
+  "short_views": 17,
+  "short_curtidas": 0
  },
  "Graphify-Labs/graphify": {
   "episodio": 24,
@@ -712,6 +714,9 @@
   "capa_ok": true,
   "short_youtube_id": "8JUS5WrU5YQ",
   "short_youtube": "https://youtube.com/shorts/8JUS5WrU5YQ",
-  "short_agendado_para": "2026-12-20T18:00:00-03:00"
+  "short_agendado_para": "2026-12-20T18:00:00-03:00",
+  "views": 0,
+  "curtidas": 0,
+  "stats_em": "2026-12-20"
  }
 }
