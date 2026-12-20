@@ -691,7 +691,7 @@
   "episodio": 24,
   "repo": "Graphify-Labs/graphify",
   "arquivo": "videos/roteiros/024-graphify.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-20",
   "titulo": "Um MAPA do seu projeto inteiro para o Claude Code consultar | Graphify",
   "abertura": "Sua IA se perde em projeto grande?",
@@ -699,6 +699,19 @@
    "linha1": "Seu código vira um mapa",
    "linha2": "Que o Claude Code consulta"
   },
-  "short_titulo": "Digite /graphify e seu projeto vira um mapa CLICÁVEL no navegador | Graphify"
+  "short_titulo": "Digite /graphify e seu projeto vira um mapa CLICÁVEL no navegador | Graphify #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-024",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/38",
+  "duracao": 296.9,
+  "renderizado_em": "2026-12-20",
+  "short_pronto": true,
+  "youtube_id": "n1EbrxssdL4",
+  "youtube": "https://youtu.be/n1EbrxssdL4",
+  "agendado_para": "2026-12-20T06:00:00-03:00",
+  "postado_em": "2026-12-20",
+  "capa_ok": true,
+  "short_youtube_id": "8JUS5WrU5YQ",
+  "short_youtube": "https://youtube.com/shorts/8JUS5WrU5YQ",
+  "short_agendado_para": "2026-12-20T18:00:00-03:00"
  }
 }
