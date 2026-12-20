@@ -1,0 +1,417 @@
+{
+ "repo": "Graphify-Labs/graphify",
+ "titulo_youtube": "Um MAPA do seu projeto inteiro para o Claude Code consultar | Graphify",
+ "descricao_youtube": "Seu agente de IA se perde em projeto grande e fica abrindo arquivo atrás de arquivo? O Graphify, com cerca de 163 mil estrelas no GitHub, transforma seu código, documentos e PDFs num grafo de conhecimento, um mapa que o Claude Code, o Cursor e o Codex consultam antes de sair procurando. Você vai ver como esse mapa é montado, como começar em dois comandos e o cuidado com o nome do pacote na hora de instalar.",
+ "tags": [
+  "Graphify",
+  "Claude Code",
+  "agentes de IA",
+  "grafo de conhecimento",
+  "entender código",
+  "programar com IA",
+  "Cursor",
+  "Codex",
+  "inteligência artificial",
+  "knowledge graph",
+  "código legado",
+  "open source"
+ ],
+ "capa": {
+  "linha1": "Seu código vira um mapa",
+  "linha2": "Que o Claude Code consulta"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Sua IA se perde em projeto grande?",
+   "subtitulo": "Um mapa do código inteiro que o seu agente de IA consulta antes de procurar",
+   "falas": [
+    {
+     "texto": "Sabe quando você pede para a IA mexer num projeto grande e ela fica abrindo arquivo atrás de arquivo, procurando onde as coisas estão?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O Graphify entrega um mapa desse projeto para ela. É o número 24 entre os repositórios de IA mais estrelados do GitHub, com cerca de 163 mil estrelas.",
+     "falado": "O Gráfifai entrega um mapa desse projeto para ela. É o número 24 entre os repositórios de IA mais estrelados do GitHub, com cerca de 163 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver como esse mapa funciona e como começar. E no final mostro um detalhe no nome do pacote que pode te fazer instalar a coisa errada.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Procurar às cegas ou consultar um mapa",
+   "esquerda": {
+    "titulo": "Sem mapa",
+    "itens": [
+     "Procura palavras arquivo por arquivo",
+     "Numa conversa nova, começa do zero"
+    ]
+   },
+   "direita": {
+    "titulo": "Com o Graphify",
+    "itens": [
+     "Consulta um mapa pronto do projeto",
+     "O mapa fica salvo para as próximas vezes",
+     "Cada ligação diz de onde veio"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Muito agente de IA trabalha como quem chega numa cidade sem mapa e pergunta rua por rua. Agente é a IA que escreve código por você, como o Claude Code.",
+     "falado": "Muito agente de IA trabalha como quem chega numa cidade sem mapa e pergunta rua por rua. Agente é a IA que escreve código por você, como o Cláude Côude.",
+     "mostra": 0
+    },
+    {
+     "texto": "Ele procura palavras nos arquivos, tipo um Control F. E numa conversa nova, começa do zero.",
+     "falado": "Ele procura palavras nos arquivos, tipo um Contrôu Éfe. E numa conversa nova, começa do zero.",
+     "mostra": 1
+    },
+    {
+     "texto": "O Graphify monta um grafo de conhecimento: um mapa de pontos e linhas. Cada ponto é uma peça do projeto, e cada linha mostra quem chama ou importa quem.",
+     "falado": "O Gráfifai monta um grafo de conhecimento: um mapa de pontos e linhas. Cada ponto é uma peça do projeto, e cada linha mostra quem chama ou importa quem.",
+     "mostra": 2
+    },
+    {
+     "texto": "Esse mapa fica salvo, pronto para as próximas conversas.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E cada ligação vem marcada: extraída, se está no código, ou inferida, se foi deduzida.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Como o mapa é montado",
+   "itens": [
+    "Lê a estrutura do código sem IA, no seu computador",
+    "Cerca de 40 linguagens de programação",
+    "Documentos, PDFs, imagens e vídeos passam pelo modelo da sua IA",
+    "Agrupa tudo em subsistemas, como bairros de uma cidade"
+   ],
+   "falas": [
+    {
+     "texto": "O código é lido por uma ferramenta chamada tree-sitter, que entende a estrutura dele como um professor de gramática separa sujeito e verbo. Sem IA, e nada sai da sua máquina.",
+     "falado": "O código é lido por uma ferramenta chamada trí sítter, que entende a estrutura dele como um professor de gramática separa sujeito e verbo. Sem IA, e nada sai da sua máquina.",
+     "mostra": 0
+    },
+    {
+     "texto": "Isso funciona em cerca de 40 linguagens.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Já documentos, PDFs, imagens e vídeos passam pelo modelo da sua IA, o cérebro que lê e responde.",
+     "falado": "Já documentos, pê dê éfes, imagens e vídeos passam pelo modelo da sua IA, o cérebro que lê e responde.",
+     "mostra": 2
+    },
+    {
+     "texto": "No fim, ele agrupa tudo em subsistemas, como bairros, e aponta as avenidas: as peças por onde tudo passa.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Se você curte achados assim, se inscreve no canal: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Na prática: instalar e rodar",
+   "linhas": [
+    "# precisa de Python 3.11.5 a 3.14 e do uv (ou pipx)",
+    "$ uv tool install graphifyy",
+    "$ graphify install",
+    "# usa outro assistente? diga qual:",
+    "$ graphify cursor install",
+    "$ graphify install --platform codex",
+    "# depois, dentro do assistente de IA:",
+    "/graphify ."
+   ],
+   "falas": [
+    {
+     "texto": "Você precisa do Python, da 3.11.5 até a 3.14, e do uv, um instalador de programas. O pipx também serve.",
+     "falado": "Você precisa do Páiton, da três ponto onze ponto cinco até a três ponto catorze, e do u vê, um instalador de programas. O pip éks também serve.",
+     "mostra": 0
+    },
+    {
+     "texto": "O primeiro comando instala o Graphify. O segundo deixa tudo pronto no Claude Code, que é o padrão.",
+     "falado": "O primeiro comando instala o Gráfifai. O segundo deixa tudo pronto no Cláude Côude, que é o padrão.",
+     "mostra": 2
+    },
+    {
+     "texto": "Usa o Cursor ou o Codex? Tem um comando para cada, e o projeto fala em mais de 20 assistentes.",
+     "falado": "Usa o Cârsor ou o Códex? Tem um comando para cada, e o projeto fala em mais de 20 assistentes.",
+     "mostra": 5
+    },
+    {
+     "texto": "Aí, no assistente, você digita barra graphify ponto. O ponto é a pasta onde você está.",
+     "falado": "Aí, no assistente, você digita barra gráfifai ponto. O ponto é a pasta onde você está.",
+     "mostra": 7
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que sai no final",
+   "itens": [
+    "Uma página com o mapa clicável, no navegador",
+    "Um relatório com destaques e perguntas sugeridas",
+    "O mapa completo, num arquivo que o agente consulta",
+    "Perguntas direto ao mapa, com nota de confiança"
+   ],
+   "falas": [
+    {
+     "texto": "Saem três arquivos. Uma página que abre no navegador, onde você clica nos pontos, filtra e busca.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Um relatório com os conceitos principais, ligações surpreendentes e perguntas sugeridas.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "E o mapa completo, que o agente consulta sem reler seus arquivos.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Você também pode perguntar direto: explicar uma peça ou traçar o caminho entre duas partes, como no GPS, com uma nota de confiança.",
+     "falado": "Você também pode perguntar direto: explicar uma peça ou traçar o caminho entre duas partes, como no gê pê ésse, com uma nota de confiança.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Quando vale a pena",
+   "itens": [
+    "Chegou num projeto que você não conhece",
+    "Vai mudar uma peça que muita coisa usa",
+    "Está caçando um bug de ponta a ponta",
+    "Quer reencontrar o porquê de decisões antigas"
+   ],
+   "falas": [
+    {
+     "texto": "Vale a pena quando você chega num projeto que não conhece.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Quando vai mudar uma peça que muita coisa usa e quer ver quem depende dela.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Quando caça um bug e quer o caminho entre uma rota do sistema e o lugar onde os dados ficam.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E até comentários que explicam o porquê de uma decisão viram pontos do mapa.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Se você não programa, ajuda a entender o que o time construiu, mas a instalação pede terminal.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do projeto",
+   "falas": [
+    {
+     "texto": "Os números: cerca de 163 mil estrelas e quase 16 mil forks, que são cópias do projeto.",
+     "falado": "Os números: cerca de 163 mil estrelas e quase 16 mil fórks, que são cópias do projeto.",
+     "mostra": null
+    },
+    {
+     "texto": "Criado em abril de 2026, juntou tudo isso em uns oito meses. É escrito em Python, foi atualizado há dois dias e usa a licença Apache 2.0, que permite uso comercial.",
+     "falado": "Criado em abril de 2026, juntou tudo isso em uns oito meses. É escrito em Páiton, foi atualizado há dois dias e usa a licença Apáche 2.0, que permite uso comercial.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O cuidado na hora de instalar",
+   "texto": "O pacote oficial é graphifyy, com dois y. Outros pacotes graphify no PyPI não são do projeto.",
+   "falas": [
+    {
+     "texto": "Agora, a promessa do começo: o pacote oficial se chama graphifyy, com dois y. O comando continua graphify, com um y só.",
+     "falado": "Agora, a promessa do começo: o pacote oficial se chama gráfifai i, com dois ípsilons. O comando continua gráfifai, com um ípsilon só.",
+     "mostra": null
+    },
+    {
+     "texto": "O projeto avisa: outros pacotes de nome parecido no PyPI, a loja de pacotes do Python, não são dele.",
+     "falado": "O projeto avisa: outros pacotes de nome parecido no Pái Pi Ai, a loja de pacotes do Páiton, não são dele.",
+     "mostra": null
+    },
+    {
+     "texto": "Um erro de digitação e você instala algo que não é do projeto. Copie o nome direto do repositório oficial.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Outros cuidados",
+   "itens": [
+    "Documentos e mídia vão para o modelo e gastam do seu uso",
+    "Ligações inferidas são deduções: confira as importantes",
+    "Os testes de desempenho são do próprio projeto",
+    "Projeto novo, e com uma versão paga na nuvem"
+   ],
+   "falas": [
+    {
+     "texto": "Ler o código é local e grátis. Mas documentos e vídeos passam pelo modelo da sua IA: gastam do seu plano e vão para a empresa do modelo.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Ligações inferidas podem errar. Antes de mudar algo importante, confira no código.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Os números de desempenho foram medidos pelo próprio projeto. Vale testar no seu caso.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E o projeto é novo e divulga uma versão paga na nuvem. A ferramenta que você instala é aberta e gratuita.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Um mapa do projeto que o agente consulta",
+    "Código lido no seu computador, sem IA",
+    "Na instalação: graphifyy, com dois y"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Graphify cria um mapa do seu projeto para o agente consultar, em vez de procurar arquivo por arquivo.",
+     "falado": "Resumindo: o Gráfifai cria um mapa do seu projeto para o agente consultar, em vez de procurar arquivo por arquivo.",
+     "mostra": 0
+    },
+    {
+     "texto": "O código é lido no seu computador, sem IA.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "E na instalação: graphifyy, com dois y.",
+     "falado": "E na instalação: gráfifai i, com dois ípsilons.",
+     "mostra": 2
+    },
+    {
+     "texto": "E você: qual projeto seu ganharia um mapa desses primeiro? Me conta nos comentários.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã tem o CC Switch, um aplicativo para gerenciar o Claude Code, o Codex e outras IAs de programação num lugar só. Se você usa mais de uma, não perde. Até amanhã!",
+     "falado": "Amanhã tem o Cê Cê Suítch, um aplicativo para gerenciar o Cláude Côude, o Códex e outras IAs de programação num lugar só. Se você usa mais de uma, não perde. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Digite /graphify e seu projeto vira um mapa CLICÁVEL no navegador | Graphify",
+  "gancho": "Sua IA se perde em projeto grande?",
+  "itens": [
+   "Digite /graphify . no seu assistente",
+   "Sai um mapa clicável do projeto",
+   "A IA consulta o mapa, não arquivo por arquivo"
+  ],
+  "falas": [
+   {
+    "texto": "Sua IA de programação se perde em projeto grande?",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Com o Graphify, você digita barra graphify ponto no Claude Code, e ele lê a estrutura do projeto inteiro.",
+    "falado": "Com o Gráfifai, você digita barra gráfifai ponto no Cláude Côude, e ele lê a estrutura do projeto inteiro.",
+    "mostra": null
+   },
+   {
+    "texto": "Sai um mapa que abre no navegador: cada ponto é uma peça do código, e cada linha mostra quem chama quem. Dá para clicar, filtrar e buscar.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Depois, a IA consulta esse mapa em vez de abrir arquivo por arquivo. E a parte do código é montada sem IA, no seu computador.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com o cuidado na hora de instalar, está no canal. Segue o canal, porque todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 24,
+ "rank": 24,
+ "total_fila": 391,
+ "dados": {
+  "nome": "Graphify-Labs/graphify",
+  "descricao": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+  "estrelas": 162560,
+  "forks": 15715,
+  "linguagem": "Python",
+  "licenca": "Apache-2.0",
+  "topicos": [
+   "ai-agents",
+   "antigravity",
+   "ast",
+   "claude-code",
+   "code-analysis",
+   "code-search",
+   "codex",
+   "cursor",
+   "developer-tools",
+   "gemini",
+   "graphify",
+   "graphrag",
+   "knowledge-graph",
+   "leiden",
+   "llm",
+   "mcp",
+   "openclaw",
+   "rag",
+   "skills",
+   "tree-sitter"
+  ],
+  "homepage": "graphify.com",
+  "criado_em": "2026-04-03",
+  "ultimo_push": "2026-12-18",
+  "url": "https://github.com/Graphify-Labs/graphify"
+ },
+ "proximo": "farion1231/cc-switch",
+ "gerado_em": "2026-12-20",
+ "palavras": 751
+}

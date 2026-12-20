@@ -686,5 +686,19 @@
   "views": 0,
   "curtidas": 0,
   "stats_em": "2026-12-19"
+ },
+ "Graphify-Labs/graphify": {
+  "episodio": 24,
+  "repo": "Graphify-Labs/graphify",
+  "arquivo": "videos/roteiros/024-graphify.json",
+  "status": "roteiro",
+  "data": "2026-12-20",
+  "titulo": "Um MAPA do seu projeto inteiro para o Claude Code consultar | Graphify",
+  "abertura": "Sua IA se perde em projeto grande?",
+  "capa": {
+   "linha1": "Seu código vira um mapa",
+   "linha2": "Que o Claude Code consulta"
+  },
+  "short_titulo": "Digite /graphify e seu projeto vira um mapa CLICÁVEL no navegador | Graphify"
  }
 }
