@@ -718,5 +718,19 @@
   "views": 0,
   "curtidas": 0,
   "stats_em": "2026-12-20"
+ },
+ "farion1231/cc-switch": {
+  "episodio": 25,
+  "repo": "farion1231/cc-switch",
+  "arquivo": "videos/roteiros/025-cc-switch.json",
+  "status": "roteiro",
+  "data": "2026-12-21",
+  "titulo": "Claude Code com DeepSeek, Kimi ou GPT: o CC Switch troca em UM clique",
+  "abertura": "Bateu o limite? Troque de IA em um clique",
+  "capa": {
+   "linha1": "Troque a IA em 1 clique",
+   "linha2": "No Claude Code e no Codex"
+  },
+  "short_titulo": "Esse app coloca o GPT DENTRO do Claude Code | CC Switch"
  }
 }

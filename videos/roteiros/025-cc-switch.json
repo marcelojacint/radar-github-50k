@@ -1,0 +1,405 @@
+{
+ "repo": "farion1231/cc-switch",
+ "titulo_youtube": "Claude Code com DeepSeek, Kimi ou GPT: o CC Switch troca em UM clique",
+ "descricao_youtube": "Bateu o limite do Claude Code ou quer testar o DeepSeek, o Kimi ou o GPT sem editar arquivo de configuração? O CC Switch, com cerca de 163 mil estrelas no GitHub, é um aplicativo gratuito que troca o provedor de IA do Claude Code, do Codex e do Gemini CLI em um clique e organiza MCP e skills num lugar só. Você vai ver como ele funciona, como instalar e o cuidado com intermediários e termos de uso que quase ninguém comenta.",
+ "tags": [
+  "CC Switch",
+  "Claude Code",
+  "inteligência artificial",
+  "trocar provedor de IA",
+  "Codex",
+  "DeepSeek",
+  "Gemini CLI",
+  "MCP",
+  "agentes de IA",
+  "programar com IA",
+  "chave de API",
+  "open source"
+ ],
+ "capa": {
+  "linha1": "Troque a IA em 1 clique",
+  "linha2": "No Claude Code e no Codex"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Bateu o limite? Troque de IA em um clique",
+   "subtitulo": "Um app gratuito que gerencia o Claude Code, o Codex e outras ferramentas de IA",
+   "falas": [
+    {
+     "texto": "Você está no meio de uma tarefa no Claude Code, bate o limite de uso e só queria trocar de IA para seguir trabalhando.",
+     "falado": "Você está no meio de uma tarefa no Cláude Côude, bate o limite de uso e só queria trocar de IA para seguir trabalhando.",
+     "mostra": null
+    },
+    {
+     "texto": "O CC Switch faz essa troca em um clique, sem abrir arquivo de configuração.",
+     "falado": "O Cê Cê Suítch faz essa troca em um clique, sem abrir arquivo de configuração.",
+     "mostra": null
+    },
+    {
+     "texto": "É o número 25 entre os repositórios de IA mais estrelados do GitHub, com cerca de 163 mil estrelas.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver como ele funciona, como começar e, no final, um cuidado que está na página do próprio projeto e quase ninguém comenta.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O problema que ele resolve",
+   "itens": [
+    "Cada ferramenta guarda a configuração num arquivo diferente",
+    "Trocar de provedor é editar esse arquivo na mão",
+    "MCP e skills precisam ser configurados em cada uma"
+   ],
+   "falas": [
+    {
+     "texto": "Um agente de programação é uma IA que escreve código por você, como o Claude Code ou o Codex.",
+     "falado": "Um agente de programação é uma IA que escreve código por você, como o Cláude Côude ou o Códex.",
+     "mostra": null
+    },
+    {
+     "texto": "Por trás dele há um provedor: a empresa que roda o modelo, o cérebro da IA, e cobra pelo uso.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Só que cada ferramenta guarda essa escolha num arquivo de configuração diferente.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Para trocar de provedor, você edita esse arquivo na mão, e um erro de digitação pode travar tudo.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "E o MCP, uma tomada para ligar ferramentas extras na IA, e as skills, manuais que ela consulta, se repetem em cada uma.",
+     "falado": "E o Ême Cê Pê, uma tomada para ligar ferramentas extras na IA, e as squíls, manuais que ela consulta, se repetem em cada uma.",
+     "mostra": 2
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "A solução",
+   "texto": "Um app só para trocar o provedor de 19 ferramentas de IA, com mais de 90 provedores prontos para escolher.",
+   "falas": [
+    {
+     "texto": "O CC Switch junta tudo num aplicativo para Windows, Mac e Linux, que atende 19 ferramentas de IA.",
+     "falado": "O Cê Cê Suítch junta tudo num aplicativo para Uíndous, Mac e Línux, que atende 19 ferramentas de IA.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele traz mais de 90 provedores prontos: você escolhe um e cola sua chave de API, a senha que libera o uso e cobra na sua conta.",
+     "falado": "Ele traz mais de 90 provedores prontos: você escolhe um e cola sua chave de á pê í, a senha que libera o uso e cobra na sua conta.",
+     "mostra": null
+    },
+    {
+     "texto": "Na troca, ele muda só o essencial: plugins e ajustes seus continuam lá, e ele guarda uma cópia antes de mexer.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Direto ou passando pelo seu computador",
+   "esquerda": {
+    "titulo": "Modo direto",
+    "itens": [
+     "A ferramenta fala direto com o provedor",
+     "Troca pela janela do app ou pela bandeja"
+    ]
+   },
+   "direita": {
+    "titulo": "Modo roteamento",
+    "itens": [
+     "Os pedidos passam por um serviço no seu computador",
+     "Traduz formatos: dá para usar GPT no Claude Code",
+     "Se um provedor falhar, tenta o próximo da fila"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "No modo direto, a ferramenta fala sem intermediário com o provedor escolhido.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "E você troca pela janela do app ou por um ícone perto do relógio.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "No modo roteamento, os pedidos passam antes por um serviço no seu computador, como uma telefonista que repassa a ligação.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Ela traduz o idioma de cada empresa. Por isso dá para usar um modelo GPT dentro do Claude Code, ou o Claude dentro do Codex.",
+     "falado": "Ela traduz o idioma de cada empresa. Por isso dá para usar um modelo Gê Pê Tê dentro do Cláude Côude, ou o Cláude dentro do Códex.",
+     "mostra": 3
+    },
+    {
+     "texto": "E se um provedor falhar, ela repassa o pedido para o próximo de uma fila que você monta.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Além de trocar de IA",
+   "itens": [
+    "MCP e skills cadastrados uma vez e enviados para as ferramentas que você quiser",
+    "Biblioteca de instruções fixas, como o arquivo CLAUDE.md",
+    "Histórico das conversas fácil de ler, com os erros marcados",
+    "Painel de uso: gastos por modelo e quanto resta do plano"
+   ],
+   "falas": [
+    {
+     "texto": "Tem mais. Você cadastra um MCP ou uma skill uma vez e escolhe para quais ferramentas mandar.",
+     "falado": "Tem mais. Você cadastra um Ême Cê Pê ou uma squíl uma vez e escolhe para quais ferramentas mandar.",
+     "mostra": 0
+    },
+    {
+     "texto": "Ele guarda suas instruções fixas, o texto que a IA lê ao começar, como o arquivo CLAUDE.md.",
+     "falado": "Ele guarda suas instruções fixas, o texto que a IA lê ao começar, como o arquivo Cláude ponto Ême Dê.",
+     "mostra": 1
+    },
+    {
+     "texto": "Organiza o histórico das conversas: o que cada etapa fez, que arquivos mudaram e o que deu erro.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E mostra quanto você gastou por modelo e, em vários provedores, quanto ainda resta do seu plano.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha do CC Switch",
+   "falas": [
+    {
+     "texto": "Ele é escrito em Rust, uma linguagem conhecida por ser rápida, e tem licença MIT, que permite usar e modificar à vontade.",
+     "falado": "Ele é escrito em Râst, uma linguagem conhecida por ser rápida, e tem licença Ême Í Tê, que permite usar e modificar à vontade.",
+     "mostra": null
+    },
+    {
+     "texto": "Foi criado em agosto de 2025, recebeu atualização ontem e tem mais de 10 mil forks, cópias feitas por outros desenvolvedores.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como começar",
+   "linhas": [
+    "# Mac, pelo Homebrew:",
+    "$ brew install --cask cc-switch",
+    "# Arch Linux:",
+    "$ paru -S cc-switch-bin",
+    "# Windows e outros Linux: instalador na página Releases",
+    "# No app: escolha a ferramenta e clique em + (Add Provider)",
+    "# Escolha um preset, cole sua chave e clique em Enable",
+    "# Voltar ao oficial: Claude Official e depois /login"
+   ],
+   "falas": [
+    {
+     "texto": "No Mac, o recomendado é o Homebrew, um instalador de programas pelo terminal: um comando só.",
+     "falado": "No Mac, o recomendado é o Rôum Brú, um instalador de programas pelo terminal: um comando só.",
+     "mostra": 1
+    },
+    {
+     "texto": "No Arch Linux, também é um comando.",
+     "falado": "No Arch Línux, também é um comando.",
+     "mostra": 3
+    },
+    {
+     "texto": "No Windows e nos outros Linux, você baixa o instalador na página do projeto no GitHub.",
+     "falado": "No Uíndous e nos outros Línux, você baixa o instalador na página do projeto no GitHub.",
+     "mostra": 4
+    },
+    {
+     "texto": "No app, clique no sinal de mais. Detalhe: não tem português, os botões ficam em inglês.",
+     "falado": "",
+     "mostra": 5
+    },
+    {
+     "texto": "Escolha um provedor, cole a chave e clique em Enable. O que você já tinha configurado é importado.",
+     "falado": "Escolha um provedor, cole a chave e clique em Enêibou. O que você já tinha configurado é importado.",
+     "mostra": 6
+    },
+    {
+     "texto": "Para voltar ao login oficial, é só escolher o provedor oficial na lista.",
+     "falado": "",
+     "mostra": 7
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O cuidado que quase ninguém comenta",
+   "itens": [
+    "A página do projeto é cheia de patrocinadores que revendem acesso a IA",
+    "Num intermediário, seu código e suas conversas passam por outra empresa",
+    "Usar assinatura fora do app oficial pode violar os termos de uso",
+    "Baixe só pelo GitHub ou pelo site oficial, ccswitch.io",
+    "Cada provedor cobra à parte, e o projeto muda rápido"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, a promessa. O projeto vive de patrocínio, e a página dele abre com uma lista enorme de empresas que revendem acesso a IA.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Não é golpe por si só, mas tudo o que você manda passa por outra empresa. Preço muito abaixo do oficial pede desconfiança.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "O próprio projeto avisa: usar sua assinatura do ChatGPT fora do app oficial pode violar os termos de uso.",
+     "falado": "O próprio projeto avisa: usar sua assinatura do Tchat Gê Pê Tê fora do app oficial pode violar os termos de uso.",
+     "mostra": 2
+    },
+    {
+     "texto": "E o único site oficial é o ccswitch.io. Baixe por lá ou pelo GitHub, nunca por link de anúncio.",
+     "falado": "E o único site oficial é o cê cê suítch ponto í ô. Baixe por lá ou pelo GitHub, nunca por link de anúncio.",
+     "mostra": 3
+    },
+    {
+     "texto": "Cada provedor cobra à parte, e o projeto muda rápido: leia as novidades antes de atualizar.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Troca o provedor de 19 ferramentas de IA em um clique",
+    "Roteamento: GPT no Claude Code e plano B automático",
+    "MCP, skills, histórico e gastos num lugar só",
+    "Cuidado com intermediários e com os termos de uso"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o CC Switch troca o provedor do Claude Code, do Codex e de outras ferramentas em um clique.",
+     "falado": "Resumindo: o Cê Cê Suítch troca o provedor do Cláude Côude, do Códex e de outras ferramentas em um clique.",
+     "mostra": 0
+    },
+    {
+     "texto": "Com o roteamento, você mistura modelos de empresas diferentes e ganha um plano B.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "E ainda organiza MCP, skills, histórico e gastos num lugar só.",
+     "falado": "E ainda organiza Ême Cê Pê, squíls, histórico e gastos num lugar só.",
+     "mostra": 2
+    },
+    {
+     "texto": "Só escolha bem por onde passam seus dados. E você: qual IA colocaria para rodar dentro do Claude Code? Me conta nos comentários.",
+     "falado": "Só escolha bem por onde passam seus dados. E você: qual IA colocaria para rodar dentro do Cláude Côude? Me conta nos comentários.",
+     "mostra": 3
+    },
+    {
+     "texto": "Amanhã tem o Open WebUI, uma tela amigável para conversar com IA, até com modelos no seu computador. Até amanhã!",
+     "falado": "Amanhã tem o Ôpen Uéb Iú Ái, uma tela amigável para conversar com IA, até com modelos no seu computador. Até amanhã!",
+     "mostra": 3
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Esse app coloca o GPT DENTRO do Claude Code | CC Switch",
+  "gancho": "GPT dentro do Claude Code?",
+  "itens": [
+   "Escolha o provedor e cole sua chave",
+   "Um serviço no seu PC traduz os pedidos",
+   "Se um provedor falhar, ele tenta o próximo"
+  ],
+  "falas": [
+   {
+    "texto": "Dá para usar um modelo GPT dentro do Claude Code.",
+    "falado": "Dá para usar um modelo Gê Pê Tê dentro do Cláude Côude.",
+    "mostra": null
+   },
+   {
+    "texto": "O CC Switch é um app gratuito com 163 mil estrelas no GitHub. Você escolhe o provedor e cola a sua chave.",
+    "falado": "O Cê Cê Suítch é um app gratuito com 163 mil estrelas no GitHub. Você escolhe o provedor e cola a sua chave.",
+    "mostra": null
+   },
+   {
+    "texto": "No modo roteamento, os pedidos passam por um serviço no seu computador, que traduz o formato de uma empresa para a outra.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "E se um provedor falhar, ele passa o pedido para o próximo da fila sozinho.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com os cuidados, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 25,
+ "rank": 25,
+ "total_fila": 392,
+ "dados": {
+  "nome": "farion1231/cc-switch",
+  "descricao": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+  "estrelas": 162669,
+  "forks": 10560,
+  "linguagem": "Rust",
+  "licenca": "MIT",
+  "topicos": [
+   "ai-tools",
+   "claude-code",
+   "codex",
+   "deepseek-harness",
+   "desktop-app",
+   "grok",
+   "grokbuild",
+   "hermes",
+   "kimi-code",
+   "mcp",
+   "open-source",
+   "opencode",
+   "pi",
+   "provider-management",
+   "rust",
+   "skills",
+   "skills-management",
+   "tauri",
+   "wsl-support"
+  ],
+  "homepage": "https://ccswitch.io",
+  "criado_em": "2025-08-04",
+  "ultimo_push": "2026-12-20",
+  "url": "https://github.com/farion1231/cc-switch"
+ },
+ "proximo": "open-webui/open-webui",
+ "gerado_em": "2026-12-21",
+ "palavras": 731
+}
