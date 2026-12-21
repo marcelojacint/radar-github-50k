@@ -1,11 +1,11 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 20/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 21/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [golang/go](https://github.com/golang/go) | 138,4 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 121,8 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 121,9 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,1 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
 | [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
 | [python/cpython](https://github.com/python/cpython) | 76,9 mil | Python | A linguagem de programação Python (CPython). |
@@ -21,7 +21,7 @@ Atualizado em 20/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [php/php-src](https://github.com/php/php-src) | 42 mil | C | O interpretador da linguagem PHP. |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | 41,9 mil | LLVM | Coleção de tecnologias modulares de compiladores e toolchain (LLVM). |
 | [vlang/v](https://github.com/vlang/v) | 38,3 mil | V | Linguagem compilada simples, rápida e segura para software de fácil manutenção. |
-| [raysan5/raylib](https://github.com/raysan5/raylib) | 36 mil | C | Biblioteca simples e fácil para programar videogames em C. |
+| [raysan5/raylib](https://github.com/raysan5/raylib) | 36,1 mil | C | Biblioteca simples e fácil para programar videogames em C. |
 | [nothings/stb](https://github.com/nothings/stb) | 35,3 mil | C | Bibliotecas de arquivo único e domínio público para C/C++. |
 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 34,1 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
 | [carbon-language/carbon-lang](https://github.com/carbon-language/carbon-lang) | 34 mil | C++ | Repositório principal da linguagem experimental Carbon. |
@@ -50,7 +50,7 @@ Atualizado em 20/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [meta/flow](https://github.com/meta/flow) | 22,3 mil | Rust | Flow (Meta): adiciona tipagem estática ao JavaScript. |
 | [gleam-lang/gleam](https://github.com/gleam-lang/gleam) | 22,1 mil | Rust | Gleam: linguagem amigável e com tipagem segura para sistemas escaláveis. |
 | [dotnet/core](https://github.com/dotnet/core) | 22,1 mil | PowerShell | Notícias, anúncios e notas de versão do .NET. |
-| [jart/cosmopolitan](https://github.com/jart/cosmopolitan) | 22 mil | C | Cosmopolitan: biblioteca C para compilar uma vez e rodar em qualquer sistema. |
+| [jart/cosmopolitan](https://github.com/jart/cosmopolitan) | 22,1 mil | C | Cosmopolitan: biblioteca C para compilar uma vez e rodar em qualquer sistema. |
 | [oracle/graal](https://github.com/oracle/graal) | 21,8 mil | Java | GraalVM: compila aplicações Java em executáveis nativos que iniciam na hora e usam menos recursos. |
 | [samber/lo](https://github.com/samber/lo) | 21,5 mil | Go | lo: biblioteca de utilitários no estilo Lodash para Go, baseada em generics. |
 | [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | 21,3 mil | Rust | Wasmer: sandboxes rápidas e leves baseadas em WebAssembly para apps e agentes de IA. |

@@ -1,6 +1,6 @@
 # Backend e APIs — repositórios com 20 mil+ estrelas
 
-Atualizado em 20/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 21/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
@@ -8,8 +8,8 @@ Atualizado em 20/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALO
 | [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | 105,8 mil | Dockerfile | Lista de boas práticas para Node.js. |
 | [fastapi/fastapi](https://github.com/fastapi/fastapi) | 105,6 mil | Python | FastAPI: framework Python de alto desempenho, fácil de aprender e pronto para produção. |
 | [neovim/neovim](https://github.com/neovim/neovim) | 104,5 mil | Vim Script | Neovim: fork do Vim focado em extensibilidade e usabilidade. |
-| [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | 103,5 mil | Java | Ghidra: framework de engenharia reversa de software da NSA. |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 95,8 mil | TypeScript | Painel de inteligência global em tempo real com agregação de notícias por IA e monitoramento geopolítico. |
+| [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | 103,6 mil | Java | Ghidra: framework de engenharia reversa de software da NSA. |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 95,9 mil | TypeScript | Painel de inteligência global em tempo real com agregação de notícias por IA e monitoramento geopolítico. |
 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | 90,8 mil | Go | Hugo: framework muito rápido para gerar sites estáticos. |
 | [django/django](https://github.com/django/django) | 90,3 mil | Python | Django: framework web Python para quem tem prazo. |
 | [gin-gonic/gin](https://github.com/gin-gonic/gin) | 89,8 mil | Go | Gin: framework web HTTP de alto desempenho em Go para APIs REST, aplicações web e microsserviços. |
@@ -19,25 +19,25 @@ Atualizado em 20/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALO
 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 81,2 mil | TypeScript | Ecossistema open source de desenvolvimento de APIs, alternativa ao Postman e ao Insomnia. |
 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | 80,3 mil | Go | Caddy: servidor web HTTP/1-2-3 rápido e extensível, com HTTPS automático. |
 | [nestjs/nest](https://github.com/nestjs/nest) | 77,3 mil | TypeScript | NestJS: framework TypeScript progressivo para backends Node.js, de APIs pequenas a sistemas corporativos. |
-| [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 76,6 mil | Python | Framework de candidatura a vagas com IA sobre o Claude Code: avalia vagas, adapta currículos, escreve cartas e prepara entrevistas. |
+| [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 76,7 mil | Python | Framework de candidatura a vagas com IA sobre o Claude Code: avalia vagas, adapta currículos, escreve cartas e prepara entrevistas. |
 | [typicode/json-server](https://github.com/typicode/json-server) | 75,8 mil | JavaScript | Cria uma API REST falsa completa em menos de 30 segundos, sem programar. |
 | [pallets/flask](https://github.com/pallets/flask) | 73,7 mil | Python | Flask: microframework Python para aplicações web. |
 | [strapi/strapi](https://github.com/strapi/strapi) | 73,6 mil | TypeScript | Strapi: CMS headless open source em JavaScript/TypeScript, totalmente personalizável. |
 | [expressjs/express](https://github.com/expressjs/express) | 69,8 mil | JavaScript | Express: framework web minimalista e rápido para Node.js. |
-| [scrapy/scrapy](https://github.com/scrapy/scrapy) | 65,9 mil | Python | Scrapy: framework Python rápido para crawling e web scraping. |
-| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 61 mil | Go | Expõe ferramentas como Claude Code, Codex e Grok como uma API compatível com OpenAI, Gemini e Claude. |
-| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 60,7 mil | C# | Jellyfin: servidor de mídia em software livre. |
+| [scrapy/scrapy](https://github.com/scrapy/scrapy) | 66 mil | Python | Scrapy: framework Python rápido para crawling e web scraping. |
+| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 61,1 mil | Go | Expõe ferramentas como Claude Code, Codex e Grok como uma API compatível com OpenAI, Gemini e Claude. |
+| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 60,8 mil | C# | Jellyfin: servidor de mídia em software livre. |
 | [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework) | 60,4 mil | Java | Spring Framework: base do ecossistema Spring para Java. |
 | [rails/rails](https://github.com/rails/rails) | 59,1 mil | Ruby | Ruby on Rails: framework web em Ruby. |
 | [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) | 56,9 mil | Python | API de reconhecimento facial mais simples para Python e linha de comando. |
 | [psf/requests](https://github.com/psf/requests) | 54,9 mil | Python | Requests: biblioteca HTTP simples e elegante para Python. |
+| [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) | 52 mil | Go | Painel para servidores de proxy multiprotocolo e multiusuário. |
 | [google/guava](https://github.com/google/guava) | 51,9 mil | Java | Guava: bibliotecas centrais do Google para Java. |
-| [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) | 51,9 mil | Go | Painel para servidores de proxy multiprotocolo e multiusuário. |
 | [jekyll/jekyll](https://github.com/jekyll/jekyll) | 51,8 mil | Ruby | Jekyll: gerador de sites estáticos em Ruby, voltado para blogs. |
 | [lysine-dev/okhttp](https://github.com/lysine-dev/okhttp) | 47,1 mil | Kotlin | Cliente HTTP para JVM, Android e GraalVM. |
 | [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 47,1 mil | Rust | Plataforma de pagamentos open source e modular, compatível com PCI, que conecta vários provedores. |
 | [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) | 46,5 mil | TypeScript | Template full stack com FastAPI, React, SQLModel, PostgreSQL e Docker Compose. |
-| [payloadcms/payload](https://github.com/payloadcms/payload) | 46,3 mil | TypeScript | Framework full stack em Next.js que entrega backend em TypeScript e painel admin, usado como CMS headless. |
+| [payloadcms/payload](https://github.com/payloadcms/payload) | 46,4 mil | TypeScript | Framework full stack em Next.js que entrega backend em TypeScript e painel admin, usado como CMS headless. |
 | [grpc/grpc](https://github.com/grpc/grpc) | 45,5 mil | C++ | Framework de RPC de alto desempenho do Google, com suporte a várias linguagens. |
 | [meteor/meteor](https://github.com/meteor/meteor) | 44,8 mil | JavaScript | Plataforma JavaScript full stack para apps web e mobile. |
 | [lysine-dev/retrofit](https://github.com/lysine-dev/retrofit) | 43,9 mil | Java | Cliente HTTP com tipos seguros para Android e JVM. |
@@ -78,7 +78,7 @@ Atualizado em 20/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALO
 | [alibaba/spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) | 29,1 mil | Java | Solução completa para desenvolvimento de aplicações distribuídas com o middleware da Alibaba no Spring Cloud. |
 | [swagger-api/swagger-ui](https://github.com/swagger-api/swagger-ui) | 29,1 mil | JavaScript | Gera documentação interativa a partir de especificações OpenAPI/Swagger. |
 | [tj/commander.js](https://github.com/tj/commander.js) | 28,5 mil | JavaScript | Facilita a criação de interfaces de linha de comando em Node.js. |
-| [cloudflare/pingora](https://github.com/cloudflare/pingora) | 28,4 mil | Rust | Biblioteca em Rust da Cloudflare para construir serviços de rede rápidos e confiáveis. |
+| [cloudflare/pingora](https://github.com/cloudflare/pingora) | 28,5 mil | Rust | Biblioteca em Rust da Cloudflare para construir serviços de rede rápidos e confiáveis. |
 | [nextauthjs/next-auth](https://github.com/nextauthjs/next-auth) | 28,4 mil | TypeScript | Autenticação para aplicações web (Auth.js). |
 | [tokio-rs/axum](https://github.com/tokio-rs/axum) | 28,3 mil | Rust | Biblioteca de roteamento HTTP e tratamento de requisições para Rust, com foco em ergonomia e modularidade. |
 | [caolan/async](https://github.com/caolan/async) | 28,1 mil | JavaScript | Utilitários para código assíncrono em Node.js e no navegador. |
@@ -132,8 +132,8 @@ Atualizado em 20/12/2026 · 142 repositórios · [voltar ao catálogo](../CATALO
 | [elunez/eladmin](https://github.com/elunez/eladmin) | 21,9 mil | Java | eladmin: sistema administrativo com Spring Boot, JPA e Vue, com controle de acesso RBAC e geração de código. |
 | [gorilla/mux](https://github.com/gorilla/mux) | 21,8 mil | Go | gorilla/mux: roteador HTTP poderoso para servidores web em Go. ⚠️ |
 | [pugjs/pug](https://github.com/pugjs/pug) | 21,8 mil | JavaScript | Pug: motor de templates robusto e elegante para Node.js. |
-| [parse-community/parse-server](https://github.com/parse-community/parse-server) | 21,4 mil | JavaScript | Parse Server: backend como serviço open source para Node.js e Express. |
 | [nats-io/nats-server](https://github.com/nats-io/nats-server) | 21,4 mil | Go | Servidor do NATS, sistema de mensageria de alto desempenho para nuvem e borda. |
+| [parse-community/parse-server](https://github.com/parse-community/parse-server) | 21,4 mil | JavaScript | Parse Server: backend como serviço open source para Node.js e Express. |
 | [Seldaek/monolog](https://github.com/Seldaek/monolog) | 21,4 mil | PHP | Monolog: envia logs PHP para arquivos, sockets, e-mails, bancos de dados e serviços web. |
 | [hapijs/joi](https://github.com/hapijs/joi) | 21,2 mil | JavaScript | Joi: biblioteca poderosa de validação de dados para JavaScript. |
 | [bluenviron/mediamtx](https://github.com/bluenviron/mediamtx) | 21 mil | Go | MediaMTX: servidor e proxy de mídia ao vivo pronto para usar, com SRT, WebRTC, RTSP, RTMP e HLS. |

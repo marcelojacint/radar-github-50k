@@ -1,24 +1,24 @@
 # DevOps e Cloud — repositórios com 20 mil+ estrelas
 
-Atualizado em 20/12/2026 · 93 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 21/12/2026 · 93 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 127,8 mil | Go | Kubernetes: orquestração e gerenciamento de containers em produção. |
-| [ruvnet/RuView](https://github.com/ruvnet/RuView) | 107,8 mil | Rust | Usa sinais comuns de Wi-Fi para detectar presença, posição e sinais vitais em tempo real, sem câmera. |
-| [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | 99,3 mil | TypeScript | Aplicação web para editar e manipular PDFs em qualquer dispositivo. |
-| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | 95,7 mil | JavaScript | Ferramenta auto-hospedada de monitoramento de sites e serviços (uptime). |
+| [ruvnet/RuView](https://github.com/ruvnet/RuView) | 107,9 mil | Rust | Usa sinais comuns de Wi-Fi para detectar presença, posição e sinais vitais em tempo real, sem câmera. |
+| [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | 99,4 mil | TypeScript | Aplicação web para editar e manipular PDFs em qualquer dispositivo. |
+| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | 95,8 mil | JavaScript | Ferramenta auto-hospedada de monitoramento de sites e serviços (uptime). |
 | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | 87,2 mil | Python | Exercícios e perguntas de entrevista de DevOps: Linux, Jenkins, AWS, Docker, Kubernetes, Terraform, SQL, redes e mais. |
 | [netdata/netdata](https://github.com/netdata/netdata) | 82 mil | Go | Observabilidade completa: métricas, logs, traces, infraestrutura e APM, com mais de 2000 integrações. |
 | [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | 79,8 mil | JavaScript | Gera estatísticas dinâmicas do seu perfil para os READMEs do GitHub. |
 | [nektos/act](https://github.com/nektos/act) | 73 mil | Go | Rode seus GitHub Actions localmente. |
-| [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | 72,9 mil | Rust | Servidor compatível com o Bitwarden, não oficial, escrito em Rust (gerenciador de senhas auto-hospedado). |
+| [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | 73 mil | Rust | Servidor compatível com o Bitwarden, não oficial, escrito em Rust (gerenciador de senhas auto-hospedado). |
 | [moby/moby](https://github.com/moby/moby) | 72,4 mil | Go | Projeto Moby: base colaborativa do ecossistema de containers (origem do Docker). |
 | [ansible/ansible](https://github.com/ansible/ansible) | 71,9 mil | Python | Ansible: automação de TI simples via SSH, sem agentes, para deploy, configuração de rede e nuvem. |
 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | 68,5 mil | Go | Prometheus: sistema de monitoramento e banco de séries temporais. |
 | [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) | 66,3 mil | Dockerfile | Piada: "a melhor forma de escrever apps seguros e confiáveis é não escrever nada". ⚠️ |
-| [traefik/traefik](https://github.com/traefik/traefik) | 66 mil | Go | Traefik: proxy de aplicações cloud native. |
-| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 64,5 mil | TypeScript | Monitor de tendências e opinião pública com IA: agrega várias plataformas e RSS e envia alertas inteligentes. |
+| [traefik/traefik](https://github.com/traefik/traefik) | 66,1 mil | Go | Traefik: proxy de aplicações cloud native. |
+| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 64,6 mil | TypeScript | Monitor de tendências e opinião pública com IA: agrega várias plataformas e RSS e envia alertas inteligentes. |
 | [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | 62,9 mil | Shell | Pi-hole: bloqueia anúncios da internet em toda a rede. |
 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | 59,7 mil | Go | Gitea: serviço auto-hospedado de Git com revisão de código, colaboração, registro de pacotes e CI/CD. |
 | [chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) | 54,9 mil | JavaScript | Banco de dados mais completo de poesia clássica chinesa. |
@@ -37,7 +37,7 @@ Atualizado em 20/12/2026 · 93 repositórios · [voltar ao catálogo](../CATALOG
 | [Unitech/pm2](https://github.com/Unitech/pm2) | 43,3 mil | JavaScript | Gerenciador de processos para Node.js, TypeScript e Bun em produção, com balanceador de carga. |
 | [mingrammer/diagrams](https://github.com/mingrammer/diagrams) | 42,9 mil | Python | Diagramas como código para prototipar arquiteturas de sistemas na nuvem. |
 | [docker/compose](https://github.com/docker/compose) | 39,4 mil | Go | Define e roda aplicações com vários contêineres no Docker. |
-| [Dokploy/dokploy](https://github.com/Dokploy/dokploy) | 39,1 mil | TypeScript | Alternativa open source à Vercel, Netlify e Heroku para publicar apps. |
+| [Dokploy/dokploy](https://github.com/Dokploy/dokploy) | 39,2 mil | TypeScript | Alternativa open source à Vercel, Netlify e Heroku para publicar apps. |
 | [harness/harness](https://github.com/harness/harness) | 39,1 mil | Go | Plataforma de desenvolvimento completa com controle de código, pipelines de CI/CD, ambientes hospedados e registro de artefatos. |
 | [portainer/portainer](https://github.com/portainer/portainer) | 39 mil | TypeScript | Facilita o gerenciamento de Docker e Kubernetes. |
 | [istio/istio](https://github.com/istio/istio) | 38,6 mil | Go | Service mesh para conectar, proteger, controlar e observar serviços. |
@@ -48,16 +48,16 @@ Atualizado em 20/12/2026 · 93 repositórios · [voltar ao catálogo](../CATALOG
 | [derailed/k9s](https://github.com/derailed/k9s) | 35,3 mil | Go | Interface de terminal para gerenciar clusters Kubernetes. |
 | [backstage/backstage](https://github.com/backstage/backstage) | 35,1 mil | TypeScript | Framework aberto para construir portais de desenvolvedores. |
 | [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,1 mil | JavaScript | Contêiner Docker para gerenciar hosts de proxy do Nginx com interface simples. |
-| [k3s-io/k3s](https://github.com/k3s-io/k3s) | 34,7 mil | Go | Kubernetes leve. |
+| [k3s-io/k3s](https://github.com/k3s-io/k3s) | 34,8 mil | Go | Kubernetes leve. |
 | [nginx/nginx](https://github.com/nginx/nginx) | 34,6 mil | C | Repositório oficial do servidor web NGINX. |
 | [ehang-io/nps](https://github.com/ehang-io/nps) | 34,3 mil | Go | Servidor de proxy leve para acessar redes internas a partir da internet, com painel web. ⚠️ |
-| [podman-container-tools/podman](https://github.com/podman-container-tools/podman) | 33,5 mil | Go | Ferramenta para gerenciar contêineres e pods OCI. |
+| [podman-container-tools/podman](https://github.com/podman-container-tools/podman) | 33,6 mil | Go | Ferramenta para gerenciar contêineres e pods OCI. |
 | [SigNoz/signoz](https://github.com/SigNoz/signoz) | 32,9 mil | TypeScript | Plataforma de observabilidade nativa do OpenTelemetry, com logs, métricas e traces. |
 | [floci-io/floci](https://github.com/floci-io/floci) | 32,6 mil | Java | Emulador local da AWS, alternativa leve ao LocalStack. |
 | [kubernetes/minikube](https://github.com/kubernetes/minikube) | 32,3 mil | Go | Roda Kubernetes localmente. |
 | [dokku/dokku](https://github.com/dokku/dokku) | 32,3 mil | Go | PaaS baseado em Docker para criar e gerenciar o ciclo de vida de aplicações. |
 | [abiosoft/colima](https://github.com/abiosoft/colima) | 32,1 mil | Go | Runtimes de containers no macOS (e Linux) com configuração mínima. |
-| [netbirdio/netbird](https://github.com/netbirdio/netbird) | 31,9 mil | Go | Plataforma Zero Trust que conecta pessoas, máquinas e agentes de IA em qualquer rede, com WireGuard ponto a ponto e identidade. |
+| [netbirdio/netbird](https://github.com/netbirdio/netbird) | 32 mil | Go | Plataforma Zero Trust que conecta pessoas, máquinas e agentes de IA em qualquer rede, com WireGuard ponto a ponto e identidade. |
 | [opentofu/opentofu](https://github.com/opentofu/opentofu) | 31,3 mil | Go | Ferramenta para gerenciar infraestrutura de nuvem de forma declarativa, fork open source do Terraform. |
 | [helm/helm](https://github.com/helm/helm) | 30,8 mil | Go | Gerenciador de pacotes do Kubernetes. |
 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30,6 mil | Java | Plataforma open source de orquestração declarativa de workflows de dados, infraestrutura, processos e agentes de IA. |
@@ -66,14 +66,14 @@ Atualizado em 20/12/2026 · 93 repositórios · [voltar ao catálogo](../CATALOG
 | [hashicorp/consul](https://github.com/hashicorp/consul) | 30,2 mil | Go | Solução distribuída e altamente disponível para conectar e configurar aplicações em infraestrutura dinâmica (service mesh e descoberta de serviços). |
 | [grafana/loki](https://github.com/grafana/loki) | 29,6 mil | Go | Sistema de agregação de logs, como o Prometheus, mas para logs. |
 | [envoyproxy/envoy](https://github.com/envoyproxy/envoy) | 29,4 mil | C++ | Proxy de borda e de serviços nativo da nuvem e de alto desempenho. |
-| [henrygd/beszel](https://github.com/henrygd/beszel) | 28,2 mil | Go | Monitoramento leve de servidores com histórico, estatísticas do Docker e alertas. |
+| [henrygd/beszel](https://github.com/henrygd/beszel) | 28,3 mil | Go | Monitoramento leve de servidores com histórico, estatísticas do Docker e alertas. |
 | [digitalocean/nginxconfig.io](https://github.com/digitalocean/nginxconfig.io) | 28,2 mil | JavaScript | Gerador avançado de configurações do NGINX. |
 | [hashicorp/vagrant](https://github.com/hashicorp/vagrant) | 27,2 mil | Ruby | Ferramenta para criar e distribuir ambientes de desenvolvimento. |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | 26,9 mil | Java | Servidor de automação Jenkins para CI/CD. |
 | [anomalyco/sst](https://github.com/anomalyco/sst) | 26,5 mil | TypeScript | Crie apps full-stack na sua própria infraestrutura de nuvem. |
 | [rancher/rancher](https://github.com/rancher/rancher) | 26,5 mil | Go | Plataforma completa de gestão de containers e clusters Kubernetes. |
+| [dnshe/DNSHE-FreeDomains](https://github.com/dnshe/DNSHE-FreeDomains) | 26,3 mil | JavaScript | DNSHE: subdomínios gratuitos para desenvolvedores, com DNS Anycast e API REST. |
 | [openfaas/faas](https://github.com/openfaas/faas) | 26,3 mil | Go | Funções serverless de forma simples. |
-| [dnshe/DNSHE-FreeDomains](https://github.com/dnshe/DNSHE-FreeDomains) | 26,1 mil | JavaScript | DNSHE: subdomínios gratuitos para desenvolvedores, com DNS Anycast e API REST. |
 | [cilium/cilium](https://github.com/cilium/cilium) | 26 mil | Go | Rede, segurança e observabilidade baseadas em eBPF para Kubernetes. |
 | [pulumi/pulumi](https://github.com/pulumi/pulumi) | 26 mil | Go | Infraestrutura como código em qualquer linguagem de programação. |
 | [eip-work/kuboard-press](https://github.com/eip-work/kuboard-press) | 25,3 mil | Shell | Documentação oficial do Kuboard v4, interface de gestão de microsserviços sobre Kubernetes. |
@@ -90,7 +90,7 @@ Atualizado em 20/12/2026 · 93 repositórios · [voltar ao catálogo](../CATALOG
 | [openobserve/openobserve](https://github.com/openobserve/openobserve) | 23,5 mil | TypeScript | OpenObserve: plataforma open source de observabilidade para logs, métricas, traces, RUM e LLMs. |
 | [GoogleContainerTools/distroless](https://github.com/GoogleContainerTools/distroless) | 23,4 mil | Starlark | Distroless: imagens Docker focadas na linguagem, sem o sistema operacional. |
 | [lensapp/lens](https://github.com/lensapp/lens) | 23,2 mil |  | Lens: interface gráfica para gerenciar clusters Kubernetes. |
-| [vectordotdev/vector](https://github.com/vectordotdev/vector) | 23,1 mil | Rust | Vector: pipeline de dados de observabilidade de alto desempenho. |
+| [vectordotdev/vector](https://github.com/vectordotdev/vector) | 23,2 mil | Rust | Vector: pipeline de dados de observabilidade de alto desempenho. |
 | [lima-vm/lima](https://github.com/lima-vm/lima) | 22,7 mil | Go | Lima: máquinas virtuais Linux com foco em rodar contêineres. |
 | [netbox-community/netbox](https://github.com/netbox-community/netbox) | 22,2 mil | Python | NetBox: fonte da verdade para automação e gestão de infraestrutura de rede. |
 | [containerd/containerd](https://github.com/containerd/containerd) | 21,6 mil | Go | containerd: runtime de contêineres aberto e confiável. |

@@ -26147,6 +26147,28 @@
   ],
   "versao": 2
  },
+ "826170402": {
+  "categoria": "Frameworks de agentes e orquestração",
+  "foco": true,
+  "gerado_em": "2026-12-21",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Ecossistema muito ligado a cripto e a um token próprio, com muitos plugins de carteira e trading; revise permissões e chaves antes de usar e evite plugins financeiros. API mudou bastante entre versões.",
+  "por_que_importa": "Entrega pronto o runtime de agentes (memória, ações, provedores de modelo e conectores de chat), o que poupa semanas para quem quer colocar agentes conversacionais e bots multicanal em produção usando o ecossistema Node/TypeScript. Vale a escolha quando o agente precisa viver em canais de comunidade ou mensagens; para fluxos internos de engenharia, frameworks mais enxutos costumam bastar.",
+  "resumo": "Framework open source em TypeScript para criar e rodar agentes autônomos e sistemas multiagente, com personagens configuráveis, memória, RAG e um sistema de plugins para modelos, ferramentas e canais como Discord, Telegram, Slack e X.",
+  "segmentos": [
+   {
+    "como_usar": "Subir um serviço Node com agentes que atendem usuários no Discord, Slack ou Telegram, ligando ações a APIs internas por meio de plugins.",
+    "relevancia": "média",
+    "segmento": "Backend e APIs"
+   },
+   {
+    "como_usar": "Usar o modelo de runtime com plugins, provedores e memória como referência para desenhar sistemas multiagente extensíveis.",
+    "relevancia": "média",
+    "segmento": "Arquitetura de software"
+   }
+  ],
+  "versao": 2
+ },
  "82729529": {
   "categoria": "MCP, ferramentas e integrações",
   "categoria_geral": "Ferramentas de desenvolvimento",
