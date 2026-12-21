@@ -1,6 +1,17 @@
 # 🎬 Frontend
 
-12 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+13 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [Protocolo AG-UI: conectando agentes de IA a apps Angular e React](https://youtu.be/obeVEIdQEA0)
+**LEARNING PARTNER** · 12 min · 🇺🇸 inglês · intermediário · 681 views
+
+Explica o que é o AG-UI (Agent-User Interaction Protocol) e como ele permite que agentes de IA interajam com aplicações frontend em Angular e React além do chat tradicional.
+
+**Por que assistir:** Ajuda a entender onde o AG-UI, projeto do radar, entra na arquitetura de um frontend que conversa com agentes.
+
+Repositório relacionado: [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+
+---
 
 ### [De um frame do Figma a um app funcionando com Claude Code e Figma MCP](https://youtu.be/MJ1MMKzzNnI)
 **nikitisza** · 13 min · 🇺🇸 inglês · intermediário · 265 views

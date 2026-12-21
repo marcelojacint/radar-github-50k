@@ -1,6 +1,26 @@
 # 🎬 Engenharia e produtividade
 
-84 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+87 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Como meus fluxos de programação com IA mudaram em um ano](https://youtu.be/Z2G0aEpTXsQ)
+**Web Dev Cody** · 20 min · 🇺🇸 inglês · intermediário · 7 mil views
+
+Web Dev Cody conta como seus fluxos de trabalho de programação com IA e agentes de código mudaram ao longo do último ano.
+
+**Por que assistir:** Relato de um desenvolvedor experiente que ajuda a comparar o próprio fluxo com agentes de código ao de quem já os usa no dia a dia.
+
+---
+
+### [Automação de navegador com IA usando Skyvern e Python](https://youtu.be/kRwA22lOX3c)
+**Pretty Printed** · 19 min · 🇺🇸 inglês · intermediário · 925 views
+
+Tutorial de 19 minutos que ensina a automatizar tarefas no navegador com o Skyvern, usando Python.
+
+**Por que assistir:** Mostra um projeto do radar em uso com código, bom ponto de partida para roteiros sobre automação de navegador com agentes.
+
+Repositório relacionado: [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern)
+
+---
 
 ### [Grok Build 101: workshop do agente de código da xAI](https://youtu.be/P-boUImLOAk)
 **Grok Build** · 57 min · 🇺🇸 inglês · iniciante · 14 mil views
@@ -21,6 +41,15 @@ Explica o que fazem os arquivos CLAUDE.md, AGENTS.md e SKILL.md, quando usar cad
 **Por que assistir:** Ajuda a organizar as instruções do repositório para que o agente de código siga as regras do projeto.
 
 Repositório relacionado: [agentsmd/agents.md](https://github.com/agentsmd/agents.md)
+
+---
+
+### [Modo de voz do Claude Code na prática](https://youtu.be/oej4mMdtmr0)
+**Matheus Battisti - Hora de Codar** · 19/12/2026 · 🇧🇷 português · iniciante · 5 mil views
+
+Mostra como ativar o novo modo de voz do Claude e do Claude Code, os atalhos e como ditar prompts e conversar com o agente, criando uma landing page só pela conversa.
+
+**Por que assistir:** Tutorial em português para quem quer testar programar falando com o agente em vez de digitar.
 
 ---
 

@@ -4,6 +4,10 @@
    "busca": "MaxKB RAG",
    "desde": "2026-12-20"
   },
+  "1jehuang/jcode": {
+   "busca": "jcode coding agent",
+   "desde": "2026-12-21"
+  },
   "Aider-AI/aider": {
    "busca": "aider ai coding",
    "desde": "2026-12-07"
@@ -31,6 +35,10 @@
   "Budibase/budibase": {
    "busca": "Budibase tutorial",
    "desde": "2026-12-16"
+  },
+  "BuilderIO/gpt-crawler": {
+   "busca": "GPT Crawler Builder.io",
+   "desde": "2026-12-21"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
    "busca": "chrome devtools mcp",
@@ -168,6 +176,10 @@
    "busca": "Nir Diamant RAG Techniques",
    "desde": "2026-12-14"
   },
+  "NirDiamant/agents-towards-production": {
+   "busca": "Nir Diamant agents",
+   "desde": "2026-12-21"
+  },
   "NousResearch/hermes-agent": {
    "busca": "hermes agent nous research",
    "desde": "2026-11-27"
@@ -211,6 +223,10 @@
   "PrimeIntellect-ai/prime-agent": {
    "busca": "Prime Intellect agent",
    "desde": "2026-12-20"
+  },
+  "PromtEngineer/localGPT": {
+   "busca": "LocalGPT",
+   "desde": "2026-12-21"
   },
   "Pythagora-io/gpt-pilot": {
    "busca": "GPT Pilot Pythagora",
@@ -340,6 +356,10 @@
    "busca": "GitDiagram repo diagram",
    "desde": "2026-12-15"
   },
+  "ai-openshell/openshell": {
+   "busca": "OpenShell agent sandbox",
+   "desde": "2026-12-21"
+  },
   "alchaincyf/huashu-design": {
    "busca": "huashu design skill",
    "desde": "2026-12-13"
@@ -372,9 +392,17 @@
    "busca": "claude code plugins marketplace",
    "desde": "2026-12-04"
   },
+  "anthropics/claude-quickstarts": {
+   "busca": "Claude quickstarts",
+   "desde": "2026-12-21"
+  },
   "anthropics/prompt-eng-interactive-tutorial": {
    "busca": "Anthropic prompt engineering tutorial",
    "desde": "2026-12-09"
+  },
+  "anthropics/rattle": {
+   "busca": "Anthropic Rattle language",
+   "desde": "2026-12-21"
   },
   "anthropics/skills": {
    "busca": "anthropic agent skills",
@@ -524,6 +552,10 @@
    "busca": "docling tutorial",
    "desde": "2026-12-03"
   },
+  "dyad-sh/dyad": {
+   "busca": "Dyad AI app builder",
+   "desde": "2026-12-21"
+  },
   "earendil-works/pi": {
    "busca": "pi coding agent",
    "desde": "2026-11-29"
@@ -595,6 +627,10 @@
   "google-labs-code/design.md": {
    "busca": "DESIGN.md coding agents",
    "desde": "2026-12-15"
+  },
+  "google/adk-python": {
+   "busca": "Google ADK Python",
+   "desde": "2026-12-21"
   },
   "google/elephant-goldfish-model": {
    "busca": "elephant goldfish model Google",
@@ -707,6 +743,10 @@
   "lightpanda-io/browser": {
    "busca": "Lightpanda headless browser",
    "desde": "2026-12-08"
+  },
+  "livekit/livekit": {
+   "busca": "LiveKit voice agent",
+   "desde": "2026-12-21"
   },
   "lm-sys/FastChat": {
    "busca": "lmsys FastChat",
@@ -1028,6 +1068,10 @@
    "busca": "Happy Coder Claude Code",
    "desde": "2026-12-19"
   },
+  "snarktank/ralph": {
+   "busca": "Ralph agent loop",
+   "desde": "2026-12-21"
+  },
   "stablyai/orca": {
    "busca": "stably orca agents",
    "desde": "2026-11-29"
@@ -1160,6 +1204,14 @@
    "busca": "warp terminal agents",
    "desde": "2026-12-03"
   },
+  "wavetermdev/waveterm": {
+   "busca": "Wave Terminal",
+   "desde": "2026-12-21"
+  },
+  "winfunc/opcode": {
+   "busca": "opcode Claude Code",
+   "desde": "2026-12-21"
+  },
   "wshobson/agents": {
    "busca": "wshobson agents claude code",
    "desde": "2026-12-07"
@@ -1246,6 +1298,8 @@
   "karpathy/nn-zero-to-hero",
   "google/skills",
   "shap/shap",
-  "lukasmasuch/best-of-ml-python"
+  "lukasmasuch/best-of-ml-python",
+  "dipakkr/awesome-ai-engineering",
+  "huggingface/datasets"
  ]
 }

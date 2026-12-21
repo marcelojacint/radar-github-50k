@@ -1,6 +1,24 @@
 # 🎬 Arquitetura de software
 
-30 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+32 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [System design com IA 104: segurança, entrega e escala global](https://youtu.be/qn_tpuJKP7I)
+**The Architect's View - In The Age of AI** · 6 min · 🇺🇸 inglês · intermediário · 5 mil views
+
+Quarta aula da série: parte da arquitetura de base das aulas 101 a 103 e mostra como fazê-la crescer, começando pelas três coisas que quebram primeiro, como o controle de quem entra no sistema.
+
+**Por que assistir:** Aula curta para quem desenha sistemas com IA e precisa pensar em segurança, deploy e escala desde cedo.
+
+---
+
+### [Decisões de cache e segurança num motor de edição de vídeo com IA (parte 6)](https://youtu.be/0n_9davJL0o)
+**Philipp Lackner** · 20/12/2026 · 🇺🇸 inglês · intermediário · 105 views
+
+Sexto episódio da série em que Philipp Lackner constrói um app: ele decide como tratar cache, segurança e outros pontos do motor de edição de vídeo com IA.
+
+**Por que assistir:** Mostra decisões reais de arquitetura num projeto em andamento e continua o episódio de system design que já está no catálogo.
+
+---
 
 ### [Arquitetura de software na era da IA, por Chuck Severance](https://youtu.be/yrrp50yYonc)
 **Chuck Severance** · 40 min · 🇺🇸 inglês · intermediário · 425 views

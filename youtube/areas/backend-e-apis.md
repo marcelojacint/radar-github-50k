@@ -1,6 +1,6 @@
 # 🎬 Backend e APIs
 
-27 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+27 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
 
 ### [Agente em C# com Agent Framework e Microsoft Foundry para gerar notas de episódio](https://youtu.be/hkdGH2gNrfs)
 **The Dev Talk Show** · 58 min · 🇺🇸 inglês · intermediário · 114 views

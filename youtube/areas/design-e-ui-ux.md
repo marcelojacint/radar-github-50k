@@ -1,6 +1,15 @@
 # 🎬 Design e UI/UX
 
-12 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+13 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [Três skills de design do Claude testadas no mesmo app](https://youtu.be/Y1xSSUPScr4)
+**THE AI WAY** · 6 min · 🇺🇸 inglês · intermediário · 920 views
+
+Aplica três skills de design do Claude a um app construído com IA e compara o que cada uma apontou e onde errou.
+
+**Por que assistir:** Comparação prática que ajuda a escolher skills de design para melhorar interfaces geradas por agentes.
+
+---
 
 ### [Gui: app open source para ajustar o design do app real com agentes de IA](https://youtu.be/y2VNHRp9Q8s)
 **Bridger Tower** · 10 min · 🇺🇸 inglês · intermediário · 15 mil views

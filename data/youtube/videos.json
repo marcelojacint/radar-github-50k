@@ -130,6 +130,27 @@
   "url": "https://youtu.be/0LeT996Hz3E",
   "views": 68490
  },
+ "0n_9davJL0o": {
+  "area": "Arquitetura de software",
+  "canal": "Philipp Lackner",
+  "canal_id": "UCKNTZMRHPLXfqlbdOI7mCkg",
+  "duracao_s": null,
+  "entrada": "2026-12-21",
+  "fontes": [
+   "canal Philipp Lackner"
+  ],
+  "id": "0n_9davJL0o",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra decisões reais de arquitetura num projeto em andamento e continua o episódio de system design que já está no catálogo.",
+  "publicado": "2026-12-20",
+  "repo": "",
+  "resumo": "Sexto episódio da série em que Philipp Lackner constrói um app: ele decide como tratar cache, segurança e outros pontos do motor de edição de vídeo com IA.",
+  "titulo": "Deciding on caching, security & more for my AI video editing engine - Watch me ship an app #6",
+  "titulo_pt": "Decisões de cache e segurança num motor de edição de vídeo com IA (parte 6)",
+  "url": "https://youtu.be/0n_9davJL0o",
+  "views": 105
+ },
  "0q0UbO4oqgQ": {
   "area": "Segurança e cibersegurança",
   "canal": "Cole Medin",
@@ -2071,6 +2092,27 @@
   "url": "https://youtu.be/MN89dfYgvIU",
   "views": 230
  },
+ "MS1u_D9z76c": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Kunal Kushwaha",
+  "canal_id": "UCBGOUQHNNtNGcGzVq5rIXjw",
+  "duracao_s": 696,
+  "entrada": "2026-12-21",
+  "fontes": [
+   "busca \"agentes de ia programação\""
+  ],
+  "id": "MS1u_D9z76c",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Útil para equipes que precisam limitar o acesso dos agentes de código e rodá-los num ambiente que controlam.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Tutorial patrocinado que mostra, passo a passo, como rodar agentes de código de IA na própria infraestrutura com o Coder Agents, para controlar o que eles podem acessar.",
+  "titulo": "Self-Host AI Coding Agents with Coder, Step by Step",
+  "titulo_pt": "Agentes de código auto-hospedados com o Coder, passo a passo",
+  "url": "https://youtu.be/MS1u_D9z76c",
+  "views": 17191
+ },
  "MsIAIIO_5GU": {
   "area": "Engenharia e produtividade",
   "canal": "Rafael Quintanilha – QuantBrasil",
@@ -2833,6 +2875,27 @@
   "url": "https://youtu.be/XqJSPT6vBmE",
   "views": 721
  },
+ "Y1xSSUPScr4": {
+  "area": "Design e UI/UX",
+  "canal": "THE AI WAY",
+  "canal_id": "UC9t8ivuQ-589Ki7vKKVcl0g",
+  "duracao_s": 336,
+  "entrada": "2026-12-21",
+  "fontes": [
+   "busca \"taste skill claude\" (repo Leonxlnx/taste-skill)"
+  ],
+  "id": "Y1xSSUPScr4",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Comparação prática que ajuda a escolher skills de design para melhorar interfaces geradas por agentes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Aplica três skills de design do Claude a um app construído com IA e compara o que cada uma apontou e onde errou.",
+  "titulo": "I Ran 3 Claude Design Skills on One App (what they caught, and what they got wrong)",
+  "titulo_pt": "Três skills de design do Claude testadas no mesmo app",
+  "url": "https://youtu.be/Y1xSSUPScr4",
+  "views": 920
+ },
  "YC1BR3pb3tc": {
   "area": "Segurança e cibersegurança",
   "canal": "JustMeDotDev",
@@ -2919,6 +2982,30 @@
   "titulo_pt": "Seu CLAUDE.md pode estar piorando o Claude, segundo a Anthropic",
   "url": "https://youtu.be/YafF4wKPeJ0",
   "views": 19531
+ },
+ "Z2G0aEpTXsQ": {
+  "area": "Engenharia e produtividade",
+  "canal": "Web Dev Cody",
+  "canal_id": "UCsrVDPJBYeXItETFHG0qzyw",
+  "duracao_s": 1218,
+  "entrada": "2026-12-21",
+  "fontes": [
+   "busca \"agentic coding workflow\"",
+   "busca \"ai coding agent\"",
+   "busca \"cursor ai workflow\"",
+   "busca \"ai code review\""
+  ],
+  "id": "Z2G0aEpTXsQ",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Relato de um desenvolvedor experiente que ajuda a comparar o próprio fluxo com agentes de código ao de quem já os usa no dia a dia.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Web Dev Cody conta como seus fluxos de trabalho de programação com IA e agentes de código mudaram ao longo do último ano.",
+  "titulo": "How My AI Coding Workflows Changed Over the Last Year",
+  "titulo_pt": "Como meus fluxos de programação com IA mudaram em um ano",
+  "url": "https://youtu.be/Z2G0aEpTXsQ",
+  "views": 7485
  },
  "Zo4hSRXD1Ww": {
   "area": "Engenharia e produtividade",
@@ -3853,6 +3940,27 @@
   "url": "https://youtu.be/k4eC6zjBupw",
   "views": 917
  },
+ "kRwA22lOX3c": {
+  "area": "Engenharia e produtividade",
+  "canal": "Pretty Printed",
+  "canal_id": "UC-QDfvrRIDB6F0bIO4I4HkQ",
+  "duracao_s": 1137,
+  "entrada": "2026-12-21",
+  "fontes": [
+   "busca \"Skyvern browser automation\" (repo Skyvern-AI/skyvern)"
+  ],
+  "id": "kRwA22lOX3c",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra um projeto do radar em uso com código, bom ponto de partida para roteiros sobre automação de navegador com agentes.",
+  "publicado": null,
+  "repo": "Skyvern-AI/skyvern",
+  "resumo": "Tutorial de 19 minutos que ensina a automatizar tarefas no navegador com o Skyvern, usando Python.",
+  "titulo": "Learn AI-Powered Browser Automation with Skyvern and Python",
+  "titulo_pt": "Automação de navegador com IA usando Skyvern e Python",
+  "url": "https://youtu.be/kRwA22lOX3c",
+  "views": 925
+ },
  "kkq0W6Pf7_Y": {
   "area": "Engenharia e produtividade",
   "canal": "The Hype Kevin",
@@ -4194,6 +4302,49 @@
   "url": "https://youtu.be/oUxt3qG3QvE",
   "views": 16374
  },
+ "obeVEIdQEA0": {
+  "area": "Frontend",
+  "canal": "LEARNING PARTNER",
+  "canal_id": "UCtLj4BjaQkltZ6NfLnmEigg",
+  "duracao_s": 746,
+  "entrada": "2026-12-21",
+  "fontes": [
+   "busca \"AG-UI protocol\" (repo ag-ui-protocol/ag-ui)"
+  ],
+  "id": "obeVEIdQEA0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a entender onde o AG-UI, projeto do radar, entra na arquitetura de um frontend que conversa com agentes.",
+  "publicado": null,
+  "repo": "ag-ui-protocol/ag-ui",
+  "resumo": "Explica o que é o AG-UI (Agent-User Interaction Protocol) e como ele permite que agentes de IA interajam com aplicações frontend em Angular e React além do chat tradicional.",
+  "titulo": "What is AG-UI Protocol ? Connect AI Agents with Angular & React Applications",
+  "titulo_pt": "Protocolo AG-UI: conectando agentes de IA a apps Angular e React",
+  "url": "https://youtu.be/obeVEIdQEA0",
+  "views": 681
+ },
+ "oej4mMdtmr0": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-21",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar",
+   "busca \"claude code português\""
+  ],
+  "id": "oej4mMdtmr0",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Tutorial em português para quem quer testar programar falando com o agente em vez de digitar.",
+  "publicado": "2026-12-19",
+  "repo": "",
+  "resumo": "Mostra como ativar o novo modo de voz do Claude e do Claude Code, os atalhos e como ditar prompts e conversar com o agente, criando uma landing page só pela conversa.",
+  "titulo": "Pare de digitar: o novo modo de voz do Claude Code é ABSURDO",
+  "titulo_pt": "Modo de voz do Claude Code na prática",
+  "url": "https://youtu.be/oej4mMdtmr0",
+  "views": 4802
+ },
  "p14xi3Ea3rA": {
   "area": "Testes e QA",
   "canal": "Rob Conery",
@@ -4281,6 +4432,28 @@
   "url": "https://youtu.be/pswPMk4qqr4",
   "views": 12678
  },
+ "px---GA17mo": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Grafana",
+  "canal_id": "UCYCwgQAMm9sTJv0rgwQLCxw",
+  "duracao_s": 584,
+  "entrada": "2026-12-21",
+  "fontes": [
+   "busca \"mcp server tutorial\"",
+   "busca \"mcp servidor tutorial\""
+  ],
+  "id": "px---GA17mo",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Caminho curto e oficial para conectar um agente à observabilidade via MCP.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Nicole van der Hoeven mostra como dar a um agente de IA acesso aos seus logs e a outros dados do Grafana por meio do servidor MCP oficial.",
+  "titulo": "How to get started with the Grafana MCP server",
+  "titulo_pt": "Primeiros passos com o servidor MCP do Grafana",
+  "url": "https://youtu.be/px---GA17mo",
+  "views": 65
+ },
  "qLnbazimQm0": {
   "area": "Testes e QA",
   "canal": "Joe Maddalone",
@@ -4322,6 +4495,27 @@
   "titulo_pt": "As regras do CTO da Picnic para fazer engenharia com agentes de código",
   "url": "https://youtu.be/qUNCUpouHV8",
   "views": 22734
+ },
+ "qn_tpuJKP7I": {
+  "area": "Arquitetura de software",
+  "canal": "The Architect's View - In The Age of AI",
+  "canal_id": "UCTxH6ZLsflKK85sWto0mZ-A",
+  "duracao_s": 384,
+  "entrada": "2026-12-21",
+  "fontes": [
+   "busca \"ai software architecture\""
+  ],
+  "id": "qn_tpuJKP7I",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Aula curta para quem desenha sistemas com IA e precisa pensar em segurança, deploy e escala desde cedo.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Quarta aula da série: parte da arquitetura de base das aulas 101 a 103 e mostra como fazê-la crescer, começando pelas três coisas que quebram primeiro, como o controle de quem entra no sistema.",
+  "titulo": "AI System Design 104: Secure It, Ship It, Take It Global",
+  "titulo_pt": "System design com IA 104: segurança, entrega e escala global",
+  "url": "https://youtu.be/qn_tpuJKP7I",
+  "views": 4586
  },
  "quH2_AX1wDs": {
   "area": "Engenharia e produtividade",
@@ -4728,6 +4922,28 @@
   "titulo_pt": "DevSecOps para agentes de código: por que só escanear não basta",
   "url": "https://youtu.be/ueLPr_YjAnY",
   "views": 17677
+ },
+ "ufqAI30B0gQ": {
+  "area": "Banco de dados e dados",
+  "canal": "Coder",
+  "canal_id": "UC6iNhFhSPlz008E4m3HGaug",
+  "duracao_s": 1079,
+  "entrada": "2026-12-21",
+  "fontes": [
+   "busca \"ai sql database agent\"",
+   "busca \"NVIDIA auto-ontology\" (repo NVIDIA/auto-ontology)"
+  ],
+  "id": "ufqAI30B0gQ",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Útil para quem liga agentes a bancos de dados e quer consultas SQL mais confiáveis.",
+  "publicado": null,
+  "repo": "NVIDIA/auto-ontology",
+  "resumo": "Explica o NVIDIA Auto Ontology e como ele ajuda a IA a entender o esquema do banco de dados ao converter linguagem natural em SQL.",
+  "titulo": "Why Your AI Database Queries Are Failing (And How to Fix It): NVIDIA Auto Ontology Explained",
+  "titulo_pt": "NVIDIA Auto Ontology: por que consultas de IA ao banco falham e como corrigir",
+  "url": "https://youtu.be/ufqAI30B0gQ",
+  "views": 65
  },
  "uzf5HXtZUEc": {
   "area": "Frontend",

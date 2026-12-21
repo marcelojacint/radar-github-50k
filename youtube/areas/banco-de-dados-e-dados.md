@@ -1,6 +1,17 @@
 # 🎬 Banco de dados e dados
 
-17 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+18 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [NVIDIA Auto Ontology: por que consultas de IA ao banco falham e como corrigir](https://youtu.be/ufqAI30B0gQ)
+**Coder** · 18 min · 🇺🇸 inglês · intermediário · 65 views
+
+Explica o NVIDIA Auto Ontology e como ele ajuda a IA a entender o esquema do banco de dados ao converter linguagem natural em SQL.
+
+**Por que assistir:** Útil para quem liga agentes a bancos de dados e quer consultas SQL mais confiáveis.
+
+Repositório relacionado: [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology)
+
+---
 
 ### [Meilisearch, Typesense ou OpenSearch: qual motor de busca self-hosted usar](https://youtu.be/VmHqlveKkVE)
 **StackWhiz** · 10 min · 🇺🇸 inglês · intermediário · 136 views

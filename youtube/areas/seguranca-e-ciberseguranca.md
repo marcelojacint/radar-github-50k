@@ -1,6 +1,6 @@
 # 🎬 Segurança e cibersegurança
 
-16 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+16 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
 
 ### [REA na prática: engenharia reversa de um app com IA e Ghidra](https://youtu.be/6EtIUNOgpUM)
 **CodexSecura** · 9 min · 🇺🇸 inglês · intermediário · 1 mil views

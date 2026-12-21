@@ -1,6 +1,6 @@
 # 🎬 Testes e QA
 
-27 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+27 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
 
 ### [Como delegar tarefas de código a agentes de IA sem perder o controle](https://youtu.be/2triWodq0kw)
 **AI with Lena Hall** · 13 min · 🇺🇸 inglês · intermediário · 51 mil views

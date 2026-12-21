@@ -1,6 +1,24 @@
 # 🎬 DevOps e infraestrutura
 
-15 vídeo(s) · atualizado em 20/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+17 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Agentes de código auto-hospedados com o Coder, passo a passo](https://youtu.be/MS1u_D9z76c)
+**Kunal Kushwaha** · 12 min · 🇺🇸 inglês · intermediário · 17 mil views
+
+Tutorial patrocinado que mostra, passo a passo, como rodar agentes de código de IA na própria infraestrutura com o Coder Agents, para controlar o que eles podem acessar.
+
+**Por que assistir:** Útil para equipes que precisam limitar o acesso dos agentes de código e rodá-los num ambiente que controlam.
+
+---
+
+### [Primeiros passos com o servidor MCP do Grafana](https://youtu.be/px---GA17mo)
+**Grafana** · 10 min · 🇺🇸 inglês · iniciante · 65 views
+
+Nicole van der Hoeven mostra como dar a um agente de IA acesso aos seus logs e a outros dados do Grafana por meio do servidor MCP oficial.
+
+**Por que assistir:** Caminho curto e oficial para conectar um agente à observabilidade via MCP.
+
+---
 
 ### [Execução durável para agentes do Microsoft Agent Framework no AKS](https://youtu.be/QqsvqfN2fYE)
 **Microsoft Reactor** · 48 min · 🇺🇸 inglês · avançado · 489 views
