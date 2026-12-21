@@ -525,7 +525,7 @@
   "short_agendado_para": "2026-12-14T18:00:00-03:00",
   "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-20",
+  "stats_em": "2026-12-21",
   "short_views": 10,
   "short_curtidas": 0
  },
@@ -557,7 +557,7 @@
   "short_agendado_para": "2026-12-15T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-20",
+  "stats_em": "2026-12-21",
   "short_views": 48,
   "short_curtidas": 0
  },
@@ -587,9 +587,9 @@
   "short_youtube_id": "cXsC5hBEQJQ",
   "short_youtube": "https://youtube.com/shorts/cXsC5hBEQJQ",
   "short_agendado_para": "2026-12-16T18:00:00-03:00",
-  "views": 7,
+  "views": 8,
   "curtidas": 0,
-  "stats_em": "2026-12-20",
+  "stats_em": "2026-12-21",
   "short_views": 59,
   "short_curtidas": 0
  },
@@ -621,7 +621,7 @@
   "short_agendado_para": "2026-12-17T18:00:00-03:00",
   "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-20",
+  "stats_em": "2026-12-21",
   "short_views": 26,
   "short_curtidas": 0
  },
@@ -653,8 +653,8 @@
   "short_agendado_para": "2026-12-18T18:00:00-03:00",
   "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-20",
-  "short_views": 29,
+  "stats_em": "2026-12-21",
+  "short_views": 31,
   "short_curtidas": 0
  },
  "langgenius/dify": {
@@ -683,10 +683,10 @@
   "short_youtube_id": "xHdBN_faHGI",
   "short_youtube": "https://youtube.com/shorts/xHdBN_faHGI",
   "short_agendado_para": "2026-12-19T18:00:00-03:00",
-  "views": 1,
+  "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-20",
-  "short_views": 17,
+  "stats_em": "2026-12-21",
+  "short_views": 26,
   "short_curtidas": 0
  },
  "Graphify-Labs/graphify": {
@@ -715,9 +715,11 @@
   "short_youtube_id": "8JUS5WrU5YQ",
   "short_youtube": "https://youtube.com/shorts/8JUS5WrU5YQ",
   "short_agendado_para": "2026-12-20T18:00:00-03:00",
-  "views": 0,
+  "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-20"
+  "stats_em": "2026-12-21",
+  "short_views": 21,
+  "short_curtidas": 0
  },
  "farion1231/cc-switch": {
   "episodio": 25,
@@ -744,6 +746,11 @@
   "capa_ok": true,
   "short_youtube_id": "xmJJjZF6tbM",
   "short_youtube": "https://youtube.com/shorts/xmJJjZF6tbM",
-  "short_agendado_para": "2026-12-21T18:00:00-03:00"
+  "short_agendado_para": "2026-12-21T18:00:00-03:00",
+  "views": 0,
+  "curtidas": 0,
+  "stats_em": "2026-12-21",
+  "short_views": 0,
+  "short_curtidas": 0
  }
 }
