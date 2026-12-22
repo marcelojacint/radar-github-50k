@@ -1195,6 +1195,33 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1063641074": {
+  "categoria": "Design e interfaces com IA",
+  "foco": true,
+  "gerado_em": "2026-12-22",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Especificação ainda em evolução, anterior à versão 1.0: formato e APIs podem mudar entre versões.",
+  "por_que_importa": "Permite que agentes respondam com telas interativas (formulários, cartões, listas) em vez de só texto, sem executar código gerado pelo modelo no cliente, porque o app só monta componentes de um catálogo que ele mesmo aprovou; vale quando o mesmo agente precisa aparecer na web e no mobile com a identidade visual de cada plataforma.",
+  "resumo": "Framework e protocolo aberto de interface generativa: o agente transmite dados de layout em formato declarativo e o app os renderiza com componentes nativos em React, Angular, Lit, Flutter, SwiftUI ou Jetpack Compose.",
+  "segmentos": [
+   {
+    "como_usar": "Registrar um catálogo de componentes próprios e deixar o agente compor com eles as telas de resposta do chat ou do app.",
+    "relevancia": "alta",
+    "segmento": "Frontend"
+   },
+   {
+    "como_usar": "Definir quais componentes do design system o agente pode usar, garantindo que as interfaces geradas sigam o padrão visual do produto.",
+    "relevancia": "média",
+    "segmento": "Design e UI/UX"
+   },
+   {
+    "como_usar": "Separar a lógica do agente da camada de apresentação, usando um mesmo protocolo para alimentar clientes web, iOS e Android.",
+    "relevancia": "média",
+    "segmento": "Arquitetura de software"
+   }
+  ],
+  "versao": 2
+ },
  "1064563": {
   "categoria": "Outros",
   "categoria_geral": "Backend e APIs",
@@ -7988,6 +8015,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Cheatsheets colaborativas para comandos de terminal.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "1503277210": {
+  "categoria": "Outros",
+  "categoria_geral": "Outros",
+  "foco": false,
+  "gerado_em": "2026-12-22",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Texto de licença no estilo MIT que concede termos permissivos a todos, exceto à Anthropic; não é uma ferramenta de software.",
   "segmentos": [],
   "traduzido": true
  },
@@ -26114,6 +26153,18 @@
   ],
   "versao": 2
  },
+ "825187044": {
+  "categoria": "Outros",
+  "categoria_geral": "Mobile e Desktop",
+  "foco": false,
+  "gerado_em": "2026-12-22",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Gerenciador de downloads para desktop (Windows e Linux), feito em Kotlin, que acelera downloads e se integra a extensões do Chrome e do Firefox.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "825470378": {
   "categoria": "Plataformas de IA e automação",
   "categoria_geral": "DevOps e Cloud",
@@ -29135,6 +29186,23 @@
   "resumo": "Janela flutuante para Windows que mostra velocidade de rede, uso de CPU e memória.",
   "segmentos": [],
   "traduzido": true
+ },
+ "992755069": {
+  "categoria": "Gestão de agentes e produtividade",
+  "foco": true,
+  "gerado_em": "2026-12-22",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Os custos são estimativas calculadas a partir dos registros locais e da tabela de preços; podem divergir da fatura oficial.",
+  "por_que_importa": "Mostra quanto cada sessão de agente de código realmente consome, ajudando a decidir entre plano por assinatura e cobrança por uso de API e a identificar sessões que desperdiçam contexto; roda localmente, sem enviar dados para fora.",
+  "resumo": "Ferramenta de linha de comando (npx ccusage) que lê os registros locais do Claude Code e de outros agentes de código e mostra o consumo de tokens e o custo estimado por dia, mês, sessão ou janela de cobrança.",
+  "segmentos": [
+   {
+    "como_usar": "Rodar relatórios diários ou por sessão para acompanhar o custo dos agentes de código e ajustar hábitos e modelos usados pelo time.",
+    "relevancia": "alta",
+    "segmento": "Engenharia e produtividade"
+   }
+  ],
+  "versao": 2
  },
  "993475914": {
   "categoria": "DevOps e Cloud",

@@ -1,15 +1,15 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 21/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 22/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [golang/go](https://github.com/golang/go) | 138,4 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 121,9 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
-| [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,1 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
-| [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,2 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
+| [denoland/deno](https://github.com/denoland/deno) | 109,2 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
 | [python/cpython](https://github.com/python/cpython) | 76,9 mil | Python | A linguagem de programação Python (CPython). |
-| [swiftlang/swift](https://github.com/swiftlang/swift) | 70,7 mil | Swift | A linguagem de programação Swift. |
+| [swiftlang/swift](https://github.com/swiftlang/swift) | 70,8 mil | Swift | A linguagem de programação Swift. |
 | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 67,2 mil | Python | Coleção de acessos a modelos de linguagem sem custo, por meio de provedores de terceiros. |
 | [FuelLabs/sway](https://github.com/FuelLabs/sway) | 61,3 mil | Rust | Linguagem para escrever contratos inteligentes confiáveis e eficientes. |
 | [typst/typst](https://github.com/typst/typst) | 58 mil | Rust | Typst: sistema de composição de documentos baseado em marcação, poderoso e fácil de aprender. |
