@@ -752,5 +752,19 @@
   "stats_em": "2026-12-21",
   "short_views": 0,
   "short_curtidas": 0
+ },
+ "open-webui/open-webui": {
+  "episodio": 26,
+  "repo": "open-webui/open-webui",
+  "arquivo": "videos/roteiros/026-open-webui.json",
+  "status": "roteiro",
+  "data": "2026-12-22",
+  "titulo": "Uma IA estilo ChatGPT rodando OFFLINE no seu PC? | Open WebUI",
+  "abertura": "Uma IA estilo ChatGPT que roda no seu computador?",
+  "capa": {
+   "linha1": "Rode IA sem internet",
+   "linha2": "Num chat estilo ChatGPT"
+  },
+  "short_titulo": "Uma IA que lê seus documentos SEM mandar nada para a nuvem | Open WebUI"
  }
 }

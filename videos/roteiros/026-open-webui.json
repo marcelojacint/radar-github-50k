@@ -1,0 +1,438 @@
+{
+ "repo": "open-webui/open-webui",
+ "titulo_youtube": "Uma IA estilo ChatGPT rodando OFFLINE no seu PC? | Open WebUI",
+ "descricao_youtube": "Já quis usar uma IA estilo ChatGPT sem mandar as suas conversas para a nuvem? O Open WebUI, com cerca de 162 mil estrelas no GitHub, é uma tela de chat gratuita que você instala no seu computador ou no servidor da empresa para conversar com modelos de IA local pelo Ollama ou com APIs como a da OpenAI. Você vai ver o que ele faz, como instalar e o detalhe da licença que pega quem quer colocar a marca da própria empresa.",
+ "tags": [
+  "Open WebUI",
+  "inteligência artificial",
+  "IA local",
+  "ChatGPT",
+  "Ollama",
+  "rodar IA offline",
+  "alternativa ao ChatGPT",
+  "self-hosted",
+  "chat com documentos",
+  "RAG",
+  "LLM",
+  "privacidade"
+ ],
+ "capa": {
+  "linha1": "Rode IA sem internet",
+  "linha2": "Num chat estilo ChatGPT"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Uma IA estilo ChatGPT que roda no seu computador?",
+   "subtitulo": "Uma tela de chat que você instala e controla, com modelos locais ou na nuvem",
+   "falas": [
+    {
+     "texto": "E se você pudesse conversar com uma IA parecida com o ChatGPT, sem que as suas conversas saíssem do seu computador?",
+     "falado": "E se você pudesse conversar com uma IA parecida com o Tchét Gê Pê Tê, sem que as suas conversas saíssem do seu computador?",
+     "mostra": null
+    },
+    {
+     "texto": "O Open WebUI faz isso: uma tela de chat que você instala na sua máquina ou no servidor da empresa.",
+     "falado": "O Ôpen Uéb iú ái faz isso: uma tela de chat que você instala na sua máquina ou no servidor da empresa.",
+     "mostra": null
+    },
+    {
+     "texto": "É o número 26 entre os repositórios de IA mais estrelados do GitHub, com cerca de 162 mil estrelas.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que ele faz, como instalar e, no final, um detalhe da licença que pega muita empresa.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "A ideia em uma frase",
+   "texto": "Uma tela de chat que pode funcionar sem internet e conversa com a IA que você escolher: no seu computador ou na nuvem.",
+   "falas": [
+    {
+     "texto": "Pense no Open WebUI como a tela, e não como o cérebro.",
+     "falado": "Pense no Ôpen Uéb iú ái como a tela, e não como o cérebro.",
+     "mostra": null
+    },
+    {
+     "texto": "O cérebro é o modelo de IA, que entende e responde. O Open WebUI é a janela onde você conversa, com cara de ChatGPT.",
+     "falado": "O cérebro é o modelo de IA, que entende e responde. O Ôpen Uéb iú ái é a janela onde você conversa, com cara de Tchét Gê Pê Tê.",
+     "mostra": null
+    },
+    {
+     "texto": "E dá para rodar tudo sem internet, se o modelo também estiver na sua máquina.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Na nuvem ou na sua máquina",
+   "esquerda": {
+    "titulo": "Chat de IA na nuvem",
+    "itens": [
+     "Cada pergunta vai para o servidor da empresa",
+     "Sem internet, sem conversa",
+     "Só os modelos que aquela empresa oferece"
+    ]
+   },
+   "direita": {
+    "titulo": "Open WebUI com modelo local",
+    "itens": [
+     "As conversas ficam no seu computador",
+     "Funciona até sem internet",
+     "Você escolhe e troca o modelo"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Num chat de IA na nuvem, cada pergunta vai até o servidor da empresa.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Sem internet, nada de conversa.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E você fica com os modelos que aquela empresa oferece.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Com o Open WebUI e um modelo local, as conversas ficam no seu computador.",
+     "falado": "Com o Ôpen Uéb iú ái e um modelo local, as conversas ficam no seu computador.",
+     "mostra": null
+    },
+    {
+     "texto": "Dá para usar até sem internet, com o modelo já baixado.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E você troca de modelo quando quiser, na mesma tela.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que dá para fazer nele",
+   "itens": [
+    "Conversar com modelos locais pelo Ollama",
+    "Usar APIs compatíveis com a da OpenAI, locais ou na nuvem",
+    "Fazer perguntas sobre os seus documentos",
+    "Criar uma conta para cada pessoa da equipe",
+    "Ligar agentes pelo protocolo ACP"
+   ],
+   "falas": [
+    {
+     "texto": "Ele conversa com modelos locais pelo Ollama, um programa gratuito que baixa e roda IA no seu computador.",
+     "falado": "Ele conversa com modelos locais pelo Olâma, um programa gratuito que baixa e roda IA no seu computador.",
+     "mostra": 0
+    },
+    {
+     "texto": "E se liga a qualquer API compatível com a da OpenAI. API é como um balcão onde um programa faz pedidos para outro, inclusive para modelos na nuvem.",
+     "falado": "E se liga a qualquer A Pê Í compatível com a da Ôpen Ei Ái. A Pê Í é como um balcão onde um programa faz pedidos para outro, inclusive para modelos na nuvem.",
+     "mostra": 1
+    },
+    {
+     "texto": "Dá para perguntar sobre os seus documentos. É o RAG: a IA consulta seus arquivos antes de responder, como quem confere a apostila.",
+     "falado": "Dá para perguntar sobre os seus documentos. É o érre á gê: a IA consulta seus arquivos antes de responder, como quem confere a apostila.",
+     "mostra": 2
+    },
+    {
+     "texto": "Tem controle de usuários, como um ChatGPT interno da empresa.",
+     "falado": "Tem controle de usuários, como um Tchét Gê Pê Tê interno da empresa.",
+     "mostra": 3
+    },
+    {
+     "texto": "E dá para ligar agentes, IAs que executam tarefas sozinhas, pelo protocolo ACP.",
+     "falado": "E dá para ligar agentes, IAs que executam tarefas sozinhas, pelo protocolo A Cê Pê.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como começar",
+   "linhas": [
+    "# Com o Python 3.12 instalado:",
+    "$ pip install open-webui",
+    "$ open-webui serve",
+    "# Abra http://localhost:8080 no navegador",
+    "# Com Docker: use o comando completo do README",
+    "# Sem terminal: app para macOS, Windows e Linux"
+   ],
+   "falas": [
+    {
+     "texto": "O caminho mais curto pede o Python 3.12 instalado.",
+     "falado": "O caminho mais curto pede o Páiton três ponto doze instalado.",
+     "mostra": 0
+    },
+    {
+     "texto": "Você instala o pacote com pip install open-webui.",
+     "falado": "Você instala o pacote com pip instól ôpen uéb iú ái.",
+     "mostra": 1
+    },
+    {
+     "texto": "E liga o servidor com open-webui serve.",
+     "falado": "E liga o servidor com ôpen uéb iú ái sérv.",
+     "mostra": 2
+    },
+    {
+     "texto": "Aí é só abrir o navegador em localhost, porta 8080, e criar a sua conta.",
+     "falado": "Aí é só abrir o navegador em lôcal rôst, porta oitenta oitenta, e criar a sua conta.",
+     "mostra": 3
+    },
+    {
+     "texto": "Com Docker, que roda programas em caixas isoladas, o README tem o comando pronto, até numa versão que já traz o Ollama.",
+     "falado": "Com Dóquer, que roda programas em caixas isoladas, o ríd mi tem o comando pronto, até numa versão que já traz o Olâma.",
+     "mostra": 4
+    },
+    {
+     "texto": "E, sem terminal, há um aplicativo para macOS, Windows e Linux.",
+     "falado": "E, sem terminal, há um aplicativo para mác ó éss, Uíndous e Línux.",
+     "mostra": 5
+    },
+    {
+     "texto": "Só lembre: você ainda precisa do Ollama com um modelo, ou de uma chave de API.",
+     "falado": "Só lembre: você ainda precisa do Olâma com um modelo, ou de uma chave de A Pê Í.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Para quem ele serve",
+   "itens": [
+    "Quem quer privacidade nas conversas com IA",
+    "Empresas que querem um chat de IA interno",
+    "Quem já usa o Ollama e quer uma tela melhor",
+    "Quem usa várias APIs e quer tudo num lugar só"
+   ],
+   "falas": [
+    {
+     "texto": "Para quem quer privacidade, como quem lida com contratos ou dados de clientes.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Para empresas que querem um chat de IA interno, com os documentos da casa.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Para quem já usa o Ollama no terminal e quer uma tela de verdade.",
+     "falado": "Para quem já usa o Olâma no terminal e quer uma tela de verdade.",
+     "mostra": null
+    },
+    {
+     "texto": "E para quem usa várias APIs e quer tudo numa janela só.",
+     "falado": "E para quem usa várias A Pê Ís e quer tudo numa janela só.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O detalhe da licença",
+   "texto": "Usar é grátis, mas a licença exige manter a marca Open WebUI. Quer pôr o logo da sua empresa? Leia a licença antes.",
+   "falas": [
+    {
+     "texto": "Agora, o detalhe que eu prometi lá no começo.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O Open WebUI não usa uma licença comum de código aberto: parte do código tem licença própria.",
+     "falado": "O Ôpen Uéb iú ái não usa uma licença comum de código aberto: parte do código tem licença própria.",
+     "mostra": null
+    },
+    {
+     "texto": "E ela exige manter a marca Open WebUI. Vai entregar o sistema a um cliente com o logo da sua empresa? Leia a licença antes.",
+     "falado": "E ela exige manter a marca Ôpen Uéb iú ái. Vai entregar o sistema a um cliente com o logo da sua empresa? Leia a licença antes.",
+     "mostra": null
+    },
+    {
+     "texto": "As regras completas estão nos arquivos LICENSE e LICENSE_HISTORY do repositório.",
+     "falado": "As regras completas estão nos arquivos láicens e láicens rístori do repositório.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Outros cuidados",
+   "itens": [
+    "Ele é a tela: o modelo você instala à parte",
+    "Modelo local pede um computador com fôlego",
+    "Modelos pagos na nuvem cobram por uso",
+    "Aberto na internet, vira assunto de segurança"
+   ],
+   "falas": [
+    {
+     "texto": "Ele é a tela: o modelo você instala à parte, no Ollama, ou contrata por uma API.",
+     "falado": "Ele é a tela: o modelo você instala à parte, no Olâma, ou contrata por uma A Pê Í.",
+     "mostra": null
+    },
+    {
+     "texto": "Modelo local pede um computador com bastante memória, de preferência com placa de vídeo. Os menores rodam em máquinas comuns, mas erram mais.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Ligou uma API paga, como a da OpenAI? Cada pergunta custa dinheiro.",
+     "falado": "Ligou uma A Pê Í paga, como a da Ôpen Ei Ái? Cada pergunta custa dinheiro.",
+     "mostra": null
+    },
+    {
+     "texto": "E, se abrir o sistema na internet, mantenha tudo atualizado e proteja o acesso: ali ficam contas e documentos.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha do projeto",
+   "falas": [
+    {
+     "texto": "Criado em outubro de 2023, ele já tem mais de 23 mil forks, cópias feitas por outros desenvolvedores.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O último commit foi há poucos dias: é um projeto bem vivo. A tela é feita em Svelte e o servidor roda em Python.",
+     "falado": "O último cómit foi há poucos dias: é um projeto bem vivo. A tela é feita em Svélti e o servidor roda em Páiton.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Uma tela de chat de IA que você mesmo hospeda",
+    "Funciona com Ollama e APIs compatíveis com OpenAI",
+    "Documentos, contas de usuário e agentes",
+    "Licença própria: a marca precisa ficar"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Open WebUI é uma tela de chat de IA que você mesmo hospeda.",
+     "falado": "Resumindo: o Ôpen Uéb iú ái é uma tela de chat de IA que você mesmo hospeda.",
+     "mostra": null
+    },
+    {
+     "texto": "Conversa com o Ollama e com APIs no padrão da OpenAI.",
+     "falado": "Conversa com o Olâma e com A Pê Ís no padrão da Ôpen Ei Ái.",
+     "mostra": null
+    },
+    {
+     "texto": "Tem perguntas sobre documentos, contas para cada pessoa e agentes.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E a licença pede que a marca Open WebUI continue lá.",
+     "falado": "E a licença pede que a marca Ôpen Uéb iú ái continue lá.",
+     "mostra": null
+    },
+    {
+     "texto": "Me conta nos comentários: você usaria uma IA só no seu computador, ou prefere a praticidade da nuvem?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã é a vez do Claude Code, o agente da Anthropic que programa no seu terminal. Se você usa IA para programar, não perde. Até amanhã!",
+     "falado": "Amanhã é a vez do Cláude Côude, o agente da Ântropic que programa no seu terminal. Se você usa IA para programar, não perde. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Uma IA que lê seus documentos SEM mandar nada para a nuvem | Open WebUI",
+  "gancho": "Sua IA, sem mandar nada para a nuvem",
+  "itens": [
+   "Instala no seu PC ou no servidor da empresa",
+   "Liga em modelos locais pelo Ollama",
+   "Responde com base nos seus documentos"
+  ],
+  "falas": [
+   {
+    "texto": "Dá para ter uma IA estilo ChatGPT que não manda nada para a nuvem.",
+    "falado": "Dá para ter uma IA estilo Tchét Gê Pê Tê que não manda nada para a nuvem.",
+    "mostra": null
+   },
+   {
+    "texto": "O Open WebUI tem cerca de 162 mil estrelas no GitHub. É uma tela de chat que você instala no seu computador ou no servidor da empresa.",
+    "falado": "O Ôpen Uéb iú ái tem cerca de 162 mil estrelas no GitHub. É uma tela de chat que você instala no seu computador ou no servidor da empresa.",
+    "mostra": null
+   },
+   {
+    "texto": "Ligado ao Ollama, ele usa modelos de IA que rodam na sua própria máquina, até sem internet.",
+    "falado": "Ligado ao Olâma, ele usa modelos de IA que rodam na sua própria máquina, até sem internet.",
+    "mostra": null
+   },
+   {
+    "texto": "E você pode subir os seus documentos para a IA responder com base neles, sem que eles saiam de casa.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com a instalação e os cuidados, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 26,
+ "rank": 26,
+ "total_fila": 393,
+ "dados": {
+  "nome": "open-webui/open-webui",
+  "descricao": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+  "estrelas": 161626,
+  "forks": 23438,
+  "linguagem": "Svelte",
+  "licenca": "outra",
+  "topicos": [
+   "ai",
+   "llm",
+   "llm-ui",
+   "llm-webui",
+   "llms",
+   "mcp",
+   "ollama",
+   "ollama-webui",
+   "open-webui",
+   "openai",
+   "openapi",
+   "rag",
+   "self-hosted",
+   "ui",
+   "webui"
+  ],
+  "homepage": "https://openwebui.com",
+  "criado_em": "2023-10-06",
+  "ultimo_push": "2026-12-19",
+  "url": "https://github.com/open-webui/open-webui"
+ },
+ "proximo": "anthropics/claude-code",
+ "gerado_em": "2026-12-22",
+ "palavras": 711
+}
