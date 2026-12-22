@@ -757,7 +757,7 @@
   "episodio": 26,
   "repo": "open-webui/open-webui",
   "arquivo": "videos/roteiros/026-open-webui.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-22",
   "titulo": "Uma IA estilo ChatGPT rodando OFFLINE no seu PC? | Open WebUI",
   "abertura": "Uma IA estilo ChatGPT que roda no seu computador?",
@@ -765,6 +765,19 @@
    "linha1": "Rode IA sem internet",
    "linha2": "Num chat estilo ChatGPT"
   },
-  "short_titulo": "Uma IA que lê seus documentos SEM mandar nada para a nuvem | Open WebUI"
+  "short_titulo": "Uma IA que lê seus documentos SEM mandar nada para a nuvem | Open WebUI #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-026",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/42",
+  "duracao": 276.9,
+  "renderizado_em": "2026-12-22",
+  "short_pronto": true,
+  "youtube_id": "ks_OemiQTG8",
+  "youtube": "https://youtu.be/ks_OemiQTG8",
+  "agendado_para": "2026-12-22T06:00:00-03:00",
+  "postado_em": "2026-12-22",
+  "capa_ok": true,
+  "short_youtube_id": "-uNFJg5_ae8",
+  "short_youtube": "https://youtube.com/shorts/-uNFJg5_ae8",
+  "short_agendado_para": "2026-12-22T18:00:00-03:00"
  }
 }
