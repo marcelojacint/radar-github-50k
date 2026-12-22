@@ -240,6 +240,14 @@
    "busca": "Qwen Code CLI",
    "desde": "2026-12-14"
   },
+  "RasaHQ/rasa": {
+   "busca": "Rasa chatbot tutorial",
+   "desde": "2026-12-22"
+  },
+  "SWE-agent/SWE-agent": {
+   "busca": "SWE-agent",
+   "desde": "2026-12-22"
+  },
   "ScrapeGraphAI/Scrapegraph-ai": {
    "busca": "ScrapeGraphAI tutorial",
    "desde": "2026-12-13"
@@ -500,9 +508,17 @@
    "busca": "continue.dev coding agent",
    "desde": "2026-12-11"
   },
+  "coze-dev/coze-studio": {
+   "busca": "Coze Studio open source",
+   "desde": "2026-12-22"
+  },
   "crewAIInc/crewAI": {
    "busca": "crewai tutorial",
    "desde": "2026-12-05"
+  },
+  "cube-js/cube": {
+   "busca": "Cube semantic layer",
+   "desde": "2026-12-22"
   },
   "cursor/cursor": {
    "busca": "Cursor agent tutorial",
@@ -527,6 +543,10 @@
   "datalab-to/marker": {
    "busca": "datalab marker pdf markdown",
    "desde": "2026-12-09"
+  },
+  "datalab-to/surya": {
+   "busca": "Surya OCR",
+   "desde": "2026-12-22"
   },
   "davila7/claude-code-templates": {
    "busca": "claude code templates",
@@ -563,6 +583,10 @@
   "elementalsouls/Claude-BugHunter": {
    "busca": "Claude BugHunter skills",
    "desde": "2026-12-11"
+  },
+  "elizaOS/eliza": {
+   "busca": "elizaOS agent framework",
+   "desde": "2026-12-22"
   },
   "emilkowalski/skills": {
    "busca": "emil kowalski design skills",
@@ -648,6 +672,10 @@
    "busca": "GSAP skills Claude Code",
    "desde": "2026-12-17"
   },
+  "guidance-ai/guidance": {
+   "busca": "Microsoft Guidance LLM",
+   "desde": "2026-12-22"
+  },
   "h4ckf0r0day/obscura": {
    "busca": "Obscura headless browser",
    "desde": "2026-12-10"
@@ -671,6 +699,10 @@
   "huggingface/agents-course": {
    "busca": "hugging face agents course",
    "desde": "2026-12-11"
+  },
+  "huggingface/peft": {
+   "busca": "Hugging Face PEFT LoRA",
+   "desde": "2026-12-22"
   },
   "huggingface/smolagents": {
    "busca": "smolagents tutorial",
@@ -924,6 +956,10 @@
    "busca": "Onlook visual editor React",
    "desde": "2026-12-17"
   },
+  "onnx/onnx": {
+   "busca": "ONNX model tutorial",
+   "desde": "2026-12-22"
+  },
   "onyx-dot-app/onyx": {
    "busca": "Onyx AI enterprise search",
    "desde": "2026-12-12"
@@ -947,6 +983,10 @@
   "openai/codex-plugin-cc": {
    "busca": "codex plugin claude code",
    "desde": "2026-12-11"
+  },
+  "openai/gpt-oss": {
+   "busca": "gpt-oss tutorial",
+   "desde": "2026-12-22"
   },
   "openai/openai-agents-python": {
    "busca": "OpenAI Agents SDK",
@@ -1019,6 +1059,10 @@
   "punkpeye/awesome-mcp-servers": {
    "busca": "awesome mcp servers",
    "desde": "2026-11-30"
+  },
+  "pydantic/pydantic-ai": {
+   "busca": "Pydantic AI agents",
+   "desde": "2026-12-22"
   },
   "qdrant/qdrant": {
    "busca": "qdrant tutorial",
@@ -1164,6 +1208,10 @@
    "busca": "Vercel AI SDK",
    "desde": "2026-12-16"
   },
+  "vercel/chatbot": {
+   "busca": "Vercel AI SDK chatbot",
+   "desde": "2026-12-22"
+  },
   "virgiliojr94/book-to-skill": {
    "busca": "book-to-skill Claude Code",
    "desde": "2026-12-09"
@@ -1300,6 +1348,9 @@
   "shap/shap",
   "lukasmasuch/best-of-ml-python",
   "dipakkr/awesome-ai-engineering",
-  "huggingface/datasets"
+  "huggingface/datasets",
+  "recommenders-team/recommenders",
+  "EthicalML/awesome-production-machine-learning",
+  "firecrawl/pdf-inspector"
  ]
 }

@@ -1,6 +1,6 @@
 # 🎬 Design e UI/UX
 
-13 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+14 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
 
 ### [Três skills de design do Claude testadas no mesmo app](https://youtu.be/Y1xSSUPScr4)
 **THE AI WAY** · 6 min · 🇺🇸 inglês · intermediário · 920 views
@@ -8,6 +8,15 @@
 Aplica três skills de design do Claude a um app construído com IA e compara o que cada uma apontou e onde errou.
 
 **Por que assistir:** Comparação prática que ajuda a escolher skills de design para melhorar interfaces geradas por agentes.
+
+---
+
+### [Skill Gemini Frontend Design: o mesmo site com e sem a skill](https://youtu.be/pxmjzR4HfQo)
+**Matheus Battisti - Hora de Codar** · 20/12/2026 · 🇧🇷 português · iniciante · 10 mil views
+
+Testa a Gemini Frontend Design, skill gratuita do repositório demolab do Google Gemini para tirar a cara genérica de sites feitos por IA, fazendo o mesmo pedido no Antigravity com e sem a skill e comparando os resultados lado a lado.
+
+**Por que assistir:** Comparação direta, em português, que mostra quanto uma skill de design muda o processo do agente e o resultado no frontend.
 
 ---
 

@@ -1,6 +1,17 @@
 # 🎬 DevOps e infraestrutura
 
-17 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+18 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Magnitude x llama.cpp: modelos maiores que a RAM rodando a partir do SSD](https://youtu.be/yZVJL5sxkXk)
+**Better Stack** · 21/12/2026 · 🇺🇸 inglês · intermediário · 4 mil views
+
+Compara o Magnitude e o llama.cpp rodando modelos grandes a partir do SSD, de um notebook de nove anos sem GPU a uma RTX 4090, e mede quanto tempo o DeepSeek leva para corrigir quatro bugs em Python com cada motor.
+
+**Por que assistir:** Mostra na prática o que esperar de velocidade e estabilidade ao rodar LLMs locais grandes em hardware comum, inclusive em tarefas de código.
+
+Repositório relacionado: [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+
+---
 
 ### [Agentes de código auto-hospedados com o Coder, passo a passo](https://youtu.be/MS1u_D9z76c)
 **Kunal Kushwaha** · 12 min · 🇺🇸 inglês · intermediário · 17 mil views

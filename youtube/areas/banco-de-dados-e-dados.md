@@ -1,6 +1,6 @@
 # 🎬 Banco de dados e dados
 
-18 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+18 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
 
 ### [NVIDIA Auto Ontology: por que consultas de IA ao banco falham e como corrigir](https://youtu.be/ufqAI30B0gQ)
 **Coder** · 18 min · 🇺🇸 inglês · intermediário · 65 views

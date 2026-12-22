@@ -321,6 +321,27 @@
   "url": "https://youtu.be/1cKtAiKVM8Q",
   "views": 3004
  },
+ "1cuWKf3u6SM": {
+  "area": "Backend e APIs",
+  "canal": "Hitesh Choudhary",
+  "canal_id": "UCXgGY0wkgOzynnHvSEVmE3A",
+  "duracao_s": 2043,
+  "entrada": "2026-12-22",
+  "fontes": [
+   "busca \"LiveKit voice agent\" (repo livekit/livekit)"
+  ],
+  "id": "1cuWKf3u6SM",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo prático, com código aberto, de como montar um agente de voz em tempo real sobre o LiveKit.",
+  "publicado": null,
+  "repo": "livekit/livekit",
+  "resumo": "Hitesh Choudhary constrói um agente de voz com IA que funciona como mentor para praticar programação, usando o LiveKit Agents, e disponibiliza o código num repositório aberto.",
+  "titulo": "Coding Practice With a Voice AI Mentor | Built With LiveKit Agents",
+  "titulo_pt": "Mentor de programação por voz feito com LiveKit Agents",
+  "url": "https://youtu.be/1cuWKf3u6SM",
+  "views": 98919
+ },
  "2KP_kolv7SQ": {
   "area": "Engenharia e produtividade",
   "canal": "Hal Shin",
@@ -1544,6 +1565,27 @@
   "url": "https://youtu.be/Epzs7kyUYW8",
   "views": 300
  },
+ "F5VK5_qCi2I": {
+  "area": "Arquitetura de software",
+  "canal": "AWS Events",
+  "canal_id": "UCdoadna9HFHsxXWhafhNvKw",
+  "duracao_s": 3435,
+  "entrada": "2026-12-22",
+  "fontes": [
+   "busca \"ai agents in production\""
+  ],
+  "id": "F5VK5_qCi2I",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ajuda a planejar a segurança e o isolamento de agentes de IA antes de levá-los para produção.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Sessão da AWS sobre por que agentes que funcionam em demonstração quebram em produção e o que agentes corporativos precisam, como guardrails em várias camadas e identidade por tenant.",
+  "titulo": "Building production-ready agents securely: lessons from AWS at scale",
+  "titulo_pt": "Agentes de IA seguros em produção: lições da AWS",
+  "url": "https://youtu.be/F5VK5_qCi2I",
+  "views": 3196
+ },
  "F8kaY_y5oqs": {
   "area": "Backend e APIs",
   "canal": "dotnet",
@@ -1607,6 +1649,27 @@
   "url": "https://youtu.be/FSyw1qc_4JQ",
   "views": 22464
  },
+ "FZmXUe5GZjo": {
+  "area": "Engenharia e produtividade",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2026-12-22",
+  "fontes": [
+   "canal Better Stack"
+  ],
+  "id": "FZmXUe5GZjo",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a decidir entre o Paradev e o Orca para coordenar vários agentes de código ao mesmo tempo.",
+  "publicado": "2026-12-21",
+  "repo": "",
+  "resumo": "Apresenta o Paradev, app open source para Mac (antes chamado Superset) que roda Claude Code, Codex e mais de vinte agentes de código lado a lado, cada um em sua própria git worktree, e o compara com o Orca, inclusive no que fica restrito ao plano Pro.",
+  "titulo": "Run an army of coding agents (Paradev)",
+  "titulo_pt": "Paradev: vários agentes de código em paralelo, cada um em sua worktree",
+  "url": "https://youtu.be/FZmXUe5GZjo",
+  "views": 12043
+ },
  "FjtrS3hzXh0": {
   "area": "DevOps e infraestrutura",
   "canal": "IBM Technology",
@@ -1649,6 +1712,32 @@
   "titulo_pt": "Temporal: execução durável para código que sobrevive a falhas",
   "url": "https://youtu.be/FwcvrWEldKI",
   "views": 38289
+ },
+ "Ghu6Od2nCuA": {
+  "area": "Engenharia e produtividade",
+  "canal": "Lex Fridman",
+  "canal_id": "UCSHZKyawb77ixDdsGog4iWA",
+  "duracao_s": 9229,
+  "entrada": "2026-12-22",
+  "fontes": [
+   "busca \"claude code\"",
+   "busca \"agentic coding workflow\"",
+   "busca \"ai coding agent\"",
+   "busca \"ai code review\"",
+   "busca \"ai software architecture\"",
+   "busca \"ai agents in production\""
+  ],
+  "id": "Ghu6Od2nCuA",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Fonte direta para entender, por quem constrói a ferramenta, as ideias por trás do Claude Code e dos agentes de programação.",
+  "publicado": null,
+  "repo": "anthropics/claude-code",
+  "resumo": "Conversa de cerca de duas horas e meia com Boris Cherny, criador e líder do Claude Code, e Katelyn Lesse, que lidera a engenharia da plataforma Claude na Anthropic, sobre Claude Code, agentes de IA e o futuro da programação.",
+  "titulo": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+  "titulo_pt": "Boris Cherny, criador do Claude Code, no podcast do Lex Fridman",
+  "url": "https://youtu.be/Ghu6Od2nCuA",
+  "views": 626428
  },
  "GyWXLrRptDY": {
   "area": "Engenharia e produtividade",
@@ -1924,6 +2013,27 @@
   "url": "https://youtu.be/KIgVuvexq6Q",
   "views": 21282
  },
+ "KZW4Z11MnuM": {
+  "area": "Testes e QA",
+  "canal": "Developers Digest",
+  "canal_id": "UCuE6iwZKgGz8s6kznBRI9LQ",
+  "duracao_s": 374,
+  "entrada": "2026-12-22",
+  "fontes": [
+   "busca \"Anthropic Rattle language\" (repo anthropics/rattle)"
+  ],
+  "id": "KZW4Z11MnuM",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Introdução curta para entender o que é o Rattle antes de se aprofundar nos contratos e nas provas.",
+  "publicado": null,
+  "repo": "anthropics/rattle",
+  "resumo": "Apresentação rápida do Rattle, prévia de pesquisa da Anthropic com licença Apache-2.0 que junta uma linguagem de sistemas parecida com Rust e tipos dependentes.",
+  "titulo": "Anthropic Rattle in 6 Minutes",
+  "titulo_pt": "Rattle, da Anthropic, em 6 minutos",
+  "url": "https://youtu.be/KZW4Z11MnuM",
+  "views": 310720
+ },
  "KnwaXXNhdo0": {
   "area": "Testes e QA",
   "canal": "Automation Testing with Joe Colantonio",
@@ -2154,6 +2264,27 @@
   "titulo_pt": "Modern Web Guidance: o pacote do Google que orienta agentes a usar a web moderna",
   "url": "https://youtu.be/NXzfIRNUa3I",
   "views": 1379
+ },
+ "O6Xk9Ek5FIQ": {
+  "area": "Testes e QA",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-22",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "O6Xk9Ek5FIQ",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ajuda a entender, com exemplos e limites honestos, como provas formais vão além dos testes para garantir que um programa faz o que promete.",
+  "publicado": "2026-12-21",
+  "repo": "anthropics/rattle",
+  "resumo": "Explica o Rattle, linguagem parecida com Rust que a Anthropic abriu: contratos com requires e ensures, provas exigidas em cada operação, o backend verificado até o código x86, as demos e os limites do projeto.",
+  "titulo": "Anthropic Rattle: The New Rust-Like Language That Proves Your Code Correct",
+  "titulo_pt": "Rattle, a linguagem da Anthropic que prova que o código está correto",
+  "url": "https://youtu.be/O6Xk9Ek5FIQ",
+  "views": 330
  },
  "OPQu-e30Od4": {
   "area": "Design e UI/UX",
@@ -2515,6 +2646,27 @@
   "titulo_pt": "Além do revisor de IA: lentes, verificadores e loops de feedback para agentes",
   "url": "https://youtu.be/ULZY5IooSOg",
   "views": 265
+ },
+ "UOWeBlRaCwI": {
+  "area": "Backend e APIs",
+  "canal": "dotnet",
+  "canal_id": "UCvtT19MZW8dq5Wwfu6B0oxw",
+  "duracao_s": null,
+  "entrada": "2026-12-22",
+  "fontes": [
+   "canal @dotnet"
+  ],
+  "id": "UOWeBlRaCwI",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Revisão prática dos recursos do ASP.NET Core que mais pesam no dia a dia, útil para quem está migrando do ASP.NET Framework.",
+  "publicado": "2026-12-21",
+  "repo": "",
+  "resumo": "Palestra de Philip Japikse no Live! 360 Orlando 2026 sobre injeção de dependência, configuração por ambiente, options pattern, model binding, validação, roteamento, MVC x Razor Pages, tag helpers e como modernizar aplicações ASP.NET legadas sem reescrever tudo.",
+  "titulo": "Building Web Applications with ASP.NET Core | Live! 360 Orlando 2026",
+  "titulo_pt": "Aplicações web modernas com ASP.NET Core, de MVC a Razor Pages",
+  "url": "https://youtu.be/UOWeBlRaCwI",
+  "views": 396
  },
  "UOYDJbNErvY": {
   "area": "Engenharia e produtividade",
@@ -3133,6 +3285,27 @@
   "titulo_pt": "Desenvolvimento guiado por especificação com o AI Unified Process",
   "url": "https://youtu.be/_O1bOU3-whs",
   "views": 1289
+ },
+ "_eqeVk5uFqo": {
+  "area": "Segurança e cibersegurança",
+  "canal": "THE AI WAY",
+  "canal_id": "UC9t8ivuQ-589Ki7vKKVcl0g",
+  "duracao_s": null,
+  "entrada": "2026-12-22",
+  "fontes": [
+   "canal THE AI WAY"
+  ],
+  "id": "_eqeVk5uFqo",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Dá um método simples para avaliar o risco de uma skill antes de instalá-la no seu agente.",
+  "publicado": "2026-12-19",
+  "repo": "",
+  "resumo": "Lê os arquivos de 12 das skills mais instaladas do skills.sh, sem instalá-las, para mostrar o que cada uma pode acessar (comandos, logins em serviços, créditos) e ensina uma checagem de cinco minutos, com um prompt para o Claude revisar uma skill antes da instalação.",
+  "titulo": "I Checked 12 Popular Claude Skills Before Installing Them (here's what they can access)",
+  "titulo_pt": "O que 12 skills populares do Claude conseguem acessar",
+  "url": "https://youtu.be/_eqeVk5uFqo",
+  "views": 538
  },
  "_oMiwKisJZU": {
   "area": "Frontend",
@@ -4454,6 +4627,27 @@
   "url": "https://youtu.be/px---GA17mo",
   "views": 65
  },
+ "pxmjzR4HfQo": {
+  "area": "Design e UI/UX",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-22",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "pxmjzR4HfQo",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Comparação direta, em português, que mostra quanto uma skill de design muda o processo do agente e o resultado no frontend.",
+  "publicado": "2026-12-20",
+  "repo": "",
+  "resumo": "Testa a Gemini Frontend Design, skill gratuita do repositório demolab do Google Gemini para tirar a cara genérica de sites feitos por IA, fazendo o mesmo pedido no Antigravity com e sem a skill e comparando os resultados lado a lado.",
+  "titulo": "O Google LANÇOU a skill que tira a cara de IA dos sites (testei no Gemini 4 Neon)",
+  "titulo_pt": "Skill Gemini Frontend Design: o mesmo site com e sem a skill",
+  "url": "https://youtu.be/pxmjzR4HfQo",
+  "views": 9737
+ },
  "qLnbazimQm0": {
   "area": "Testes e QA",
   "canal": "Joe Maddalone",
@@ -5260,6 +5454,27 @@
   "titulo_pt": "Em vez de treinar o modelo, evolua o harness",
   "url": "https://youtu.be/yZS9o1nhwBw",
   "views": 116533
+ },
+ "yZVJL5sxkXk": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2026-12-22",
+  "fontes": [
+   "canal Better Stack"
+  ],
+  "id": "yZVJL5sxkXk",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra na prática o que esperar de velocidade e estabilidade ao rodar LLMs locais grandes em hardware comum, inclusive em tarefas de código.",
+  "publicado": "2026-12-21",
+  "repo": "magnitudedev/magnitude",
+  "resumo": "Compara o Magnitude e o llama.cpp rodando modelos grandes a partir do SSD, de um notebook de nove anos sem GPU a uma RTX 4090, e mede quanto tempo o DeepSeek leva para corrigir quatro bugs em Python com cada motor.",
+  "titulo": "I Ran Qwen4 on a 9-Year-Old Laptop (Magnitude vs. llama.cpp)",
+  "titulo_pt": "Magnitude x llama.cpp: modelos maiores que a RAM rodando a partir do SSD",
+  "url": "https://youtu.be/yZVJL5sxkXk",
+  "views": 4097
  },
  "yrrp50yYonc": {
   "area": "Arquitetura de software",

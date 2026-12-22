@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-32 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+33 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Agentes de IA seguros em produção: lições da AWS](https://youtu.be/F5VK5_qCi2I)
+**AWS Events** · 57 min · 🇺🇸 inglês · avançado · 3 mil views
+
+Sessão da AWS sobre por que agentes que funcionam em demonstração quebram em produção e o que agentes corporativos precisam, como guardrails em várias camadas e identidade por tenant.
+
+**Por que assistir:** Ajuda a planejar a segurança e o isolamento de agentes de IA antes de levá-los para produção.
+
+---
 
 ### [System design com IA 104: segurança, entrega e escala global](https://youtu.be/qn_tpuJKP7I)
 **The Architect's View - In The Age of AI** · 6 min · 🇺🇸 inglês · intermediário · 5 mil views

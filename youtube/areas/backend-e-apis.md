@@ -1,6 +1,26 @@
 # 🎬 Backend e APIs
 
-27 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+29 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Mentor de programação por voz feito com LiveKit Agents](https://youtu.be/1cuWKf3u6SM)
+**Hitesh Choudhary** · 34 min · 🇺🇸 inglês · intermediário · 99 mil views
+
+Hitesh Choudhary constrói um agente de voz com IA que funciona como mentor para praticar programação, usando o LiveKit Agents, e disponibiliza o código num repositório aberto.
+
+**Por que assistir:** Exemplo prático, com código aberto, de como montar um agente de voz em tempo real sobre o LiveKit.
+
+Repositório relacionado: [livekit/livekit](https://github.com/livekit/livekit)
+
+---
+
+### [Aplicações web modernas com ASP.NET Core, de MVC a Razor Pages](https://youtu.be/UOWeBlRaCwI)
+**dotnet** · 21/12/2026 · 🇺🇸 inglês · intermediário · 396 views
+
+Palestra de Philip Japikse no Live! 360 Orlando 2026 sobre injeção de dependência, configuração por ambiente, options pattern, model binding, validação, roteamento, MVC x Razor Pages, tag helpers e como modernizar aplicações ASP.NET legadas sem reescrever tudo.
+
+**Por que assistir:** Revisão prática dos recursos do ASP.NET Core que mais pesam no dia a dia, útil para quem está migrando do ASP.NET Framework.
+
+---
 
 ### [Agente em C# com Agent Framework e Microsoft Foundry para gerar notas de episódio](https://youtu.be/hkdGH2gNrfs)
 **The Dev Talk Show** · 58 min · 🇺🇸 inglês · intermediário · 114 views

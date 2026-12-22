@@ -1,6 +1,6 @@
 # 🎬 Frontend
 
-13 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+13 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
 
 ### [Protocolo AG-UI: conectando agentes de IA a apps Angular e React](https://youtu.be/obeVEIdQEA0)
 **LEARNING PARTNER** · 12 min · 🇺🇸 inglês · intermediário · 681 views

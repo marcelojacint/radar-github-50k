@@ -1,6 +1,28 @@
 # 🎬 Testes e QA
 
-27 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+29 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Rattle, da Anthropic, em 6 minutos](https://youtu.be/KZW4Z11MnuM)
+**Developers Digest** · 6 min · 🇺🇸 inglês · intermediário · 311 mil views
+
+Apresentação rápida do Rattle, prévia de pesquisa da Anthropic com licença Apache-2.0 que junta uma linguagem de sistemas parecida com Rust e tipos dependentes.
+
+**Por que assistir:** Introdução curta para entender o que é o Rattle antes de se aprofundar nos contratos e nas provas.
+
+Repositório relacionado: [anthropics/rattle](https://github.com/anthropics/rattle)
+
+---
+
+### [Rattle, a linguagem da Anthropic que prova que o código está correto](https://youtu.be/O6Xk9Ek5FIQ)
+**AI Stack Engineer** · 21/12/2026 · 🇺🇸 inglês · avançado · 330 views
+
+Explica o Rattle, linguagem parecida com Rust que a Anthropic abriu: contratos com requires e ensures, provas exigidas em cada operação, o backend verificado até o código x86, as demos e os limites do projeto.
+
+**Por que assistir:** Ajuda a entender, com exemplos e limites honestos, como provas formais vão além dos testes para garantir que um programa faz o que promete.
+
+Repositório relacionado: [anthropics/rattle](https://github.com/anthropics/rattle)
+
+---
 
 ### [Como delegar tarefas de código a agentes de IA sem perder o controle](https://youtu.be/2triWodq0kw)
 **AI with Lena Hall** · 13 min · 🇺🇸 inglês · intermediário · 51 mil views

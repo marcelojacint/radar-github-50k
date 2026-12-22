@@ -1,6 +1,26 @@
 # 🎬 Engenharia e produtividade
 
-87 vídeo(s) · atualizado em 21/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+89 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Boris Cherny, criador do Claude Code, no podcast do Lex Fridman](https://youtu.be/Ghu6Od2nCuA)
+**Lex Fridman** · 2h34 · 🇺🇸 inglês · intermediário · 626 mil views
+
+Conversa de cerca de duas horas e meia com Boris Cherny, criador e líder do Claude Code, e Katelyn Lesse, que lidera a engenharia da plataforma Claude na Anthropic, sobre Claude Code, agentes de IA e o futuro da programação.
+
+**Por que assistir:** Fonte direta para entender, por quem constrói a ferramenta, as ideias por trás do Claude Code e dos agentes de programação.
+
+Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code)
+
+---
+
+### [Paradev: vários agentes de código em paralelo, cada um em sua worktree](https://youtu.be/FZmXUe5GZjo)
+**Better Stack** · 21/12/2026 · 🇺🇸 inglês · intermediário · 12 mil views
+
+Apresenta o Paradev, app open source para Mac (antes chamado Superset) que roda Claude Code, Codex e mais de vinte agentes de código lado a lado, cada um em sua própria git worktree, e o compara com o Orca, inclusive no que fica restrito ao plano Pro.
+
+**Por que assistir:** Ajuda a decidir entre o Paradev e o Orca para coordenar vários agentes de código ao mesmo tempo.
+
+---
 
 ### [Como meus fluxos de programação com IA mudaram em um ano](https://youtu.be/Z2G0aEpTXsQ)
 **Web Dev Cody** · 20 min · 🇺🇸 inglês · intermediário · 7 mil views
