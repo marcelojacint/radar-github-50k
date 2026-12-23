@@ -1,6 +1,17 @@
 # 🎬 Testes e QA
 
-29 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+31 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Rattle e as lições de verificação para loops de agentes](https://youtu.be/kh-JRyFcs60)
+**Sam Witteveen** · 22/12/2026 · 🇺🇸 inglês · avançado · 161 views
+
+Sam Witteveen analisa o Rattle, linguagem criada pela Anthropic para verificar a saída de código, na linha do Lean, e discute por que a revisão de código quebra com agentes. Defende que, mesmo sem usar a linguagem, ela traz lições para construir loops de agentes.
+
+**Por que assistir:** Ajuda a pensar como incluir verificação formal e checagens automáticas nos fluxos de agentes de código.
+
+Repositório relacionado: [anthropics/rattle](https://github.com/anthropics/rattle)
+
+---
 
 ### [Rattle, da Anthropic, em 6 minutos](https://youtu.be/KZW4Z11MnuM)
 **Developers Digest** · 6 min · 🇺🇸 inglês · intermediário · 311 mil views
@@ -10,6 +21,15 @@ Apresentação rápida do Rattle, prévia de pesquisa da Anthropic com licença 
 **Por que assistir:** Introdução curta para entender o que é o Rattle antes de se aprofundar nos contratos e nas provas.
 
 Repositório relacionado: [anthropics/rattle](https://github.com/anthropics/rattle)
+
+---
+
+### [Avaliando a experiência completa da conversa com agentes de IA](https://youtu.be/LUknbl8bMIQ)
+**Cole Medin** · 21/12/2026 · 🇺🇸 inglês · intermediário · 5 mil views
+
+Cole Medin mostra por que avaliações que pontuam uma resposta por vez deixam passar agentes que frustram o cliente, e como avaliar a conversa inteira com uma skill que pode ser usada no Claude Code ou em outro agente sobre conversas reais de produção. Também mostra como a Conviva faz isso em escala.
+
+**Por que assistir:** Traz um método prático de avaliação para encontrar falhas de agentes em produção que os evals por turno não pegam.
 
 ---
 

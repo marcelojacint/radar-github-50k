@@ -1,6 +1,37 @@
 # 🎬 Engenharia e produtividade
 
-89 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+93 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Theo critica o próprio T3 Code](https://youtu.be/8m89zd891xo)
+**Theo - t3․gg** · 52 min · 🇺🇸 inglês · intermediário · 219 mil views
+
+Theo, criador do T3 Code, passa pelos pontos que ainda o incomodam no próprio projeto, um a um.
+
+**Por que assistir:** Visão do autor sobre limitações e decisões do T3 Code, útil para quem avalia ou usa a ferramenta com vários agentes de código.
+
+Repositório relacionado: [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+
+---
+
+### [Codex x Tirion: dois agentes de código com o mesmo modelo num app .NET 11](https://youtu.be/9jAvNxFcqT8)
+**Milan Jovanović** · 22/12/2026 · 🇺🇸 inglês · intermediário · 2 mil views
+
+Milan Jovanović dá as mesmas 5 tarefas, num aplicativo .NET 11 de reserva de salas, ao Codex e ao Tirion, ambos com o mesmo modelo, e compara o código alterado, os testes adicionados e o custo de cada tarefa. O código e os resultados do benchmark estão num repositório aberto.
+
+**Por que assistir:** Ajuda a medir quanto o agente em si, e não só o modelo, muda o resultado e o custo em um projeto .NET real.
+
+Repositório relacionado: [openai/codex](https://github.com/openai/codex)
+
+---
+
+### [Gastando menos limite no Google Antigravity: o mesmo app feito de 2 jeitos](https://youtu.be/OP6AFBklISM)
+**Matheus Battisti - Hora de Codar** · 22/12/2026 · 🇧🇷 português · iniciante · 196 views
+
+Matheus Battisti constrói o mesmo app duas vezes no Google Antigravity, com os mesmos 5 pedidos, e um dos jeitos gasta 60% menos. Mede antes e depois os 4 pontos onde o limite se perde: raciocínio alto, conversa nova a cada pedido, insistir no erro e swarm em tarefa pequena.
+
+**Por que assistir:** Dá ajustes concretos e medidos para render mais com um agente de código, em português.
+
+---
 
 ### [Boris Cherny, criador do Claude Code, no podcast do Lex Fridman](https://youtu.be/Ghu6Od2nCuA)
 **Lex Fridman** · 2h34 · 🇺🇸 inglês · intermediário · 626 mil views
@@ -10,6 +41,17 @@ Conversa de cerca de duas horas e meia com Boris Cherny, criador e líder do Cla
 **Por que assistir:** Fonte direta para entender, por quem constrói a ferramenta, as ideias por trás do Claude Code e dos agentes de programação.
 
 Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code)
+
+---
+
+### [Recursos de agentes no VS Code: connectors, canvas, comparação de modelos e automações](https://youtu.be/gH06PX1Hqy8)
+**Visual Studio Code** · 21/12/2026 · 🇺🇸 inglês · iniciante · 6 mil views
+
+O time do VS Code mostra como levar feedback para uma sessão de agente com os Copilot connectors, acompanhar o trabalho num canvas, comparar modelos na mesma tarefa, ver no modo Inbox quais sessões pedem atenção e automatizar verificações recorrentes do projeto.
+
+**Por que assistir:** Guia curto para usar os agentes do VS Code mantendo o controle sobre o que vai para produção.
+
+Repositório relacionado: [microsoft/vscode](https://github.com/microsoft/vscode)
 
 ---
 

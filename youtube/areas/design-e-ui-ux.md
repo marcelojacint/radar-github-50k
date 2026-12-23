@@ -1,6 +1,6 @@
 # 🎬 Design e UI/UX
 
-14 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+14 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
 
 ### [Três skills de design do Claude testadas no mesmo app](https://youtu.be/Y1xSSUPScr4)
 **THE AI WAY** · 6 min · 🇺🇸 inglês · intermediário · 920 views

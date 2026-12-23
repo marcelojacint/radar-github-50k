@@ -1,6 +1,24 @@
 # 🎬 Banco de dados e dados
 
-18 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+20 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [ETL em streaming com Kafka e Flink para alimentar agentes de IA](https://youtu.be/uvnB5U1Iego)
+**IBM Technology** · 22/12/2026 · 🇺🇸 inglês · iniciante · 4 mil views
+
+Michael Dobson, da IBM, explica como o ETL em streaming combina transformações contínuas, Apache Kafka e Apache Flink para entregar dados atuais e governados a agentes de IA, e compara com ETL em lote e ELT.
+
+**Por que assistir:** Introdução rápida para entender por que agentes precisam de dados atualizados e como montar esse pipeline.
+
+---
+
+### [Memória de agentes que registra mudanças de decisão, com Oracle Database](https://youtu.be/IhvbHwyDD7o)
+**AI with Lena Hall** · 21/12/2026 · 🇺🇸 inglês · intermediário · 2 mil views
+
+Lena Hall usa o Oracle AI Agent Memory 26.8 para ligar notas dentro do Oracle Database, marcando quais conclusões substituem suposições anteriores e mantendo as evidências entre conversas. Num exemplo de passagem de incidente, compara busca comum com recuperação baseada em grafo e testa extração e ligação automáticas.
+
+**Por que assistir:** Mostra na prática uma forma de dar memória a agentes que não se perde quando uma decisão muda.
+
+---
 
 ### [NVIDIA Auto Ontology: por que consultas de IA ao banco falham e como corrigir](https://youtu.be/ufqAI30B0gQ)
 **Coder** · 18 min · 🇺🇸 inglês · intermediário · 65 views

@@ -1,6 +1,15 @@
 # 🎬 Backend e APIs
 
-29 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+30 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [MCP com .NET: abrindo uma aplicação existente para agentes de IA](https://youtu.be/BjDHXmC8mWY)
+**dotnet** · 22/12/2026 · 🇺🇸 inglês · intermediário · 54 views
+
+Sessão do Live! 360 Orlando 2026 em que Marcel de Vries parte de uma aplicação Windows Forms legada e expõe suas funções via Model Context Protocol para GitHub Copilot, Claude e Codex, com endpoints seguros e combinação com skills de agentes. No fim, leva uma experiência interativa de reservas para dentro do chat de IA.
+
+**Por que assistir:** Mostra, com demonstração, como integrar um sistema .NET que já existe a agentes de IA sem reescrevê-lo.
+
+---
 
 ### [Mentor de programação por voz feito com LiveKit Agents](https://youtu.be/1cuWKf3u6SM)
 **Hitesh Choudhary** · 34 min · 🇺🇸 inglês · intermediário · 99 mil views

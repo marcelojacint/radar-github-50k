@@ -1,6 +1,6 @@
 # 🎬 DevOps e infraestrutura
 
-18 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+18 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
 
 ### [Magnitude x llama.cpp: modelos maiores que a RAM rodando a partir do SSD](https://youtu.be/yZVJL5sxkXk)
 **Better Stack** · 21/12/2026 · 🇺🇸 inglês · intermediário · 4 mil views

@@ -995,6 +995,27 @@
   "url": "https://youtu.be/8YHbaulLXAM",
   "views": 7140
  },
+ "8m89zd891xo": {
+  "area": "Engenharia e produtividade",
+  "canal": "Theo - t3․gg",
+  "canal_id": "UCbRP3c757lWg9M-U7TyEkXA",
+  "duracao_s": 3091,
+  "entrada": "2026-12-23",
+  "fontes": [
+   "busca \"ai code review\""
+  ],
+  "id": "8m89zd891xo",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Visão do autor sobre limitações e decisões do T3 Code, útil para quem avalia ou usa a ferramenta com vários agentes de código.",
+  "publicado": null,
+  "repo": "pingdotgg/t3code",
+  "resumo": "Theo, criador do T3 Code, passa pelos pontos que ainda o incomodam no próprio projeto, um a um.",
+  "titulo": "We gotta talk about T3 Code",
+  "titulo_pt": "Theo critica o próprio T3 Code",
+  "url": "https://youtu.be/8m89zd891xo",
+  "views": 219314
+ },
  "8qaJcrhTraA": {
   "area": "DevOps e infraestrutura",
   "canal": "AI Engineer",
@@ -1099,6 +1120,28 @@
   "titulo_pt": "Monte seu próprio harness de agente com eve e Vercel",
   "url": "https://youtu.be/8ySD9XA19_Y",
   "views": 13617
+ },
+ "9jAvNxFcqT8": {
+  "area": "Engenharia e produtividade",
+  "canal": "Milan Jovanović",
+  "canal_id": "UCC_dVe-RI-vgCZfls06mDZQ",
+  "duracao_s": null,
+  "entrada": "2026-12-23",
+  "fontes": [
+   "canal @MilanJovanovicTech",
+   "busca \"SWE-agent\" (repo SWE-agent/SWE-agent)"
+  ],
+  "id": "9jAvNxFcqT8",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a medir quanto o agente em si, e não só o modelo, muda o resultado e o custo em um projeto .NET real.",
+  "publicado": "2026-12-22",
+  "repo": "openai/codex",
+  "resumo": "Milan Jovanović dá as mesmas 5 tarefas, num aplicativo .NET 11 de reserva de salas, ao Codex e ao Tirion, ambos com o mesmo modelo, e compara o código alterado, os testes adicionados e o custo de cada tarefa. O código e os resultados do benchmark estão num repositório aberto.",
+  "titulo": "I Tested a New Coding Agent Against Codex",
+  "titulo_pt": "Codex x Tirion: dois agentes de código com o mesmo modelo num app .NET 11",
+  "url": "https://youtu.be/9jAvNxFcqT8",
+  "views": 2250
  },
  "A7gTve1Cgr0": {
   "area": "Engenharia e produtividade",
@@ -1268,6 +1311,28 @@
   "url": "https://youtu.be/BTHDcCXdQ9Q",
   "views": 6841
  },
+ "BjDHXmC8mWY": {
+  "area": "Backend e APIs",
+  "canal": "dotnet",
+  "canal_id": "UCvtT19MZW8dq5Wwfu6B0oxw",
+  "duracao_s": null,
+  "entrada": "2026-12-23",
+  "fontes": [
+   "canal @dotnet",
+   "busca \"microsoft agent framework\""
+  ],
+  "id": "BjDHXmC8mWY",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra, com demonstração, como integrar um sistema .NET que já existe a agentes de IA sem reescrevê-lo.",
+  "publicado": "2026-12-22",
+  "repo": "",
+  "resumo": "Sessão do Live! 360 Orlando 2026 em que Marcel de Vries parte de uma aplicação Windows Forms legada e expõe suas funções via Model Context Protocol para GitHub Copilot, Claude e Codex, com endpoints seguros e combinação com skills de agentes. No fim, leva uma experiência interativa de reservas para dentro do chat de IA.",
+  "titulo": "Opening Up Your App to AI Agents: A Practical Guide to MCP with .NET | Live! 360 Orlando 2026",
+  "titulo_pt": "MCP com .NET: abrindo uma aplicação existente para agentes de IA",
+  "url": "https://youtu.be/BjDHXmC8mWY",
+  "views": 54
+ },
  "Bmap0uAksEg": {
   "area": "Frontend",
   "canal": "Shark Numbers",
@@ -1352,6 +1417,27 @@
   "titulo_pt": "Além do MCP: lições da Netflix ao levar agentes para a empresa toda — Utkarsh Shrivastava",
   "url": "https://youtu.be/CPFzXqnxIfk",
   "views": 164
+ },
+ "Cb-MCsuPB0g": {
+  "area": "Frontend",
+  "canal": "Codesistency",
+  "canal_id": "UCiuh2rVpl8I_wZQASC6wxbg",
+  "duracao_s": null,
+  "entrada": "2026-12-23",
+  "fontes": [
+   "canal Codesistency"
+  ],
+  "id": "Cb-MCsuPB0g",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Exemplo completo, com código e prompts, de até onde agentes de código chegam num app mobile com recursos reais.",
+  "publicado": "2026-12-22",
+  "repo": "",
+  "resumo": "Codesistency testa o Claude Code com Opus 5.6, junto com o OpenAI Skydive, para planejar e construir um clone do Uber com rastreamento GPS em tempo real, landing page animada em 3D e assinaturas pagas, passando por testes e revisão de código. Código e prompts estão disponíveis.",
+  "titulo": "I Let OpenAI’s Skydive Tell Claude Code What to Do",
+  "titulo_pt": "App mobile tipo Uber com Claude Code, Opus 5.6 e OpenAI Skydive",
+  "url": "https://youtu.be/Cb-MCsuPB0g",
+  "views": 220
  },
  "CeVqBxt8oGg": {
   "area": "Backend e APIs",
@@ -1886,6 +1972,27 @@
   "url": "https://youtu.be/IQwSgelScFc",
   "views": 1578
  },
+ "IhvbHwyDD7o": {
+  "area": "Banco de dados e dados",
+  "canal": "AI with Lena Hall",
+  "canal_id": "UC93BPd533EKzu_L3LeMo6Gw",
+  "duracao_s": null,
+  "entrada": "2026-12-23",
+  "fontes": [
+   "canal AI with Lena Hall"
+  ],
+  "id": "IhvbHwyDD7o",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra na prática uma forma de dar memória a agentes que não se perde quando uma decisão muda.",
+  "publicado": "2026-12-21",
+  "repo": "",
+  "resumo": "Lena Hall usa o Oracle AI Agent Memory 26.8 para ligar notas dentro do Oracle Database, marcando quais conclusões substituem suposições anteriores e mantendo as evidências entre conversas. Num exemplo de passagem de incidente, compara busca comum com recuperação baseada em grafo e testa extração e ligação automáticas.",
+  "titulo": "AI Agent Memory Explained: How to Build AI Agents That What Changed",
+  "titulo_pt": "Memória de agentes que registra mudanças de decisão, com Oracle Database",
+  "url": "https://youtu.be/IhvbHwyDD7o",
+  "views": 1873
+ },
  "J61-q-mk9y0": {
   "area": "Testes e QA",
   "canal": "Stanford Online",
@@ -2075,6 +2182,28 @@
   "titulo_pt": "Nem todo passo da automação precisa de um LLM",
   "url": "https://youtu.be/L7hEflQAQeg",
   "views": 7856
+ },
+ "LUknbl8bMIQ": {
+  "area": "Testes e QA",
+  "canal": "Cole Medin",
+  "canal_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+  "duracao_s": null,
+  "entrada": "2026-12-23",
+  "fontes": [
+   "canal @ColeMedin",
+   "busca \"ai agents in production\""
+  ],
+  "id": "LUknbl8bMIQ",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Traz um método prático de avaliação para encontrar falhas de agentes em produção que os evals por turno não pegam.",
+  "publicado": "2026-12-21",
+  "repo": "",
+  "resumo": "Cole Medin mostra por que avaliações que pontuam uma resposta por vez deixam passar agentes que frustram o cliente, e como avaliar a conversa inteira com uma skill que pode ser usada no Claude Code ou em outro agente sobre conversas reais de produção. Também mostra como a Conviva faz isso em escala.",
+  "titulo": "THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience)",
+  "titulo_pt": "Avaliando a experiência completa da conversa com agentes de IA",
+  "url": "https://youtu.be/LUknbl8bMIQ",
+  "views": 5296
  },
  "LZrqszuZFuQ": {
   "area": "Banco de dados e dados",
@@ -2285,6 +2414,27 @@
   "titulo_pt": "Rattle, a linguagem da Anthropic que prova que o código está correto",
   "url": "https://youtu.be/O6Xk9Ek5FIQ",
   "views": 330
+ },
+ "OP6AFBklISM": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-23",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "OP6AFBklISM",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Dá ajustes concretos e medidos para render mais com um agente de código, em português.",
+  "publicado": "2026-12-22",
+  "repo": "",
+  "resumo": "Matheus Battisti constrói o mesmo app duas vezes no Google Antigravity, com os mesmos 5 pedidos, e um dos jeitos gasta 60% menos. Mede antes e depois os 4 pontos onde o limite se perde: raciocínio alto, conversa nova a cada pedido, insistir no erro e swarm em tarefa pequena.",
+  "titulo": "Seu limite do Antigravity acaba rápido? Fiz o mesmo app de 2 jeitos",
+  "titulo_pt": "Gastando menos limite no Google Antigravity: o mesmo app feito de 2 jeitos",
+  "url": "https://youtu.be/OP6AFBklISM",
+  "views": 196
  },
  "OPQu-e30Od4": {
   "area": "Design e UI/UX",
@@ -3814,6 +3964,28 @@
   "url": "https://youtu.be/ft1asCiFVGM",
   "views": 2017
  },
+ "gH06PX1Hqy8": {
+  "area": "Engenharia e produtividade",
+  "canal": "Visual Studio Code",
+  "canal_id": "UCs5Y5_7XK8HLDX0SLNwkd3w",
+  "duracao_s": null,
+  "entrada": "2026-12-23",
+  "fontes": [
+   "canal @code",
+   "busca \"github copilot agent mode\""
+  ],
+  "id": "gH06PX1Hqy8",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Guia curto para usar os agentes do VS Code mantendo o controle sobre o que vai para produção.",
+  "publicado": "2026-12-21",
+  "repo": "microsoft/vscode",
+  "resumo": "O time do VS Code mostra como levar feedback para uma sessão de agente com os Copilot connectors, acompanhar o trabalho num canvas, comparar modelos na mesma tarefa, ver no modo Inbox quais sessões pedem atenção e automatizar verificações recorrentes do projeto.",
+  "titulo": "Get more from your agents in VS Code",
+  "titulo_pt": "Recursos de agentes no VS Code: connectors, canvas, comparação de modelos e automações",
+  "url": "https://youtu.be/gH06PX1Hqy8",
+  "views": 6444
+ },
  "gLSk0B_b0i8": {
   "area": "Backend e APIs",
   "canal": "Firecrawl",
@@ -4133,6 +4305,27 @@
   "titulo_pt": "Automação de navegador com IA usando Skyvern e Python",
   "url": "https://youtu.be/kRwA22lOX3c",
   "views": 925
+ },
+ "kh-JRyFcs60": {
+  "area": "Testes e QA",
+  "canal": "Sam Witteveen",
+  "canal_id": "UC55ODQSvARtgSyc8ThfiepQ",
+  "duracao_s": null,
+  "entrada": "2026-12-23",
+  "fontes": [
+   "canal @samwitteveenai"
+  ],
+  "id": "kh-JRyFcs60",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ajuda a pensar como incluir verificação formal e checagens automáticas nos fluxos de agentes de código.",
+  "publicado": "2026-12-22",
+  "repo": "anthropics/rattle",
+  "resumo": "Sam Witteveen analisa o Rattle, linguagem criada pela Anthropic para verificar a saída de código, na linha do Lean, e discute por que a revisão de código quebra com agentes. Defende que, mesmo sem usar a linguagem, ela traz lições para construir loops de agentes.",
+  "titulo": "Rattle - Anthropic's NEW Language for Verification",
+  "titulo_pt": "Rattle e as lições de verificação para loops de agentes",
+  "url": "https://youtu.be/kh-JRyFcs60",
+  "views": 161
  },
  "kkq0W6Pf7_Y": {
   "area": "Engenharia e produtividade",
@@ -5138,6 +5331,27 @@
   "titulo_pt": "NVIDIA Auto Ontology: por que consultas de IA ao banco falham e como corrigir",
   "url": "https://youtu.be/ufqAI30B0gQ",
   "views": 65
+ },
+ "uvnB5U1Iego": {
+  "area": "Banco de dados e dados",
+  "canal": "IBM Technology",
+  "canal_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+  "duracao_s": null,
+  "entrada": "2026-12-23",
+  "fontes": [
+   "canal IBM Technology"
+  ],
+  "id": "uvnB5U1Iego",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Introdução rápida para entender por que agentes precisam de dados atualizados e como montar esse pipeline.",
+  "publicado": "2026-12-22",
+  "repo": "",
+  "resumo": "Michael Dobson, da IBM, explica como o ETL em streaming combina transformações contínuas, Apache Kafka e Apache Flink para entregar dados atuais e governados a agentes de IA, e compara com ETL em lote e ELT.",
+  "titulo": "ETL Isn't Dead: Why AI Agents Need Real-Time Data Pipelines",
+  "titulo_pt": "ETL em streaming com Kafka e Flink para alimentar agentes de IA",
+  "url": "https://youtu.be/uvnB5U1Iego",
+  "views": 3524
  },
  "uzf5HXtZUEc": {
   "area": "Frontend",

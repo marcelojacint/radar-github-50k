@@ -316,6 +316,10 @@
    "busca": "A2A protocol agents",
    "desde": "2026-12-18"
   },
+  "a2ui-project/a2ui": {
+   "busca": "A2UI generative UI",
+   "desde": "2026-12-23"
+  },
   "aaif-goose/goose": {
    "busca": "goose ai agent",
    "desde": "2026-12-06"
@@ -343,6 +347,10 @@
   "ag-ui-protocol/ag-ui": {
    "busca": "AG-UI protocol",
    "desde": "2026-12-20"
+  },
+  "agent0ai/agent-zero": {
+   "busca": "Agent Zero framework",
+   "desde": "2026-12-23"
   },
   "agentscope-ai/agentscope": {
    "busca": "AgentScope multi agent",
@@ -452,6 +460,10 @@
    "busca": "deerflow bytedance agent",
    "desde": "2026-12-01"
   },
+  "camel-ai/owl": {
+   "busca": "CAMEL-AI OWL agents",
+   "desde": "2026-12-23"
+  },
   "can1357/oh-my-pi": {
    "busca": "oh-my-pi coding agent",
    "desde": "2026-12-09"
@@ -459,6 +471,10 @@
   "cathrynlavery/diagram-design": {
    "busca": "diagram design skill claude",
    "desde": "2026-12-02"
+  },
+  "ccusage/ccusage": {
+   "busca": "ccusage Claude Code",
+   "desde": "2026-12-23"
   },
   "charmbracelet/crush": {
    "busca": "Charm Crush coding agent",
@@ -591,6 +607,10 @@
   "emilkowalski/skills": {
    "busca": "emil kowalski design skills",
    "desde": "2026-12-05"
+  },
+  "eosphoros-ai/DB-GPT": {
+   "busca": "DB-GPT tutorial",
+   "desde": "2026-12-23"
   },
   "exo-explore/exo": {
    "busca": "exo ai cluster",
@@ -735,6 +755,10 @@
   "jarrodwatts/claude-hud": {
    "busca": "claude-hud Claude Code",
    "desde": "2026-12-15"
+  },
+  "keploy/keploy": {
+   "busca": "Keploy API testing",
+   "desde": "2026-12-23"
   },
   "labring/FastGPT": {
    "busca": "FastGPT RAG",
@@ -1351,6 +1375,7 @@
   "huggingface/datasets",
   "recommenders-team/recommenders",
   "EthicalML/awesome-production-machine-learning",
-  "firecrawl/pdf-inspector"
+  "firecrawl/pdf-inspector",
+  "QwenLM/Qwen3-VL"
  ]
 }

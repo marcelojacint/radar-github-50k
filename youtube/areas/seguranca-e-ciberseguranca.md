@@ -1,6 +1,6 @@
 # 🎬 Segurança e cibersegurança
 
-17 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+17 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
 
 ### [O que 12 skills populares do Claude conseguem acessar](https://youtu.be/_eqeVk5uFqo)
 **THE AI WAY** · 19/12/2026 · 🇺🇸 inglês · iniciante · 538 views

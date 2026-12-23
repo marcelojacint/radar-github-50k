@@ -1,6 +1,15 @@
 # 🎬 Frontend
 
-13 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+14 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [App mobile tipo Uber com Claude Code, Opus 5.6 e OpenAI Skydive](https://youtu.be/Cb-MCsuPB0g)
+**Codesistency** · 22/12/2026 · 🇺🇸 inglês · intermediário · 220 views
+
+Codesistency testa o Claude Code com Opus 5.6, junto com o OpenAI Skydive, para planejar e construir um clone do Uber com rastreamento GPS em tempo real, landing page animada em 3D e assinaturas pagas, passando por testes e revisão de código. Código e prompts estão disponíveis.
+
+**Por que assistir:** Exemplo completo, com código e prompts, de até onde agentes de código chegam num app mobile com recursos reais.
+
+---
 
 ### [Protocolo AG-UI: conectando agentes de IA a apps Angular e React](https://youtu.be/obeVEIdQEA0)
 **LEARNING PARTNER** · 12 min · 🇺🇸 inglês · intermediário · 681 views

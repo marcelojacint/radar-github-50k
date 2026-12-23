@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**260 vídeos** no catálogo · atualizado em 22/12/2026 · 40 canais seguidos
+**270 vídeos** no catálogo · atualizado em 23/12/2026 · 40 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
 - [Arquitetura de software](areas/arquitetura-de-software.md) — 33 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 89 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 93 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 14 vídeo(s)
-- [Frontend](areas/frontend.md) — 13 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 29 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 18 vídeo(s)
+- [Frontend](areas/frontend.md) — 14 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 30 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 20 vídeo(s)
 - [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 17 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 29 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 31 vídeo(s)
 - [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 18 vídeo(s)
 
 ## Últimos que entraram
+
+### [Theo critica o próprio T3 Code](https://youtu.be/8m89zd891xo)
+**Theo - t3․gg** · 52 min · 🇺🇸 inglês · intermediário · 219 mil views
+
+Theo, criador do T3 Code, passa pelos pontos que ainda o incomodam no próprio projeto, um a um.
+
+**Por que assistir:** Visão do autor sobre limitações e decisões do T3 Code, útil para quem avalia ou usa a ferramenta com vários agentes de código.
+
+Repositório relacionado: [pingdotgg/t3code](https://github.com/pingdotgg/t3code) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Codex x Tirion: dois agentes de código com o mesmo modelo num app .NET 11](https://youtu.be/9jAvNxFcqT8)
+**Milan Jovanović** · 22/12/2026 · 🇺🇸 inglês · intermediário · 2 mil views
+
+Milan Jovanović dá as mesmas 5 tarefas, num aplicativo .NET 11 de reserva de salas, ao Codex e ao Tirion, ambos com o mesmo modelo, e compara o código alterado, os testes adicionados e o custo de cada tarefa. O código e os resultados do benchmark estão num repositório aberto.
+
+**Por que assistir:** Ajuda a medir quanto o agente em si, e não só o modelo, muda o resultado e o custo em um projeto .NET real.
+
+Repositório relacionado: [openai/codex](https://github.com/openai/codex) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [MCP com .NET: abrindo uma aplicação existente para agentes de IA](https://youtu.be/BjDHXmC8mWY)
+**dotnet** · 22/12/2026 · 🇺🇸 inglês · intermediário · 54 views
+
+Sessão do Live! 360 Orlando 2026 em que Marcel de Vries parte de uma aplicação Windows Forms legada e expõe suas funções via Model Context Protocol para GitHub Copilot, Claude e Codex, com endpoints seguros e combinação com skills de agentes. No fim, leva uma experiência interativa de reservas para dentro do chat de IA.
+
+**Por que assistir:** Mostra, com demonstração, como integrar um sistema .NET que já existe a agentes de IA sem reescrevê-lo.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [App mobile tipo Uber com Claude Code, Opus 5.6 e OpenAI Skydive](https://youtu.be/Cb-MCsuPB0g)
+**Codesistency** · 22/12/2026 · 🇺🇸 inglês · intermediário · 220 views
+
+Codesistency testa o Claude Code com Opus 5.6, junto com o OpenAI Skydive, para planejar e construir um clone do Uber com rastreamento GPS em tempo real, landing page animada em 3D e assinaturas pagas, passando por testes e revisão de código. Código e prompts estão disponíveis.
+
+**Por que assistir:** Exemplo completo, com código e prompts, de até onde agentes de código chegam num app mobile com recursos reais.
+
+Área: [Frontend](areas/frontend.md)
+
+---
+
+### [Gastando menos limite no Google Antigravity: o mesmo app feito de 2 jeitos](https://youtu.be/OP6AFBklISM)
+**Matheus Battisti - Hora de Codar** · 22/12/2026 · 🇧🇷 português · iniciante · 196 views
+
+Matheus Battisti constrói o mesmo app duas vezes no Google Antigravity, com os mesmos 5 pedidos, e um dos jeitos gasta 60% menos. Mede antes e depois os 4 pontos onde o limite se perde: raciocínio alto, conversa nova a cada pedido, insistir no erro e swarm em tarefa pequena.
+
+**Por que assistir:** Dá ajustes concretos e medidos para render mais com um agente de código, em português.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Rattle e as lições de verificação para loops de agentes](https://youtu.be/kh-JRyFcs60)
+**Sam Witteveen** · 22/12/2026 · 🇺🇸 inglês · avançado · 161 views
+
+Sam Witteveen analisa o Rattle, linguagem criada pela Anthropic para verificar a saída de código, na linha do Lean, e discute por que a revisão de código quebra com agentes. Defende que, mesmo sem usar a linguagem, ela traz lições para construir loops de agentes.
+
+**Por que assistir:** Ajuda a pensar como incluir verificação formal e checagens automáticas nos fluxos de agentes de código.
+
+Repositório relacionado: [anthropics/rattle](https://github.com/anthropics/rattle) · Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [ETL em streaming com Kafka e Flink para alimentar agentes de IA](https://youtu.be/uvnB5U1Iego)
+**IBM Technology** · 22/12/2026 · 🇺🇸 inglês · iniciante · 4 mil views
+
+Michael Dobson, da IBM, explica como o ETL em streaming combina transformações contínuas, Apache Kafka e Apache Flink para entregar dados atuais e governados a agentes de IA, e compara com ETL em lote e ELT.
+
+**Por que assistir:** Introdução rápida para entender por que agentes precisam de dados atualizados e como montar esse pipeline.
+
+Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Memória de agentes que registra mudanças de decisão, com Oracle Database](https://youtu.be/IhvbHwyDD7o)
+**AI with Lena Hall** · 21/12/2026 · 🇺🇸 inglês · intermediário · 2 mil views
+
+Lena Hall usa o Oracle AI Agent Memory 26.8 para ligar notas dentro do Oracle Database, marcando quais conclusões substituem suposições anteriores e mantendo as evidências entre conversas. Num exemplo de passagem de incidente, compara busca comum com recuperação baseada em grafo e testa extração e ligação automáticas.
+
+**Por que assistir:** Mostra na prática uma forma de dar memória a agentes que não se perde quando uma decisão muda.
+
+Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Avaliando a experiência completa da conversa com agentes de IA](https://youtu.be/LUknbl8bMIQ)
+**Cole Medin** · 21/12/2026 · 🇺🇸 inglês · intermediário · 5 mil views
+
+Cole Medin mostra por que avaliações que pontuam uma resposta por vez deixam passar agentes que frustram o cliente, e como avaliar a conversa inteira com uma skill que pode ser usada no Claude Code ou em outro agente sobre conversas reais de produção. Também mostra como a Conviva faz isso em escala.
+
+**Por que assistir:** Traz um método prático de avaliação para encontrar falhas de agentes em produção que os evals por turno não pegam.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Recursos de agentes no VS Code: connectors, canvas, comparação de modelos e automações](https://youtu.be/gH06PX1Hqy8)
+**Visual Studio Code** · 21/12/2026 · 🇺🇸 inglês · iniciante · 6 mil views
+
+O time do VS Code mostra como levar feedback para uma sessão de agente com os Copilot connectors, acompanhar o trabalho num canvas, comparar modelos na mesma tarefa, ver no modo Inbox quais sessões pedem atenção e automatizar verificações recorrentes do projeto.
+
+**Por que assistir:** Guia curto para usar os agentes do VS Code mantendo o controle sobre o que vai para produção.
+
+Repositório relacionado: [microsoft/vscode](https://github.com/microsoft/vscode) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
 
 ### [Mentor de programação por voz feito com LiveKit Agents](https://youtu.be/1cuWKf3u6SM)
 **Hitesh Choudhary** · 34 min · 🇺🇸 inglês · intermediário · 99 mil views
@@ -237,116 +347,6 @@ Mostra como ativar o novo modo de voz do Claude e do Claude Code, os atalhos e c
 **Por que assistir:** Tutorial em português para quem quer testar programar falando com o agente em vez de digitar.
 
 Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Como delegar tarefas de código a agentes de IA sem perder o controle](https://youtu.be/2triWodq0kw)
-**AI with Lena Hall** · 13 min · 🇺🇸 inglês · intermediário · 51 mil views
-
-Lena Hall discute como delegar tarefas de programação a agentes de IA e como decidir se uma correção está pronta para produção quando o próprio agente escreveu o código e os testes.
-
-**Por que assistir:** Ajuda a definir critérios de verificação antes de aceitar código e testes gerados por agentes.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [De um frame do Figma a um app funcionando com Claude Code e Figma MCP](https://youtu.be/MJ1MMKzzNnI)
-**nikitisza** · 13 min · 🇺🇸 inglês · intermediário · 265 views
-
-Mostra como sair de um frame do Figma para um app no ar com Claude Code e o Figma MCP, partindo da ideia de que telas genéricas e espaçamento quebrado vêm da falta de especificação e de contexto de design.
-
-**Por que assistir:** Ensina a passar o contexto de design certo para o agente gerar interfaces fiéis ao layout.
-
-Área: [Frontend](areas/frontend.md)
-
----
-
-### [Grok Build 101: workshop do agente de código da xAI](https://youtu.be/P-boUImLOAk)
-**Grok Build** · 57 min · 🇺🇸 inglês · iniciante · 14 mil views
-
-Workshop de quase uma hora em que Hallie Ricci e Noopur Inani, da SpaceXSI, mostram como usar o Grok Build, o harness de agente de código com interface de terminal.
-
-**Por que assistir:** É um ponto de partida guiado pela própria equipe para quem quer testar o Grok Build no dia a dia.
-
-Repositório relacionado: [xai-org/grok-build](https://github.com/xai-org/grok-build) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [CLAUDE.md, AGENTS.md e SKILL.md: para que serve cada arquivo](https://youtu.be/vEoWZKTOzJs)
-**InsiderForce** · 11 min · 🇺🇸 inglês · iniciante · 15 mil views
-
-Explica o que fazem os arquivos CLAUDE.md, AGENTS.md e SKILL.md, quando usar cada um e o erro que faz a IA ignorar essas instruções.
-
-**Por que assistir:** Ajuda a organizar as instruções do repositório para que o agente de código siga as regras do projeto.
-
-Repositório relacionado: [agentsmd/agents.md](https://github.com/agentsmd/agents.md) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Gui: app open source para ajustar o design do app real com agentes de IA](https://youtu.be/y2VNHRp9Q8s)
-**Bridger Tower** · 10 min · 🇺🇸 inglês · intermediário · 15 mil views
-
-Bridger Tower apresenta o Gui, app desktop open source que ele criou para refinar o visual de apps e sites reais usando os próprios agentes de código, como o Claude Code.
-
-**Por que assistir:** Mostra um fluxo de design feito direto na aplicação em produção, sem passar por mockups separados.
-
-Área: [Design e UI/UX](areas/design-e-ui-ux.md)
-
----
-
-### [Arquitetura de software na era da IA, por Chuck Severance](https://youtu.be/yrrp50yYonc)
-**Chuck Severance** · 40 min · 🇺🇸 inglês · intermediário · 425 views
-
-Palestra de 40 minutos de Chuck Severance sobre arquitetura de software com IA, contada como uma trajetória de caminhos errados até entender qual era o caminho certo.
-
-**Por que assistir:** Traz a experiência de um professor e desenvolvedor veterano sobre como a IA muda as decisões de arquitetura.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [As skills de Matt Pocock comparadas a GSD, BMAD e Spec Kit](https://youtu.be/Epzs7kyUYW8)
-**AI Stack Engineer** · 19/12/2026 · 🇺🇸 inglês · intermediário · 300 views
-
-Percorre o repositório de skills de Matt Pocock instalado no OpenCode: Grill Me, Grill With Docs, spec e tickets, code review, Wayfinder, Implement Spec, Retro, PR e arquitetura, além das skills beta EA e Software Factory.
-
-**Por que assistir:** Mostra skills pequenas e editáveis para trabalho de engenharia real com agentes, e como elas se comparam a métodos como BMAD e Spec Kit.
-
-Repositório relacionado: [mattpocock/skills](https://github.com/mattpocock/skills) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Novidades do C# 15 e recursos modernos da linguagem](https://youtu.be/ML2ltqtjn8Q)
-**dotnet** · 18/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
-
-Sessão do Visual Studio Live! (Live! 360 Orlando 2026) em que Jason Bock demonstra recursos modernos do C#, source generators, analyzers e o que chega no C# 15.
-
-**Por que assistir:** Mostra com demos quais recursos novos do C# deixam o código mais limpo, seguro e fácil de manter.
-
-Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [Copilot Memory e Dreaming: como o GitHub Copilot organiza o contexto](https://youtu.be/rPeyJ_l7L3k)
-**GitHub** · 18/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
-
-Meera Haridasa, do GitHub, explica como o Copilot Memory e o Copilot Dreaming trabalham juntos, com demo de customização do repositório e do Dreaming encontrando uma API divergente num arquivo de instruções e abrindo um pull request para corrigir.
-
-**Por que assistir:** Mostra como contexto curado mantém agentes de código no caminho e compartilha convenções do repositório com o time.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [O que é um benchmark de agentes e como montar o seu](https://youtu.be/uAgMfRIM4Wg)
-**LangChain** · 18/12/2026 · 🇺🇸 inglês · intermediário · 3 mil views
-
-Divya Santhanam, da LangChain, monta uma tarefa de benchmark no Harbor (o harness open source por trás do Terminal-Bench) com um assistente de viagens, mostra como o teste confere o estado final do ambiente e como transformar execuções que falharam nos traces em um benchmark próprio.
-
-**Por que assistir:** Dá um método concreto para comparar modelos e versões de um agente com tarefas fixas, em vez de avaliar no olho.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
 
 ---
 

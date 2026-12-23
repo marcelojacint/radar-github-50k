@@ -1,6 +1,6 @@
 # 🎬 Arquitetura de software
 
-33 vídeo(s) · atualizado em 22/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+33 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
 
 ### [Agentes de IA seguros em produção: lições da AWS](https://youtu.be/F5VK5_qCi2I)
 **AWS Events** · 57 min · 🇺🇸 inglês · avançado · 3 mil views
