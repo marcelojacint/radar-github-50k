@@ -1,0 +1,399 @@
+{
+ "repo": "anthropics/claude-code",
+ "titulo_youtube": "Ainda copia código do chat? Essa IA EDITA seu projeto | Claude Code",
+ "descricao_youtube": "Cansou de copiar código do chat, colar no projeto e voltar com o erro? O Claude Code, o agente de IA da Anthropic para programar, com cerca de 160 mil estrelas no GitHub, lê o seu projeto, edita os arquivos, roda os testes e cuida do Git a partir de pedidos em linguagem natural. Você vai ver como instalar, onde ele roda (terminal, VS Code, app e navegador) e o detalhe do plano que pouca gente percebe antes de começar a programar com IA.",
+ "tags": [
+  "Claude Code",
+  "programar com IA",
+  "agente de IA",
+  "inteligência artificial",
+  "Anthropic",
+  "Claude",
+  "agente de código",
+  "automação de código",
+  "VS Code",
+  "terminal",
+  "MCP",
+  "CLAUDE.md"
+ ],
+ "capa": {
+  "linha1": "Você pede, a IA programa",
+  "linha2": "Direto no seu projeto"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Chega de copiar e colar código do chat",
+   "subtitulo": "Um agente que lê o seu projeto, edita os arquivos e roda os testes",
+   "falas": [
+    {
+     "texto": "Você pede código para uma IA, copia, cola no projeto, dá erro, e volta no chat para começar tudo de novo?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O Claude Code acaba com esse vai e volta: ele trabalha direto dentro do seu projeto.",
+     "falado": "O Cláude Côude acaba com esse vai e volta: ele trabalha direto dentro do seu projeto.",
+     "mostra": null
+    },
+    {
+     "texto": "É o número 27 entre os repositórios de IA mais estrelados do GitHub, com cerca de 160 mil estrelas.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que ele faz, como instalar e, no final, um detalhe do plano que muita gente só descobre depois de começar.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que você pode pedir",
+   "itens": [
+    "Criar uma função nova mexendo em vários arquivos",
+    "Achar a causa de um erro a partir da mensagem",
+    "Escrever testes, rodar e corrigir o que falhar",
+    "Salvar as mudanças no Git e abrir o pull request",
+    "Explicar um código que você não entende"
+   ],
+   "falas": [
+    {
+     "texto": "Você descreve o que quer, e ele escreve o código, mesmo quando a mudança passa por vários arquivos.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Deu erro? Cole a mensagem. Ele segue a pista pelo projeto e propõe a correção.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Pode pedir para escrever testes, rodar e consertar o que falhar, tudo numa frase só.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Ele cuida do Git, o histórico de versões do código: salva as mudanças e abre o pedido de revisão.",
+     "falado": "Ele cuida do Guít, o histórico de versões do código: salva as mudanças e abre o pedido de revisão.",
+     "mostra": 3
+    },
+    {
+     "texto": "E explica o que cada parte faz num projeto que você não conhece.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Chat comum ou agente?",
+   "esquerda": {
+    "titulo": "IA no chat",
+    "itens": [
+     "Você explica o projeto e cola trechos",
+     "Ela devolve código para você copiar",
+     "Você testa e volta com o erro"
+    ]
+   },
+   "direita": {
+    "titulo": "Claude Code",
+    "itens": [
+     "Lê os arquivos do projeto por conta própria",
+     "Edita os arquivos e roda os comandos",
+     "Confere o resultado e ajusta"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "No chat comum, a IA é como um consultor no telefone: você explica e cola pedaços do código.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Ela responde com código para você copiar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E quem testa e volta com o erro é você.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O Claude Code é um agente: uma IA que não só responde, mas age. É como um colega ao seu lado, que abre os arquivos sozinho.",
+     "falado": "O Cláude Côude é um agente: uma IA que não só responde, mas age. É como um colega ao seu lado, que abre os arquivos sozinho.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele edita o que precisa e roda os comandos no seu computador.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Depois confere se funcionou e ajusta o que faltou.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como começar no terminal",
+   "linhas": [
+    "# No Mac, no Linux ou no WSL",
+    "$ curl -fsSL https://claude.ai/install.sh | bash",
+    "# No Windows, pelo PowerShell",
+    "$ irm https://claude.ai/install.ps1 | iex",
+    "# Confira se instalou",
+    "$ claude --version",
+    "# Entre na pasta do projeto e comece",
+    "$ cd seu-projeto",
+    "$ claude"
+   ],
+   "falas": [
+    {
+     "texto": "No terminal, aquela janela onde você digita comandos, a instalação no Mac, no Linux ou no WSL é uma linha só.",
+     "falado": "No terminal, aquela janela onde você digita comandos, a instalação no Mac, no Linux ou no dáblio ésse éle é uma linha só.",
+     "mostra": 1
+    },
+    {
+     "texto": "No Windows, é outra linha, colada no PowerShell.",
+     "falado": "No Uíndous, é outra linha, colada no Páuer Xél.",
+     "mostra": 3
+    },
+    {
+     "texto": "Para conferir, digite claude --version: se aparecer um número de versão, deu certo.",
+     "falado": "Para conferir, digite cláude, traço traço vérsion: se aparecer um número de versão, deu certo.",
+     "mostra": 5
+    },
+    {
+     "texto": "Depois é só entrar na pasta do projeto e digitar claude. Na primeira vez, ele pede para você fazer login.",
+     "falado": "Depois é só entrar na pasta do projeto e digitar cláude. Na primeira vez, ele pede para você fazer login.",
+     "mostra": 8
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O arquivo que muda o resultado",
+   "texto": "CLAUDE.md: um arquivo com as regras do seu projeto, que o Claude Code lê no começo de toda sessão.",
+   "falas": [
+    {
+     "texto": "Tem um detalhe que faz muita diferença: o arquivo CLAUDE.md.",
+     "falado": "Tem um detalhe que faz muita diferença: o arquivo Cláude ponto ême dê.",
+     "mostra": null
+    },
+    {
+     "texto": "Pense nele como o manual que você entrega para alguém novo na equipe: o padrão do código, as bibliotecas preferidas, o que nunca fazer.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Ele lê esse arquivo toda vez que começa. E o comando /init cria uma primeira versão para você ajustar.",
+     "falado": "Ele lê esse arquivo toda vez que começa. E o comando barra ínit cria uma primeira versão para você ajustar.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Onde ele roda e com quem conversa",
+   "itens": [
+    "No terminal do seu computador",
+    "No VS Code, no Cursor e nas IDEs da JetBrains",
+    "No app Claude para desktop e no navegador",
+    "Ligado a Google Drive, Jira e Slack via MCP",
+    "Com tarefas agendadas que rodam sozinhas"
+   ],
+   "falas": [
+    {
+     "texto": "Não gosta de terminal? Ele também roda dentro dos editores de código.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Tem extensão para o VS Code e o Cursor, e plugin para as IDEs da JetBrains.",
+     "falado": "Tem extensão para o Vê Ésse Côude e o Cârsor, e plugin para as IDEs da Djét Bréins.",
+     "mostra": 1
+    },
+    {
+     "texto": "E aparece na aba Code do app Claude e no navegador, em claude.ai/code, sem instalar nada.",
+     "falado": "E aparece na aba Côude do app Cláude e no navegador, em cláude ponto ái barra côude, sem instalar nada.",
+     "mostra": 2
+    },
+    {
+     "texto": "Com o MCP, um padrão que funciona como um adaptador universal de tomada, ele se conecta a Google Drive, Jira e Slack.",
+     "falado": "Com o ême cê pê, um padrão que funciona como um adaptador universal de tomada, ele se conecta a Google Draive, Djira e Eslék.",
+     "mostra": 3
+    },
+    {
+     "texto": "E dá para agendar tarefas, como revisar os pedidos de mudança toda manhã.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do projeto",
+   "falas": [
+    {
+     "texto": "O repositório foi criado em fevereiro de 2025 e é atualizado quase todo dia.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "São quase 25 mil forks, cópias que outras pessoas fazem para estudar ou adaptar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Um aviso: o repositório não traz uma licença de código aberto. O uso segue os termos da Anthropic.",
+     "falado": "Um aviso: o repositório não traz uma licença de código aberto. O uso segue os termos da Ântropic.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Os cuidados antes de usar",
+   "itens": [
+    "Não vem no plano gratuito do Claude",
+    "O limite de uso é o mesmo do chat do Claude",
+    "Ele mexe em arquivos: revise cada mudança",
+    "Coleta dados de uso e feedback: leia a política"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, os cuidados. Ele não vem no plano gratuito: precisa de um plano pago do Claude, como o Pro ou o Max, ou de uma conta de API, paga pelo uso.",
+     "falado": "Agora, os cuidados. Ele não vem no plano gratuito: precisa de um plano pago do Cláude, como o Pró ou o Max, ou de uma conta de A Pê Í, paga pelo uso.",
+     "mostra": null
+    },
+    {
+     "texto": "E o detalhe que eu prometi: o limite de uso é dividido com o chat do Claude. Uma tarde programando pode te deixar sem o chat até o limite renovar.",
+     "falado": "E o detalhe que eu prometi: o limite de uso é dividido com o chat do Cláude. Uma tarde programando pode te deixar sem o chat até o limite renovar.",
+     "mostra": null
+    },
+    {
+     "texto": "Como ele edita arquivos e roda comandos, leia o que ele propõe. Ele pede permissão, mas a decisão é sua.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E a Anthropic coleta dados de uso e feedback. Leia a política antes de usar em código da empresa.",
+     "falado": "E a Ântropic coleta dados de uso e feedback. Leia a política antes de usar em código da empresa.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Um agente que trabalha dentro do seu projeto",
+    "Terminal, editor, app ou navegador",
+    "CLAUDE.md guarda as regras da casa",
+    "Plano pago e limite dividido com o chat"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Claude Code trabalha dentro do seu projeto, em vez de só sugerir código.",
+     "falado": "Resumindo: o Cláude Côude trabalha dentro do seu projeto, em vez de só sugerir código.",
+     "mostra": null
+    },
+    {
+     "texto": "Roda no terminal, no editor, no app ou no navegador.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O CLAUDE.md ensina as regras da casa.",
+     "falado": "O Cláude ponto ême dê ensina as regras da casa.",
+     "mostra": null
+    },
+    {
+     "texto": "E pede plano pago, com o limite dividido com o chat.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Me conta nos comentários: você deixaria uma IA editar o seu projeto, ou prefere copiar e colar do chat?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã é a vez do Langflow, onde você monta e publica os seus próprios agentes de IA desenhando o fluxo na tela. Te vejo lá. Até amanhã!",
+     "falado": "Amanhã é a vez do Léng flôu, onde você monta e publica os seus próprios agentes de IA desenhando o fluxo na tela. Te vejo lá. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Em UMA frase, essa IA escreve os testes, roda e corrige as falhas | Claude Code",
+  "gancho": "Uma frase. Testes prontos e rodados.",
+  "itens": [
+   "O agente de programação da Anthropic",
+   "Escreve e roda os testes do projeto",
+   "Ajusta o código no que falhou"
+  ],
+  "falas": [
+   {
+    "texto": "Uma frase e a IA escreve os testes, roda e corrige o que falhou.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Isso é o Claude Code, o agente de programação da Anthropic, com cerca de 160 mil estrelas no GitHub.",
+    "falado": "Isso é o Cláude Côude, o agente de programação da Ântropic, com cerca de 160 mil estrelas no GitHub.",
+    "mostra": null
+   },
+   {
+    "texto": "Você pede: escreva os testes deste módulo, rode e conserte as falhas. Ele lê o projeto e escreve os testes.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Depois roda os testes no seu computador, vê o que quebrou e ajusta o código.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "E mostra cada mudança, pedindo a sua permissão antes de mexer nos arquivos.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com a instalação e os cuidados, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 27,
+ "rank": 27,
+ "total_fila": 395,
+ "dados": {
+  "nome": "anthropics/claude-code",
+  "descricao": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+  "estrelas": 160080,
+  "forks": 24835,
+  "linguagem": "TypeScript",
+  "licenca": "",
+  "topicos": [],
+  "homepage": "https://code.claude.com/docs/en/overview",
+  "criado_em": "2025-02-22",
+  "ultimo_push": "2026-12-22",
+  "url": "https://github.com/anthropics/claude-code"
+ },
+ "proximo": "langflow-ai/langflow",
+ "gerado_em": "2026-12-23",
+ "palavras": 688
+}

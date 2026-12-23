@@ -782,5 +782,19 @@
   "views": 1,
   "curtidas": 0,
   "stats_em": "2026-12-22"
+ },
+ "anthropics/claude-code": {
+  "episodio": 27,
+  "repo": "anthropics/claude-code",
+  "arquivo": "videos/roteiros/027-claude-code.json",
+  "status": "roteiro",
+  "data": "2026-12-23",
+  "titulo": "Ainda copia código do chat? Essa IA EDITA seu projeto | Claude Code",
+  "abertura": "Chega de copiar e colar código do chat",
+  "capa": {
+   "linha1": "Você pede, a IA programa",
+   "linha2": "Direto no seu projeto"
+  },
+  "short_titulo": "Em UMA frase, essa IA escreve os testes, roda e corrige as falhas | Claude Code"
  }
 }
