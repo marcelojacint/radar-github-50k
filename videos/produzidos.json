@@ -587,9 +587,9 @@
   "short_youtube_id": "cXsC5hBEQJQ",
   "short_youtube": "https://youtube.com/shorts/cXsC5hBEQJQ",
   "short_agendado_para": "2026-12-16T18:00:00-03:00",
-  "views": 10,
+  "views": 11,
   "curtidas": 0,
-  "stats_em": "2026-12-22",
+  "stats_em": "2026-12-23",
   "short_views": 60,
   "short_curtidas": 0
  },
@@ -621,7 +621,7 @@
   "short_agendado_para": "2026-12-17T18:00:00-03:00",
   "views": 4,
   "curtidas": 0,
-  "stats_em": "2026-12-22",
+  "stats_em": "2026-12-23",
   "short_views": 27,
   "short_curtidas": 0
  },
@@ -651,9 +651,9 @@
   "short_youtube_id": "JF4rXTpUO1U",
   "short_youtube": "https://youtube.com/shorts/JF4rXTpUO1U",
   "short_agendado_para": "2026-12-18T18:00:00-03:00",
-  "views": 10,
+  "views": 17,
   "curtidas": 0,
-  "stats_em": "2026-12-22",
+  "stats_em": "2026-12-23",
   "short_views": 35,
   "short_curtidas": 0
  },
@@ -685,7 +685,7 @@
   "short_agendado_para": "2026-12-19T18:00:00-03:00",
   "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-22",
+  "stats_em": "2026-12-23",
   "short_views": 27,
   "short_curtidas": 0
  },
@@ -715,9 +715,9 @@
   "short_youtube_id": "8JUS5WrU5YQ",
   "short_youtube": "https://youtube.com/shorts/8JUS5WrU5YQ",
   "short_agendado_para": "2026-12-20T18:00:00-03:00",
-  "views": 5,
+  "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-22",
+  "stats_em": "2026-12-23",
   "short_views": 25,
   "short_curtidas": 0
  },
@@ -747,10 +747,10 @@
   "short_youtube_id": "xmJJjZF6tbM",
   "short_youtube": "https://youtube.com/shorts/xmJJjZF6tbM",
   "short_agendado_para": "2026-12-21T18:00:00-03:00",
-  "views": 0,
+  "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-22",
-  "short_views": 20,
+  "stats_em": "2026-12-23",
+  "short_views": 28,
   "short_curtidas": 0
  },
  "open-webui/open-webui": {
@@ -779,9 +779,11 @@
   "short_youtube_id": "-uNFJg5_ae8",
   "short_youtube": "https://youtube.com/shorts/-uNFJg5_ae8",
   "short_agendado_para": "2026-12-22T18:00:00-03:00",
-  "views": 1,
+  "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-22"
+  "stats_em": "2026-12-23",
+  "short_views": 30,
+  "short_curtidas": 0
  },
  "anthropics/claude-code": {
   "episodio": 27,
@@ -808,6 +810,9 @@
   "capa_ok": true,
   "short_youtube_id": "cfzyxEaSWOI",
   "short_youtube": "https://youtube.com/shorts/cfzyxEaSWOI",
-  "short_agendado_para": "2026-12-23T18:00:00-03:00"
+  "short_agendado_para": "2026-12-23T18:00:00-03:00",
+  "views": 0,
+  "curtidas": 0,
+  "stats_em": "2026-12-23"
  }
 }
