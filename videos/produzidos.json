@@ -787,7 +787,7 @@
   "episodio": 27,
   "repo": "anthropics/claude-code",
   "arquivo": "videos/roteiros/027-claude-code.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-23",
   "titulo": "Ainda copia código do chat? Essa IA EDITA seu projeto | Claude Code",
   "abertura": "Chega de copiar e colar código do chat",
@@ -795,6 +795,19 @@
    "linha1": "Você pede, a IA programa",
    "linha2": "Direto no seu projeto"
   },
-  "short_titulo": "Em UMA frase, essa IA escreve os testes, roda e corrige as falhas | Claude Code"
+  "short_titulo": "Em UMA frase, essa IA escreve os testes, roda e corrige as falhas | Claude Code #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-027",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/44",
+  "duracao": 258.8,
+  "renderizado_em": "2026-12-23",
+  "short_pronto": true,
+  "youtube_id": "p8rIpqeSTOQ",
+  "youtube": "https://youtu.be/p8rIpqeSTOQ",
+  "agendado_para": "2026-12-23T06:00:00-03:00",
+  "postado_em": "2026-12-23",
+  "capa_ok": true,
+  "short_youtube_id": "cfzyxEaSWOI",
+  "short_youtube": "https://youtube.com/shorts/cfzyxEaSWOI",
+  "short_agendado_para": "2026-12-23T18:00:00-03:00"
  }
 }
