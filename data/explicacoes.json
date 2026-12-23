@@ -9904,11 +9904,12 @@
  "18840003": {
   "categoria": "Outros",
   "categoria_geral": "Frontend e UI",
+  "foco": false,
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "Kit inicial de React com Bun, TypeScript, Tailwind CSS, tRPC, Stripe e Cloudflare Workers.",
+  "resumo": "Kit inicial full-stack de React para SaaS multi-inquilino, com TypeScript, Bun, tRPC, PostgreSQL, Stripe e Cloudflare Workers, preparado para rodar agentes de código em paralelo com banco e portas separados por worktree do Git.",
   "segmentos": [],
   "traduzido": true
  },

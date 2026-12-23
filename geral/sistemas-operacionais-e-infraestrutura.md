@@ -1,12 +1,12 @@
 # Sistemas operacionais e infraestrutura — repositórios com 20 mil+ estrelas
 
-Atualizado em 22/12/2026 · 30 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 23/12/2026 · 30 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [torvalds/linux](https://github.com/torvalds/linux) | 257,6 mil | C | Código-fonte do kernel do Linux. |
+| [torvalds/linux](https://github.com/torvalds/linux) | 257,7 mil | C | Código-fonte do kernel do Linux. |
 | [omacom/omarchy](https://github.com/omacom/omarchy) | 48,9 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
-| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 41,4 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 41,5 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
 | [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 41 mil | C++ | Compositor Wayland com janelas lado a lado, dinâmico e muito personalizável. |
 | [pbatard/rufus](https://github.com/pbatard/rufus) | 38,8 mil | C | Utilitário confiável para formatar pendrives e criar mídias de boot. |
 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) | 38,7 mil | Rust | MicroVMs seguras e rápidas para computação serverless. |
@@ -15,8 +15,8 @@ Atualizado em 22/12/2026 · 30 repositórios · [voltar ao catálogo](../CATALOG
 | [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 34,6 mil | C | Melhora o ambiente de trabalho do Windows. |
 | [nicolargo/glances](https://github.com/nicolargo/glances) | 34,1 mil | Python | Alternativa ao top e ao htop para monitorar o sistema em vários sistemas operacionais. |
 | [SerenityOS/serenity](https://github.com/SerenityOS/serenity) | 34,1 mil | C++ | Sistema operacional Serenity. |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 33,6 mil | Rust | Gerenciador de tarefas moderno para Windows, feito em Rust com a biblioteca de interface GPUI. |
 | [ValveSoftware/Proton](https://github.com/ValveSoftware/Proton) | 33,6 mil | C++ | Camada de compatibilidade da Steam para rodar jogos de Windows no Linux. |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 32 mil | Rust | Gerenciador de tarefas moderno para Windows, feito em Rust com a biblioteca de interface GPUI. |
 | [coolsnowwolf/lede](https://github.com/coolsnowwolf/lede) | 31,6 mil | C | Código-fonte do LEDE mantido por Lean, firmware baseado em OpenWrt para roteadores. |
 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | 29,8 mil | C | Espelho do repositório do OpenWrt, sistema operacional para roteadores (apenas para referência). |
 | [niri-wm/niri](https://github.com/niri-wm/niri) | 29,7 mil | Rust | Compositor Wayland com mosaico rolável. |
@@ -29,7 +29,7 @@ Atualizado em 22/12/2026 · 30 repositórios · [voltar ao catálogo](../CATALOG
 | [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) | 23,1 mil | C# | Tiny11 Builder: cria imagens menores e personalizadas do Windows 11. |
 | [ipfs/ipfs](https://github.com/ipfs/ipfs) | 23,1 mil |  | IPFS: protocolo de hipermídia ponto a ponto. |
 | [iovisor/bcc](https://github.com/iovisor/bcc) | 22,8 mil | C | BCC: ferramentas baseadas em BPF para análise de I/O, rede e monitoramento no Linux. |
-| [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22,7 mil | PowerShell | Atlas: modificação leve e aberta do Windows para melhorar desempenho, privacidade e usabilidade. |
+| [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22,8 mil | PowerShell | Atlas: modificação leve e aberta do Windows para melhorar desempenho, privacidade e usabilidade. |
 | [dockur/macos](https://github.com/dockur/macos) | 22,2 mil | Shell | macOS rodando dentro de um contêiner Docker. |
 | [Chuyu-Team/Dism-Multi-language](https://github.com/Chuyu-Team/Dism-Multi-language) | 21 mil | HTML | Dism++: suporte multilíngue e relatórios de bugs da ferramenta de manutenção do Windows. |
 | [BluePointLilac/ContextMenuManager](https://github.com/BluePointLilac/ContextMenuManager) | 20,6 mil | C# | Gerenciador do menu de contexto (botão direito) do Windows. ⚠️ |
