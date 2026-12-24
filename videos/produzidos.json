@@ -819,7 +819,7 @@
   "episodio": 28,
   "repo": "langflow-ai/langflow",
   "arquivo": "videos/roteiros/028-langflow.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-24",
   "titulo": "Monte um agente de IA e use como FERRAMENTA no Claude (MCP) | Langflow",
   "abertura": "Sua tarefa de IA vira uma ferramenta pronta",
@@ -827,6 +827,19 @@
    "linha1": "Desenhe um agente de IA",
    "linha2": "E plugue ele no Claude"
   },
-  "short_titulo": "Caixinhas ligadas na tela viram um agente de IA com API PRONTA | Langflow"
+  "short_titulo": "Caixinhas ligadas na tela viram um agente de IA com API PRONTA | Langflow #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-028",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/45",
+  "duracao": 268.4,
+  "renderizado_em": "2026-12-24",
+  "short_pronto": true,
+  "youtube_id": "ISzi_s1EaqM",
+  "youtube": "https://youtu.be/ISzi_s1EaqM",
+  "agendado_para": "2026-12-24T06:00:00-03:00",
+  "postado_em": "2026-12-24",
+  "capa_ok": true,
+  "short_youtube_id": "DwKxetxAb4A",
+  "short_youtube": "https://youtube.com/shorts/DwKxetxAb4A",
+  "short_agendado_para": "2026-12-24T18:00:00-03:00"
  }
 }
