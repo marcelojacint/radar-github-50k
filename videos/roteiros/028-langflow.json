@@ -1,0 +1,428 @@
+{
+ "repo": "langflow-ai/langflow",
+ "titulo_youtube": "Monte um agente de IA e use como FERRAMENTA no Claude (MCP) | Langflow",
+ "descricao_youtube": "Tem uma tarefa com IA que você repete toda semana? Veja como o Langflow, com cerca de 157 mil estrelas no GitHub, transforma essa tarefa num agente de IA desenhado na tela, que vira uma API ou um servidor MCP para o Claude usar. Você vai ver como ele funciona, como instalar e para quem vale a pena. E, no final, a falha de segurança de 2025 que todo mundo que instala precisa conhecer.",
+ "tags": [
+  "Langflow",
+  "agentes de IA",
+  "inteligência artificial",
+  "MCP",
+  "Claude",
+  "automação com IA",
+  "servidor MCP",
+  "fluxos de IA",
+  "low-code",
+  "API de IA",
+  "Python",
+  "código aberto"
+ ],
+ "capa": {
+  "linha1": "Desenhe um agente de IA",
+  "linha2": "E plugue ele no Claude"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Sua tarefa de IA vira uma ferramenta pronta",
+   "subtitulo": "Desenhe o fluxo na tela, teste e publique como API ou servidor MCP",
+   "falas": [
+    {
+     "texto": "Você cola sempre o mesmo prompt no chat, com o mesmo arquivo, para fazer a mesma tarefa toda semana?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Com o Langflow, essa tarefa vira um fluxo desenhado na tela, que seu sistema e até o Claude chamam.",
+     "falado": "Com o Lengflôu, essa tarefa vira um fluxo desenhado na tela, que seu sistema e até o Cláude chamam.",
+     "mostra": null
+    },
+    {
+     "texto": "É o número 28 entre os repositórios de IA mais estrelados do GitHub, com cerca de 157 mil estrelas.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver como ele funciona, como instalar e, no final, o cuidado de segurança que quase ninguém comenta.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Um fluxo, peça por peça",
+   "itens": [
+    "Uma entrada: a pergunta ou o arquivo que chega",
+    "Uma busca nos seus documentos",
+    "O modelo de IA, que escreve a resposta",
+    "Uma saída: o chat, uma API ou outra ferramenta"
+   ],
+   "falas": [
+    {
+     "texto": "O Langflow é um editor visual, tipo um fluxograma: cada caixinha faz uma tarefa e se liga na próxima.",
+     "falado": "O Lengflôu é um editor visual, tipo um fluxograma: cada caixinha faz uma tarefa e se liga na próxima.",
+     "mostra": null
+    },
+    {
+     "texto": "Exemplo: a primeira caixinha recebe a pergunta de um cliente.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "A segunda procura a resposta nos seus documentos, como um atendente que confere o manual.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "A terceira é o modelo, o cérebro da IA, como o GPT ou o Claude, que escreve a resposta.",
+     "falado": "A terceira é o modelo, o cérebro da IA, como o GPT ou o Cláude, que escreve a resposta.",
+     "mostra": 2
+    },
+    {
+     "texto": "A última entrega o resultado. Dá até para pôr agentes no meio: IAs que escolhem sozinhas as ferramentas.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Se uma caixinha não serve, você abre o código dela em Python e muda.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Ficou pronto. E agora?",
+   "itens": [
+    "Testa no playground, etapa por etapa",
+    "Publica como uma API",
+    "Exporta em JSON para um app em Python",
+    "Vira servidor MCP: ferramenta para outras IAs"
+   ],
+   "falas": [
+    {
+     "texto": "Antes de publicar, você testa no playground e acompanha cada etapa para ver onde a resposta desandou.",
+     "falado": "Antes de publicar, você testa no plêigraund e acompanha cada etapa para ver onde a resposta desandou.",
+     "mostra": 0
+    },
+    {
+     "texto": "Funcionou? O fluxo vira uma API, uma porta para outros sistemas usarem.",
+     "falado": "Funcionou? O fluxo vira uma A P I, uma porta para outros sistemas usarem.",
+     "mostra": 1
+    },
+    {
+     "texto": "Ou exporta o fluxo num arquivo JSON para um app em Python.",
+     "falado": "Ou exporta o fluxo num arquivo jêison para um app em Python.",
+     "mostra": 2
+    },
+    {
+     "texto": "E o melhor para quem usa o Claude: o fluxo vira uma ferramenta MCP.",
+     "falado": "E o melhor para quem usa o Cláude: o fluxo vira uma ferramenta M C P.",
+     "mostra": 3
+    },
+    {
+     "texto": "Se você curte achados assim, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Cada fluxo, uma ferramenta",
+   "texto": "Cada projeto do Langflow tem o próprio servidor MCP. Os fluxos aparecem como ferramentas para o Claude, o Cursor e outros.",
+   "falas": [
+    {
+     "texto": "MCP é como uma tomada padrão: qualquer IA compatível pluga ali e ganha uma ferramenta nova.",
+     "falado": "M C P é como uma tomada padrão: qualquer IA compatível pluga ali e ganha uma ferramenta nova.",
+     "mostra": null
+    },
+    {
+     "texto": "No Langflow, cada projeto já tem um servidor desses, e os fluxos viram ferramentas para o Claude, o Cursor e outros.",
+     "falado": "No Lengflôu, cada projeto já tem um servidor desses, e os fluxos viram ferramentas para o Cláude, o Cârsor e outros.",
+     "mostra": null
+    },
+    {
+     "texto": "Aquele fluxo dos manuais da empresa vira algo que o Claude chama no meio da conversa.",
+     "falado": "Aquele fluxo dos manuais da empresa vira algo que o Cláude chama no meio da conversa.",
+     "mostra": null
+    },
+    {
+     "texto": "Dica da documentação: dê nome e descrição claros a cada fluxo. É por eles que a IA sabe quando usar.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Dois jeitos de começar",
+   "esquerda": {
+    "titulo": "Langflow Desktop",
+    "itens": [
+     "Aplicativo para Windows e macOS",
+     "Já vem com tudo incluído",
+     "Sem configurar Python na mão"
+    ]
+   },
+   "direita": {
+    "titulo": "Pacote Python",
+    "itens": [
+     "Pede Python 3.11 a 3.14 e o uv",
+     "Roda no seu computador, pelo navegador",
+     "Também tem imagem pronta para Docker"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "O jeito mais fácil é o Langflow Desktop, um aplicativo para Windows e macOS.",
+     "falado": "O jeito mais fácil é o Lengflôu Désktop, um aplicativo para Uíndous e mac ó ésse.",
+     "mostra": 0
+    },
+    {
+     "texto": "Já vem com tudo incluído, sem configurar Python na mão.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "O outro é o pacote, que pede o Python da versão 3.11 à 3.14 e o uv, um instalador.",
+     "falado": "O outro é o pacote, que pede o Python da versão 3 ponto 11 à 3 ponto 14 e o iú vi, um instalador.",
+     "mostra": 3
+    },
+    {
+     "texto": "Ele roda no seu computador, e você usa pelo navegador.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "E também há uma imagem pronta para o Docker, que empacota sistemas inteiros.",
+     "falado": "E também há uma imagem pronta para o Dóquer, que empacota sistemas inteiros.",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Na prática: instalando com o uv",
+   "linhas": [
+    "# Numa pasta nova, instale o pacote",
+    "$ uv pip install langflow -U",
+    "# Defina a senha em LANGFLOW_SUPERUSER_PASSWORD",
+    "$ uv run langflow run",
+    "# Abra http://127.0.0.1:7860 no navegador",
+    "# Usuário: langflow"
+   ],
+   "falas": [
+    {
+     "texto": "Numa pasta nova, o primeiro comando instala ou atualiza o Langflow.",
+     "falado": "Numa pasta nova, o primeiro comando instala ou atualiza o Lengflôu.",
+     "mostra": 1
+    },
+    {
+     "texto": "Antes de ligar: as versões oficiais pedem uma senha de administrador, que vai nessa variável.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Depois, esse comando liga o Langflow.",
+     "falado": "Depois, esse comando liga o Lengflôu.",
+     "mostra": 3
+    },
+    {
+     "texto": "Aí é só abrir esse endereço no navegador.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "E entrar com o usuário langflow e a sua senha.",
+     "falado": "E entrar com o usuário lengflôu e a sua senha.",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Para quem vale a pena",
+   "itens": [
+    "Dev que quer testar uma ideia com IA sem começar do zero",
+    "Quem precisa ligar um fluxo de IA ao sistema por API",
+    "Quem usa o Claude e quer ferramentas sob medida",
+    "Só quer bater papo com uma IA? Não precisa"
+   ],
+   "falas": [
+    {
+     "texto": "Para quem programa e quer testar uma ideia com IA sem começar do zero.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Para quem cuida do backend, a parte que roda no servidor, e quer um fluxo de IA virando API.",
+     "falado": "Para quem cuida do bék-end, a parte que roda no servidor, e quer um fluxo de IA virando A P I.",
+     "mostra": 1
+    },
+    {
+     "texto": "Para quem usa o Claude ou o Cursor e quer ferramentas próprias.",
+     "falado": "Para quem usa o Cláude ou o Cârsor e quer ferramentas próprias.",
+     "mostra": 2
+    },
+    {
+     "texto": "Agora, se você só quer bater papo com uma IA, isso é ferramenta demais.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Os cuidados antes de instalar",
+   "itens": [
+    "Falha crítica revelada em 2025, corrigida na versão 1.3.0",
+    "Senha forte e nada aberto na internet sem proteção",
+    "O Langflow é grátis, o modelo de IA não",
+    "Fluxo de estranhos pode trazer código junto"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, a promessa do começo: em abril de 2025, foi revelada uma falha crítica nas versões anteriores à 1.3.0.",
+     "falado": "Agora, a promessa do começo: em abril de 2025, foi revelada uma falha crítica nas versões anteriores à 1 ponto 3 ponto 0.",
+     "mostra": 0
+    },
+    {
+     "texto": "Ela deixava alguém de fora rodar comandos no servidor sem login, e houve ataques reais.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "A correção existe. Então: mantenha atualizado, use senha forte e não deixe o Langflow aberto na internet sem proteção.",
+     "falado": "A correção existe. Então: mantenha atualizado, use senha forte e não deixe o Lengflôu aberto na internet sem proteção.",
+     "mostra": 1
+    },
+    {
+     "texto": "O Langflow é grátis, mas modelos como o GPT ou o Claude cobram pelo uso.",
+     "falado": "O Lengflôu é grátis, mas modelos como o GPT ou o Cláude cobram pelo uso.",
+     "mostra": 2
+    },
+    {
+     "texto": "E blocos podem ter código Python: só importe fluxos de quem você confia.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha técnica",
+   "falas": [
+    {
+     "texto": "Os números: cerca de 157 mil estrelas e mais de 10 mil forks, que são cópias do projeto.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Existe desde fevereiro de 2023, tem licença MIT e foi atualizado ontem: maduro e bem ativo.",
+     "falado": "Existe desde fevereiro de 2023, tem licença M I T e foi atualizado ontem: maduro e bem ativo.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Editor visual de fluxos e agentes de IA",
+    "Teste etapa por etapa no playground",
+    "Publique como API ou ferramenta MCP",
+    "Atualize sempre e proteja com senha"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Langflow é um editor visual de fluxos e agentes de IA, que você testa etapa por etapa.",
+     "falado": "Resumindo: o Lengflôu é um editor visual de fluxos e agentes de IA, que você testa etapa por etapa.",
+     "mostra": 1
+    },
+    {
+     "texto": "E publica como API para o seu sistema, ou como ferramenta MCP para o Claude.",
+     "falado": "E publica como A P I para o seu sistema, ou como ferramenta M C P para o Cláude.",
+     "mostra": 2
+    },
+    {
+     "texto": "Só não esqueça: versão atualizada, senha forte e o custo do modelo à parte.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E você: que tarefa repetida transformaria numa ferramenta para a sua IA? Conta nos comentários.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã tem o Spec Kit, do próprio GitHub, para planejar antes de a IA programar. Se ela já te entregou o que você não pediu, não perde. Até amanhã!",
+     "falado": "Amanhã tem o Spéc Kit, do próprio GitHub, para planejar antes de a IA programar. Se ela já te entregou o que você não pediu, não perde. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Caixinhas ligadas na tela viram um agente de IA com API PRONTA | Langflow",
+  "gancho": "Caixinhas na tela viram um agente de IA",
+  "itens": [
+   "Cada caixinha faz uma tarefa",
+   "Teste etapa por etapa no playground",
+   "Publique como API ou servidor MCP"
+  ],
+  "falas": [
+   {
+    "texto": "Você liga caixinhas numa tela e sai com um agente de IA pronto para usar.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Isso é o Langflow, com cerca de 157 mil estrelas no GitHub. Cada caixinha faz uma tarefa: receber a pergunta, buscar nos seus documentos, chamar o modelo.",
+    "falado": "Isso é o Lengflôu, com cerca de 157 mil estrelas no GitHub. Cada caixinha faz uma tarefa: receber a pergunta, buscar nos seus documentos, chamar o modelo.",
+    "mostra": null
+   },
+   {
+    "texto": "No playground, você testa e acompanha cada etapa até a resposta sair certa.",
+    "falado": "No plêigraund, você testa e acompanha cada etapa até a resposta sair certa.",
+    "mostra": null
+   },
+   {
+    "texto": "Depois, o fluxo vira uma API para o seu app ou uma ferramenta MCP que o Claude chama sozinho.",
+    "falado": "Depois, o fluxo vira uma A P I para o seu app ou uma ferramenta M C P que o Cláude chama sozinho.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com a falha de segurança que você precisa conhecer, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 28,
+ "rank": 28,
+ "total_fila": 395,
+ "dados": {
+  "nome": "langflow-ai/langflow",
+  "descricao": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+  "estrelas": 157446,
+  "forks": 10539,
+  "linguagem": "Python",
+  "licenca": "MIT",
+  "topicos": [
+   "agents",
+   "chatgpt",
+   "generative-ai",
+   "large-language-models",
+   "multiagent",
+   "react-flow"
+  ],
+  "homepage": "http://www.langflow.org",
+  "criado_em": "2023-02-08",
+  "ultimo_push": "2026-12-23",
+  "url": "https://github.com/langflow-ai/langflow"
+ },
+ "proximo": "github/spec-kit",
+ "gerado_em": "2026-12-24",
+ "palavras": 696
+}

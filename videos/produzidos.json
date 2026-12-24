@@ -814,5 +814,19 @@
   "views": 0,
   "curtidas": 0,
   "stats_em": "2026-12-23"
+ },
+ "langflow-ai/langflow": {
+  "episodio": 28,
+  "repo": "langflow-ai/langflow",
+  "arquivo": "videos/roteiros/028-langflow.json",
+  "status": "roteiro",
+  "data": "2026-12-24",
+  "titulo": "Monte um agente de IA e use como FERRAMENTA no Claude (MCP) | Langflow",
+  "abertura": "Sua tarefa de IA vira uma ferramenta pronta",
+  "capa": {
+   "linha1": "Desenhe um agente de IA",
+   "linha2": "E plugue ele no Claude"
+  },
+  "short_titulo": "Caixinhas ligadas na tela viram um agente de IA com API PRONTA | Langflow"
  }
 }
