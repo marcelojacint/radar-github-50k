@@ -1,6 +1,6 @@
 # 🎬 Testes e QA
 
-31 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+31 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
 
 ### [Rattle e as lições de verificação para loops de agentes](https://youtu.be/kh-JRyFcs60)
 **Sam Witteveen** · 22/12/2026 · 🇺🇸 inglês · avançado · 161 views

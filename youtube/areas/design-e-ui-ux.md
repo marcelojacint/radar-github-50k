@@ -1,6 +1,15 @@
 # 🎬 Design e UI/UX
 
-14 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+15 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [Skills do Claude para design testadas num produto real](https://youtu.be/Mi7Ljg5rdHo)
+**The Design Project** · 31 min · 🇺🇸 inglês · intermediário · 9 mil views
+
+Testa skills de design para o Claude que prometem melhorar UI e UX, dando ao agente a mesma tarefa num produto real para comparar os resultados.
+
+**Por que assistir:** Ajuda a decidir quais skills de design valem a pena com base numa comparação lado a lado, e não só na promessa.
+
+---
 
 ### [Três skills de design do Claude testadas no mesmo app](https://youtu.be/Y1xSSUPScr4)
 **THE AI WAY** · 6 min · 🇺🇸 inglês · intermediário · 920 views

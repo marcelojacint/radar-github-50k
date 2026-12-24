@@ -1,6 +1,6 @@
 # 🎬 Backend e APIs
 
-30 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+30 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
 
 ### [MCP com .NET: abrindo uma aplicação existente para agentes de IA](https://youtu.be/BjDHXmC8mWY)
 **dotnet** · 22/12/2026 · 🇺🇸 inglês · intermediário · 54 views

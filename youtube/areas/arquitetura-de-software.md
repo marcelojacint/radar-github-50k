@@ -1,6 +1,26 @@
 # 🎬 Arquitetura de software
 
-33 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+35 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Agentes persistentes com Deep Agents e LangSmith](https://youtu.be/NA2RAuZ3rZU)
+**LangChain** · 22/12/2026 · 🇺🇸 inglês · intermediário · 20 mil views
+
+Apresenta os quatro pilares de um agente persistente e monta um passo a passo, começando pelo harness Deep Agents, passando pelo runtime e pelo agent server do LangSmith até avaliações e governança.
+
+**Por que assistir:** Mostra a arquitetura de um agente de longa duração em camadas, do harness à operação em produção com evals.
+
+Repositório relacionado: [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents)
+
+---
+
+### [O que é harness engineering](https://youtu.be/v5Uqw_HnVL4)
+**ByteByteGo** · 22/12/2026 · 🇺🇸 inglês · iniciante · 69 mil views
+
+Explica o que é o harness de um agente e suas seis partes: loop do agente, gestão de contexto, ferramentas, memória, permissões e verificação. Também compara prompt, context e harness engineering.
+
+**Por que assistir:** Dá em poucos minutos um mapa das peças que decidem a qualidade de um agente de código, útil para entender e melhorar qualquer harness.
+
+---
 
 ### [Agentes de IA seguros em produção: lições da AWS](https://youtu.be/F5VK5_qCi2I)
 **AWS Events** · 57 min · 🇺🇸 inglês · avançado · 3 mil views

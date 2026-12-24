@@ -1,6 +1,17 @@
 # 🎬 Frontend
 
-14 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+15 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [App .NET MAUI rodando no navegador com WebAssembly, sem reescrever](https://youtu.be/wkpGBgaOCo8)
+**dotnet** · 23/12/2026 · 🇺🇸 inglês · intermediário · 360 views
+
+Jon Dick e Allan Ritchie levam a MAUI Gallery e o app Pool Math para o navegador via WebAssembly, mantendo C# e XAML, e comparam renderização com HTML nativo, canvas Skia e o motor Impeller do Flutter.
+
+**Por que assistir:** Mostra na prática o que funciona e o que quebra (diálogos, animações, gráficos) ao levar um app MAUI para a web; é um projeto experimental da comunidade, sem suporte oficial.
+
+Repositório relacionado: [dotnet/maui](https://github.com/dotnet/maui)
+
+---
 
 ### [App mobile tipo Uber com Claude Code, Opus 5.6 e OpenAI Skydive](https://youtu.be/Cb-MCsuPB0g)
 **Codesistency** · 22/12/2026 · 🇺🇸 inglês · intermediário · 220 views

@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**270 vídeos** no catálogo · atualizado em 23/12/2026 · 40 canais seguidos
+**280 vídeos** no catálogo · atualizado em 24/12/2026 · 43 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 33 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 93 vídeo(s)
-- [Design e UI/UX](areas/design-e-ui-ux.md) — 14 vídeo(s)
-- [Frontend](areas/frontend.md) — 14 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 35 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 96 vídeo(s)
+- [Design e UI/UX](areas/design-e-ui-ux.md) — 15 vídeo(s)
+- [Frontend](areas/frontend.md) — 15 vídeo(s)
 - [Backend e APIs](areas/backend-e-apis.md) — 30 vídeo(s)
 - [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 20 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 17 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 19 vídeo(s)
 - [Testes e QA](areas/testes-e-qa.md) — 31 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 18 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 19 vídeo(s)
 
 ## Últimos que entraram
+
+### [IA agêntica para DevOps, SRE e engenharia de plataforma](https://youtu.be/AP3ZJ1B8Bnk)
+**DevOps & AI Toolkit** · 26 min · 🇺🇸 inglês · intermediário · 9 mil views
+
+Explica como a IA agêntica muda o trabalho de DevOps, SRE e engenharia de plataforma quando os agentes passam a executar a maior parte da operação.
+
+**Por que assistir:** Ajuda times de infraestrutura a entender que papel passam a ter quando agentes assumem as tarefas operacionais.
+
+Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [Atacando MCP com prompt injection: montando o laboratório](https://youtu.be/F4znIEbAsEI)
+**Medusa** · 18 min · 🇺🇸 inglês · iniciante · 3 mil views
+
+Primeiro episódio de uma série sobre ataques a MCP: monta um laboratório do zero e quebra um agente de IA com prompt injection.
+
+**Por que assistir:** Ver o ataque acontecendo num ambiente controlado deixa claro o risco de ligar ferramentas MCP a um agente sem proteção.
+
+Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [Skills do Claude para design testadas num produto real](https://youtu.be/Mi7Ljg5rdHo)
+**The Design Project** · 31 min · 🇺🇸 inglês · intermediário · 9 mil views
+
+Testa skills de design para o Claude que prometem melhorar UI e UX, dando ao agente a mesma tarefa num produto real para comparar os resultados.
+
+**Por que assistir:** Ajuda a decidir quais skills de design valem a pena com base numa comparação lado a lado, e não só na promessa.
+
+Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
+
+### [Por que não construir seu próprio agente de código, com George Fahmy (Vercel)](https://youtu.be/bEwkvEUQj_w)
+**AI Native Dev** · 31 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+George Fahmy, da Vercel, defende que construir um agente de código próprio raramente compensa e mostra que o difícil é orquestrar vários agentes.
+
+**Por que assistir:** Ajuda a decidir entre construir e reaproveitar agentes, e aponta onde está o trabalho de verdade: a orquestração.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Fazendo agentes de código perguntarem antes de codar](https://youtu.be/fIU3hu16UXY)
+**Warp** · 8 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+Mostra como fazer o agente levantar perguntas melhores quando a issue é vaga sobre detalhes de produto, em vez de ir direto para o código.
+
+**Por que assistir:** Evita retrabalho com escolhas de UI erradas ao esclarecer os requisitos antes de o agente começar a implementar.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Orquestrando agentes de IA com o T3 Code](https://youtu.be/u4gQs9jNuE4)
+**Rafael Quintanilha – QuantBrasil** · 41 min · 🇧🇷 português · intermediário · 19 mil views
+
+Rafael Quintanilha mostra como usar o T3 Code para orquestrar agentes de IA de código.
+
+**Por que assistir:** É um material em português e longo sobre o T3 Code, para quem quer coordenar vários agentes num mesmo fluxo de trabalho.
+
+Repositório relacionado: [pingdotgg/t3code](https://github.com/pingdotgg/t3code) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Decepticon: agente de IA open source para testes de invasão](https://youtu.be/Aq7e15MI29k)
+**AI Stack Engineer** · 23/12/2026 · 🇺🇸 inglês · intermediário · 278 views
+
+Mostra como funcionam os 16 agentes especialistas do Decepticon, como instalar, quais modelos ele exige e por que o placar de 98% no benchmark diz menos do que parece.
+
+**Por que assistir:** Ajuda a avaliar um agente de pentest antes de usar, incluindo as configurações de segurança que precisam ser conferidas antes da primeira execução.
+
+Repositório relacionado: [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [App .NET MAUI rodando no navegador com WebAssembly, sem reescrever](https://youtu.be/wkpGBgaOCo8)
+**dotnet** · 23/12/2026 · 🇺🇸 inglês · intermediário · 360 views
+
+Jon Dick e Allan Ritchie levam a MAUI Gallery e o app Pool Math para o navegador via WebAssembly, mantendo C# e XAML, e comparam renderização com HTML nativo, canvas Skia e o motor Impeller do Flutter.
+
+**Por que assistir:** Mostra na prática o que funciona e o que quebra (diálogos, animações, gráficos) ao levar um app MAUI para a web; é um projeto experimental da comunidade, sem suporte oficial.
+
+Repositório relacionado: [dotnet/maui](https://github.com/dotnet/maui) · Área: [Frontend](areas/frontend.md)
+
+---
+
+### [Agentes persistentes com Deep Agents e LangSmith](https://youtu.be/NA2RAuZ3rZU)
+**LangChain** · 22/12/2026 · 🇺🇸 inglês · intermediário · 20 mil views
+
+Apresenta os quatro pilares de um agente persistente e monta um passo a passo, começando pelo harness Deep Agents, passando pelo runtime e pelo agent server do LangSmith até avaliações e governança.
+
+**Por que assistir:** Mostra a arquitetura de um agente de longa duração em camadas, do harness à operação em produção com evals.
+
+Repositório relacionado: [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) · Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [O que é harness engineering](https://youtu.be/v5Uqw_HnVL4)
+**ByteByteGo** · 22/12/2026 · 🇺🇸 inglês · iniciante · 69 mil views
+
+Explica o que é o harness de um agente e suas seis partes: loop do agente, gestão de contexto, ferramentas, memória, permissões e verificação. Também compara prompt, context e harness engineering.
+
+**Por que assistir:** Dá em poucos minutos um mapa das peças que decidem a qualidade de um agente de código, útil para entender e melhorar qualquer harness.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
 
 ### [Theo critica o próprio T3 Code](https://youtu.be/8m89zd891xo)
 **Theo - t3․gg** · 52 min · 🇺🇸 inglês · intermediário · 219 mil views
@@ -237,116 +347,6 @@ Lê os arquivos de 12 das skills mais instaladas do skills.sh, sem instalá-las,
 **Por que assistir:** Dá um método simples para avaliar o risco de uma skill antes de instalá-la no seu agente.
 
 Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [Agentes de código auto-hospedados com o Coder, passo a passo](https://youtu.be/MS1u_D9z76c)
-**Kunal Kushwaha** · 12 min · 🇺🇸 inglês · intermediário · 17 mil views
-
-Tutorial patrocinado que mostra, passo a passo, como rodar agentes de código de IA na própria infraestrutura com o Coder Agents, para controlar o que eles podem acessar.
-
-**Por que assistir:** Útil para equipes que precisam limitar o acesso dos agentes de código e rodá-los num ambiente que controlam.
-
-Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Três skills de design do Claude testadas no mesmo app](https://youtu.be/Y1xSSUPScr4)
-**THE AI WAY** · 6 min · 🇺🇸 inglês · intermediário · 920 views
-
-Aplica três skills de design do Claude a um app construído com IA e compara o que cada uma apontou e onde errou.
-
-**Por que assistir:** Comparação prática que ajuda a escolher skills de design para melhorar interfaces geradas por agentes.
-
-Área: [Design e UI/UX](areas/design-e-ui-ux.md)
-
----
-
-### [Como meus fluxos de programação com IA mudaram em um ano](https://youtu.be/Z2G0aEpTXsQ)
-**Web Dev Cody** · 20 min · 🇺🇸 inglês · intermediário · 7 mil views
-
-Web Dev Cody conta como seus fluxos de trabalho de programação com IA e agentes de código mudaram ao longo do último ano.
-
-**Por que assistir:** Relato de um desenvolvedor experiente que ajuda a comparar o próprio fluxo com agentes de código ao de quem já os usa no dia a dia.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Automação de navegador com IA usando Skyvern e Python](https://youtu.be/kRwA22lOX3c)
-**Pretty Printed** · 19 min · 🇺🇸 inglês · intermediário · 925 views
-
-Tutorial de 19 minutos que ensina a automatizar tarefas no navegador com o Skyvern, usando Python.
-
-**Por que assistir:** Mostra um projeto do radar em uso com código, bom ponto de partida para roteiros sobre automação de navegador com agentes.
-
-Repositório relacionado: [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Protocolo AG-UI: conectando agentes de IA a apps Angular e React](https://youtu.be/obeVEIdQEA0)
-**LEARNING PARTNER** · 12 min · 🇺🇸 inglês · intermediário · 681 views
-
-Explica o que é o AG-UI (Agent-User Interaction Protocol) e como ele permite que agentes de IA interajam com aplicações frontend em Angular e React além do chat tradicional.
-
-**Por que assistir:** Ajuda a entender onde o AG-UI, projeto do radar, entra na arquitetura de um frontend que conversa com agentes.
-
-Repositório relacionado: [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) · Área: [Frontend](areas/frontend.md)
-
----
-
-### [Primeiros passos com o servidor MCP do Grafana](https://youtu.be/px---GA17mo)
-**Grafana** · 10 min · 🇺🇸 inglês · iniciante · 65 views
-
-Nicole van der Hoeven mostra como dar a um agente de IA acesso aos seus logs e a outros dados do Grafana por meio do servidor MCP oficial.
-
-**Por que assistir:** Caminho curto e oficial para conectar um agente à observabilidade via MCP.
-
-Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [System design com IA 104: segurança, entrega e escala global](https://youtu.be/qn_tpuJKP7I)
-**The Architect's View - In The Age of AI** · 6 min · 🇺🇸 inglês · intermediário · 5 mil views
-
-Quarta aula da série: parte da arquitetura de base das aulas 101 a 103 e mostra como fazê-la crescer, começando pelas três coisas que quebram primeiro, como o controle de quem entra no sistema.
-
-**Por que assistir:** Aula curta para quem desenha sistemas com IA e precisa pensar em segurança, deploy e escala desde cedo.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [NVIDIA Auto Ontology: por que consultas de IA ao banco falham e como corrigir](https://youtu.be/ufqAI30B0gQ)
-**Coder** · 18 min · 🇺🇸 inglês · intermediário · 65 views
-
-Explica o NVIDIA Auto Ontology e como ele ajuda a IA a entender o esquema do banco de dados ao converter linguagem natural em SQL.
-
-**Por que assistir:** Útil para quem liga agentes a bancos de dados e quer consultas SQL mais confiáveis.
-
-Repositório relacionado: [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) · Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [Decisões de cache e segurança num motor de edição de vídeo com IA (parte 6)](https://youtu.be/0n_9davJL0o)
-**Philipp Lackner** · 20/12/2026 · 🇺🇸 inglês · intermediário · 105 views
-
-Sexto episódio da série em que Philipp Lackner constrói um app: ele decide como tratar cache, segurança e outros pontos do motor de edição de vídeo com IA.
-
-**Por que assistir:** Mostra decisões reais de arquitetura num projeto em andamento e continua o episódio de system design que já está no catálogo.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Modo de voz do Claude Code na prática](https://youtu.be/oej4mMdtmr0)
-**Matheus Battisti - Hora de Codar** · 19/12/2026 · 🇧🇷 português · iniciante · 5 mil views
-
-Mostra como ativar o novo modo de voz do Claude e do Claude Code, os atalhos e como ditar prompts e conversar com o agente, criando uma landing page só pela conversa.
-
-**Por que assistir:** Tutorial em português para quem quer testar programar falando com o agente em vez de digitar.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
 
 ---
 

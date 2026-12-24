@@ -1,6 +1,26 @@
 # 🎬 Segurança e cibersegurança
 
-17 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+19 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Atacando MCP com prompt injection: montando o laboratório](https://youtu.be/F4znIEbAsEI)
+**Medusa** · 18 min · 🇺🇸 inglês · iniciante · 3 mil views
+
+Primeiro episódio de uma série sobre ataques a MCP: monta um laboratório do zero e quebra um agente de IA com prompt injection.
+
+**Por que assistir:** Ver o ataque acontecendo num ambiente controlado deixa claro o risco de ligar ferramentas MCP a um agente sem proteção.
+
+---
+
+### [Decepticon: agente de IA open source para testes de invasão](https://youtu.be/Aq7e15MI29k)
+**AI Stack Engineer** · 23/12/2026 · 🇺🇸 inglês · intermediário · 278 views
+
+Mostra como funcionam os 16 agentes especialistas do Decepticon, como instalar, quais modelos ele exige e por que o placar de 98% no benchmark diz menos do que parece.
+
+**Por que assistir:** Ajuda a avaliar um agente de pentest antes de usar, incluindo as configurações de segurança que precisam ser conferidas antes da primeira execução.
+
+Repositório relacionado: [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+---
 
 ### [O que 12 skills populares do Claude conseguem acessar](https://youtu.be/_eqeVk5uFqo)
 **THE AI WAY** · 19/12/2026 · 🇺🇸 inglês · iniciante · 538 views

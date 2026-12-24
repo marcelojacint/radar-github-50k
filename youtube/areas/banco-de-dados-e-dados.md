@@ -1,6 +1,6 @@
 # 🎬 Banco de dados e dados
 
-20 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+20 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
 
 ### [ETL em streaming com Kafka e Flink para alimentar agentes de IA](https://youtu.be/uvnB5U1Iego)
 **IBM Technology** · 22/12/2026 · 🇺🇸 inglês · iniciante · 4 mil views

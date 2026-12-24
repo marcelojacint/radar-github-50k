@@ -1164,6 +1164,27 @@
   "url": "https://youtu.be/A7gTve1Cgr0",
   "views": 2137
  },
+ "AP3ZJ1B8Bnk": {
+  "area": "DevOps e infraestrutura",
+  "canal": "DevOps & AI Toolkit",
+  "canal_id": "UCfz8x0lVzJpb_dgWm9kPVrw",
+  "duracao_s": 1577,
+  "entrada": "2026-12-24",
+  "fontes": [
+   "busca \"agentes de ia programação\""
+  ],
+  "id": "AP3ZJ1B8Bnk",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda times de infraestrutura a entender que papel passam a ter quando agentes assumem as tarefas operacionais.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Explica como a IA agêntica muda o trabalho de DevOps, SRE e engenharia de plataforma quando os agentes passam a executar a maior parte da operação.",
+  "titulo": "Agentic AI for DevOps, SRE, and Platform Engineers Explained",
+  "titulo_pt": "IA agêntica para DevOps, SRE e engenharia de plataforma",
+  "url": "https://youtu.be/AP3ZJ1B8Bnk",
+  "views": 9180
+ },
  "AZbMCi57VBM": {
   "area": "Frontend",
   "canal": "Eric Tech",
@@ -1226,6 +1247,27 @@
   "titulo_pt": "Menos harness, agente melhor: Philipp Schmid compara quatro abordagens",
   "url": "https://youtu.be/AnUH-wLTizU",
   "views": 1786
+ },
+ "Aq7e15MI29k": {
+  "area": "Segurança e cibersegurança",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-24",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "Aq7e15MI29k",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a avaliar um agente de pentest antes de usar, incluindo as configurações de segurança que precisam ser conferidas antes da primeira execução.",
+  "publicado": "2026-12-23",
+  "repo": "BitterSecurity/Decepticon",
+  "resumo": "Mostra como funcionam os 16 agentes especialistas do Decepticon, como instalar, quais modelos ele exige e por que o placar de 98% no benchmark diz menos do que parece.",
+  "titulo": "Decepticon: FREE & Open Source AI Hacking Agent That Finds Its Own Way In",
+  "titulo_pt": "Decepticon: agente de IA open source para testes de invasão",
+  "url": "https://youtu.be/Aq7e15MI29k",
+  "views": 278
  },
  "ArSfU9uzWhs": {
   "area": "Backend e APIs",
@@ -1650,6 +1692,27 @@
   "titulo_pt": "As skills de Matt Pocock comparadas a GSD, BMAD e Spec Kit",
   "url": "https://youtu.be/Epzs7kyUYW8",
   "views": 300
+ },
+ "F4znIEbAsEI": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Medusa",
+  "canal_id": "UCMEvin7oQN632q1Y5ObUFHw",
+  "duracao_s": 1096,
+  "entrada": "2026-12-24",
+  "fontes": [
+   "busca \"llm security prompt injection\""
+  ],
+  "id": "F4znIEbAsEI",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ver o ataque acontecendo num ambiente controlado deixa claro o risco de ligar ferramentas MCP a um agente sem proteção.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Primeiro episódio de uma série sobre ataques a MCP: monta um laboratório do zero e quebra um agente de IA com prompt injection.",
+  "titulo": "Hacking MCP: Prompt Injection (Lab Setup + Beginner Guide)",
+  "titulo_pt": "Atacando MCP com prompt injection: montando o laboratório",
+  "url": "https://youtu.be/F4znIEbAsEI",
+  "views": 2865
  },
  "F5VK5_qCi2I": {
   "area": "Arquitetura de software",
@@ -2352,6 +2415,27 @@
   "url": "https://youtu.be/MS1u_D9z76c",
   "views": 17191
  },
+ "Mi7Ljg5rdHo": {
+  "area": "Design e UI/UX",
+  "canal": "The Design Project",
+  "canal_id": "UC3OkbW0nUSFjKCpjO2_Mj5w",
+  "duracao_s": 1852,
+  "entrada": "2026-12-24",
+  "fontes": [
+   "busca \"impeccable design skill\" (repo pbakaus/impeccable)"
+  ],
+  "id": "Mi7Ljg5rdHo",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a decidir quais skills de design valem a pena com base numa comparação lado a lado, e não só na promessa.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Testa skills de design para o Claude que prometem melhorar UI e UX, dando ao agente a mesma tarefa num produto real para comparar os resultados.",
+  "titulo": "The Best Claude Skills for Designers (Tested on a Real Product)",
+  "titulo_pt": "Skills do Claude para design testadas num produto real",
+  "url": "https://youtu.be/Mi7Ljg5rdHo",
+  "views": 9284
+ },
  "MsIAIIO_5GU": {
   "area": "Engenharia e produtividade",
   "canal": "Rafael Quintanilha – QuantBrasil",
@@ -2372,6 +2456,28 @@
   "titulo_pt": "Novo app do Google Antigravity é melhor que a CLI, mas ainda tem problemas",
   "url": "https://youtu.be/MsIAIIO_5GU",
   "views": 27145
+ },
+ "NA2RAuZ3rZU": {
+  "area": "Arquitetura de software",
+  "canal": "LangChain",
+  "canal_id": "UCC-lyoTfSrcJzA1ab3APAgw",
+  "duracao_s": null,
+  "entrada": "2026-12-24",
+  "fontes": [
+   "canal @LangChain",
+   "busca \"Agent Zero framework\" (repo agent0ai/agent-zero)"
+  ],
+  "id": "NA2RAuZ3rZU",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra a arquitetura de um agente de longa duração em camadas, do harness à operação em produção com evals.",
+  "publicado": "2026-12-22",
+  "repo": "langchain-ai/deepagents",
+  "resumo": "Apresenta os quatro pilares de um agente persistente e monta um passo a passo, começando pelo harness Deep Agents, passando pelo runtime e pelo agent server do LangSmith até avaliações e governança.",
+  "titulo": "How to Build Persistent Agents with LangSmith",
+  "titulo_pt": "Agentes persistentes com Deep Agents e LangSmith",
+  "url": "https://youtu.be/NA2RAuZ3rZU",
+  "views": 19539
  },
  "NXzfIRNUa3I": {
   "area": "Frontend",
@@ -3689,6 +3795,27 @@
   "url": "https://youtu.be/bALWYJ15OVM",
   "views": 7818
  },
+ "bEwkvEUQj_w": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Native Dev",
+  "canal_id": "UCg3pI4p6OKSFrDVZcwRIx8A",
+  "duracao_s": 1885,
+  "entrada": "2026-12-24",
+  "fontes": [
+   "busca \"awesome mcp servers\" (repo punkpeye/awesome-mcp-servers)"
+  ],
+  "id": "bEwkvEUQj_w",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a decidir entre construir e reaproveitar agentes, e aponta onde está o trabalho de verdade: a orquestração.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "George Fahmy, da Vercel, defende que construir um agente de código próprio raramente compensa e mostra que o difícil é orquestrar vários agentes.",
+  "titulo": "Why You Shouldn't Build Your Own Coding Agent | George Fahmy, Vercel",
+  "titulo_pt": "Por que não construir seu próprio agente de código, com George Fahmy (Vercel)",
+  "url": "https://youtu.be/bEwkvEUQj_w",
+  "views": 2559
+ },
  "bQp756z71R0": {
   "area": "Engenharia e produtividade",
   "canal": "AI Engineer",
@@ -3942,6 +4069,27 @@
   "titulo_pt": "Arquitetura não é código, são decisões",
   "url": "https://youtu.be/f62b-iE-GFs",
   "views": 3582
+ },
+ "fIU3hu16UXY": {
+  "area": "Engenharia e produtividade",
+  "canal": "Warp",
+  "canal_id": "UCKONdcQCTP3aozARj1ntKhw",
+  "duracao_s": 507,
+  "entrada": "2026-12-24",
+  "fontes": [
+   "busca \"spec driven development ai\""
+  ],
+  "id": "fIU3hu16UXY",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Evita retrabalho com escolhas de UI erradas ao esclarecer os requisitos antes de o agente começar a implementar.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Mostra como fazer o agente levantar perguntas melhores quando a issue é vaga sobre detalhes de produto, em vez de ir direto para o código.",
+  "titulo": "How to make coding agents ask you better questions",
+  "titulo_pt": "Fazendo agentes de código perguntarem antes de codar",
+  "url": "https://youtu.be/fIU3hu16UXY",
+  "views": 2900
  },
  "ft1asCiFVGM": {
   "area": "Testes e QA",
@@ -5221,6 +5369,27 @@
   "url": "https://youtu.be/tfqlgoYVNS0",
   "views": 5115
  },
+ "u4gQs9jNuE4": {
+  "area": "Engenharia e produtividade",
+  "canal": "Rafael Quintanilha – QuantBrasil",
+  "canal_id": "UCc-Nvq1SYmXVTO5_UwQbg6w",
+  "duracao_s": 2438,
+  "entrada": "2026-12-24",
+  "fontes": [
+   "busca \"agentes de ia programação\""
+  ],
+  "id": "u4gQs9jNuE4",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "É um material em português e longo sobre o T3 Code, para quem quer coordenar vários agentes num mesmo fluxo de trabalho.",
+  "publicado": null,
+  "repo": "pingdotgg/t3code",
+  "resumo": "Rafael Quintanilha mostra como usar o T3 Code para orquestrar agentes de IA de código.",
+  "titulo": "How to Use T3 Code to Orchestrate AI Agents",
+  "titulo_pt": "Orquestrando agentes de IA com o T3 Code",
+  "url": "https://youtu.be/u4gQs9jNuE4",
+  "views": 19067
+ },
  "u9r8tN5r5WQ": {
   "area": "Arquitetura de software",
   "canal": "Philipp Lackner",
@@ -5396,6 +5565,27 @@
   "url": "https://youtu.be/v3yiCJl77U8",
   "views": 14673
  },
+ "v5Uqw_HnVL4": {
+  "area": "Arquitetura de software",
+  "canal": "ByteByteGo",
+  "canal_id": "UCZgt6AzoyjslHTC9dz0UoTw",
+  "duracao_s": null,
+  "entrada": "2026-12-24",
+  "fontes": [
+   "canal @ByteByteGo"
+  ],
+  "id": "v5Uqw_HnVL4",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Dá em poucos minutos um mapa das peças que decidem a qualidade de um agente de código, útil para entender e melhorar qualquer harness.",
+  "publicado": "2026-12-22",
+  "repo": "",
+  "resumo": "Explica o que é o harness de um agente e suas seis partes: loop do agente, gestão de contexto, ferramentas, memória, permissões e verificação. Também compara prompt, context e harness engineering.",
+  "titulo": "What Is Harness Engineering?",
+  "titulo_pt": "O que é harness engineering",
+  "url": "https://youtu.be/v5Uqw_HnVL4",
+  "views": 69038
+ },
  "vEoWZKTOzJs": {
   "area": "Engenharia e produtividade",
   "canal": "InsiderForce",
@@ -5479,6 +5669,27 @@
   "titulo_pt": "agent-skills, de Addy Osmani: skills para o Claude Code parar de dizer \"pronto\" sem testar",
   "url": "https://youtu.be/wPH87B6AkeA",
   "views": 1288
+ },
+ "wkpGBgaOCo8": {
+  "area": "Frontend",
+  "canal": "dotnet",
+  "canal_id": "UCvtT19MZW8dq5Wwfu6B0oxw",
+  "duracao_s": null,
+  "entrada": "2026-12-24",
+  "fontes": [
+   "canal @dotnet"
+  ],
+  "id": "wkpGBgaOCo8",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra na prática o que funciona e o que quebra (diálogos, animações, gráficos) ao levar um app MAUI para a web; é um projeto experimental da comunidade, sem suporte oficial.",
+  "publicado": "2026-12-23",
+  "repo": "dotnet/maui",
+  "resumo": "Jon Dick e Allan Ritchie levam a MAUI Gallery e o app Pool Math para o navegador via WebAssembly, mantendo C# e XAML, e comparam renderização com HTML nativo, canvas Skia e o motor Impeller do Flutter.",
+  "titulo": "Can You Run a .NET MAUI App in a Browser Without Rewriting It?",
+  "titulo_pt": "App .NET MAUI rodando no navegador com WebAssembly, sem reescrever",
+  "url": "https://youtu.be/wkpGBgaOCo8",
+  "views": 360
  },
  "xTE8sTVBGi0": {
   "area": "Arquitetura de software",

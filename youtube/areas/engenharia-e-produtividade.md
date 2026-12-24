@@ -1,6 +1,35 @@
 # 🎬 Engenharia e produtividade
 
-93 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+96 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Por que não construir seu próprio agente de código, com George Fahmy (Vercel)](https://youtu.be/bEwkvEUQj_w)
+**AI Native Dev** · 31 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+George Fahmy, da Vercel, defende que construir um agente de código próprio raramente compensa e mostra que o difícil é orquestrar vários agentes.
+
+**Por que assistir:** Ajuda a decidir entre construir e reaproveitar agentes, e aponta onde está o trabalho de verdade: a orquestração.
+
+---
+
+### [Fazendo agentes de código perguntarem antes de codar](https://youtu.be/fIU3hu16UXY)
+**Warp** · 8 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+Mostra como fazer o agente levantar perguntas melhores quando a issue é vaga sobre detalhes de produto, em vez de ir direto para o código.
+
+**Por que assistir:** Evita retrabalho com escolhas de UI erradas ao esclarecer os requisitos antes de o agente começar a implementar.
+
+---
+
+### [Orquestrando agentes de IA com o T3 Code](https://youtu.be/u4gQs9jNuE4)
+**Rafael Quintanilha – QuantBrasil** · 41 min · 🇧🇷 português · intermediário · 19 mil views
+
+Rafael Quintanilha mostra como usar o T3 Code para orquestrar agentes de IA de código.
+
+**Por que assistir:** É um material em português e longo sobre o T3 Code, para quem quer coordenar vários agentes num mesmo fluxo de trabalho.
+
+Repositório relacionado: [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+
+---
 
 ### [Theo critica o próprio T3 Code](https://youtu.be/8m89zd891xo)
 **Theo - t3․gg** · 52 min · 🇺🇸 inglês · intermediário · 219 mil views

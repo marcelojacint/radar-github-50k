@@ -1,6 +1,15 @@
 # 🎬 DevOps e infraestrutura
 
-18 vídeo(s) · atualizado em 23/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+19 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [IA agêntica para DevOps, SRE e engenharia de plataforma](https://youtu.be/AP3ZJ1B8Bnk)
+**DevOps & AI Toolkit** · 26 min · 🇺🇸 inglês · intermediário · 9 mil views
+
+Explica como a IA agêntica muda o trabalho de DevOps, SRE e engenharia de plataforma quando os agentes passam a executar a maior parte da operação.
+
+**Por que assistir:** Ajuda times de infraestrutura a entender que papel passam a ter quando agentes assumem as tarefas operacionais.
+
+---
 
 ### [Magnitude x llama.cpp: modelos maiores que a RAM rodando a partir do SSD](https://youtu.be/yZVJL5sxkXk)
 **Better Stack** · 21/12/2026 · 🇺🇸 inglês · intermediário · 4 mil views
