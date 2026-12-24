@@ -7627,6 +7627,18 @@
   ],
   "versao": 2
  },
+ "1449695486": {
+  "categoria": "Gestão de agentes e produtividade",
+  "categoria_geral": "Mobile e Desktop",
+  "foco": false,
+  "gerado_em": "2026-12-24",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Gerenciador de arquivos rápido para Windows e macOS, escrito em Rust, com abas, painel duplo, arquivos compactados abertos como pastas e pré-visualização no estilo Quick Look, como alternativa ao Explorador de Arquivos e ao Finder.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "1450525814": {
   "categoria": "Outros",
   "categoria_geral": "Mobile e Desktop",
@@ -7856,6 +7868,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Projeto e implementação de um sistema de vendas relâmpago (flash sale) para estudo.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "1489890511": {
+  "categoria": "Outros",
+  "categoria_geral": "Sistemas operacionais e infraestrutura",
+  "foco": false,
+  "gerado_em": "2026-12-24",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Projeto que promete rodar o iOS sem modificações (além de iPadOS, macOS, watchOS e tvOS) de forma nativa dentro de um app comum no Android, sem root e sem emulação.",
   "segmentos": [],
   "traduzido": true
  },

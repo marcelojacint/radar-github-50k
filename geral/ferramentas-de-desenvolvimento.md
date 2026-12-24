@@ -1,50 +1,50 @@
 # Ferramentas de desenvolvimento — repositórios com 20 mil+ estrelas
 
-Atualizado em 23/12/2026 · 210 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 24/12/2026 · 210 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 217,7 mil | Python | Baixador de áudio e vídeo por linha de comando, cheio de recursos. |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | 194,7 mil | TypeScript | Visual Studio Code. |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 217,9 mil | Python | Baixador de áudio e vídeo por linha de comando, cheio de recursos. |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | 194,6 mil | TypeScript | Visual Studio Code. |
 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,5 mil | Shell | Framework comunitário para configurar o zsh, com mais de 300 plugins, 140 temas e atualização automática. |
 | [github/gitignore](https://github.com/github/gitignore) | 176,7 mil |  | Coleção de modelos de .gitignore. |
 | [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145,3 mil |  | Coletânea de system prompts, ferramentas internas e modelos de vários produtos de IA (Claude Code, Cursor, Devin, v0, Lovable etc.). |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 123,1 mil | Python | Dá ao agente de IA acesso para ler e buscar no Twitter, Reddit, YouTube, GitHub e outros, por uma única CLI e sem custo de API. |
-| [microsoft/playwright](https://github.com/microsoft/playwright) | 103,2 mil | TypeScript | Playwright: framework de testes e automação web para Chromium, Firefox e WebKit com uma única API. |
-| [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | 100,9 mil | TypeScript | Alternativa open source ao CapCut (editor de vídeo). |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 123,3 mil | Python | Dá ao agente de IA acesso para ler e buscar no Twitter, Reddit, YouTube, GitHub e outros, por uma única CLI e sem custo de API. |
+| [microsoft/playwright](https://github.com/microsoft/playwright) | 103,3 mil | TypeScript | Playwright: framework de testes e automação web para Chromium, Firefox e WebKit com uma única API. |
+| [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | 101 mil | TypeScript | Alternativa open source ao CapCut (editor de vídeo). |
 | [nvbn/thefuck](https://github.com/nvbn/thefuck) | 98,3 mil | Python | App que corrige o último comando digitado errado no terminal. ⚠️ |
-| [oven-sh/bun](https://github.com/oven-sh/bun) | 97,6 mil | Rust | Bun: runtime de JavaScript, bundler, executor de testes e gerenciador de pacotes, tudo em um. |
 | [zed-industries/zed](https://github.com/zed-industries/zed) | 97,5 mil | Rust | Zed: editor de código colaborativo e de alto desempenho. |
-| [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | 96,5 mil | Shell | Gerenciador de versões do Node.js. |
+| [oven-sh/bun](https://github.com/oven-sh/bun) | 97,5 mil | Rust | Bun: runtime de JavaScript, bundler, executor de testes e gerenciador de pacotes, tudo em um. |
+| [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | 96,6 mil | Shell | Gerenciador de versões do Node.js. |
 | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | 96 mil | TypeScript | API JavaScript para controlar Chrome e Firefox (automação de navegador). |
-| [storytold/photocraft](https://github.com/storytold/photocraft) | 85,6 mil | Rust | Editor de fotos open source escrito do zero em Rust. |
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85,1 mil | Go | Buscador fuzzy para a linha de comando. |
-| [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) | 84,6 mil | Go | Interface de terminal simples para comandos do Git. |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 81,7 mil | Python | Promete uso gratuito de Claude Code, Codex e outras ferramentas de IA pelo terminal, IDE, celular ou navegador. |
+| [storytold/photocraft](https://github.com/storytold/photocraft) | 85,8 mil | Rust | Editor de fotos open source escrito do zero em Rust. |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85 mil | Go | Buscador fuzzy para a linha de comando. |
+| [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) | 84,7 mil | Go | Interface de terminal simples para comandos do Git. |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 81,8 mil | Python | Promete uso gratuito de Claude Code, Codex e outras ferramentas de IA pelo terminal, IDE, celular ou navegador. |
 | [coder/code-server](https://github.com/coder/code-server) | 80,1 mil | TypeScript | VS Code rodando no navegador. |
 | [Eugeny/tabby](https://github.com/Eugeny/tabby) | 76 mil | TypeScript | Tabby: terminal moderno. |
-| [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | 71,3 mil | Rust | ripgrep: busca recursiva por regex em diretórios, respeitando o .gitignore. |
-| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | 70,2 mil | C | FFmpeg: ferramentas e bibliotecas para gravar, converter e transmitir áudio e vídeo. |
+| [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | 71,2 mil | Rust | ripgrep: busca recursiva por regex em diretórios, respeitando o .gitignore. |
+| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | 70,3 mil | C | FFmpeg: ferramentas e bibliotecas para gravar, converter e transmitir áudio e vídeo. |
 | [webpack/webpack](https://github.com/webpack/webpack) | 66 mil | JavaScript | Webpack: empacotador de JavaScript e outros recursos, com code splitting e loaders. |
-| [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | 65,5 mil | CSS | Coleção de fontes com milhares de ícones adicionados (Nerd Fonts). |
+| [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | 65,6 mil | CSS | Coleção de fontes com milhares de ícones adicionados (Nerd Fonts). |
 | [git/git](https://github.com/git/git) | 64,9 mil | C | Espelho do código-fonte do Git. |
-| [sharkdp/bat](https://github.com/sharkdp/bat) | 62 mil | Rust | bat: versão melhorada do comando cat, com destaque de sintaxe. |
+| [sharkdp/bat](https://github.com/sharkdp/bat) | 61,9 mil | Rust | bat: versão melhorada do comando cat, com destaque de sintaxe. |
 | [starship/starship](https://github.com/starship/starship) | 61,4 mil | Rust | Prompt de terminal minimalista, muito rápido e personalizável para qualquer shell. |
-| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 59,7 mil | Shell | Ensina seu agente a usar o Obsidian e formatos abertos (Markdown, Bases, JSON Canvas). |
-| [Textualize/rich](https://github.com/Textualize/rich) | 58,1 mil | Python | Rich: biblioteca Python para texto formatado e bonito no terminal. |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 59,8 mil | Shell | Ensina seu agente a usar o Obsidian e formatos abertos (Markdown, Bases, JSON Canvas). |
+| [Textualize/rich](https://github.com/Textualize/rich) | 58,2 mil | Python | Rich: biblioteca Python para texto formatado e bonito no terminal. |
 | [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) | 55,5 mil | Shell | Tema para o Zsh. |
-| [astral-sh/ruff](https://github.com/astral-sh/ruff) | 52,2 mil | Rust | Ruff: linter e formatador de Python extremamente rápido, escrito em Rust. |
+| [astral-sh/ruff](https://github.com/astral-sh/ruff) | 52,1 mil | Rust | Ruff: linter e formatador de Python extremamente rápido, escrito em Rust. |
 | [cypress-io/cypress](https://github.com/cypress-io/cypress) | 51,1 mil | TypeScript | Cypress: framework de testes de ponta a ponta e de componentes para tudo o que roda no navegador. |
 | [slidevjs/slidev](https://github.com/slidevjs/slidev) | 49,9 mil | TypeScript | Ferramenta para criar apresentações de slides para desenvolvedores escrevendo em Markdown. |
 | [usebruno/bruno](https://github.com/usebruno/bruno) | 49 mil | JavaScript | IDE open source para explorar e testar APIs, alternativa leve ao Postman e ao Insomnia. |
 | [nvm-windows/nvm](https://github.com/nvm-windows/nvm) | 48,4 mil | Inno Setup | Gerenciador de versões do Node.js para Windows. |
-| [cli/cli](https://github.com/cli/cli) | 47,7 mil | Go | Ferramenta oficial de linha de comando do GitHub. |
+| [cli/cli](https://github.com/cli/cli) | 47,8 mil | Go | Ferramenta oficial de linha de comando do GitHub. |
 | [minimaxir/big-list-of-naughty-strings](https://github.com/minimaxir/big-list-of-naughty-strings) | 47,7 mil | Python | Lista de textos com alta chance de causar problemas quando usados como entrada de usuário, útil para testes. ⚠️ |
 | [helix-editor/helix](https://github.com/helix-editor/helix) | 47,4 mil | Rust | Editor de texto modal pós-moderno escrito em Rust. |
 | [jgm/pandoc](https://github.com/jgm/pandoc) | 47,4 mil | Haskell | Conversor universal entre formatos de marcação, como Markdown, HTML, LaTeX e DOCX. |
 | [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) | 46,2 mil | Go | Framework em Go para criar interfaces de terminal (TUI). |
 | [google/zx](https://github.com/google/zx) | 45,9 mil | JavaScript | Ferramenta do Google para escrever scripts de shell melhores em JavaScript. |
-| [sharkdp/fd](https://github.com/sharkdp/fd) | 45,5 mil | Rust | Alternativa simples, rápida e amigável ao comando find. |
+| [sharkdp/fd](https://github.com/sharkdp/fd) | 45,6 mil | Rust | Alternativa simples, rápida e amigável ao comando find. |
 | [jestjs/jest](https://github.com/jestjs/jest) | 45,5 mil | TypeScript | Framework de testes para JavaScript. |
 | [pyenv/pyenv](https://github.com/pyenv/pyenv) | 45,2 mil | Shell | Gerenciador simples de versões do Python. |
 | [spf13/cobra](https://github.com/spf13/cobra) | 45 mil | Go | Biblioteca em Go para criar aplicativos de linha de comando. |
@@ -52,34 +52,34 @@ Atualizado em 23/12/2026 · 210 repositórios · [voltar ao catálogo](../CATALO
 | [sxyazi/yazi](https://github.com/sxyazi/yazi) | 44,3 mil | Rust | Gerenciador de arquivos de terminal muito rápido, escrito em Rust. |
 | [babel/babel](https://github.com/babel/babel) | 44,1 mil | TypeScript | Compilador para escrever JavaScript de nova geração. |
 | [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel) | 44 mil | Rust | Ferramenta de build para web sem configuração. |
-| [curl/curl](https://github.com/curl/curl) | 43,9 mil | C | Ferramenta e biblioteca de linha de comando para transferir dados por URL em vários protocolos. |
 | [aria2/aria2](https://github.com/aria2/aria2) | 43,9 mil | C++ | Utilitário leve de download por linha de comando, com vários protocolos e fontes. |
-| [psf/black](https://github.com/psf/black) | 42,3 mil | Python | Formatador de código Python intransigente. |
+| [curl/curl](https://github.com/curl/curl) | 43,9 mil | C | Ferramenta e biblioteca de linha de comando para transferir dados por URL em vários protocolos. |
+| [psf/black](https://github.com/psf/black) | 42,4 mil | Python | Formatador de código Python intransigente. |
 | [chubin/cheat.sh](https://github.com/chubin/cheat.sh) | 41,9 mil | Python | Guia rápido de comandos acessível pelo terminal. |
 | [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) | 41,6 mil | Vue | Coleção de ferramentas online úteis para desenvolvedores. |
 | [vim/vim](https://github.com/vim/vim) | 41,5 mil | Vim Script | Repositório oficial do editor Vim. |
 | [yarnpkg/yarn](https://github.com/yarnpkg/yarn) | 41,4 mil | JavaScript | Gerenciador de pacotes JavaScript Yarn na linha 1.x, congelada. |
 | [nushell/nushell](https://github.com/nushell/nushell) | 41,4 mil | Rust | Um novo tipo de shell que trabalha com dados estruturados. |
-| [schollz/croc](https://github.com/schollz/croc) | 41,2 mil | Go | Envia arquivos de um computador para outro de forma fácil e segura. |
+| [schollz/croc](https://github.com/schollz/croc) | 41,3 mil | Go | Envia arquivos de um computador para outro de forma fácil e segura. |
 | [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) | 41,2 mil | Rust | Comando cd mais inteligente, que aprende os diretórios mais usados. |
-| [koalaman/shellcheck](https://github.com/koalaman/shellcheck) | 40,5 mil | Haskell | Ferramenta de análise estática para scripts de shell. |
-| [wg/wrk](https://github.com/wg/wrk) | 40,4 mil | C | Ferramenta moderna de benchmark de HTTP. ⚠️ |
+| [koalaman/shellcheck](https://github.com/koalaman/shellcheck) | 40,6 mil | Haskell | Ferramenta de análise estática para scripts de shell. |
 | [vadimdemedes/ink](https://github.com/vadimdemedes/ink) | 40,4 mil | TypeScript | React para criar aplicativos interativos de linha de comando. |
-| [evanw/esbuild](https://github.com/evanw/esbuild) | 40,3 mil | Go | Empacotador para web extremamente rápido. |
+| [wg/wrk](https://github.com/wg/wrk) | 40,4 mil | C | Ferramenta moderna de benchmark de HTTP. ⚠️ |
+| [evanw/esbuild](https://github.com/evanw/esbuild) | 40,4 mil | Go | Empacotador para web extremamente rápido. |
 | [Kong/insomnia](https://github.com/Kong/insomnia) | 40,2 mil | TypeScript | Cliente de APIs open source para GraphQL, REST, WebSockets, SSE e gRPC. |
 | [google/googletest](https://github.com/google/googletest) | 39,9 mil | C++ | Framework de testes e mocks para C++ do Google. |
-| [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) | 39,7 mil | Ruby | Navegador de documentação de APIs. |
+| [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) | 39,8 mil | Ruby | Navegador de documentação de APIs. |
 | [lapce/lapce](https://github.com/lapce/lapce) | 39,3 mil | Rust | Editor de código rápido e poderoso escrito em Rust. |
 | [httpie/cli](https://github.com/httpie/cli) | 38,8 mil | Python | Cliente HTTP de linha de comando moderno e amigável para APIs. |
-| [Textualize/textual](https://github.com/Textualize/textual) | 37,9 mil | Python | Framework Python para criar interfaces sofisticadas que rodam no terminal e no navegador. |
+| [Textualize/textual](https://github.com/Textualize/textual) | 38 mil | Python | Framework Python para criar interfaces sofisticadas que rodam no terminal e no navegador. |
 | [alibaba/arthas](https://github.com/alibaba/arthas) | 37,7 mil | Java | Ferramenta de diagnóstico de aplicações Java da Alibaba. |
-| [pnpm/pnpm](https://github.com/pnpm/pnpm) | 37,3 mil | Rust | Gerenciador de pacotes rápido e econômico em espaço em disco. |
-| [jdx/mise](https://github.com/jdx/mise) | 37,3 mil | Rust | Gerencia ferramentas de desenvolvimento, variáveis de ambiente e tarefas. |
+| [jdx/mise](https://github.com/jdx/mise) | 37,4 mil | Rust | Gerencia ferramentas de desenvolvimento, variáveis de ambiente e tarefas. |
+| [pnpm/pnpm](https://github.com/pnpm/pnpm) | 37,4 mil | Rust | Gerenciador de pacotes rápido e econômico em espaço em disco. |
 | [casey/just](https://github.com/casey/just) | 37,2 mil | Rust | Executor de comandos de projeto simples. |
 | [zellij-org/zellij](https://github.com/zellij-org/zellij) | 36,8 mil | Rust | Espaço de trabalho no terminal com multiplexador incluso. |
-| [jqlang/jq](https://github.com/jqlang/jq) | 36,7 mil | C | Processador de JSON de linha de comando. |
+| [jqlang/jq](https://github.com/jqlang/jq) | 36,5 mil | C | Processador de JSON de linha de comando. |
 | [zsh-users/zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) | 36,3 mil | Shell | Sugestões automáticas no estilo do fish para o zsh. |
-| [kovidgoyal/kitty](https://github.com/kovidgoyal/kitty) | 36,2 mil | Python | Terminal multiplataforma, rápido e acelerado por GPU. |
+| [kovidgoyal/kitty](https://github.com/kovidgoyal/kitty) | 36,2 mil | Go | Terminal multiplataforma, rápido e acelerado por GPU. |
 | [carbon-app/carbon](https://github.com/carbon-app/carbon) | 36,2 mil | JavaScript | Cria e compartilha imagens bonitas do seu código-fonte. |
 | [lerna/lerna](https://github.com/lerna/lerna) | 36 mil | TypeScript | Sistema de build para gerenciar e publicar vários pacotes JavaScript no mesmo repositório. |
 | [junegunn/vim-plug](https://github.com/junegunn/vim-plug) | 35,8 mil | Vim Script | Gerenciador minimalista de plugins para o Vim. |
@@ -89,7 +89,7 @@ Atualizado em 23/12/2026 · 210 repositórios · [voltar ao catálogo](../CATALO
 | [VSCodium/vscodium](https://github.com/VSCodium/vscodium) | 34,6 mil | Shell | Versões binárias do VS Code sem a marca, a telemetria e a licença da Microsoft. |
 | [python-poetry/poetry](https://github.com/python-poetry/poetry) | 34,4 mil | Python | Empacotamento e gestão de dependências em Python. |
 | [swc-project/swc](https://github.com/swc-project/swc) | 34,2 mil | Rust | Plataforma para a web baseada em Rust, com compilador e empacotador de JavaScript. |
-| [dandavison/delta](https://github.com/dandavison/delta) | 33,1 mil | Rust | Interface com destaque de sintaxe para git, diff, blame e grep. |
+| [dandavison/delta](https://github.com/dandavison/delta) | 33,2 mil | Rust | Interface com destaque de sintaxe para git, diff, blame e grep. |
 | [jj-vcs/jj](https://github.com/jj-vcs/jj) | 33 mil | Rust | Sistema de controle de versão compatível com Git, simples e poderoso. |
 | [kingToolbox/WindTerm](https://github.com/kingToolbox/WindTerm) | 32,9 mil | C | Terminal profissional multiplataforma para SSH, SFTP, shell e serial. |
 | [googleworkspace/cli](https://github.com/googleworkspace/cli) | 32,9 mil | Rust | CLI comunitária para as APIs do Google Workspace. |
@@ -97,7 +97,7 @@ Atualizado em 23/12/2026 · 210 repositórios · [voltar ao catálogo](../CATALO
 | [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32,7 mil | TypeScript | Extensão de navegador que simplifica a interface do GitHub e adiciona recursos. |
 | [grafana/k6](https://github.com/grafana/k6) | 32,6 mil | Go | Ferramenta moderna de testes de carga com Go e JavaScript. |
 | [DevToys-app/DevToys](https://github.com/DevToys-app/DevToys) | 32,4 mil | C# | Canivete suíço de utilitários para desenvolvedores. |
-| [tobi/qmd](https://github.com/tobi/qmd) | 32,2 mil | TypeScript | Mini mecanismo de busca em linha de comando para documentos, bases de conhecimento e notas, rodando totalmente local. |
+| [tobi/qmd](https://github.com/tobi/qmd) | 32,3 mil | TypeScript | Mini mecanismo de busca em linha de comando para documentos, bases de conhecimento e notas, rodando totalmente local. |
 | [iawia002/lux](https://github.com/iawia002/lux) | 31,9 mil | Go | Biblioteca e CLI em Go para baixar vídeos de forma rápida e simples. |
 | [amix/vimrc](https://github.com/amix/vimrc) | 31,8 mil | Vim Script | Configuração completa e pronta para o Vim (vimrc). ⚠️ |
 | [nvim-lua/kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) | 31,8 mil | Lua | Ponto de partida para montar sua configuração pessoal do Neovim. |
@@ -108,13 +108,13 @@ Atualizado em 23/12/2026 · 210 repositórios · [voltar ao catálogo](../CATALO
 | [tqdm/tqdm](https://github.com/tqdm/tqdm) | 31,4 mil | Python | Barra de progresso rápida e extensível para Python e linha de comando. |
 | [alibaba/p3c](https://github.com/alibaba/p3c) | 30,8 mil | Kotlin | Diretrizes de código Java da Alibaba, com regras PMD e plugin para IDEs. ⚠️ |
 | [521xueweihan/GitHub520](https://github.com/521xueweihan/GitHub520) | 30,8 mil | Python | Ajuda a resolver problemas de acesso lento e imagens quebradas no GitHub ajustando o arquivo hosts. |
-| [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) | 30,7 mil | Go | Testa latência e velocidade da CDN da Cloudflare para encontrar os IPs mais rápidos. |
+| [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) | 30,8 mil | Go | Testa latência e velocidade da CDN da Cloudflare para encontrar os IPs mais rápidos. |
 | [subframe7536/maple-font](https://github.com/subframe7536/maple-font) | 30,4 mil | Python | Maple Mono: fonte monoespaçada open source com cantos arredondados, ligaduras e ícones Nerd Font para IDE e terminal. |
 | [notepad-plus-plus/notepad-plus-plus](https://github.com/notepad-plus-plus/notepad-plus-plus) | 30,2 mil | C++ | Repositório oficial do Notepad++. |
 | [micro-editor/micro](https://github.com/micro-editor/micro) | 30,1 mil | Go | Editor de texto moderno e intuitivo para o terminal. |
-| [wezterm/wezterm](https://github.com/wezterm/wezterm) | 30 mil | Rust | Emulador e multiplexador de terminal multiplataforma, acelerado por GPU e escrito em Rust. |
+| [wezterm/wezterm](https://github.com/wezterm/wezterm) | 30,1 mil | Rust | Emulador e multiplexador de terminal multiplataforma, acelerado por GPU e escrito em Rust. |
 | [composer/composer](https://github.com/composer/composer) | 29,6 mil | PHP | Gerenciador de dependências para PHP. |
-| [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine) | 29,5 mil | Rust | Ferramenta de benchmark para linha de comando. |
+| [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine) | 29,6 mil | Rust | Ferramenta de benchmark para linha de comando. |
 | [nrwl/nx](https://github.com/nrwl/nx) | 29,5 mil | TypeScript | Plataforma de monorepo que otimiza builds, escala o CI e corrige PRs com falha automaticamente, para desenvolvedores e agentes de IA. |
 | [standard/standard](https://github.com/standard/standard) | 29,4 mil | JavaScript | Guia de estilo de JavaScript com linter e correção automática de código. |
 | [NvChad/NvChad](https://github.com/NvChad/NvChad) | 28,6 mil | Lua | Framework rápido para o Neovim, com bons padrões e interface bonita. |
@@ -126,11 +126,11 @@ Atualizado em 23/12/2026 · 210 repositórios · [voltar ao catálogo](../CATALO
 | [tree-sitter/tree-sitter](https://github.com/tree-sitter/tree-sitter) | 27,8 mil | Rust | Sistema de parsing incremental para ferramentas de programação. |
 | [eslint/eslint](https://github.com/eslint/eslint) | 27,8 mil | JavaScript | Encontra e corrige problemas no seu código JavaScript. |
 | [squidfunk/mkdocs-material](https://github.com/squidfunk/mkdocs-material) | 27,7 mil | Python | Tema e framework de documentação para MkDocs que simplesmente funciona. |
-| [microsoft/vcpkg](https://github.com/microsoft/vcpkg) | 27,7 mil | CMake | Gerenciador de bibliotecas C++ para Windows, Linux e macOS. |
 | [Schniz/fnm](https://github.com/Schniz/fnm) | 27,7 mil | Rust | Gerenciador de versões do Node.js rápido e simples, feito em Rust. |
-| [lxgw/LxgwWenKai](https://github.com/lxgw/LxgwWenKai) | 27,6 mil | Python | Fonte chinesa open source derivada da Klee One. |
+| [microsoft/vcpkg](https://github.com/microsoft/vcpkg) | 27,7 mil | CMake | Gerenciador de bibliotecas C++ para Windows, Linux e macOS. |
+| [lxgw/LxgwWenKai](https://github.com/lxgw/LxgwWenKai) | 27,7 mil | Python | Fonte chinesa open source derivada da Klee One. |
 | [oldj/SwitchHosts](https://github.com/oldj/SwitchHosts) | 27,6 mil | TypeScript | Alterna rapidamente entre configurações do arquivo hosts. |
-| [badges/shields](https://github.com/badges/shields) | 27,5 mil | JavaScript | Badges concisos e legíveis em SVG e imagem para READMEs. |
+| [badges/shields](https://github.com/badges/shields) | 27,6 mil | JavaScript | Badges concisos e legíveis em SVG e imagem para READMEs. |
 | [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy) | 27,4 mil | C# | Descompilador .NET multiplataforma. |
 | [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) | 27,4 mil | Shell | Mais de 1.000 esquemas de cores para iTerm e outros terminais. |
 | [philc/vimium](https://github.com/philc/vimium) | 27,2 mil | JavaScript | Extensão para navegar no navegador usando o teclado. |
@@ -149,7 +149,7 @@ Atualizado em 23/12/2026 · 210 repositórios · [voltar ao catálogo](../CATALO
 | [responsively-org/responsively-app](https://github.com/responsively-org/responsively-app) | 25,7 mil | TypeScript | Navegador modificado que ajuda no desenvolvimento web responsivo. |
 | [docmirror/dev-sidecar](https://github.com/docmirror/dev-sidecar) | 25,6 mil | Vue | Proxy local que acelera o acesso ao GitHub, git clone e Stack Overflow a partir da China. |
 | [gpakosz/.tmux](https://github.com/gpakosz/.tmux) | 25,5 mil | Shell | Configuração completa, bonita e versátil para o tmux. |
-| [lexmount/moli](https://github.com/lexmount/moli) | 25,4 mil | Rust | Moli: navegador headless leve e rápido para agentes de IA, escrito em Rust. |
+| [lexmount/moli](https://github.com/lexmount/moli) | 25,5 mil | Rust | Moli: navegador headless leve e rápido para agentes de IA, escrito em Rust. |
 | [tsenart/vegeta](https://github.com/tsenart/vegeta) | 25,3 mil | Go | Ferramenta e biblioteca de testes de carga HTTP. |
 | [withfig/autocomplete](https://github.com/withfig/autocomplete) | 25,2 mil | TypeScript | Autocompletar no estilo de IDE para o seu terminal. |
 | [cookiecutter/cookiecutter](https://github.com/cookiecutter/cookiecutter) | 25,2 mil | Python | Utilitário de linha de comando que cria projetos a partir de templates. |
@@ -167,8 +167,8 @@ Atualizado em 23/12/2026 · 210 repositórios · [voltar ao catálogo](../CATALO
 | [air-verse/air](https://github.com/air-verse/air) | 24,2 mil | Go | Air: recarregamento automático (live reload) para apps em Go. |
 | [oxc-project/oxc](https://github.com/oxc-project/oxc) | 24 mil | Rust | Oxc: coleção de ferramentas JavaScript de alto desempenho em Rust (parser, linter, minificador). |
 | [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 23,9 mil | Go | Oh My Posh: renderizador de prompt de shell personalizável e multiplataforma. |
-| [VundleVim/Vundle.vim](https://github.com/VundleVim/Vundle.vim) | 23,9 mil | Vim Script | Vundle: gerenciador de plugins do Vim. ⚠️ |
 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | 23,9 mil | Swift | CodexBar: mostra estatísticas de uso do OpenAI Codex e do Claude Code na barra de menus do macOS, sem precisar de login. |
+| [VundleVim/Vundle.vim](https://github.com/VundleVim/Vundle.vim) | 23,9 mil | Vim Script | Vundle: gerenciador de plugins do Vim. ⚠️ |
 | [AlDanial/cloc](https://github.com/AlDanial/cloc) | 23,7 mil | Perl | cloc: conta linhas de código, comentários e linhas em branco em várias linguagens. |
 | [ratatui/ratatui](https://github.com/ratatui/ratatui) | 23,7 mil | Rust | Ratatui: biblioteca Rust para criar interfaces de usuário no terminal (TUI). |
 | [dracula/dracula-theme](https://github.com/dracula/dracula-theme) | 23,6 mil |  | Dracula: tema escuro disponível para várias plataformas. |
@@ -203,8 +203,8 @@ Atualizado em 23/12/2026 · 210 repositórios · [voltar ao catálogo](../CATALO
 | [liriliri/eruda](https://github.com/liriliri/eruda) | 21,3 mil | JavaScript | Eruda: console de depuração para navegadores de celular. |
 | [mikf/gallery-dl](https://github.com/mikf/gallery-dl) | 21 mil | Python | gallery-dl: programa de linha de comando para baixar galerias de imagens de vários sites. |
 | [rakyll/hey](https://github.com/rakyll/hey) | 20,8 mil | Go | hey: gerador de carga HTTP, substituto do ApacheBench. |
-| [avajs/ava](https://github.com/avajs/ava) | 20,8 mil | JavaScript | AVA: executor de testes para Node.js. |
 | [JetBrains/intellij-community](https://github.com/JetBrains/intellij-community) | 20,8 mil | Kotlin | IntelliJ IDEA Community e a IntelliJ Platform. |
+| [avajs/ava](https://github.com/avajs/ava) | 20,8 mil | JavaScript | AVA: executor de testes para Node.js. |
 | [antonmedv/fx](https://github.com/antonmedv/fx) | 20,8 mil | Go | fx: visualizador e processador de JSON no terminal. |
 | [astral-sh/ty](https://github.com/astral-sh/ty) | 20,7 mil | Python | Verificador de tipos e servidor de linguagem para Python, extremamente rápido e escrito em Rust, da Astral. |
 | [spaceship-prompt/spaceship-prompt](https://github.com/spaceship-prompt/spaceship-prompt) | 20,6 mil | Shell | Spaceship: prompt minimalista, poderoso e personalizável para Zsh. |
@@ -212,5 +212,5 @@ Atualizado em 23/12/2026 · 210 repositórios · [voltar ao catálogo](../CATALO
 | [adobe-fonts/source-code-pro](https://github.com/adobe-fonts/source-code-pro) | 20,5 mil | CSS | Source Code Pro: família de fontes monoespaçadas para programação. |
 | [preservim/nerdtree](https://github.com/preservim/nerdtree) | 20,1 mil | Vim Script | Plugin do Vim que mostra um explorador de arquivos em árvore. |
 | [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) | 20,1 mil | PHP | Framework de testes unitários para PHP. |
-| [catppuccin/catppuccin](https://github.com/catppuccin/catppuccin) | 20 mil | TypeScript | Tema de cores em tons pastel, com paletas e versões para centenas de editores, terminais e aplicativos. |
+| [catppuccin/catppuccin](https://github.com/catppuccin/catppuccin) | 20,1 mil | TypeScript | Tema de cores em tons pastel, com paletas e versões para centenas de editores, terminais e aplicativos. |
 | [nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | 20 mil | Lua | Telescope: plugin do Neovim, todo em Lua, para buscar, filtrar, pré-visualizar e selecionar arquivos, textos e outros itens. |
