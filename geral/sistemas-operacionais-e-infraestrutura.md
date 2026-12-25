@@ -1,17 +1,17 @@
 # Sistemas operacionais e infraestrutura — repositórios com 20 mil+ estrelas
 
-Atualizado em 24/12/2026 · 31 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 25/12/2026 · 31 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [torvalds/linux](https://github.com/torvalds/linux) | 257,7 mil | C | Código-fonte do kernel do Linux. |
+| [torvalds/linux](https://github.com/torvalds/linux) | 257,8 mil | C | Código-fonte do kernel do Linux. |
 | [omacom/omarchy](https://github.com/omacom/omarchy) | 49 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
 | [tailscale/tailscale](https://github.com/tailscale/tailscale) | 41,6 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
-| [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 41 mil | C++ | Compositor Wayland com janelas lado a lado, dinâmico e muito personalizável. |
+| [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 41,1 mil | C++ | Compositor Wayland com janelas lado a lado, dinâmico e muito personalizável. |
 | [pbatard/rufus](https://github.com/pbatard/rufus) | 38,8 mil | C | Utilitário confiável para formatar pendrives e criar mídias de boot. |
 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) | 38,7 mil | Rust | MicroVMs seguras e rápidas para computação serverless. |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 36,7 mil | Rust | Gerenciador de tarefas moderno para Windows, feito em Rust com a biblioteca de interface GPUI. |
 | [aristocratos/btop](https://github.com/aristocratos/btop) | 35,8 mil | C++ | Monitor de recursos do sistema no terminal. |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 35,4 mil | Rust | Gerenciador de tarefas moderno para Windows, feito em Rust com a biblioteca de interface GPUI. |
 | [microsoft/WSL](https://github.com/microsoft/WSL) | 34,7 mil | C++ | Subsistema do Windows para Linux (WSL). |
 | [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 34,6 mil | C | Melhora o ambiente de trabalho do Windows. |
 | [nicolargo/glances](https://github.com/nicolargo/glances) | 34,1 mil | Python | Alternativa ao top e ao htop para monitorar o sistema em vários sistemas operacionais. |
@@ -20,7 +20,7 @@ Atualizado em 24/12/2026 · 31 repositórios · [voltar ao catálogo](../CATALOG
 | [coolsnowwolf/lede](https://github.com/coolsnowwolf/lede) | 31,6 mil | C | Código-fonte do LEDE mantido por Lean, firmware baseado em OpenWrt para roteadores. |
 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | 29,9 mil | C | Espelho do repositório do OpenWrt, sistema operacional para roteadores (apenas para referência). |
 | [niri-wm/niri](https://github.com/niri-wm/niri) | 29,7 mil | Rust | Compositor Wayland com mosaico rolável. |
-| [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) | 27,3 mil | Nix | Coleção de pacotes do Nix e o NixOS. |
+| [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) | 27,4 mil | Nix | Coleção de pacotes do Nix e o NixOS. |
 | [arendst/Tasmota](https://github.com/arendst/Tasmota) | 25,1 mil | C | Firmware alternativo para dispositivos ESP8266 e ESP32, com interface web, atualização OTA e automação. |
 | [uutils/coreutils](https://github.com/uutils/coreutils) | 24,5 mil | Rust | Reescrita multiplataforma em Rust dos GNU coreutils. |
 | [kholia/OSX-KVM](https://github.com/kholia/OSX-KVM) | 23,9 mil | Shell | Roda o macOS sobre QEMU/KVM. |
@@ -32,6 +32,6 @@ Atualizado em 24/12/2026 · 31 repositórios · [voltar ao catálogo](../CATALOG
 | [iovisor/bcc](https://github.com/iovisor/bcc) | 22,8 mil | C | BCC: ferramentas baseadas em BPF para análise de I/O, rede e monitoramento no Linux. |
 | [dockur/macos](https://github.com/dockur/macos) | 22,2 mil | Shell | macOS rodando dentro de um contêiner Docker. |
 | [Chuyu-Team/Dism-Multi-language](https://github.com/Chuyu-Team/Dism-Multi-language) | 21 mil | HTML | Dism++: suporte multilíngue e relatórios de bugs da ferramenta de manutenção do Windows. |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | 20,8 mil | C++ | Projeto que promete rodar o iOS sem modificações (além de iPadOS, macOS, watchOS e tvOS) de forma nativa dentro de um app comum no Android, sem root e sem emulação. |
 | [BluePointLilac/ContextMenuManager](https://github.com/BluePointLilac/ContextMenuManager) | 20,6 mil | C# | Gerenciador do menu de contexto (botão direito) do Windows. ⚠️ |
 | [gvisor/gvisor](https://github.com/gvisor/gvisor) | 20,4 mil | Go | Kernel de aplicação que isola containers com uma camada de sandbox entre o app e o kernel do Linux. |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 20,3 mil | C++ | Projeto que promete rodar o iOS sem modificações (além de iPadOS, macOS, watchOS e tvOS) de forma nativa dentro de um app comum no Android, sem root e sem emulação. |

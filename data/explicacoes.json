@@ -20478,6 +20478,28 @@
   "segmentos": [],
   "traduzido": true
  },
+ "592489166": {
+  "categoria": "Treino e frameworks de ML",
+  "foco": true,
+  "gerado_em": "2026-12-25",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Licença não identificada pelo GitHub (os dados de cada eval podem ter termos próprios); pensado sobretudo para modelos da OpenAI.",
+  "por_que_importa": "Permite medir de forma repetível se um modelo, prompt ou fluxo com LLM continua acertando o que importa, evitando trocar de modelo ou de prompt às cegas.",
+  "resumo": "Framework da OpenAI para avaliar LLMs e sistemas baseados em LLM, acompanhado de um registro aberto de benchmarks prontos.",
+  "segmentos": [
+   {
+    "como_usar": "Escrever evals com casos do próprio produto e rodá-los antes de trocar de modelo ou de prompt para detectar regressões.",
+    "relevancia": "alta",
+    "segmento": "Testes e QA"
+   },
+   {
+    "como_usar": "Comparar modelos e configurações com os benchmarks do registro para escolher a opção com melhor custo-benefício.",
+    "relevancia": "média",
+    "segmento": "Engenharia e produtividade"
+   }
+  ],
+  "versao": 2
+ },
  "594155488": {
   "categoria": "DevOps e Cloud",
   "foco": false,

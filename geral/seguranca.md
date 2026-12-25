@@ -1,17 +1,17 @@
 # Segurança — repositórios com 20 mil+ estrelas
 
-Atualizado em 24/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 25/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | 129 mil |  | Coleção de listas para hackers, pentesters e pesquisadores de segurança. |
-| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 124,1 mil | Python | Procura contas em redes sociais a partir de um nome de usuário. |
+| [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | 129,1 mil |  | Coleção de listas para hackers, pentesters e pesquisadores de segurança. |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 124,2 mil | Python | Procura contas em redes sociais a partir de um nome de usuário. |
 | [fatedier/frp](https://github.com/fatedier/frp) | 111,3 mil | Go | Proxy reverso rápido para expor na internet um servidor local atrás de NAT ou firewall. |
-| [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | 83,8 mil | Python | Lista de payloads e técnicas de bypass para segurança de aplicações web, pentest e CTF. |
+| [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | 83,9 mil | Python | Lista de payloads e técnicas de bypass para segurança de aplicações web, pentest e CTF. |
 | [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) | 82,9 mil | Python | Coleção "tudo em um" de ferramentas de hacking. |
-| [concord-net/FlClash](https://github.com/concord-net/FlClash) | 72,8 mil | Dart | Cliente de proxy multiplataforma baseado no ClashMeta, simples, open source e sem anúncios. |
-| [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | 68,4 mil | Kotlin | Cliente V2Ray para Android, compatível com Xray e v2fly. |
-| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 66,4 mil | Python | Remove apps desnecessários de Android TV e Google TV pelo Wi-Fi e deixa a tela inicial no estilo Apple TV. |
+| [concord-net/FlClash](https://github.com/concord-net/FlClash) | 73 mil | Dart | Cliente de proxy multiplataforma baseado no ClashMeta, simples, open source e sem anúncios. |
+| [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | 68,5 mil | Kotlin | Cliente V2Ray para Android, compatível com Xray e v2fly. |
+| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 66,5 mil | Python | Remove apps desnecessários de Android TV e Google TV pelo Wi-Fi e deixa a tela inicial no estilo Apple TV. |
 | [rclone/rclone](https://github.com/rclone/rclone) | 61,9 mil | Go | rclone: "rsync para armazenamento em nuvem" (Google Drive, S3, Dropbox, OneDrive, Azure e outros). |
 | [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | 59,5 mil | Kotlin | Guia para contornar a censura da internet na China. |
 | [shadowsocks/shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | 59,4 mil | C# | Versão em C# do Shadowsocks para Windows (proxy). |
@@ -21,12 +21,12 @@ Atualizado em 24/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) | 48 mil | Python | Proxy HTTP interativo que intercepta TLS, para testes de invasão e depuração. |
 | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 44,2 mil | Rust | App para monitorar o tráfego de rede de forma confortável. |
 | [soxoj/maigret](https://github.com/soxoj/maigret) | 42,2 mil | Python | Ferramenta de OSINT que reúne informações sobre uma pessoa a partir do nome de usuário em milhares de sites. |
-| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 41,3 mil | Go | Encontra vulnerabilidades, configurações incorretas, segredos e gera SBOM de contêineres, Kubernetes, código e nuvem. |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 41,4 mil | Go | Encontra vulnerabilidades, configurações incorretas, segredos e gera SBOM de contêineres, Kubernetes, código e nuvem. |
 | [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | 39,9 mil | Ruby | Framework de testes de invasão Metasploit. |
-| [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) | 39,5 mil | TypeScript | Servidor DNS que bloqueia anúncios e rastreadores em toda a rede. |
+| [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) | 39,5 mil | Go | Servidor DNS que bloqueia anúncios e rastreadores em toda a rede. |
 | [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) | 39,3 mil | Python | Ferramenta automática de injeção de SQL e tomada de controle de bancos de dados. |
 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 38,7 mil | Java | Gestão de identidade e acesso open source para aplicações e serviços. |
-| [gchq/CyberChef](https://github.com/gchq/CyberChef) | 36,8 mil | JavaScript | Canivete suíço web para criptografia, codificação, compressão e análise de dados. |
+| [gchq/CyberChef](https://github.com/gchq/CyberChef) | 36,9 mil | JavaScript | Canivete suíço web para criptografia, codificação, compressão e análise de dados. |
 | [hashicorp/vault](https://github.com/hashicorp/vault) | 36,7 mil | Go | Gestão de segredos, criptografia como serviço e acesso privilegiado. |
 | [lissy93/web-check](https://github.com/lissy93/web-check) | 35,9 mil | TypeScript | Ferramenta de OSINT completa para analisar qualquer site. |
 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | 34,6 mil | JavaScript | Coleção de guias rápidos da OWASP sobre temas de segurança de aplicações. |
@@ -38,7 +38,7 @@ Atualizado em 24/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) | 32,1 mil |  | Lista curada de ferramentas e recursos de OSINT (inteligência de fontes abertas). |
 | [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | 32,1 mil | Go | Encontra segredos e credenciais expostos em repositórios git e arquivos. |
 | [openssl/openssl](https://github.com/openssl/openssl) | 31,8 mil | C | Biblioteca de criptografia e TLS de uso geral. |
-| [StevenBlack/hosts](https://github.com/StevenBlack/hosts) | 31,6 mil | Python | Consolida arquivos hosts de várias fontes para bloquear anúncios e malware, com extensões opcionais para outras categorias. |
+| [StevenBlack/hosts](https://github.com/StevenBlack/hosts) | 31,7 mil | Python | Consolida arquivos hosts de várias fontes para bloquear anúncios e malware, com extensões opcionais para outras categorias. |
 | [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) | 30,8 mil | C++ | Gerenciador de senhas multiplataforma, port comunitário do KeePass. |
 | [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | 30,8 mil | Jupyter Notebook | Milhares de recursos sobre hacking ético, bug bounty, forense digital e segurança de IA. |
 | [trailofbits/algo](https://github.com/trailofbits/algo) | 30,6 mil | Python | Configura uma VPN pessoal na nuvem. |
@@ -52,7 +52,7 @@ Atualizado em 24/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [ValdikSS/GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) | 28,9 mil | C | Utilitário para contornar inspeção profunda de pacotes (DPI) no Windows. |
 | [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | 28,8 mil | JavaScript | Regras de roteamento, reescrita e scripts para apps de proxy no iOS. |
 | [Z-Siqi/Clash-for-Windows_Chinese](https://github.com/Z-Siqi/Clash-for-Windows_Chinese) | 28,7 mil | JavaScript | Versão traduzida para chinês e melhorada do Clash for Windows. |
-| [vernesong/OpenClash](https://github.com/vernesong/OpenClash) | 28,6 mil | JavaScript | Cliente Clash para OpenWrt. |
+| [vernesong/OpenClash](https://github.com/vernesong/OpenClash) | 28,7 mil | JavaScript | Cliente Clash para OpenWrt. |
 | [enaqx/awesome-pentest](https://github.com/enaqx/awesome-pentest) | 28,1 mil |  | Coleção de recursos e ferramentas de testes de invasão (pentest). |
 | [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) | 27,8 mil | TypeScript | Jeito mais fácil de rodar uma VPN WireGuard com interface web de administração. |
 | [mihomo-party-org/clash-party](https://github.com/mihomo-party-org/clash-party) | 27,7 mil | TypeScript | Outra interface gráfica para o proxy Mihomo. |
