@@ -1,6 +1,6 @@
 # 🎬 DevOps e infraestrutura
 
-19 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+21 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
 
 ### [IA agêntica para DevOps, SRE e engenharia de plataforma](https://youtu.be/AP3ZJ1B8Bnk)
 **DevOps & AI Toolkit** · 26 min · 🇺🇸 inglês · intermediário · 9 mil views
@@ -66,6 +66,24 @@ Repositório relacionado: [magnitudedev/magnitude](https://github.com/magnituded
 Vídeo do canal AWS Developers que configura o Codex, agente de código da OpenAI, com o AWS MCP Server e as skills do Agent Toolkit for AWS, e depois faz perguntas ao agente usando essas ferramentas.
 
 **Por que assistir:** Em cinco minutos, mostra como dar a um agente de código acesso à AWS por meio de MCP e skills.
+
+---
+
+### [Como montar uma fábrica de software com agentes, passo a passo](https://youtu.be/xOApfT-zMQ0)
+**Warp** · 16/12/2026 · 🇺🇸 inglês · intermediário · 52 mil views
+
+A Warp monta do zero uma fábrica de software, uma configuração única para os agentes de código do time com fluxos, skills e permissões, escrita em YAML e Markdown com os Factory Blueprints e a Open Factory Spec, de licença MIT.
+
+**Por que assistir:** Mostra como transformar o uso solto de agentes numa configuração versionada e compartilhada pelo time.
+
+---
+
+### [Sua fábrica de software é entrega contínua — Bryan Finster (ACI Worldwide)](https://youtu.be/QZ0YH0QQjV8)
+**AI Native Dev** · 15/12/2026 · 🇺🇸 inglês · intermediário · 1 mil views
+
+Bryan Finster, arquiteto principal da ACI Worldwide, defende que uma fábrica de software com agentes é entrega contínua: lotes pequenos, definição clara de pronto e um ciclo automatizado de revisão que roda verificações determinísticas primeiro, aplicado numa empresa de pagamentos de 50 anos.
+
+**Por que assistir:** Lembra que agentes que geram código mais rápido do que se revisa só ajudam com lotes pequenos e verificação automatizada, e mostra como aplicar isso numa empresa tradicional.
 
 ---
 

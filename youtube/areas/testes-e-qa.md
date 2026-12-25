@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-31 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+33 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Avaliando skills de agentes: o Haiku com a skill certa superou o Fable — Tessl](https://youtu.be/J-pkc26AD-4)
+**AI Native Dev** · 22/12/2026 · 🇺🇸 inglês · avançado · 760 views
+
+Dru Knox e Simon Rendon Arango, da Tessl, mostram como avaliaram a própria skill que transforma ticket em PR, partindo de uma linha de base sem skill, comparando evals rápidas com replays completos de tickets reais e explicando por que a versão inchada piorava todos os modelos.
+
+**Por que assistir:** Mostra com números que uma skill enxuta e bem avaliada deixa modelos menores melhores e mais baratos, com 12% a menos de custo por ticket e a mesma qualidade de PR.
+
+---
 
 ### [Rattle e as lições de verificação para loops de agentes](https://youtu.be/kh-JRyFcs60)
 **Sam Witteveen** · 22/12/2026 · 🇺🇸 inglês · avançado · 161 views
@@ -21,6 +30,15 @@ Apresentação rápida do Rattle, prévia de pesquisa da Anthropic com licença 
 **Por que assistir:** Introdução curta para entender o que é o Rattle antes de se aprofundar nos contratos e nas provas.
 
 Repositório relacionado: [anthropics/rattle](https://github.com/anthropics/rattle)
+
+---
+
+### [Agentes que provam a mudança antes do merge: skills de verificação e de risco](https://youtu.be/KMOu8deASIY)
+**Warp** · 21/12/2026 · 🇺🇸 inglês · intermediário · 994 views
+
+Adiciona à fábrica de software uma skill de verificação que usa computer use para navegar no app e anexar capturas ou gravações de tela a cada PR, e uma skill que avalia o risco do merge (alinhamento, raio de impacto, verificação, custo de reverter e detecção de erros) antes da revisão humana.
+
+**Por que assistir:** Dá um modelo concreto para revisar PRs de agentes mais rápido, exigindo evidência de que a mudança funciona.
 
 ---
 

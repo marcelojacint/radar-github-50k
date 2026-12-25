@@ -1,6 +1,15 @@
 # 🎬 Frontend
 
-15 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+16 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [Site 3D com rolagem animada usando Google Antigravity e Nano Banana 3](https://youtu.be/Bro2ON-_dVs)
+**Matheus Battisti - Hora de Codar** · 23/12/2026 · 🇧🇷 português · iniciante · 6 mil views
+
+Mostra três sites 3D feitos com o Google Antigravity e o Nano Banana 3, instala uma skill gratuita e monta do zero, ao vivo, o site de um mouse que se desmonta conforme a página rola, explicando o pedido que gera as imagens do produto.
+
+**Por que assistir:** Mostra em português o caminho completo de um efeito de rolagem 3D feito com agente, da skill aos ajustes finais.
+
+---
 
 ### [App .NET MAUI rodando no navegador com WebAssembly, sem reescrever](https://youtu.be/wkpGBgaOCo8)
 **dotnet** · 23/12/2026 · 🇺🇸 inglês · intermediário · 360 views

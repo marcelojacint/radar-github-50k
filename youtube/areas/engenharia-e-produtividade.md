@@ -1,6 +1,26 @@
 # 🎬 Engenharia e produtividade
 
-96 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+99 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Meu fluxo de desenvolvimento com agentes de IA: skills, hooks e planos](https://youtu.be/ul0cPZ7q2rY)
+**Fernanda Kipper** · 50 min · 🇧🇷 português · intermediário · 23 mil views
+
+Fernanda Kipper mostra o próprio fluxo de desenvolvimento com agentes de IA, passando por skills, hooks e planos, e compartilha as configurações que usa.
+
+**Por que assistir:** É um fluxo real, em português, de quem programa com agentes no dia a dia, com configurações prontas para comparar com as suas.
+
+---
+
+### [OpenCode 2.6.7: modo persistente que trabalha até os testes passarem](https://youtu.be/Si-_P7AR4-4)
+**AI Stack Engineer** · 24/12/2026 · 🇺🇸 inglês · intermediário · 873 views
+
+Mostra as novidades do OpenCode 2.6.7: o modo persistente em mais modelos, que segue trabalhando até os testes passarem, a exportação da sessão em Markdown, a prévia de HTML no visualizador de arquivos e o modo para leitor de tela.
+
+**Por que assistir:** Em poucos minutos dá para ver na prática o que mudou no agente de código open source e se o modo persistente serve para o seu fluxo.
+
+Repositório relacionado: [anomalyco/opencode](https://github.com/anomalyco/opencode)
+
+---
 
 ### [Por que não construir seu próprio agente de código, com George Fahmy (Vercel)](https://youtu.be/bEwkvEUQj_w)
 **AI Native Dev** · 31 min · 🇺🇸 inglês · intermediário · 3 mil views
@@ -28,6 +48,17 @@ Rafael Quintanilha mostra como usar o T3 Code para orquestrar agentes de IA de c
 **Por que assistir:** É um material em português e longo sobre o T3 Code, para quem quer coordenar vários agentes num mesmo fluxo de trabalho.
 
 Repositório relacionado: [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+
+---
+
+### [Sete complementos para o Claude Code e o cuidado com cada um](https://youtu.be/8RVGk9jGY40)
+**THE AI WAY** · 23/12/2026 · 🇺🇸 inglês · iniciante · 2 mil views
+
+Apresenta sete repositórios do GitHub para o Claude Code, agrupados pela função, com o que cada um faz, como instalar e uma ressalva antes de usar; o primeiro é o context-mode, que tira a saída das ferramentas do contexto do agente.
+
+**Por que assistir:** Ajuda a escolher complementos para o Claude Code já sabendo o porém de cada um, como a licença Elastic do context-mode.
+
+Repositório relacionado: [mksglu/context-mode](https://github.com/mksglu/context-mode)
 
 ---
 

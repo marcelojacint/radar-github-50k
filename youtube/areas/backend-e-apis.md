@@ -1,6 +1,6 @@
 # 🎬 Backend e APIs
 
-30 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+31 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
 
 ### [MCP com .NET: abrindo uma aplicação existente para agentes de IA](https://youtu.be/BjDHXmC8mWY)
 **dotnet** · 22/12/2026 · 🇺🇸 inglês · intermediário · 54 views
@@ -66,6 +66,15 @@ Segunda parte da série sobre o FastMCP: constrói um cliente MCP e o conecta a 
 **Por que assistir:** Completa o entendimento do MCP pelo lado do cliente, mostrando como o modelo chega às ferramentas do servidor.
 
 Repositório relacionado: [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp)
+
+---
+
+### [Vercel: quando a maior parte do tráfego vem de agentes — Malte Ubl](https://youtu.be/W9BHpWDTo70)
+**AI Native Dev** · 15/12/2026 · 🇺🇸 inglês · intermediário · 2 mil views
+
+O CTO da Vercel, Malte Ubl, explica por que a CLI e o servidor MCP passaram à frente da interface quando os agentes de código viraram o público principal, e fala de mensagens de erro escritas para modelos, infraestrutura sem ações destrutivas e por que a autenticação é a parte difícil do MCP.
+
+**Por que assistir:** Ajuda quem mantém APIs e ferramentas para desenvolvedores a tratar o agente como usuário principal, da CLI às mensagens de erro.
 
 ---
 

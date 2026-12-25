@@ -109,6 +109,27 @@
   "url": "https://youtu.be/-ZQHi-OiED0",
   "views": 5342
  },
+ "0DQwjoPqolw": {
+  "area": "Arquitetura de software",
+  "canal": "AI Native Dev",
+  "canal_id": "UCg3pI4p6OKSFrDVZcwRIx8A",
+  "duracao_s": null,
+  "entrada": "2026-12-25",
+  "fontes": [
+   "canal AI Native Dev"
+  ],
+  "id": "0DQwjoPqolw",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Traz uma lista prática do que preparar no repositório para que os agentes entreguem PRs que não precisam ser revertidos.",
+  "publicado": "2026-12-22",
+  "repo": "",
+  "resumo": "Tracy Lee e Coston Perkins, da This Dot Labs, defendem que o gargalo do desenvolvimento com agentes costuma ser o código-base e usam o padrão strangler para passar cada etapa a fluxos que misturam scripts e agentes: setup do app em um comando, padrões determinísticos, juízes LLM, CI local, PRs com evidências e resposta a sinais de produção.",
+  "titulo": "Code Readiness for Agentic Development | Tracy Lee & Coston Perkins, This Dot Labs",
+  "titulo_pt": "Código pronto para desenvolvimento com agentes — This Dot Labs",
+  "url": "https://youtu.be/0DQwjoPqolw",
+  "views": 538
+ },
  "0LeT996Hz3E": {
   "area": "DevOps e infraestrutura",
   "canal": "AI Engineer",
@@ -953,6 +974,27 @@
   "url": "https://youtu.be/8Ofrox5ycgQ",
   "views": 16546
  },
+ "8RVGk9jGY40": {
+  "area": "Engenharia e produtividade",
+  "canal": "THE AI WAY",
+  "canal_id": "UC9t8ivuQ-589Ki7vKKVcl0g",
+  "duracao_s": null,
+  "entrada": "2026-12-25",
+  "fontes": [
+   "canal THE AI WAY"
+  ],
+  "id": "8RVGk9jGY40",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ajuda a escolher complementos para o Claude Code já sabendo o porém de cada um, como a licença Elastic do context-mode.",
+  "publicado": "2026-12-23",
+  "repo": "mksglu/context-mode",
+  "resumo": "Apresenta sete repositórios do GitHub para o Claude Code, agrupados pela função, com o que cada um faz, como instalar e uma ressalva antes de usar; o primeiro é o context-mode, que tira a saída das ferramentas do contexto do agente.",
+  "titulo": "7 Claude Code Add-ons Worth Installing (and 1 Warning Each)",
+  "titulo_pt": "Sete complementos para o Claude Code e o cuidado com cada um",
+  "url": "https://youtu.be/8RVGk9jGY40",
+  "views": 2121
+ },
  "8WUIQKnnavk": {
   "area": "Design e UI/UX",
   "canal": "AI Stack Engineer",
@@ -1416,6 +1458,27 @@
   "titulo_pt": "Criando mais um servidor MCP com Laravel",
   "url": "https://youtu.be/BrbSt579BP4",
   "views": 3354
+ },
+ "Bro2ON-_dVs": {
+  "area": "Frontend",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-25",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "Bro2ON-_dVs",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra em português o caminho completo de um efeito de rolagem 3D feito com agente, da skill aos ajustes finais.",
+  "publicado": "2026-12-23",
+  "repo": "",
+  "resumo": "Mostra três sites 3D feitos com o Google Antigravity e o Nano Banana 3, instala uma skill gratuita e monta do zero, ao vivo, o site de um mouse que se desmonta conforme a página rola, explicando o pedido que gera as imagens do produto.",
+  "titulo": "Sites 3D INCRÍVEIS com Antigravity + Nano Banana 3 (o Google mudou o jogo)",
+  "titulo_pt": "Site 3D com rolagem animada usando Google Antigravity e Nano Banana 3",
+  "url": "https://youtu.be/Bro2ON-_dVs",
+  "views": 6001
  },
  "CCjFgIR4xic": {
   "area": "Banco de dados e dados",
@@ -2056,6 +2119,27 @@
   "url": "https://youtu.be/IhvbHwyDD7o",
   "views": 1873
  },
+ "J-pkc26AD-4": {
+  "area": "Testes e QA",
+  "canal": "AI Native Dev",
+  "canal_id": "UCg3pI4p6OKSFrDVZcwRIx8A",
+  "duracao_s": null,
+  "entrada": "2026-12-25",
+  "fontes": [
+   "canal AI Native Dev"
+  ],
+  "id": "J-pkc26AD-4",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Mostra com números que uma skill enxuta e bem avaliada deixa modelos menores melhores e mais baratos, com 12% a menos de custo por ticket e a mesma qualidade de PR.",
+  "publicado": "2026-12-22",
+  "repo": "",
+  "resumo": "Dru Knox e Simon Rendon Arango, da Tessl, mostram como avaliaram a própria skill que transforma ticket em PR, partindo de uma linha de base sem skill, comparando evals rápidas com replays completos de tickets reais e explicando por que a versão inchada piorava todos os modelos.",
+  "titulo": "The Skill That Made Haiku Beat Fable | Dru Knox & Simon Rendon Arango",
+  "titulo_pt": "Avaliando skills de agentes: o Haiku com a skill certa superou o Fable — Tessl",
+  "url": "https://youtu.be/J-pkc26AD-4",
+  "views": 760
+ },
  "J61-q-mk9y0": {
   "area": "Testes e QA",
   "canal": "Stanford Online",
@@ -2182,6 +2266,27 @@
   "titulo_pt": "Orca Bots: agentes de IA sempre ligados na sua própria máquina",
   "url": "https://youtu.be/KIgVuvexq6Q",
   "views": 21282
+ },
+ "KMOu8deASIY": {
+  "area": "Testes e QA",
+  "canal": "Warp",
+  "canal_id": "UCKONdcQCTP3aozARj1ntKhw",
+  "duracao_s": null,
+  "entrada": "2026-12-25",
+  "fontes": [
+   "canal Warp"
+  ],
+  "id": "KMOu8deASIY",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Dá um modelo concreto para revisar PRs de agentes mais rápido, exigindo evidência de que a mudança funciona.",
+  "publicado": "2026-12-21",
+  "repo": "",
+  "resumo": "Adiciona à fábrica de software uma skill de verificação que usa computer use para navegar no app e anexar capturas ou gravações de tela a cada PR, e uma skill que avalia o risco do merge (alinhamento, raio de impacto, verificação, custo de reverter e detecção de erros) antes da revisão humana.",
+  "titulo": "Agents should decide when code is ready to merge",
+  "titulo_pt": "Agentes que provam a mudança antes do merge: skills de verificação e de risco",
+  "url": "https://youtu.be/KMOu8deASIY",
+  "views": 994
  },
  "KZW4Z11MnuM": {
   "area": "Testes e QA",
@@ -2712,6 +2817,27 @@
   "url": "https://youtu.be/QMtY2ZVLyUY",
   "views": 15608
  },
+ "QZ0YH0QQjV8": {
+  "area": "DevOps e infraestrutura",
+  "canal": "AI Native Dev",
+  "canal_id": "UCg3pI4p6OKSFrDVZcwRIx8A",
+  "duracao_s": null,
+  "entrada": "2026-12-25",
+  "fontes": [
+   "canal AI Native Dev"
+  ],
+  "id": "QZ0YH0QQjV8",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Lembra que agentes que geram código mais rápido do que se revisa só ajudam com lotes pequenos e verificação automatizada, e mostra como aplicar isso numa empresa tradicional.",
+  "publicado": "2026-12-15",
+  "repo": "",
+  "resumo": "Bryan Finster, arquiteto principal da ACI Worldwide, defende que uma fábrica de software com agentes é entrega contínua: lotes pequenos, definição clara de pronto e um ciclo automatizado de revisão que roda verificações determinísticas primeiro, aplicado numa empresa de pagamentos de 50 anos.",
+  "titulo": "Your Software Factory Is Continuous Delivery | Bryan Finster, ACI Worldwide",
+  "titulo_pt": "Sua fábrica de software é entrega contínua — Bryan Finster (ACI Worldwide)",
+  "url": "https://youtu.be/QZ0YH0QQjV8",
+  "views": 1441
+ },
  "QqsvqfN2fYE": {
   "area": "DevOps e infraestrutura",
   "canal": "Microsoft Reactor",
@@ -2753,6 +2879,27 @@
   "titulo_pt": "Hugging Face e Gradio para iniciantes: apps de IA em Python",
   "url": "https://youtu.be/SgXsRUeIzxs",
   "views": 1456
+ },
+ "Si-_P7AR4-4": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-25",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "Si-_P7AR4-4",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Em poucos minutos dá para ver na prática o que mudou no agente de código open source e se o modo persistente serve para o seu fluxo.",
+  "publicado": "2026-12-24",
+  "repo": "anomalyco/opencode",
+  "resumo": "Mostra as novidades do OpenCode 2.6.7: o modo persistente em mais modelos, que segue trabalhando até os testes passarem, a exportação da sessão em Markdown, a prévia de HTML no visualizador de arquivos e o modo para leitor de tela.",
+  "titulo": "OpenCode 2.6.7: 100X Faster, Persistent Mode Keeps Working Until the Tests Pass",
+  "titulo_pt": "OpenCode 2.6.7: modo persistente que trabalha até os testes passarem",
+  "url": "https://youtu.be/Si-_P7AR4-4",
+  "views": 873
  },
  "Sj6tz0lZNm8": {
   "area": "Arquitetura de software",
@@ -3177,6 +3324,27 @@
   "titulo_pt": "Testando o Open Code Review, revisor de código open source",
   "url": "https://youtu.be/VsPfCtHwNQQ",
   "views": 45670
+ },
+ "W9BHpWDTo70": {
+  "area": "Backend e APIs",
+  "canal": "AI Native Dev",
+  "canal_id": "UCg3pI4p6OKSFrDVZcwRIx8A",
+  "duracao_s": null,
+  "entrada": "2026-12-25",
+  "fontes": [
+   "canal AI Native Dev"
+  ],
+  "id": "W9BHpWDTo70",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda quem mantém APIs e ferramentas para desenvolvedores a tratar o agente como usuário principal, da CLI às mensagens de erro.",
+  "publicado": "2026-12-15",
+  "repo": "",
+  "resumo": "O CTO da Vercel, Malte Ubl, explica por que a CLI e o servidor MCP passaram à frente da interface quando os agentes de código viraram o público principal, e fala de mensagens de erro escritas para modelos, infraestrutura sem ações destrutivas e por que a autenticação é a parte difícil do MCP.",
+  "titulo": "Vercel CTO Malte Ubl: Most of Our Traffic Is Now Agents",
+  "titulo_pt": "Vercel: quando a maior parte do tráfego vem de agentes — Malte Ubl",
+  "url": "https://youtu.be/W9BHpWDTo70",
+  "views": 1650
  },
  "Wg9l-ObI90w": {
   "area": "DevOps e infraestrutura",
@@ -5501,6 +5669,27 @@
   "url": "https://youtu.be/ufqAI30B0gQ",
   "views": 65
  },
+ "ul0cPZ7q2rY": {
+  "area": "Engenharia e produtividade",
+  "canal": "Fernanda Kipper",
+  "canal_id": "UCpKvMmsF6QrkVr_zWaLGK-A",
+  "duracao_s": 2993,
+  "entrada": "2026-12-25",
+  "fontes": [
+   "busca \"agentes de ia programação\""
+  ],
+  "id": "ul0cPZ7q2rY",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "É um fluxo real, em português, de quem programa com agentes no dia a dia, com configurações prontas para comparar com as suas.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Fernanda Kipper mostra o próprio fluxo de desenvolvimento com agentes de IA, passando por skills, hooks e planos, e compartilha as configurações que usa.",
+  "titulo": "My development workflow with AI agents | Skills, Hooks, Plans",
+  "titulo_pt": "Meu fluxo de desenvolvimento com agentes de IA: skills, hooks e planos",
+  "url": "https://youtu.be/ul0cPZ7q2rY",
+  "views": 23212
+ },
  "uvnB5U1Iego": {
   "area": "Banco de dados e dados",
   "canal": "IBM Technology",
@@ -5690,6 +5879,27 @@
   "titulo_pt": "App .NET MAUI rodando no navegador com WebAssembly, sem reescrever",
   "url": "https://youtu.be/wkpGBgaOCo8",
   "views": 360
+ },
+ "xOApfT-zMQ0": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Warp",
+  "canal_id": "UCKONdcQCTP3aozARj1ntKhw",
+  "duracao_s": null,
+  "entrada": "2026-12-25",
+  "fontes": [
+   "canal Warp"
+  ],
+  "id": "xOApfT-zMQ0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como transformar o uso solto de agentes numa configuração versionada e compartilhada pelo time.",
+  "publicado": "2026-12-16",
+  "repo": "",
+  "resumo": "A Warp monta do zero uma fábrica de software, uma configuração única para os agentes de código do time com fluxos, skills e permissões, escrita em YAML e Markdown com os Factory Blueprints e a Open Factory Spec, de licença MIT.",
+  "titulo": "How to build a software factory - full walkthrough",
+  "titulo_pt": "Como montar uma fábrica de software com agentes, passo a passo",
+  "url": "https://youtu.be/xOApfT-zMQ0",
+  "views": 52067
  },
  "xTE8sTVBGi0": {
   "area": "Arquitetura de software",

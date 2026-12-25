@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-35 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+36 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Código pronto para desenvolvimento com agentes — This Dot Labs](https://youtu.be/0DQwjoPqolw)
+**AI Native Dev** · 22/12/2026 · 🇺🇸 inglês · intermediário · 538 views
+
+Tracy Lee e Coston Perkins, da This Dot Labs, defendem que o gargalo do desenvolvimento com agentes costuma ser o código-base e usam o padrão strangler para passar cada etapa a fluxos que misturam scripts e agentes: setup do app em um comando, padrões determinísticos, juízes LLM, CI local, PRs com evidências e resposta a sinais de produção.
+
+**Por que assistir:** Traz uma lista prática do que preparar no repositório para que os agentes entreguem PRs que não precisam ser revertidos.
+
+---
 
 ### [Agentes persistentes com Deep Agents e LangSmith](https://youtu.be/NA2RAuZ3rZU)
 **LangChain** · 22/12/2026 · 🇺🇸 inglês · intermediário · 20 mil views

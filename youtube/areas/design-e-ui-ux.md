@@ -1,6 +1,6 @@
 # 🎬 Design e UI/UX
 
-15 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+15 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
 
 ### [Skills do Claude para design testadas num produto real](https://youtu.be/Mi7Ljg5rdHo)
 **The Design Project** · 31 min · 🇺🇸 inglês · intermediário · 9 mil views

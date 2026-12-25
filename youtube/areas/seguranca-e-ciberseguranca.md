@@ -1,6 +1,6 @@
 # 🎬 Segurança e cibersegurança
 
-19 vídeo(s) · atualizado em 24/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+19 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
 
 ### [Atacando MCP com prompt injection: montando o laboratório](https://youtu.be/F4znIEbAsEI)
 **Medusa** · 18 min · 🇺🇸 inglês · iniciante · 3 mil views
