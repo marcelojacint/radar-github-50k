@@ -851,7 +851,7 @@
   "episodio": 29,
   "repo": "github/spec-kit",
   "arquivo": "videos/roteiros/029-spec-kit.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-25",
   "titulo": "O método do GitHub para a IA programar o que você PEDIU | Spec Kit",
   "abertura": "Primeiro a planta, depois o código",
@@ -859,6 +859,19 @@
    "linha1": "A IA segue o seu plano",
    "linha2": "O método do próprio GitHub"
   },
-  "short_titulo": "Seis comandos e a sua IA para de programar no CHUTE | Spec Kit do GitHub"
+  "short_titulo": "Seis comandos e a sua IA para de programar no CHUTE | Spec Kit do GitHub #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-029",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/46",
+  "duracao": 272.8,
+  "renderizado_em": "2026-12-25",
+  "short_pronto": true,
+  "youtube_id": "Nyh4pNcqaLU",
+  "youtube": "https://youtu.be/Nyh4pNcqaLU",
+  "agendado_para": "2026-12-25T06:00:00-03:00",
+  "postado_em": "2026-12-25",
+  "capa_ok": true,
+  "short_youtube_id": "4viiW9ii6Gs",
+  "short_youtube": "https://youtube.com/shorts/4viiW9ii6Gs",
+  "short_agendado_para": "2026-12-25T18:00:00-03:00"
  }
 }
