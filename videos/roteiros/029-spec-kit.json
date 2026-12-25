@@ -1,0 +1,371 @@
+{
+ "repo": "github/spec-kit",
+ "titulo_youtube": "O método do GitHub para a IA programar o que você PEDIU | Spec Kit",
+ "descricao_youtube": "A IA já te entregou um código diferente do que você pediu? O Spec Kit, kit do próprio GitHub com cerca de 157 mil estrelas, faz o agente de IA escrever com você a especificação e o plano antes de programar, no Claude Code, no GitHub Copilot ou no Gemini. Você vai ver como funciona o desenvolvimento guiado por especificação, os comandos para começar e quando ele não vale a pena. E, no final, o cuidado com extensões da comunidade que pouca gente comenta.",
+ "tags": [
+  "Spec Kit",
+  "Claude Code",
+  "programar com IA",
+  "desenvolvimento guiado por especificação",
+  "spec-driven development",
+  "vibe coding",
+  "agentes de IA",
+  "GitHub Copilot",
+  "Gemini CLI",
+  "inteligência artificial",
+  "GitHub",
+  "engenharia de software"
+ ],
+ "capa": {
+  "linha1": "A IA segue o seu plano",
+  "linha2": "O método do próprio GitHub"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Primeiro a planta, depois o código",
+   "subtitulo": "O kit do próprio GitHub que faz o agente de IA planejar antes de programar",
+   "falas": [
+    {
+     "texto": "Pedir um app à IA numa frase é como pedir uma casa ao pedreiro sem planta: sai uma casa, mas não a sua.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O Spec Kit, do próprio GitHub, resolve isso: antes do código, a IA escreve com você a planta do que vai construir.",
+     "falado": "O Spéc Kit, do próprio GitHub, resolve isso: antes do código, a IA escreve com você a planta do que vai construir.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele é o número 29 entre os repositórios de IA mais estrelados do GitHub, com cerca de 157 mil estrelas.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai entender como ele funciona e como começar. E no final eu conto quando ele atrapalha mais do que ajuda, e o cuidado que pouca gente comenta.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "No improviso ou com planta?",
+   "esquerda": {
+    "titulo": "No improviso",
+    "itens": [
+     "Uma frase vaga no chat",
+     "A IA adivinha o que faltou",
+     "As decisões somem na conversa"
+    ]
+   },
+   "direita": {
+    "titulo": "Com o Spec Kit",
+    "itens": [
+     "O quê e o porquê escritos antes",
+     "Plano técnico e lista de tarefas",
+     "Tudo salvo em arquivos no projeto"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Muita gente programa com IA no improviso: uma frase vaga e torce. Tem até nome para isso: vibe coding.",
+     "falado": "Muita gente programa com IA no improviso: uma frase vaga e torce. Tem até nome para isso: váib côuding.",
+     "mostra": 0
+    },
+    {
+     "texto": "O problema é que a IA preenche sozinha tudo o que você não disse. E as decisões se perdem no meio da conversa.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "O Spec Kit propõe o contrário. Primeiro você descreve o que quer e por quê. Isso é a especificação, ou spec: a planta da casa.",
+     "falado": "O Spéc Kit propõe o contrário. Primeiro você descreve o que quer e por quê. Isso é a especificação, ou spéc: a planta da casa.",
+     "mostra": 3
+    },
+    {
+     "texto": "Dela saem o plano técnico e as tarefas, tudo salvo em arquivos no projeto, para revisar e consultar depois.",
+     "falado": "",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O passo a passo do método",
+   "itens": [
+    "Constituição: as regras do projeto, escritas uma vez",
+    "Especificação: o que construir e por quê",
+    "Plano: as escolhas de tecnologia",
+    "Tarefas e implementação: aqui o código sai",
+    "Convergência: o código bate com a spec?"
+   ],
+   "falas": [
+    {
+     "texto": "Os comandos rodam dentro do seu agente de programação, a IA que mexe direto nos arquivos, como o Claude Code ou o Copilot.",
+     "falado": "Os comandos rodam dentro do seu agente de programação, a IA que mexe direto nos arquivos, como o Cláude Côude ou o Cópailot.",
+     "mostra": null
+    },
+    {
+     "texto": "Primeiro vem a constituição: as regras da casa, tipo sempre ter testes. Você escreve uma vez por projeto.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Para cada funcionalidade, a especificação diz o que construir e por quê, ainda sem falar de tecnologia.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "No plano, você escolhe a tecnologia. Dele saem as tarefas, e só então a IA implementa.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Por fim, a convergência compara o código com a spec, até ela dizer que convergiu. Revise cada etapa antes de seguir.",
+     "falado": "Por fim, a convergência compara o código com a spéc, até ela dizer que convergiu. Revise cada etapa antes de seguir.",
+     "mostra": 4
+    },
+    {
+     "texto": "Se esse achado já valeu, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como começar",
+   "linhas": [
+    "# requisitos: Python 3.11+, uv e um agente de IA",
+    "$ uv tool install specify-cli",
+    "$ specify init meu-projeto --integration claude",
+    "$ cd meu-projeto",
+    "# no chat do agente, um comando por vez:",
+    "/speckit-constitution",
+    "/speckit-specify Um organizador de fotos por data",
+    "/speckit-plan, /speckit-tasks, /speckit-implement",
+    "/speckit-converge"
+   ],
+   "falas": [
+    {
+     "texto": "Você precisa do Python 3.11 ou mais novo, do uv, um instalador de programas em Python, e de um agente de IA.",
+     "falado": "Você precisa do Páiton três ponto onze ou mais novo, do iú vi, um instalador de programas em Páiton, e de um agente de IA.",
+     "mostra": 0
+    },
+    {
+     "texto": "No terminal, um comando instala e outro cria o projeto. O exemplo usa o Claude Code, mas há mais de trinta agentes na lista, como Copilot, Gemini e Cursor.",
+     "falado": "No terminal, um comando instala e outro cria o projeto. O exemplo usa o Cláude Côude, mas há mais de trinta agentes na lista, como Cópailot, Djêmini e Kârsor.",
+     "mostra": 3
+    },
+    {
+     "texto": "Depois, no chat do agente, você roda os comandos na ordem, um de cada vez, lendo cada resultado antes de seguir.",
+     "falado": "",
+     "mostra": 6
+    },
+    {
+     "texto": "O kit é gratuito; quem cobra é o agente de IA que você usa.",
+     "falado": "",
+     "mostra": 8
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Não é só para criar app",
+   "itens": [
+    "Criar funcionalidades com o método completo",
+    "Consertar bugs: causa, correção e verificação",
+    "Avaliar ideias: seguir, esclarecer ou parar",
+    "Adaptar regras ou montar o seu próprio processo"
+   ],
+   "falas": [
+    {
+     "texto": "Além de criar funcionalidades, o kit tem uma extensão para consertar bugs.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Ela acha a causa, corrige e só dá o caso por resolvido quando confirma que o problema sumiu.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Outra extensão ajuda a decidir se uma ideia merece investimento, com um veredito: seguir, esclarecer melhor ou parar.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E dá para adaptar tudo às regras da empresa, ou montar o seu próprio processo com as peças do kit.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Para quem serve, e quando não vale",
+   "itens": [
+    "Projetos que vão crescer e durar",
+    "Times que querem um padrão para pedir à IA",
+    "Quem já perdeu horas com a IA improvisando",
+    "Ajuste rápido de uma linha: é ritual demais"
+   ],
+   "falas": [
+    {
+     "texto": "Serve para projetos que vão crescer, para times que querem um padrão ao pedir coisas à IA, e para quem já perdeu horas com ela improvisando.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Agora, a promessa do começo. Num ajuste rápido, tipo trocar a cor de um botão, esse ritual atrapalha: são mais etapas, mais tempo e mais uso do agente.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O cuidado que pouca gente comenta",
+   "texto": "Extensões da comunidade não são auditadas. Leia o código antes de instalar.",
+   "falas": [
+    {
+     "texto": "E o cuidado que pouca gente comenta: existem catálogos de extensões da comunidade, e o próprio README avisa que estar na lista não é auditoria.",
+     "falado": "E o cuidado que pouca gente comenta: existem catálogos de extensões da comunidade, e o próprio ríd mí avisa que estar na lista não é auditoria.",
+     "mostra": null
+    },
+    {
+     "texto": "Uma extensão pode colocar comandos e automações no seu projeto. Leia o código antes, como faria com qualquer programa da internet.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Mais dois avisos: a spec não garante código sem erro, e o projeto muda rápido, então tutoriais antigos podem mostrar outros comandos.",
+     "falado": "Mais dois avisos: a spéc não garante código sem erro, e o projeto muda rápido, então tutoriais antigos podem mostrar outros comandos.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha técnica",
+   "falas": [
+    {
+     "texto": "Os números: cerca de 157 mil estrelas e 14 mil forks, que são cópias do projeto.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "É do próprio GitHub, em Python, com licença MIT, que libera até uso comercial. Existe desde agosto de 2025 e foi atualizado há três dias.",
+     "falado": "É do próprio GitHub, em Páiton, com licença M I T, que libera até uso comercial. Existe desde agosto de 2025 e foi atualizado há três dias.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Primeiro a spec, depois o código",
+    "Funciona no Claude Code, no Copilot e outros",
+    "Também conserta bugs e avalia ideias",
+    "Revise cada etapa e cada extensão"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Spec Kit faz a IA planejar com você antes de programar, e guarda tudo em arquivos.",
+     "falado": "Resumindo: o Spéc Kit faz a IA planejar com você antes de programar, e guarda tudo em arquivos.",
+     "mostra": 0
+    },
+    {
+     "texto": "Funciona com o Claude Code e dezenas de outros agentes, e também conserta bugs e avalia ideias.",
+     "falado": "Funciona com o Cláude Côude e dezenas de outros agentes, e também conserta bugs e avalia ideias.",
+     "mostra": 2
+    },
+    {
+     "texto": "Só não pule a revisão de cada etapa, nem a das extensões da comunidade.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E você: prefere pedir direto para a IA ou planejar antes? Me conta nos comentários.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã é a vez do ComfyUI: imagens com IA criadas no seu próprio computador, ligando blocos numa tela. Não perde. Até amanhã!",
+     "falado": "Amanhã é a vez do Cônfi iú ái: imagens com IA criadas no seu próprio computador, ligando blocos numa tela. Não perde. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Seis comandos e a sua IA para de programar no CHUTE | Spec Kit do GitHub",
+  "gancho": "A IA para de programar no chute",
+  "itens": [
+   "1. Você escreve o que quer e por quê",
+   "2. A IA monta o plano e as tarefas",
+   "3. Só então ela escreve o código"
+  ],
+  "falas": [
+   {
+    "texto": "Seis comandos e a sua IA para de programar no chute.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "É o Spec Kit, do próprio GitHub, com cerca de 157 mil estrelas. Primeiro você escreve o que quer e por quê: a especificação.",
+    "falado": "É o Spéc Kit, do próprio GitHub, com cerca de 157 mil estrelas. Primeiro você escreve o que quer e por quê: a especificação.",
+    "mostra": null
+   },
+   {
+    "texto": "Com ela, o agente de IA monta o plano técnico e quebra tudo em tarefas, salvas em arquivos no projeto.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Só então ele escreve o código, e no fim confere se o resultado bate com o que você pediu.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Funciona no Claude Code, no Copilot e em dezenas de outros agentes.",
+    "falado": "Funciona no Cláude Côude, no Cópailot e em dezenas de outros agentes.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo, com o cuidado que pouca gente comenta, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 29,
+ "rank": 29,
+ "total_fila": 395,
+ "dados": {
+  "nome": "github/spec-kit",
+  "descricao": "💫 Toolkit to help you get started with SDD or any other process!",
+  "estrelas": 156745,
+  "forks": 14049,
+  "linguagem": "Python",
+  "licenca": "MIT",
+  "topicos": [
+   "ai",
+   "copilot",
+   "development",
+   "engineering",
+   "prd",
+   "spec",
+   "spec-driven"
+  ],
+  "homepage": "https://github.github.com/spec-kit/",
+  "criado_em": "2025-08-21",
+  "ultimo_push": "2026-12-22",
+  "url": "https://github.com/github/spec-kit"
+ },
+ "proximo": "Comfy-Org/ComfyUI",
+ "gerado_em": "2026-12-25",
+ "palavras": 692
+}

@@ -846,5 +846,19 @@
   "views": 0,
   "curtidas": 0,
   "stats_em": "2026-12-24"
+ },
+ "github/spec-kit": {
+  "episodio": 29,
+  "repo": "github/spec-kit",
+  "arquivo": "videos/roteiros/029-spec-kit.json",
+  "status": "roteiro",
+  "data": "2026-12-25",
+  "titulo": "O método do GitHub para a IA programar o que você PEDIU | Spec Kit",
+  "abertura": "Primeiro a planta, depois o código",
+  "capa": {
+   "linha1": "A IA segue o seu plano",
+   "linha2": "O método do próprio GitHub"
+  },
+  "short_titulo": "Seis comandos e a sua IA para de programar no CHUTE | Spec Kit do GitHub"
  }
 }
