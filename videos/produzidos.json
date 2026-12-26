@@ -878,5 +878,19 @@
   "views": 1,
   "curtidas": 0,
   "stats_em": "2026-12-25"
+ },
+ "Comfy-Org/ComfyUI": {
+  "episodio": 30,
+  "repo": "Comfy-Org/ComfyUI",
+  "arquivo": "videos/roteiros/030-comfyui.json",
+  "status": "roteiro",
+  "data": "2026-12-26",
+  "titulo": "Imagens e vídeos com IA, sem assinatura: o ComfyUI roda no SEU PC",
+  "abertura": "Imagens e vídeos com IA no seu computador",
+  "capa": {
+   "linha1": "Crie imagens e vídeos",
+   "linha2": "No seu PC, sem assinatura"
+  },
+  "short_titulo": "Toda imagem desse programa de IA guarda a RECEITA que a criou | ComfyUI"
  }
 }

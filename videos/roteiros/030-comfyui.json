@@ -1,0 +1,406 @@
+{
+ "repo": "Comfy-Org/ComfyUI",
+ "titulo_youtube": "Imagens e vídeos com IA, sem assinatura: o ComfyUI roda no SEU PC",
+ "descricao_youtube": "Quer gerar imagens e vídeos com IA sem pagar assinatura e sem mandar nada para a nuvem? O ComfyUI, com cerca de 153 mil estrelas no GitHub, roda modelos como Stable Diffusion e Flux no seu próprio computador, com cada etapa montada em blocos que você ajusta. Você vai ver como ele funciona, como instalar, o que a sua máquina precisa ter e os cuidados com licenças e extensões. E, no final, o segredo guardado em cada imagem que ele gera.",
+ "tags": [
+  "ComfyUI",
+  "inteligência artificial",
+  "gerar imagens com IA",
+  "Stable Diffusion",
+  "Flux",
+  "vídeo com IA",
+  "IA local",
+  "geração de imagens",
+  "IA generativa",
+  "Comfy Desktop",
+  "código aberto",
+  "IA grátis"
+ ],
+ "capa": {
+  "linha1": "Crie imagens e vídeos",
+  "linha2": "No seu PC, sem assinatura"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Imagens e vídeos com IA no seu computador",
+   "subtitulo": "O programa gratuito que monta a geração de imagem como uma receita, passo a passo",
+   "falas": [
+    {
+     "texto": "Cansou de pagar crédito em site de IA e, mesmo assim, não chegar na imagem que queria?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O ComfyUI gera imagens, vídeos e até áudio com IA no seu computador, e você controla cada etapa.",
+     "falado": "O Cômfi iú ái gera imagens, vídeos e até áudio com IA no seu computador, e você controla cada etapa.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele é o número 30 entre os repositórios de IA mais estrelados do GitHub, com cerca de 153 mil estrelas.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver como funciona e como instalar. E no final, o segredo guardado em cada imagem que ele gera.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Uma cozinha de IA no seu PC",
+   "itens": [
+    "O modelo é o cozinheiro; o fluxo é a receita",
+    "Cada passo é um nó, ligado aos outros por fios",
+    "Troque uma peça sem refazer o resto",
+    "Fluxos prontos e um modo App mais simples"
+   ],
+   "falas": [
+    {
+     "texto": "Pense numa cozinha: o ComfyUI é a cozinha, e o modelo de IA, o cozinheiro treinado com muitas imagens.",
+     "falado": "Pense numa cozinha: o Cômfi iú ái é a cozinha, e o modelo de IA, o cozinheiro treinado com muitas imagens.",
+     "mostra": 0
+    },
+    {
+     "texto": "São modelos de difusão: partem de um chuvisco, como TV fora do ar, e limpam até surgir a imagem.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "A receita é o fluxo. Cada passo é um nó, uma caixinha que faz uma tarefa e passa o resultado por um fio.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Dá para trocar uma peça sem refazer o resto, e só roda de novo o que mudou.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E tem fluxos prontos e um modo App, que esconde os fios numa tela simples.",
+     "falado": "E tem fluxos prontos e um modo Ép, que esconde os fios numa tela simples.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Site de IA ou ComfyUI?",
+   "esquerda": {
+    "titulo": "Site de IA pronto",
+    "itens": [
+     "Assinatura ou créditos para gerar",
+     "Poucos ajustes disponíveis",
+     "Imagens passam pelo servidor deles"
+    ]
+   },
+   "direita": {
+    "titulo": "ComfyUI",
+    "itens": [
+     "Gratuito e de código aberto",
+     "Você controla cada etapa",
+     "Pode rodar tudo no seu computador"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Nos sites de IA, você escreve o pedido, o famoso prompt, e paga assinatura ou créditos.",
+     "falado": "Nos sites de IA, você escreve o pedido, o famoso prômpt, e paga assinatura ou créditos.",
+     "mostra": 0
+    },
+    {
+     "texto": "É prático, mas tem poucos ajustes, e tudo passa pelo servidor de outra empresa.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "O ComfyUI é gratuito e de código aberto: qualquer um pode ver e modificar o programa.",
+     "falado": "O Cômfi iú ái é gratuito e de código aberto: qualquer um pode ver e modificar o programa.",
+     "mostra": 3
+    },
+    {
+     "texto": "Você controla cada etapa e pode rodar tudo no seu computador, até sem internet.",
+     "falado": "",
+     "mostra": 5
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Muito além de imagem",
+   "itens": [
+    "Imagem: Stable Diffusion, Flux, Qwen Image e outros",
+    "Vídeo, áudio, música e até objetos 3D",
+    "Editar fotos, trocar partes e aumentar a resolução",
+    "Uma API para ligar o fluxo ao seu aplicativo",
+    "Um MCP para usar com assistentes como o Claude"
+   ],
+   "falas": [
+    {
+     "texto": "Não é só imagem. Ele roda os modelos abertos mais conhecidos, como Stable Diffusion e Flux.",
+     "falado": "Não é só imagem. Ele roda os modelos abertos mais conhecidos, como Stêibol Difiújon e Flâks.",
+     "mostra": 0
+    },
+    {
+     "texto": "Também gera vídeo, com modelos como Wan e LTX-Video, além de áudio, música e 3D.",
+     "falado": "Também gera vídeo, com modelos como Uân e L T X Vídeo, além de áudio, música e 3D.",
+     "mostra": 1
+    },
+    {
+     "texto": "Dá para editar fotos, trocar um pedaço ou aumentar a resolução.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Para quem programa, o fluxo vira uma API, uma porta para o seu app pedir imagens.",
+     "falado": "Para quem programa, o fluxo vira uma A P I, uma porta para o seu app pedir imagens.",
+     "mostra": 3
+    },
+    {
+     "texto": "E o Comfy MCP, uma espécie de tomada universal, liga o ComfyUI a assistentes como o Claude.",
+     "falado": "E o Cômfi M C P, uma espécie de tomada universal, liga o Cômfi iú ái a assistentes como o Cláude.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como começar",
+   "linhas": [
+    "# mais fácil: instalador Comfy Desktop (Windows e Mac)",
+    "# no terminal, com Python e PyTorch já instalados:",
+    "$ git clone https://github.com/Comfy-Org/ComfyUI.git",
+    "$ cd ComfyUI",
+    "$ pip install -r requirements.txt",
+    "$ python main.py",
+    "# os modelos vão em models/checkpoints",
+    "# para manter tudo offline:",
+    "$ python main.py --offline"
+   ],
+   "falas": [
+    {
+     "texto": "O mais fácil é o Comfy Desktop, um instalador para Windows e Mac. Sem máquina? Tem versão na nuvem.",
+     "falado": "O mais fácil é o Cômfi Désktop, um instalador para Uíndous e Mac. Sem máquina? Tem versão na nuvem.",
+     "mostra": 0
+    },
+    {
+     "texto": "No terminal, você precisa do Python e do PyTorch, a base que roda a IA na placa de vídeo.",
+     "falado": "No terminal, você precisa do Páiton e do Pái Tórtch, a base que roda a IA na placa de vídeo.",
+     "mostra": 1
+    },
+    {
+     "texto": "São quatro comandos: baixar, entrar na pasta, instalar e iniciar. Aí é só abrir o endereço no navegador.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Os modelos são arquivos grandes, baixados à parte, que vão na pasta models.",
+     "falado": "Os modelos são arquivos grandes, baixados à parte, que vão na pasta môdels.",
+     "mostra": 6
+    },
+    {
+     "texto": "E a opção offline desliga os recursos on-line, que são opcionais.",
+     "falado": "E a opção ófláin desliga os recursos on-láin, que são opcionais.",
+     "mostra": 8
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Antes de instalar, saiba disso",
+   "itens": [
+    "Placa de vídeo ajuda muito; vídeo pede mais",
+    "Nós da comunidade rodam código no seu PC",
+    "Cada modelo tem a sua própria licença",
+    "Modelos fechados, pelos nós parceiros, são pagos",
+    "Curva de aprendizado: comece pelos prontos"
+   ],
+   "falas": [
+    {
+     "texto": "A máquina: o projeto diz rodar até com 4 GB de memória de vídeo e 8 de RAM, mas placa melhor é mais rápida, e vídeo pede mais.",
+     "falado": "A máquina: o projeto diz rodar até com quatro gigas de memória de vídeo e oito de RAM, mas placa melhor é mais rápida, e vídeo pede mais.",
+     "mostra": 0
+    },
+    {
+     "texto": "Extensões: os nós da comunidade rodam código no seu computador. Instale só os de fonte confiável.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Licenças: o ComfyUI é GPL 3, livre para usar, mas cada modelo tem regras, e alguns proíbem uso comercial.",
+     "falado": "Licenças: o Cômfi iú ái é G P L três, livre para usar, mas cada modelo tem regras, e alguns proíbem uso comercial.",
+     "mostra": 2
+    },
+    {
+     "texto": "Custo: o programa é grátis, mas os nós parceiros, com modelos fechados como o Nano Banana, são pagos.",
+     "falado": "Custo: o programa é grátis, mas os nós parceiros, com modelos fechados como o Nâno Banana, são pagos.",
+     "mostra": 3
+    },
+    {
+     "texto": "A tela cheia de fios assusta no começo: comece pelos fluxos prontos.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O segredo de cada imagem",
+   "texto": "Arraste uma imagem feita no ComfyUI de volta para a tela e a receita inteira reaparece",
+   "falas": [
+    {
+     "texto": "Agora, o segredo prometido: cada imagem que o ComfyUI salva leva junto a receita que a criou.",
+     "falado": "Agora, o segredo prometido: cada imagem que o Cômfi iú ái salva leva junto a receita que a criou.",
+     "mostra": null
+    },
+    {
+     "texto": "Arraste o arquivo de volta para a tela e o fluxo reaparece, com os ajustes e até a semente, o número da sorte da IA.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Ótimo para refazer um resultado ou estudar o fluxo de alguém.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Mas, se você mandar o arquivo original para alguém, o seu prompt e a sua receita vão junto.",
+     "falado": "Mas, se você mandar o arquivo original para alguém, o seu prômpt e a sua receita vão junto.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha do ComfyUI",
+   "falas": [
+    {
+     "texto": "Um projeto vivo: criado em 2023, mais de 18 mil forks, que são cópias para modificar, e atualizado nesta semana.",
+     "falado": "Um projeto vivo: criado em 2023, mais de 18 mil fórks, que são cópias para modificar, e atualizado nesta semana.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele é mantido pela Comfy Org, que também vende versão na nuvem e planos para empresas.",
+     "falado": "Ele é mantido pela Cômfi Órg, que também vende versão na nuvem e planos para empresas.",
+     "mostra": null
+    },
+    {
+     "texto": "Serve para criadores que querem controle total e para devs que querem geração de imagem no produto.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Se você só quer uma imagem rápida de vez em quando, um site pronto resolve.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Imagem, vídeo, áudio e 3D no seu computador",
+    "Receita em nós: troque uma peça sem refazer tudo",
+    "Programa grátis; máquina e nós parceiros custam",
+    "Atenção a extensões, licenças e ao prompt no arquivo"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o ComfyUI é uma cozinha de IA no seu computador.",
+     "falado": "Resumindo: o Cômfi iú ái é uma cozinha de IA no seu computador.",
+     "mostra": 0
+    },
+    {
+     "texto": "Você monta a receita em nós e troca peças sem refazer tudo.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "É grátis, mas máquina e modelos pagos custam. Atenção a extensões, licenças e à receita no arquivo.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E você? Prefere pagar um site pronto ou montar a sua própria receita no computador? Me conta nos comentários.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Amanhã é a vez do LangChain, uma das bases mais conhecidas para criar agentes de IA, assistentes que fazem tarefas sozinhos. Até amanhã!",
+     "falado": "Amanhã é a vez do Lang Tchéin, uma das bases mais conhecidas para criar agentes de IA, assistentes que fazem tarefas sozinhos. Até amanhã!",
+     "mostra": 3
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Toda imagem desse programa de IA guarda a RECEITA que a criou | ComfyUI",
+  "gancho": "Toda imagem guarda a sua receita",
+  "itens": [
+   "Gera imagem e vídeo no seu PC",
+   "Arraste a imagem: o fluxo volta inteiro",
+   "Cuidado: o seu prompt vai junto"
+  ],
+  "falas": [
+   {
+    "texto": "Toda imagem feita nesse programa de IA esconde a receita inteira de como foi criada.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Ela saiu do ComfyUI, um programa gratuito que gera imagens e vídeos com IA no seu próprio computador.",
+    "falado": "Ela saiu do Cômfi iú ái, um programa gratuito que gera imagens e vídeos com IA no seu próprio computador.",
+    "mostra": null
+   },
+   {
+    "texto": "Arraste o arquivo de volta para a tela e o passo a passo inteiro reaparece, até o número da sorte que a IA usou.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Dá para refazer igual ou mudar um detalhe. Só lembre: se mandar o arquivo original, o seu prompt vai junto.",
+    "falado": "Dá para refazer igual ou mudar um detalhe. Só lembre: se mandar o arquivo original, o seu prômpt vai junto.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 30,
+ "rank": 30,
+ "total_fila": 396,
+ "dados": {
+  "nome": "Comfy-Org/ComfyUI",
+  "descricao": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+  "estrelas": 152948,
+  "forks": 18465,
+  "linguagem": "Python",
+  "licenca": "GPL-3.0",
+  "topicos": [
+   "ai",
+   "comfy",
+   "comfyui",
+   "python",
+   "pytorch",
+   "stable-diffusion"
+  ],
+  "homepage": "https://www.comfy.org/",
+  "criado_em": "2023-01-17",
+  "ultimo_push": "2026-12-25",
+  "url": "https://github.com/Comfy-Org/ComfyUI"
+ },
+ "proximo": "langchain-ai/langchain",
+ "gerado_em": "2026-12-26",
+ "palavras": 714
+}
