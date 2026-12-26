@@ -1,21 +1,21 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 25/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 26/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [golang/go](https://github.com/golang/go) | 138,5 mil | Go | A linguagem de programação Go. |
+| [golang/go](https://github.com/golang/go) | 138,6 mil | Go | A linguagem de programação Go. |
 | [rust-lang/rust](https://github.com/rust-lang/rust) | 122,1 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,2 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
 | [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
 | [python/cpython](https://github.com/python/cpython) | 76,9 mil | Python | A linguagem de programação Python (CPython). |
 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,8 mil | Swift | A linguagem de programação Swift. |
-| [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 67,2 mil | Python | Coleção de acessos a modelos de linguagem sem custo, por meio de provedores de terceiros. |
+| [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 67,3 mil | Python | Coleção de acessos a modelos de linguagem sem custo, por meio de provedores de terceiros. |
 | [FuelLabs/sway](https://github.com/FuelLabs/sway) | 61,3 mil | Rust | Linguagem para escrever contratos inteligentes confiáveis e eficientes. |
 | [typst/typst](https://github.com/typst/typst) | 58,1 mil | Rust | Typst: sistema de composição de documentos baseado em marcação, poderoso e fácil de aprender. |
 | [JetBrains/kotlin](https://github.com/JetBrains/kotlin) | 53,7 mil | Kotlin | A linguagem de programação Kotlin. |
 | [charlax/professional-programming](https://github.com/charlax/professional-programming) | 51,7 mil | Python | Coleção de recursos de aprendizado para engenheiros de software curiosos. |
-| [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49,3 mil | Julia | A linguagem de programação Julia, voltada a computação numérica de alto desempenho. |
+| [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49,4 mil | Julia | A linguagem de programação Julia, voltada a computação numérica de alto desempenho. |
 | [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava) | 48,1 mil | Java | Extensões reativas para a JVM: biblioteca para programas assíncronos baseados em eventos com sequências observáveis. |
 | [ziglang/zig](https://github.com/ziglang/zig) | 43,4 mil | Zig | A linguagem Zig; o repositório principal migrou para o Codeberg. |
 | [php/php-src](https://github.com/php/php-src) | 42,1 mil | C | O interpretador da linguagem PHP. |
@@ -48,7 +48,7 @@ Atualizado em 25/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [RustPython/RustPython](https://github.com/RustPython/RustPython) | 22,6 mil | Rust | RustPython: interpretador Python escrito em Rust. |
 | [micropython/micropython](https://github.com/micropython/micropython) | 22,4 mil | C | MicroPython: implementação enxuta do Python para microcontroladores. |
 | [meta/flow](https://github.com/meta/flow) | 22,3 mil | Rust | Flow (Meta): adiciona tipagem estática ao JavaScript. |
-| [gleam-lang/gleam](https://github.com/gleam-lang/gleam) | 22,1 mil | Rust | Gleam: linguagem amigável e com tipagem segura para sistemas escaláveis. |
+| [gleam-lang/gleam](https://github.com/gleam-lang/gleam) | 22,2 mil | Rust | Gleam: linguagem amigável e com tipagem segura para sistemas escaláveis. |
 | [jart/cosmopolitan](https://github.com/jart/cosmopolitan) | 22,1 mil | C | Cosmopolitan: biblioteca C para compilar uma vez e rodar em qualquer sistema. |
 | [dotnet/core](https://github.com/dotnet/core) | 22,1 mil | PowerShell | Notícias, anúncios e notas de versão do .NET. |
 | [oracle/graal](https://github.com/oracle/graal) | 21,8 mil | Java | GraalVM: compila aplicações Java em executáveis nativos que iniciam na hora e usam menos recursos. |
