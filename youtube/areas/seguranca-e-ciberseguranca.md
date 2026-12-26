@@ -1,6 +1,15 @@
 # 🎬 Segurança e cibersegurança
 
-19 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+20 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Pentest com agentes de IA: custo por execução, modelos e uso local](https://youtu.be/Xmwzp6xVEcI)
+**Kai** · 28 min · 🇺🇸 inglês · intermediário · 21 mil views
+
+Apresenta uma ferramenta de pentest com IA que funciona como um agente de código voltado a ataques e discute quanto custa cada execução, quais modelos se recusam a ajudar e se dá para rodá-la na própria GPU.
+
+**Por que assistir:** Dá uma noção prática de custo e de limites antes de adotar pentest automatizado com agentes.
+
+---
 
 ### [Atacando MCP com prompt injection: montando o laboratório](https://youtu.be/F4znIEbAsEI)
 **Medusa** · 18 min · 🇺🇸 inglês · iniciante · 3 mil views

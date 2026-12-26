@@ -1,6 +1,15 @@
 # 🎬 DevOps e infraestrutura
 
-21 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+22 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Como organizar projetos na AWS com a nova experiência de projetos](https://youtu.be/DKeg7wfrgAQ)
+**AWS Developers** · 24/12/2026 · 🇺🇸 inglês · iniciante · 1 mil views
+
+Mostra os projetos da nova experiência da AWS, em que cada projeto tem sua própria conta: cria um projeto, roda a mesma função Lambda em dois projetos para comparar o ID da conta e faz login pelo terminal com aws login.
+
+**Por que assistir:** Ensina a separar recursos, acessos e custos de cada aplicação ou experimento na AWS desde o começo.
+
+---
 
 ### [IA agêntica para DevOps, SRE e engenharia de plataforma](https://youtu.be/AP3ZJ1B8Bnk)
 **DevOps & AI Toolkit** · 26 min · 🇺🇸 inglês · intermediário · 9 mil views

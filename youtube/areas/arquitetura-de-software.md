@@ -1,6 +1,24 @@
 # 🎬 Arquitetura de software
 
-36 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+38 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Harness engineering: a engenharia em volta do modelo nos agentes de IA](https://youtu.be/SOfSwa44Bgk)
+**ByteMonk** · 14 min · 🇺🇸 inglês · intermediário · 77 mil views
+
+O ByteMonk explica o conceito de harness engineering, apresentado como a próxima evolução dos agentes de IA: o trabalho de engenharia em torno do modelo que faz o agente funcionar de forma confiável.
+
+**Por que assistir:** Organiza em 14 minutos um conceito que aparece cada vez mais em discussões de arquitetura de agentes.
+
+---
+
+### [Copilot Fusion: como o GitHub roteia e combina modelos para equilibrar qualidade e custo](https://youtu.be/8guZ2QbuBA8)
+**GitHub** · 25/12/2026 · 🇺🇸 inglês · avançado · 41 views
+
+Nhu Do, do GitHub, explica a engenharia por trás do roteamento e da orquestração de modelos no Copilot Fusion: o classificador de intenção Hydra, o roteamento fixo em conversas de vários turnos e os padrões de execução simples, em cascata e com crítica.
+
+**Por que assistir:** Mostra padrões concretos para equilibrar qualidade, latência e custo quando um produto usa vários LLMs em produção.
+
+---
 
 ### [Código pronto para desenvolvimento com agentes — This Dot Labs](https://youtu.be/0DQwjoPqolw)
 **AI Native Dev** · 22/12/2026 · 🇺🇸 inglês · intermediário · 538 views

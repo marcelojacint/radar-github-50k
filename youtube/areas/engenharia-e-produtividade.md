@@ -1,6 +1,35 @@
 # 🎬 Engenharia e produtividade
 
-99 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+102 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Agentes de IA no desenvolvimento: por que testes e especificações importam](https://youtu.be/7JijpVdK1vw)
+**Kotlin by JetBrains** · 26 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+Sessão do canal Kotlin by JetBrains sobre construir software com agentes de IA e o papel dos testes e das especificações nesse processo, ligada ao módulo de desenvolvimento guiado por testes e por especificação do curso de Kotlin.
+
+**Por que assistir:** Reforça a prática de dar ao agente testes e especificações claros, o que reduz retrabalho no código gerado.
+
+---
+
+### [Imersão IA, aula 2: do fluxo de trabalho ao merge com IA](https://youtu.be/vNNP_hJuFyw)
+**Full Cycle** · 2h01 · 🇧🇷 português · intermediário · 4 mil views
+
+Segunda aula da Imersão IA da Full Cycle, sobre o fluxo de desenvolvimento com IA, da tarefa até o merge.
+
+**Por que assistir:** É uma aula longa em português sobre como encaixar a IA no fluxo real de entrega de código; também divulga o MBA da Full Cycle.
+
+---
+
+### [Graphify: a base de código como grafo de conhecimento](https://youtu.be/vn3iuFfzmcs)
+**NeuralNine** · 28 min · 🇺🇸 inglês · intermediário · 9 mil views
+
+Mostra o Graphify, ferramenta que transforma uma base de código em um grafo de conhecimento, em um vídeo de 28 minutos do NeuralNine.
+
+**Por que assistir:** Ajuda a avaliar se um grafo do projeto facilita a navegação em códigos grandes, para você e para os agentes de código.
+
+Repositório relacionado: [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
+
+---
 
 ### [Meu fluxo de desenvolvimento com agentes de IA: skills, hooks e planos](https://youtu.be/ul0cPZ7q2rY)
 **Fernanda Kipper** · 50 min · 🇧🇷 português · intermediário · 23 mil views

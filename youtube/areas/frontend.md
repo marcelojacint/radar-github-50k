@@ -1,6 +1,6 @@
 # 🎬 Frontend
 
-16 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+16 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
 
 ### [Site 3D com rolagem animada usando Google Antigravity e Nano Banana 3](https://youtu.be/Bro2ON-_dVs)
 **Matheus Battisti - Hora de Codar** · 23/12/2026 · 🇧🇷 português · iniciante · 6 mil views

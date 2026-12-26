@@ -827,6 +827,27 @@
   "url": "https://youtu.be/7DiQulxI1IE",
   "views": 20684
  },
+ "7JijpVdK1vw": {
+  "area": "Engenharia e produtividade",
+  "canal": "Kotlin by JetBrains",
+  "canal_id": "UCP7uiEZIqci43m22KDl0sNw",
+  "duracao_s": 1563,
+  "entrada": "2026-12-26",
+  "fontes": [
+   "busca \"spec driven development ai\""
+  ],
+  "id": "7JijpVdK1vw",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Reforça a prática de dar ao agente testes e especificações claros, o que reduz retrabalho no código gerado.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Sessão do canal Kotlin by JetBrains sobre construir software com agentes de IA e o papel dos testes e das especificações nesse processo, ligada ao módulo de desenvolvimento guiado por testes e por especificação do curso de Kotlin.",
+  "titulo": "Building Software with AI Agents: Why Tests and Specifications Matter",
+  "titulo_pt": "Agentes de IA no desenvolvimento: por que testes e especificações importam",
+  "url": "https://youtu.be/7JijpVdK1vw",
+  "views": 2859
+ },
  "7SAENCs2nq4": {
   "area": "Testes e QA",
   "canal": "The Testing Academy",
@@ -1036,6 +1057,27 @@
   "titulo_pt": "Testando os modelos Granite Docling V2 da IBM em 110 páginas",
   "url": "https://youtu.be/8YHbaulLXAM",
   "views": 7140
+ },
+ "8guZ2QbuBA8": {
+  "area": "Arquitetura de software",
+  "canal": "GitHub",
+  "canal_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
+  "duracao_s": null,
+  "entrada": "2026-12-26",
+  "fontes": [
+   "canal @GitHub"
+  ],
+  "id": "8guZ2QbuBA8",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Mostra padrões concretos para equilibrar qualidade, latência e custo quando um produto usa vários LLMs em produção.",
+  "publicado": "2026-12-25",
+  "repo": "",
+  "resumo": "Nhu Do, do GitHub, explica a engenharia por trás do roteamento e da orquestração de modelos no Copilot Fusion: o classificador de intenção Hydra, o roteamento fixo em conversas de vários turnos e os padrões de execução simples, em cascata e com crítica.",
+  "titulo": "Copilot Fusion: how we built frontier quality at a fraction of the cost | GitHub Copilot Day",
+  "titulo_pt": "Copilot Fusion: como o GitHub roteia e combina modelos para equilibrar qualidade e custo",
+  "url": "https://youtu.be/8guZ2QbuBA8",
+  "views": 41
  },
  "8m89zd891xo": {
   "area": "Engenharia e produtividade",
@@ -1649,6 +1691,27 @@
   "titulo_pt": "Revisão de código com IA consegue impor padrões? 8 tarefas para testar",
   "url": "https://youtu.be/DGw2ObWdP1c",
   "views": 6372
+ },
+ "DKeg7wfrgAQ": {
+  "area": "DevOps e infraestrutura",
+  "canal": "AWS Developers",
+  "canal_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
+  "duracao_s": null,
+  "entrada": "2026-12-26",
+  "fontes": [
+   "canal AWS Developers"
+  ],
+  "id": "DKeg7wfrgAQ",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ensina a separar recursos, acessos e custos de cada aplicação ou experimento na AWS desde o começo.",
+  "publicado": "2026-12-24",
+  "repo": "",
+  "resumo": "Mostra os projetos da nova experiência da AWS, em que cada projeto tem sua própria conta: cria um projeto, roda a mesma função Lambda em dois projetos para comparar o ID da conta e faz login pelo terminal com aws login.",
+  "titulo": "How to Organize Projects in AWS",
+  "titulo_pt": "Como organizar projetos na AWS com a nova experiência de projetos",
+  "url": "https://youtu.be/DKeg7wfrgAQ",
+  "views": 1381
  },
  "DQwcuXgAIA0": {
   "area": "Testes e QA",
@@ -2859,6 +2922,27 @@
   "url": "https://youtu.be/QqsvqfN2fYE",
   "views": 489
  },
+ "SOfSwa44Bgk": {
+  "area": "Arquitetura de software",
+  "canal": "ByteMonk",
+  "canal_id": "UCzCsyvyrq38R6TnztEzOmgg",
+  "duracao_s": 866,
+  "entrada": "2026-12-26",
+  "fontes": [
+   "busca \"engenharia de software com ia\""
+  ],
+  "id": "SOfSwa44Bgk",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Organiza em 14 minutos um conceito que aparece cada vez mais em discussões de arquitetura de agentes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "O ByteMonk explica o conceito de harness engineering, apresentado como a próxima evolução dos agentes de IA: o trabalho de engenharia em torno do modelo que faz o agente funcionar de forma confiável.",
+  "titulo": "Harness Engineering Explained: The Next Evolution of AI Agents",
+  "titulo_pt": "Harness engineering: a engenharia em volta do modelo nos agentes de IA",
+  "url": "https://youtu.be/SOfSwa44Bgk",
+  "views": 76739
+ },
  "SgXsRUeIzxs": {
   "area": "Frontend",
   "canal": "Naresh i Technologies",
@@ -3430,6 +3514,27 @@
   "url": "https://youtu.be/XIO9luFZ_ys",
   "views": 6209
  },
+ "Xmwzp6xVEcI": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Kai",
+  "canal_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+  "duracao_s": 1653,
+  "entrada": "2026-12-26",
+  "fontes": [
+   "busca \"strix ai pentest\" (repo usestrix/strix)"
+  ],
+  "id": "Xmwzp6xVEcI",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Dá uma noção prática de custo e de limites antes de adotar pentest automatizado com agentes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Apresenta uma ferramenta de pentest com IA que funciona como um agente de código voltado a ataques e discute quanto custa cada execução, quais modelos se recusam a ajudar e se dá para rodá-la na própria GPU.",
+  "titulo": "Someone Built Evil Version of Claude Code for Hacking",
+  "titulo_pt": "Pentest com agentes de IA: custo por execução, modelos e uso local",
+  "url": "https://youtu.be/Xmwzp6xVEcI",
+  "views": 20614
+ },
  "XqJSPT6vBmE": {
   "area": "Frontend",
   "canal": "AI Stack Engineer",
@@ -3709,6 +3814,27 @@
   "titulo_pt": "Desenvolvimento guiado por especificação com o AI Unified Process",
   "url": "https://youtu.be/_O1bOU3-whs",
   "views": 1289
+ },
+ "_OA8Of8yR0g": {
+  "area": "Banco de dados e dados",
+  "canal": "Syed Humair",
+  "canal_id": "UCox5GlnRT93ttIpiJq8xUnA",
+  "duracao_s": 1445,
+  "entrada": "2026-12-26",
+  "fontes": [
+   "busca \"ai sql database agent\""
+  ],
+  "id": "_OA8Of8yR0g",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda quem coloca agentes para consultar bancos de dados a dar contexto de negócio e evitar respostas erradas.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Apresenta o Unity Ontology (antes chamado Genie Ontology), que a Databricks abriu como open source para dizer ao agente de IA o que significam os termos de negócio usados nos dados.",
+  "titulo": "Databricks Unity Ontology: Teach Your AI What Your Data Means (Free)",
+  "titulo_pt": "Databricks Unity Ontology: ensinando ao agente o significado dos seus dados",
+  "url": "https://youtu.be/_OA8Of8yR0g",
+  "views": 7579
  },
  "_eqeVk5uFqo": {
   "area": "Segurança e cibersegurança",
@@ -4433,6 +4559,27 @@
   "url": "https://youtu.be/hAHdf8aN4Yw",
   "views": 1515
  },
+ "hL3HNxT3OUo": {
+  "area": "Testes e QA",
+  "canal": "LiveKit and codeSTACKr",
+  "canal_id": "",
+  "duracao_s": 264,
+  "entrada": "2026-12-26",
+  "fontes": [
+   "busca \"LiveKit voice agent\" (repo livekit/livekit)"
+  ],
+  "id": "hL3HNxT3OUo",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Em 4 minutos mostra um ciclo de correção guiado por avaliações, útil para quem mantém agentes de voz em produção.",
+  "publicado": null,
+  "repo": "livekit/livekit",
+  "resumo": "Mostra como usar o Claude Code, ou outro agente de código que roda comandos e fala MCP, junto com o LiveKit Agent Evals para corrigir um agente de voz em Python a partir das chamadas que falharam.",
+  "titulo": "Claude Code fixes your voice agent from failed calls",
+  "titulo_pt": "Claude Code e LiveKit Agent Evals para corrigir agentes de voz a partir de chamadas com falha",
+  "url": "https://youtu.be/hL3HNxT3OUo",
+  "views": 8268
+ },
  "hUCn9ZnXujQ": {
   "area": "Arquitetura de software",
   "canal": "AI Engineer",
@@ -4621,6 +4768,27 @@
   "titulo_pt": "Automação de navegador com IA usando Skyvern e Python",
   "url": "https://youtu.be/kRwA22lOX3c",
   "views": 925
+ },
+ "ke0Hx4tf7xQ": {
+  "area": "Testes e QA",
+  "canal": "Hamel Husain",
+  "canal_id": "UC__dUuqF5w4OnbW221JxmKg",
+  "duracao_s": 3181,
+  "entrada": "2026-12-26",
+  "fontes": [
+   "busca \"ai sql database agent\""
+  ],
+  "id": "ke0Hx4tf7xQ",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Dá um método para descobrir onde um agente em produção falha a partir dos traces, em vez de adivinhar o que testar.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Hamel Husain recebe a pesquisadora de ciência da computação Shreya Shankar para mostrar como analisar traces de agentes de IA em grande volume e transformar o que aparece neles em avaliações (evals).",
+  "titulo": "How to Analyze Agent Traces at Scale For Evals",
+  "titulo_pt": "Como analisar traces de agentes em escala para criar evals",
+  "url": "https://youtu.be/ke0Hx4tf7xQ",
+  "views": 2072
  },
  "kh-JRyFcs60": {
   "area": "Testes e QA",
@@ -5796,6 +5964,27 @@
   "url": "https://youtu.be/vEoWZKTOzJs",
   "views": 15384
  },
+ "vNNP_hJuFyw": {
+  "area": "Engenharia e produtividade",
+  "canal": "Full Cycle",
+  "canal_id": "UCMUoZehUZBhLb8XaTc8TQrA",
+  "duracao_s": 7243,
+  "entrada": "2026-12-26",
+  "fontes": [
+   "busca \"engenharia de software com ia\""
+  ],
+  "id": "vNNP_hJuFyw",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "É uma aula longa em português sobre como encaixar a IA no fluxo real de entrega de código; também divulga o MBA da Full Cycle.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Segunda aula da Imersão IA da Full Cycle, sobre o fluxo de desenvolvimento com IA, da tarefa até o merge.",
+  "titulo": "Imersão IA - Do Workflow ao Merge: Como ser um Dev 10x mais produtivo com IA em 2027 (Aula2)",
+  "titulo_pt": "Imersão IA, aula 2: do fluxo de trabalho ao merge com IA",
+  "url": "https://youtu.be/vNNP_hJuFyw",
+  "views": 4145
+ },
  "vbQeG1-kQcM": {
   "area": "Backend e APIs",
   "canal": "kintu",
@@ -5816,6 +6005,27 @@
   "titulo_pt": "Firecrawl local como raspador web para agentes",
   "url": "https://youtu.be/vbQeG1-kQcM",
   "views": 8943
+ },
+ "vn3iuFfzmcs": {
+  "area": "Engenharia e produtividade",
+  "canal": "NeuralNine",
+  "canal_id": "UC8wZnXYK_CGKlBcZp-GxYPA",
+  "duracao_s": 1684,
+  "entrada": "2026-12-26",
+  "fontes": [
+   "busca \"graphify claude code\" (repo Graphify-Labs/graphify)"
+  ],
+  "id": "vn3iuFfzmcs",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a avaliar se um grafo do projeto facilita a navegação em códigos grandes, para você e para os agentes de código.",
+  "publicado": null,
+  "repo": "Graphify-Labs/graphify",
+  "resumo": "Mostra o Graphify, ferramenta que transforma uma base de código em um grafo de conhecimento, em um vídeo de 28 minutos do NeuralNine.",
+  "titulo": "Graphify Turns Your Codebase Into A Knowledge Graph",
+  "titulo_pt": "Graphify: a base de código como grafo de conhecimento",
+  "url": "https://youtu.be/vn3iuFfzmcs",
+  "views": 8987
  },
  "w8o44Oz8CwQ": {
   "area": "Testes e QA",

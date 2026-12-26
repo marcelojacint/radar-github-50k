@@ -1,6 +1,15 @@
 # 🎬 Banco de dados e dados
 
-20 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+21 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [Databricks Unity Ontology: ensinando ao agente o significado dos seus dados](https://youtu.be/_OA8Of8yR0g)
+**Syed Humair** · 24 min · 🇺🇸 inglês · intermediário · 8 mil views
+
+Apresenta o Unity Ontology (antes chamado Genie Ontology), que a Databricks abriu como open source para dizer ao agente de IA o que significam os termos de negócio usados nos dados.
+
+**Por que assistir:** Ajuda quem coloca agentes para consultar bancos de dados a dar contexto de negócio e evitar respostas erradas.
+
+---
 
 ### [ETL em streaming com Kafka e Flink para alimentar agentes de IA](https://youtu.be/uvnB5U1Iego)
 **IBM Technology** · 22/12/2026 · 🇺🇸 inglês · iniciante · 4 mil views

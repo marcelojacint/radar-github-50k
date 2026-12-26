@@ -1,6 +1,26 @@
 # 🎬 Testes e QA
 
-33 vídeo(s) · atualizado em 25/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+35 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Claude Code e LiveKit Agent Evals para corrigir agentes de voz a partir de chamadas com falha](https://youtu.be/hL3HNxT3OUo)
+**LiveKit and codeSTACKr** · 4 min · 🇺🇸 inglês · intermediário · 8 mil views
+
+Mostra como usar o Claude Code, ou outro agente de código que roda comandos e fala MCP, junto com o LiveKit Agent Evals para corrigir um agente de voz em Python a partir das chamadas que falharam.
+
+**Por que assistir:** Em 4 minutos mostra um ciclo de correção guiado por avaliações, útil para quem mantém agentes de voz em produção.
+
+Repositório relacionado: [livekit/livekit](https://github.com/livekit/livekit)
+
+---
+
+### [Como analisar traces de agentes em escala para criar evals](https://youtu.be/ke0Hx4tf7xQ)
+**Hamel Husain** · 53 min · 🇺🇸 inglês · avançado · 2 mil views
+
+Hamel Husain recebe a pesquisadora de ciência da computação Shreya Shankar para mostrar como analisar traces de agentes de IA em grande volume e transformar o que aparece neles em avaliações (evals).
+
+**Por que assistir:** Dá um método para descobrir onde um agente em produção falha a partir dos traces, em vez de adivinhar o que testar.
+
+---
 
 ### [Avaliando skills de agentes: o Haiku com a skill certa superou o Fable — Tessl](https://youtu.be/J-pkc26AD-4)
 **AI Native Dev** · 22/12/2026 · 🇺🇸 inglês · avançado · 760 views
