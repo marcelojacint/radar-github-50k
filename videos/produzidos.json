@@ -883,7 +883,7 @@
   "episodio": 30,
   "repo": "Comfy-Org/ComfyUI",
   "arquivo": "videos/roteiros/030-comfyui.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-26",
   "titulo": "Imagens e vídeos com IA, sem assinatura: o ComfyUI roda no SEU PC",
   "abertura": "Imagens e vídeos com IA no seu computador",
@@ -891,6 +891,19 @@
    "linha1": "Crie imagens e vídeos",
    "linha2": "No seu PC, sem assinatura"
   },
-  "short_titulo": "Toda imagem desse programa de IA guarda a RECEITA que a criou | ComfyUI"
+  "short_titulo": "Toda imagem desse programa de IA guarda a RECEITA que a criou | ComfyUI #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-030",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/48",
+  "duracao": 275.3,
+  "renderizado_em": "2026-12-26",
+  "short_pronto": true,
+  "youtube_id": "qO8Lba-laWg",
+  "youtube": "https://youtu.be/qO8Lba-laWg",
+  "agendado_para": "2026-12-26T06:00:00-03:00",
+  "postado_em": "2026-12-26",
+  "capa_ok": true,
+  "short_youtube_id": "1HeseUf68rQ",
+  "short_youtube": "https://youtube.com/shorts/1HeseUf68rQ",
+  "short_agendado_para": "2026-12-26T18:00:00-03:00"
  }
 }
