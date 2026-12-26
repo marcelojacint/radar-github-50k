@@ -685,7 +685,7 @@
   "short_agendado_para": "2026-12-19T18:00:00-03:00",
   "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-25",
+  "stats_em": "2026-12-26",
   "short_views": 27,
   "short_curtidas": 0
  },
@@ -717,7 +717,7 @@
   "short_agendado_para": "2026-12-20T18:00:00-03:00",
   "views": 10,
   "curtidas": 0,
-  "stats_em": "2026-12-25",
+  "stats_em": "2026-12-26",
   "short_views": 25,
   "short_curtidas": 0
  },
@@ -749,7 +749,7 @@
   "short_agendado_para": "2026-12-21T18:00:00-03:00",
   "views": 7,
   "curtidas": 0,
-  "stats_em": "2026-12-25",
+  "stats_em": "2026-12-26",
   "short_views": 28,
   "short_curtidas": 0
  },
@@ -779,9 +779,9 @@
   "short_youtube_id": "-uNFJg5_ae8",
   "short_youtube": "https://youtube.com/shorts/-uNFJg5_ae8",
   "short_agendado_para": "2026-12-22T18:00:00-03:00",
-  "views": 5,
+  "views": 6,
   "curtidas": 0,
-  "stats_em": "2026-12-25",
+  "stats_em": "2026-12-26",
   "short_views": 34,
   "short_curtidas": 0
  },
@@ -811,9 +811,9 @@
   "short_youtube_id": "cfzyxEaSWOI",
   "short_youtube": "https://youtube.com/shorts/cfzyxEaSWOI",
   "short_agendado_para": "2026-12-23T18:00:00-03:00",
-  "views": 0,
+  "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-25",
+  "stats_em": "2026-12-26",
   "short_views": 24,
   "short_curtidas": 0
  },
@@ -845,8 +845,8 @@
   "short_agendado_para": "2026-12-24T18:00:00-03:00",
   "views": 0,
   "curtidas": 0,
-  "stats_em": "2026-12-25",
-  "short_views": 14,
+  "stats_em": "2026-12-26",
+  "short_views": 21,
   "short_curtidas": 1
  },
  "github/spec-kit": {
@@ -877,7 +877,9 @@
   "short_agendado_para": "2026-12-25T18:00:00-03:00",
   "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-25"
+  "stats_em": "2026-12-26",
+  "short_views": 15,
+  "short_curtidas": 1
  },
  "Comfy-Org/ComfyUI": {
   "episodio": 30,
@@ -904,6 +906,9 @@
   "capa_ok": true,
   "short_youtube_id": "1HeseUf68rQ",
   "short_youtube": "https://youtube.com/shorts/1HeseUf68rQ",
-  "short_agendado_para": "2026-12-26T18:00:00-03:00"
+  "short_agendado_para": "2026-12-26T18:00:00-03:00",
+  "views": 2,
+  "curtidas": 0,
+  "stats_em": "2026-12-26"
  }
 }
