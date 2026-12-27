@@ -1,31 +1,31 @@
 # Dados e Bancos de dados — repositórios com 20 mil+ estrelas
 
-Atualizado em 26/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 27/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 160 mil | JavaScript | Guia de entrevistas de Java e backend: fundamentos, banco de dados, sistemas distribuídos, alta concorrência e IA (em chinês). |
 | [d3/d3](https://github.com/d3/d3) | 114,3 mil | Shell | D3: dá vida a dados com SVG, Canvas e HTML (visualização de dados). |
-| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 110,6 mil | Python | Framework de web scraping, de uma requisição simples a um crawl completo. |
+| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 110,7 mil | Python | Framework de web scraping, de uma requisição simples a um crawl completo. |
 | [fighting41love/funNLP](https://github.com/fighting41love/funNLP) | 85,3 mil | Python | Grande coleção de recursos de processamento de linguagem natural, principalmente para chinês (dicionários, dados, modelos e ferramentas). ⚠️ |
-| [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) | 81,3 mil | Python | Desafio de 30 dias para aprender Python passo a passo. |
-| [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 79,6 mil | Java | Elasticsearch: motor de busca distribuído e RESTful. |
+| [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) | 81,4 mil | Python | Desafio de 30 dias para aprender Python passo a passo. |
+| [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 79,7 mil | Java | Elasticsearch: motor de busca distribuído e RESTful. |
 | [doocs/advanced-java](https://github.com/doocs/advanced-java) | 79,2 mil | Java | Perguntas e respostas de entrevista para devs Java backend experientes: alta concorrência, sistemas distribuídos, microsserviços e mais. |
 | [grafana/grafana](https://github.com/grafana/grafana) | 78,6 mil | Go | Grafana: plataforma de observabilidade e visualização de métricas, logs e traces de várias fontes. |
 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 77 mil | Python | Plataforma aberta de dados financeiros para analistas, quants e agentes de IA. |
-| [apache/superset](https://github.com/apache/superset) | 76,1 mil | Python | Apache Superset: plataforma de visualização e exploração de dados. |
-| [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | 75,5 mil | PHP | Coleção de listas para testes de segurança: usuários, senhas, URLs, padrões de dados sensíveis, payloads de fuzzing e mais. |
+| [apache/superset](https://github.com/apache/superset) | 76,2 mil | Python | Apache Superset: plataforma de visualização e exploração de dados. |
+| [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | 75,6 mil | PHP | Coleção de listas para testes de segurança: usuários, senhas, URLs, padrões de dados sensíveis, payloads de fuzzing e mais. |
 | [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf) | 72,3 mil | C++ | Protocol Buffers: formato de troca de dados do Google. |
-| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | 70,2 mil | JavaScript | Simulador de "satélite espião" no navegador com dados reais: inteligência espacial em um globo 3D. |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 68,5 mil | JavaScript | Skills de marketing para Claude Code e agentes de IA: CRO, copywriting, SEO, analytics e growth. |
-| [apache/echarts](https://github.com/apache/echarts) | 68 mil | TypeScript | Apache ECharts: biblioteca poderosa e interativa de gráficos e visualização de dados para navegador. |
+| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | 70,3 mil | JavaScript | Simulador de "satélite espião" no navegador com dados reais: inteligência espacial em um globo 3D. |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 68,7 mil | JavaScript | Skills de marketing para Claude Code e agentes de IA: CRO, copywriting, SEO, analytics e growth. |
+| [apache/echarts](https://github.com/apache/echarts) | 68,1 mil | TypeScript | Apache ECharts: biblioteca poderosa e interativa de gráficos e visualização de dados para navegador. |
 | [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | 65,5 mil | Python | Clonagem de voz com poucos dados: 1 minuto de áudio já treina um bom modelo de texto para fala. |
 | [makeplane/plane](https://github.com/makeplane/plane) | 64,7 mil | TypeScript | Plane: alternativa open source a Jira, Linear e ClickUp para gerenciar tarefas, sprints e documentação. |
 | [etcd-io/etcd](https://github.com/etcd-io/etcd) | 52,9 mil | Go | etcd: armazenamento chave-valor distribuído e confiável para dados críticos. |
 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 52,8 mil | Java | DBeaver: ferramenta universal e gratuita de banco de dados e cliente SQL. |
 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51,8 mil | C++ | ClickHouse: banco de dados para analytics em tempo real. |
 | [metabase/metabase](https://github.com/metabase/metabase) | 51,1 mil | Clojure | Metabase: ferramenta open source de Business Intelligence fácil de usar, com analytics embutido. |
-| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | 50,9 mil | Python | pandas: biblioteca Python flexível para análise e manipulação de dados. |
+| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | 51 mil | Python | pandas: biblioteca Python flexível para análise e manipulação de dados. |
 | [jakevdp/PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) | 50,6 mil | Jupyter Notebook | Livro Python Data Science Handbook completo em notebooks Jupyter. ⚠️ |
 | [apache/airflow](https://github.com/apache/airflow) | 48,1 mil | Python | Plataforma para criar, agendar e monitorar fluxos de trabalho de dados como código. |
 | [prisma/orm](https://github.com/prisma/orm) | 47,8 mil | TypeScript | ORM para TypeScript com consultas legíveis em vez de SQL, com opção de hospedar banco e app na Prisma. |
@@ -36,14 +36,14 @@ Atualizado em 26/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) | 40,5 mil | JavaScript | Editor online e gratuito de diagramas de banco de dados com geração de SQL. |
 | [go-gorm/gorm](https://github.com/go-gorm/gorm) | 40,1 mil | Go | Biblioteca ORM para Go focada na facilidade de uso. |
 | [google/leveldb](https://github.com/google/leveldb) | 39,6 mil | C++ | Biblioteca de armazenamento chave-valor rápida do Google. |
+| [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) | 36,8 mil | TypeScript | ORM leve para TypeScript com SQL tipado. |
 | [typeorm/typeorm](https://github.com/typeorm/typeorm) | 36,7 mil | TypeScript | ORM para TypeScript e JavaScript compatível com PostgreSQL, MySQL, SQLite e outros. |
-| [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) | 36,7 mil | TypeScript | ORM leve para TypeScript com SQL tipado. |
 | [qishibo/AnotherRedisDesktopManager](https://github.com/qishibo/AnotherRedisDesktopManager) | 34,9 mil | JavaScript | Gerenciador desktop de Redis rápido e estável. |
-| [t8y2/dbx](https://github.com/t8y2/dbx) | 34,6 mil | Rust | Cliente de banco de dados leve (25 MB) e multiplataforma para mais de 100 bancos, como MySQL, PostgreSQL, SQLite, Redis, MongoDB e DuckDB. |
-| [apache/kafka](https://github.com/apache/kafka) | 34,5 mil | Java | Plataforma distribuída de streaming de eventos (Apache Kafka). |
+| [t8y2/dbx](https://github.com/t8y2/dbx) | 34,7 mil | Rust | Cliente de banco de dados leve (25 MB) e multiplataforma para mais de 100 bancos, como MySQL, PostgreSQL, SQLite, Redis, MongoDB e DuckDB. |
+| [apache/kafka](https://github.com/apache/kafka) | 34,6 mil | Java | Plataforma distribuída de streaming de eventos (Apache Kafka). |
 | [numpy/numpy](https://github.com/numpy/numpy) | 33,8 mil | Python | Pacote fundamental para computação científica em Python. |
 | [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb) | 33,5 mil | Rust | Banco de dados de documentos e grafos, distribuído e colaborativo, para a web em tempo real. |
-| [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | 32,7 mil | Go | Banco SQL distribuído nativo da nuvem, com alta disponibilidade e escala. |
+| [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | 32,8 mil | Go | Banco SQL distribuído nativo da nuvem, com alta disponibilidade e escala. |
 | [meta/rocksdb](https://github.com/meta/rocksdb) | 32,5 mil | C++ | Biblioteca de armazenamento chave-valor persistente e embutível. |
 | [dragonflydb/dragonfly](https://github.com/dragonflydb/dragonfly) | 32,1 mil | C++ | Substituto moderno do Redis e do Memcached, com alto desempenho. |
 | [influxdata/influxdb](https://github.com/influxdata/influxdb) | 31,9 mil | Rust | Banco de dados escalável para métricas, eventos e análises em tempo real (séries temporais). |

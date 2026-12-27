@@ -1,16 +1,16 @@
 # Sistemas operacionais e infraestrutura — repositórios com 20 mil+ estrelas
 
-Atualizado em 26/12/2026 · 31 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 27/12/2026 · 31 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [torvalds/linux](https://github.com/torvalds/linux) | 257,9 mil | C | Código-fonte do kernel do Linux. |
+| [torvalds/linux](https://github.com/torvalds/linux) | 258,1 mil | C | Código-fonte do kernel do Linux. |
 | [omacom/omarchy](https://github.com/omacom/omarchy) | 49,1 mil | Shell | Distribuição Linux moderna e opinativa baseada no Arch e no Hyprland. |
-| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 41,7 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 41,8 mil | Go | O jeito mais fácil e seguro de usar WireGuard e autenticação em dois fatores. |
 | [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland) | 41,1 mil | C++ | Compositor Wayland com janelas lado a lado, dinâmico e muito personalizável. |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 39,2 mil | Rust | Gerenciador de tarefas moderno para Windows, feito em Rust com a biblioteca de interface GPUI. |
 | [pbatard/rufus](https://github.com/pbatard/rufus) | 38,8 mil | C | Utilitário confiável para formatar pendrives e criar mídias de boot. |
 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) | 38,7 mil | Rust | MicroVMs seguras e rápidas para computação serverless. |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 37,9 mil | Rust | Gerenciador de tarefas moderno para Windows, feito em Rust com a biblioteca de interface GPUI. |
 | [aristocratos/btop](https://github.com/aristocratos/btop) | 35,9 mil | C++ | Monitor de recursos do sistema no terminal. |
 | [microsoft/WSL](https://github.com/microsoft/WSL) | 34,7 mil | C++ | Subsistema do Windows para Linux (WSL). |
 | [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | 34,6 mil | C | Melhora o ambiente de trabalho do Windows. |
@@ -28,10 +28,10 @@ Atualizado em 26/12/2026 · 31 repositórios · [voltar ao catálogo](../CATALOG
 | [winboat-org/winboat](https://github.com/winboat-org/winboat) | 23,6 mil | TypeScript | WinBoat: roda apps do Windows no Linux com integração transparente. |
 | [ntdevlabs/tiny11builder](https://github.com/ntdevlabs/tiny11builder) | 23,3 mil | C# | Tiny11 Builder: cria imagens menores e personalizadas do Windows 11. |
 | [ipfs/ipfs](https://github.com/ipfs/ipfs) | 23,1 mil |  | IPFS: protocolo de hipermídia ponto a ponto. |
-| [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22,8 mil | PowerShell | Atlas: modificação leve e aberta do Windows para melhorar desempenho, privacidade e usabilidade. |
+| [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) | 22,9 mil | PowerShell | Atlas: modificação leve e aberta do Windows para melhorar desempenho, privacidade e usabilidade. |
 | [iovisor/bcc](https://github.com/iovisor/bcc) | 22,8 mil | C | BCC: ferramentas baseadas em BPF para análise de I/O, rede e monitoramento no Linux. |
 | [dockur/macos](https://github.com/dockur/macos) | 22,2 mil | Shell | macOS rodando dentro de um contêiner Docker. |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 21,3 mil | C++ | Projeto que promete rodar o iOS sem modificações (além de iPadOS, macOS, watchOS e tvOS) de forma nativa dentro de um app comum no Android, sem root e sem emulação. |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | 21,8 mil | C++ | Projeto que promete rodar o iOS sem modificações (além de iPadOS, macOS, watchOS e tvOS) de forma nativa dentro de um app comum no Android, sem root e sem emulação. |
 | [Chuyu-Team/Dism-Multi-language](https://github.com/Chuyu-Team/Dism-Multi-language) | 21 mil | HTML | Dism++: suporte multilíngue e relatórios de bugs da ferramenta de manutenção do Windows. |
 | [BluePointLilac/ContextMenuManager](https://github.com/BluePointLilac/ContextMenuManager) | 20,6 mil | C# | Gerenciador do menu de contexto (botão direito) do Windows. ⚠️ |
 | [gvisor/gvisor](https://github.com/gvisor/gvisor) | 20,4 mil | Go | Kernel de aplicação que isola containers com uma camada de sandbox entre o app e o kernel do Linux. |

@@ -3483,6 +3483,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1162410458": {
+  "categoria": "MCP, ferramentas e integrações",
+  "categoria_geral": "Apps prontos e self-hosted",
+  "foco": false,
+  "gerado_em": "2026-12-27",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Radar de notícias pessoal com IA que agrega fontes e gera resumos diários em inglês e chinês, com envio por webhook e bots como o do Feishu.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "1163834030": {
   "categoria": "MCP, ferramentas e integrações",
   "categoria_geral": "Outros",
@@ -7626,6 +7638,18 @@
    }
   ],
   "versao": 2
+ },
+ "1449548089": {
+  "categoria": "Agentes de código",
+  "categoria_geral": "Apps prontos e self-hosted",
+  "foco": false,
+  "gerado_em": "2026-12-27",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Transforma um celular Android antigo em painel de mesa e controle por toque para Windows, Linux e macOS, com mais de 160 widgets de status do PC, mídia, casa inteligente e cotas de assistentes de código, via USB ou Wi-Fi, sem nuvem.",
+  "segmentos": [],
+  "traduzido": true
  },
  "1449695486": {
   "categoria": "Gestão de agentes e produtividade",
