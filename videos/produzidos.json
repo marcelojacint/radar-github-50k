@@ -915,7 +915,7 @@
   "episodio": 31,
   "repo": "langchain-ai/langchain",
   "arquivo": "videos/roteiros/031-langchain.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-27",
   "titulo": "Quer criar seu PRÓPRIO agente de IA com GPT ou Claude? | LangChain",
   "abertura": "Quer uma IA que faz, e não só responde?",
@@ -923,6 +923,19 @@
    "linha1": "Crie seu agente de IA",
    "linha2": "Com GPT, Claude ou Gemini"
   },
-  "short_titulo": "Trocar o GPT pelo Claude sem reescrever o seu app de IA? | LangChain"
+  "short_titulo": "Trocar o GPT pelo Claude sem reescrever o seu app de IA? | LangChain #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-031",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/49",
+  "duracao": 266.6,
+  "renderizado_em": "2026-12-27",
+  "short_pronto": true,
+  "youtube_id": "5xF6kb4BkIQ",
+  "youtube": "https://youtu.be/5xF6kb4BkIQ",
+  "agendado_para": "2026-12-27T06:00:00-03:00",
+  "postado_em": "2026-12-27",
+  "capa_ok": true,
+  "short_youtube_id": "_EJWXbHSye8",
+  "short_youtube": "https://youtube.com/shorts/_EJWXbHSye8",
+  "short_agendado_para": "2026-12-27T18:00:00-03:00"
  }
 }
