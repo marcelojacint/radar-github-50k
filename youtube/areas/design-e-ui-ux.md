@@ -1,6 +1,17 @@
 # 🎬 Design e UI/UX
 
-15 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+16 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [OpenDesign: designs consistentes e com a sua marca usando IA local](https://youtu.be/bPVpaIeSROI)
+**AsapGuide** · 11 min · 🇺🇸 inglês · iniciante · 553 views
+
+Mostra como usar o OpenDesign, alternativa de código aberto ao Claude Design, para criar sites, documentos e outras peças com identidade visual consistente rodando IA local.
+
+**Por que assistir:** Passo a passo para gerar telas e materiais com a marca sem depender de um serviço pago.
+
+Repositório relacionado: [nexu-io/open-design](https://github.com/nexu-io/open-design)
+
+---
 
 ### [Skills do Claude para design testadas num produto real](https://youtu.be/Mi7Ljg5rdHo)
 **The Design Project** · 31 min · 🇺🇸 inglês · intermediário · 9 mil views

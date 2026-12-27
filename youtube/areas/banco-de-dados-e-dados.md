@@ -1,6 +1,28 @@
 # 🎬 Banco de dados e dados
 
-21 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+23 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [Granite Docling V2 com RAG para extrair dados de documentos complexos](https://youtu.be/8M1Bl5oMiP0)
+**Gao Dalie (高達烈)** · 10 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+Apresenta o Granite Docling V2, modelo de 2B parâmetros do projeto Docling para extrair conteúdo de documentos complexos, usado em um fluxo de RAG de código aberto.
+
+**Por que assistir:** Útil para quem precisa transformar PDFs e documentos difíceis em dados prontos para RAG.
+
+Repositório relacionado: [docling-project/docling](https://github.com/docling-project/docling)
+
+---
+
+### [AnythingLLM como alternativa offline ao NotebookLM, testado com PDFs reais](https://youtu.be/nKSgdPWPeco)
+**Nathan Cole AI** · 11 min · 🇺🇸 inglês · iniciante · 9 mil views
+
+Testa o AnythingLLM como alternativa gratuita e offline ao NotebookLM para consultar PDFs que não podem sair da máquina, como documentos cobertos por NDA.
+
+**Por que assistir:** Mostra na prática se um RAG local dá conta de documentos confidenciais sem enviar dados para a nuvem.
+
+Repositório relacionado: [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)
+
+---
 
 ### [Databricks Unity Ontology: ensinando ao agente o significado dos seus dados](https://youtu.be/_OA8Of8yR0g)
 **Syed Humair** · 24 min · 🇺🇸 inglês · intermediário · 8 mil views

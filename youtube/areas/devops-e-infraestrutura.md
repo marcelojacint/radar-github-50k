@@ -1,6 +1,6 @@
 # 🎬 DevOps e infraestrutura
 
-22 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+23 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
 
 ### [Como organizar projetos na AWS com a nova experiência de projetos](https://youtu.be/DKeg7wfrgAQ)
 **AWS Developers** · 24/12/2026 · 🇺🇸 inglês · iniciante · 1 mil views
@@ -55,6 +55,17 @@ Nicole van der Hoeven mostra como dar a um agente de IA acesso aos seus logs e a
 Mostra como dar execução durável a agentes do Microsoft Agent Framework rodando no AKS, para que um agente longo e com estado não perca o progresso quando falha no meio de uma tarefa de várias etapas.
 
 **Por que assistir:** Aborda um problema concreto de agentes em produção: tarefas longas, caras e com estado que precisam sobreviver a falhas.
+
+---
+
+### [llmfit: descubra quais LLMs locais rodam bem na sua GPU](https://youtu.be/kxrOTTvmJBw)
+**NeuralNine** · 18/12/2026 · 🇺🇸 inglês · iniciante · 11 mil views
+
+Apresenta o llmfit, ferramenta de código aberto que ajuda a escolher os modelos de linguagem locais mais adequados para a GPU que você tem.
+
+**Por que assistir:** Evita tentativa e erro na hora de escolher um modelo local que caiba no hardware disponível.
+
+Repositório relacionado: [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
 
 ---
 

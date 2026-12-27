@@ -363,6 +363,27 @@
   "url": "https://youtu.be/1cuWKf3u6SM",
   "views": 98919
  },
+ "2JahoOOwHrQ": {
+  "area": "Arquitetura de software",
+  "canal": "ArjanCodes",
+  "canal_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
+  "duracao_s": 674,
+  "entrada": "2026-12-27",
+  "fontes": [
+   "busca \"ai agents in production\""
+  ],
+  "id": "2JahoOOwHrQ",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a evitar complexidade desnecessária ao desenhar sistemas com agentes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Diante do excesso de termos em frameworks e artigos sobre agentes, Arjan discute quais padrões de agentes de IA são de fato necessários em um projeto.",
+  "titulo": "Which AI Agent Patterns Do You Actually Need?",
+  "titulo_pt": "Quais padrões de agentes de IA você realmente precisa?",
+  "url": "https://youtu.be/2JahoOOwHrQ",
+  "views": 35485
+ },
  "2KP_kolv7SQ": {
   "area": "Engenharia e produtividade",
   "canal": "Hal Shin",
@@ -530,6 +551,27 @@
   "titulo_pt": "T3 Code na prática: um espaço para vários agentes de código",
   "url": "https://youtu.be/366n1_4WQ9s",
   "views": 10351
+ },
+ "37NHu7FRdlM": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-27",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "37NHu7FRdlM",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Guia completo de instalação e uso de uma skill de código aberto que funciona nos principais agentes de código.",
+  "publicado": "2026-12-26",
+  "repo": "blader/humanizer",
+  "resumo": "Mostra os 26 padrões que a skill Humanizer verifica, como funciona o ajuste à sua voz e como instalá-la no OpenCode, Claude Code, Codex e Cursor, além do que os testes dizem sobre detectores de IA.",
+  "titulo": "Fix AI Writing With Humanizer: Full OpenCode and Claude Code Setup Guide",
+  "titulo_pt": "Humanizer: skill que tira a cara de IA dos textos no OpenCode e no Claude Code",
+  "url": "https://youtu.be/37NHu7FRdlM",
+  "views": 369
  },
  "3i5jiQHALH4": {
   "area": "DevOps e infraestrutura",
@@ -974,6 +1016,27 @@
   "url": "https://youtu.be/8L9EztyKXYU",
   "views": 20372
  },
+ "8M1Bl5oMiP0": {
+  "area": "Banco de dados e dados",
+  "canal": "Gao Dalie (高達烈)",
+  "canal_id": "UC6P5WCWjqhhXVFBqbJHNxyw",
+  "duracao_s": 592,
+  "entrada": "2026-12-27",
+  "fontes": [
+   "busca \"docling tutorial\" (repo docling-project/docling)"
+  ],
+  "id": "8M1Bl5oMiP0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Útil para quem precisa transformar PDFs e documentos difíceis em dados prontos para RAG.",
+  "publicado": null,
+  "repo": "docling-project/docling",
+  "resumo": "Apresenta o Granite Docling V2, modelo de 2B parâmetros do projeto Docling para extrair conteúdo de documentos complexos, usado em um fluxo de RAG de código aberto.",
+  "titulo": "Granite Docling V2 + RAG: Revolutionize Complex Data Extraction (Open-Source)",
+  "titulo_pt": "Granite Docling V2 com RAG para extrair dados de documentos complexos",
+  "url": "https://youtu.be/8M1Bl5oMiP0",
+  "views": 3225
+ },
  "8Ofrox5ycgQ": {
   "area": "Engenharia e produtividade",
   "canal": "Matheus Battisti - Hora de Codar",
@@ -1226,6 +1289,28 @@
   "titulo_pt": "Codex x Tirion: dois agentes de código com o mesmo modelo num app .NET 11",
   "url": "https://youtu.be/9jAvNxFcqT8",
   "views": 2250
+ },
+ "9yP8ti_fthg": {
+  "area": "Arquitetura de software",
+  "canal": "Krish Naik",
+  "canal_id": "UCNU_lfiiWBdtULKOw6X0Dig",
+  "duracao_s": 7625,
+  "entrada": "2026-12-27",
+  "fontes": [
+   "busca \"rag tutorial\"",
+   "busca \"ai sql database agent\""
+  ],
+  "id": "9yP8ti_fthg",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Cobre as decisões de arquitetura que separam um protótipo de RAG de um sistema em produção.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Curso de pouco mais de duas horas que parte de um chatbot RAG simples e mostra como transformá-lo em uma aplicação de IA pronta para produção, com o código publicado no GitHub.",
+  "titulo": "AI System Design Full Course | Build a RAG Chatbot from Scratch to Production",
+  "titulo_pt": "System design para IA: chatbot RAG do zero à produção",
+  "url": "https://youtu.be/9yP8ti_fthg",
+  "views": 31182
  },
  "A7gTve1Cgr0": {
   "area": "Engenharia e produtividade",
@@ -2436,6 +2521,27 @@
   "url": "https://youtu.be/LUknbl8bMIQ",
   "views": 5296
  },
+ "LUmCO9FhSWA": {
+  "area": "Engenharia e produtividade",
+  "canal": "mano deyvin",
+  "canal_id": "UC1VZDEtGNxfQzh7EYcD2frg",
+  "duracao_s": 1311,
+  "entrada": "2026-12-27",
+  "fontes": [
+   "busca \"claude code português\""
+  ],
+  "id": "LUmCO9FhSWA",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a entender, em português, quando usar subagentes ou equipes de agentes no dia a dia.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Responde à pergunta mais curtida do canal: qual a diferença entre o OpenBot, os Agent Teams e os subagentes do Claude Code.",
+  "titulo": "Claude Code vs OpenBot: The Agent Teams Duel",
+  "titulo_pt": "Claude Code x OpenBot: duelo de equipes de agentes",
+  "url": "https://youtu.be/LUmCO9FhSWA",
+  "views": 62655
+ },
  "LZrqszuZFuQ": {
   "area": "Banco de dados e dados",
   "canal": "WTH is AI",
@@ -2498,6 +2604,27 @@
   "titulo_pt": "Curso completo de agentes de IA em produção: agentes duráveis em grafo do zero",
   "url": "https://youtu.be/LoKdPE_-Rhc",
   "views": 3240
+ },
+ "MC47mAURG-w": {
+  "area": "Backend e APIs",
+  "canal": "LiveKit",
+  "canal_id": "UCtQr9hkmqcOKezwpMtUDcqg",
+  "duracao_s": 2084,
+  "entrada": "2026-12-27",
+  "fontes": [
+   "busca \"LiveKit voice agent\" (repo livekit/livekit)"
+  ],
+  "id": "MC47mAURG-w",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Tutorial do canal oficial do LiveKit com um caso de uso concreto de agente de voz.",
+  "publicado": null,
+  "repo": "livekit/livekit",
+  "resumo": "Constrói, com o LiveKit, um agente de voz para atender alertas de compra suspeita, situação em que o cliente do banco costuma receber uma mensagem e esperar meia hora na linha.",
+  "titulo": "Build a Fraud Alert AI Voice Agent You Can Trust",
+  "titulo_pt": "Agente de voz confiável para alertas de fraude com LiveKit",
+  "url": "https://youtu.be/MC47mAURG-w",
+  "views": 614
  },
  "MJ1MMKzzNnI": {
   "area": "Frontend",
@@ -2603,6 +2730,27 @@
   "titulo_pt": "Skills do Claude para design testadas num produto real",
   "url": "https://youtu.be/Mi7Ljg5rdHo",
   "views": 9284
+ },
+ "MrC_G2pQBso": {
+  "area": "Testes e QA",
+  "canal": "Eric Tech",
+  "canal_id": "UCOXRjenlq9PmlTqd_JhAbMQ",
+  "duracao_s": null,
+  "entrada": "2026-12-27",
+  "fontes": [
+   "canal Eric Tech"
+  ],
+  "id": "MrC_G2pQBso",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ensina a usar checagens automáticas em cada pull request como trava de qualidade para o código gerado por agentes.",
+  "publicado": "2026-12-26",
+  "repo": "",
+  "resumo": "Monta um loop de verificação no Claude Code em cinco partes (loop, checagem, gatilho, freio e a fábrica que repete o processo), com o comando /verify, checagens próprias em cada pull request e parada após três tentativas falhas.",
+  "titulo": "How Anthropic Engineers Make Claude Check Its Own Work",
+  "titulo_pt": "Loop de verificação no Claude Code: fazendo o Claude conferir o próprio trabalho",
+  "url": "https://youtu.be/MrC_G2pQBso",
+  "views": 28
  },
  "MsIAIIO_5GU": {
   "area": "Engenharia e produtividade",
@@ -4110,6 +4258,27 @@
   "url": "https://youtu.be/bEwkvEUQj_w",
   "views": 2559
  },
+ "bPVpaIeSROI": {
+  "area": "Design e UI/UX",
+  "canal": "AsapGuide",
+  "canal_id": "UCLw78juKiPI8YjpSK7sJ_eg",
+  "duracao_s": 685,
+  "entrada": "2026-12-27",
+  "fontes": [
+   "busca \"nexu open design\" (repo nexu-io/open-design)"
+  ],
+  "id": "bPVpaIeSROI",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Passo a passo para gerar telas e materiais com a marca sem depender de um serviço pago.",
+  "publicado": null,
+  "repo": "nexu-io/open-design",
+  "resumo": "Mostra como usar o OpenDesign, alternativa de código aberto ao Claude Design, para criar sites, documentos e outras peças com identidade visual consistente rodando IA local.",
+  "titulo": "How to Use OpenDesign to Create CONSISTENT, Branded Designs With LOCAL AI",
+  "titulo_pt": "OpenDesign: designs consistentes e com a sua marca usando IA local",
+  "url": "https://youtu.be/bPVpaIeSROI",
+  "views": 553
+ },
  "bQp756z71R0": {
   "area": "Engenharia e produtividade",
   "canal": "AI Engineer",
@@ -4875,6 +5044,27 @@
   "url": "https://youtu.be/kx6314HoVPI",
   "views": 32804
  },
+ "kxrOTTvmJBw": {
+  "area": "DevOps e infraestrutura",
+  "canal": "NeuralNine",
+  "canal_id": "UC8wZnXYK_CGKlBcZp-GxYPA",
+  "duracao_s": null,
+  "entrada": "2026-12-27",
+  "fontes": [
+   "canal NeuralNine"
+  ],
+  "id": "kxrOTTvmJBw",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Evita tentativa e erro na hora de escolher um modelo local que caiba no hardware disponível.",
+  "publicado": "2026-12-18",
+  "repo": "AlexsJones/llmfit",
+  "resumo": "Apresenta o llmfit, ferramenta de código aberto que ajuda a escolher os modelos de linguagem locais mais adequados para a GPU que você tem.",
+  "titulo": "llmfit: Find The Best Local LLMs For Your GPU",
+  "titulo_pt": "llmfit: descubra quais LLMs locais rodam bem na sua GPU",
+  "url": "https://youtu.be/kxrOTTvmJBw",
+  "views": 11217
+ },
  "l0sGnPnP1Qc": {
   "area": "Arquitetura de software",
   "canal": "O'Reilly",
@@ -5045,6 +5235,27 @@
   "titulo_pt": "20 servidores MCP gratuitos para o Claude Code, em ordem de estrelas no GitHub",
   "url": "https://youtu.be/mqQp9nRMQfQ",
   "views": 621
+ },
+ "nKSgdPWPeco": {
+  "area": "Banco de dados e dados",
+  "canal": "Nathan Cole AI",
+  "canal_id": "UCQrig6lr6-9Slo42yRzMLDg",
+  "duracao_s": 671,
+  "entrada": "2026-12-27",
+  "fontes": [
+   "busca \"anythingllm tutorial\" (repo Mintplex-Labs/anything-llm)"
+  ],
+  "id": "nKSgdPWPeco",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Mostra na prática se um RAG local dá conta de documentos confidenciais sem enviar dados para a nuvem.",
+  "publicado": null,
+  "repo": "Mintplex-Labs/anything-llm",
+  "resumo": "Testa o AnythingLLM como alternativa gratuita e offline ao NotebookLM para consultar PDFs que não podem sair da máquina, como documentos cobertos por NDA.",
+  "titulo": "AnythingLLM: The Free Offline NotebookLM Alternative? (Real PDF Test)",
+  "titulo_pt": "AnythingLLM como alternativa offline ao NotebookLM, testado com PDFs reais",
+  "url": "https://youtu.be/nKSgdPWPeco",
+  "views": 9127
  },
  "n_jqdTLrMFA": {
   "area": "Backend e APIs",

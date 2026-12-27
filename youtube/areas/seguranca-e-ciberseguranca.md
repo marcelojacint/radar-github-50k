@@ -1,6 +1,6 @@
 # 🎬 Segurança e cibersegurança
 
-20 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+20 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
 
 ### [Pentest com agentes de IA: custo por execução, modelos e uso local](https://youtu.be/Xmwzp6xVEcI)
 **Kai** · 28 min · 🇺🇸 inglês · intermediário · 21 mil views

@@ -1,6 +1,24 @@
 # 🎬 Arquitetura de software
 
-38 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+40 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Quais padrões de agentes de IA você realmente precisa?](https://youtu.be/2JahoOOwHrQ)
+**ArjanCodes** · 11 min · 🇺🇸 inglês · intermediário · 35 mil views
+
+Diante do excesso de termos em frameworks e artigos sobre agentes, Arjan discute quais padrões de agentes de IA são de fato necessários em um projeto.
+
+**Por que assistir:** Ajuda a evitar complexidade desnecessária ao desenhar sistemas com agentes.
+
+---
+
+### [System design para IA: chatbot RAG do zero à produção](https://youtu.be/9yP8ti_fthg)
+**Krish Naik** · 2h07 · 🇺🇸 inglês · intermediário · 31 mil views
+
+Curso de pouco mais de duas horas que parte de um chatbot RAG simples e mostra como transformá-lo em uma aplicação de IA pronta para produção, com o código publicado no GitHub.
+
+**Por que assistir:** Cobre as decisões de arquitetura que separam um protótipo de RAG de um sistema em produção.
+
+---
 
 ### [Harness engineering: a engenharia em volta do modelo nos agentes de IA](https://youtu.be/SOfSwa44Bgk)
 **ByteMonk** · 14 min · 🇺🇸 inglês · intermediário · 77 mil views

@@ -1,6 +1,17 @@
 # 🎬 Backend e APIs
 
-31 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+32 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Agente de voz confiável para alertas de fraude com LiveKit](https://youtu.be/MC47mAURG-w)
+**LiveKit** · 35 min · 🇺🇸 inglês · intermediário · 614 views
+
+Constrói, com o LiveKit, um agente de voz para atender alertas de compra suspeita, situação em que o cliente do banco costuma receber uma mensagem e esperar meia hora na linha.
+
+**Por que assistir:** Tutorial do canal oficial do LiveKit com um caso de uso concreto de agente de voz.
+
+Repositório relacionado: [livekit/livekit](https://github.com/livekit/livekit)
+
+---
 
 ### [MCP com .NET: abrindo uma aplicação existente para agentes de IA](https://youtu.be/BjDHXmC8mWY)
 **dotnet** · 22/12/2026 · 🇺🇸 inglês · intermediário · 54 views

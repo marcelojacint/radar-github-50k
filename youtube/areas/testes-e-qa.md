@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-35 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+36 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Loop de verificação no Claude Code: fazendo o Claude conferir o próprio trabalho](https://youtu.be/MrC_G2pQBso)
+**Eric Tech** · 26/12/2026 · 🇺🇸 inglês · intermediário · 28 views
+
+Monta um loop de verificação no Claude Code em cinco partes (loop, checagem, gatilho, freio e a fábrica que repete o processo), com o comando /verify, checagens próprias em cada pull request e parada após três tentativas falhas.
+
+**Por que assistir:** Ensina a usar checagens automáticas em cada pull request como trava de qualidade para o código gerado por agentes.
+
+---
 
 ### [Claude Code e LiveKit Agent Evals para corrigir agentes de voz a partir de chamadas com falha](https://youtu.be/hL3HNxT3OUo)
 **LiveKit and codeSTACKr** · 4 min · 🇺🇸 inglês · intermediário · 8 mil views

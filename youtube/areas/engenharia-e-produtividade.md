@@ -1,6 +1,26 @@
 # 🎬 Engenharia e produtividade
 
-102 vídeo(s) · atualizado em 26/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+104 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Claude Code x OpenBot: duelo de equipes de agentes](https://youtu.be/LUmCO9FhSWA)
+**mano deyvin** · 22 min · 🇧🇷 português · intermediário · 63 mil views
+
+Responde à pergunta mais curtida do canal: qual a diferença entre o OpenBot, os Agent Teams e os subagentes do Claude Code.
+
+**Por que assistir:** Ajuda a entender, em português, quando usar subagentes ou equipes de agentes no dia a dia.
+
+---
+
+### [Humanizer: skill que tira a cara de IA dos textos no OpenCode e no Claude Code](https://youtu.be/37NHu7FRdlM)
+**AI Stack Engineer** · 26/12/2026 · 🇺🇸 inglês · iniciante · 369 views
+
+Mostra os 26 padrões que a skill Humanizer verifica, como funciona o ajuste à sua voz e como instalá-la no OpenCode, Claude Code, Codex e Cursor, além do que os testes dizem sobre detectores de IA.
+
+**Por que assistir:** Guia completo de instalação e uso de uma skill de código aberto que funciona nos principais agentes de código.
+
+Repositório relacionado: [blader/humanizer](https://github.com/blader/humanizer)
+
+---
 
 ### [Agentes de IA no desenvolvimento: por que testes e especificações importam](https://youtu.be/7JijpVdK1vw)
 **Kotlin by JetBrains** · 26 min · 🇺🇸 inglês · intermediário · 3 mil views
