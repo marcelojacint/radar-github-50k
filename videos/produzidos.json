@@ -910,5 +910,19 @@
   "views": 2,
   "curtidas": 0,
   "stats_em": "2026-12-26"
+ },
+ "langchain-ai/langchain": {
+  "episodio": 31,
+  "repo": "langchain-ai/langchain",
+  "arquivo": "videos/roteiros/031-langchain.json",
+  "status": "roteiro",
+  "data": "2026-12-27",
+  "titulo": "Quer criar seu PRÓPRIO agente de IA com GPT ou Claude? | LangChain",
+  "abertura": "Quer uma IA que faz, e não só responde?",
+  "capa": {
+   "linha1": "Crie seu agente de IA",
+   "linha2": "Com GPT, Claude ou Gemini"
+  },
+  "short_titulo": "Trocar o GPT pelo Claude sem reescrever o seu app de IA? | LangChain"
  }
 }

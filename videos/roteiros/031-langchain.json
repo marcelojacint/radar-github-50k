@@ -1,0 +1,398 @@
+{
+ "repo": "langchain-ai/langchain",
+ "titulo_youtube": "Quer criar seu PRÓPRIO agente de IA com GPT ou Claude? | LangChain",
+ "descricao_youtube": "Já pensou em ter um agente de IA que consulta seus dados, usa ferramentas e resolve tarefas, com GPT, Claude ou Gemini por trás? O LangChain, com cerca de 151 mil estrelas no GitHub, é um dos frameworks em Python mais populares para criar agentes e apps com inteligência artificial. Você vai ver como ele funciona, o primeiro passo para começar, os cuidados com custo e segurança e, no final, quando NÃO vale a pena usar.",
+ "tags": [
+  "LangChain",
+  "agentes de IA",
+  "inteligência artificial",
+  "criar agente de IA",
+  "LangGraph",
+  "Python",
+  "RAG",
+  "LLM",
+  "ChatGPT",
+  "Claude",
+  "programar com IA",
+  "Deep Agents"
+ ],
+ "capa": {
+  "linha1": "Crie seu agente de IA",
+  "linha2": "Com GPT, Claude ou Gemini"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Quer uma IA que faz, e não só responde?",
+   "subtitulo": "O framework que liga modelos como GPT e Claude a ferramentas, dados e memória",
+   "falas": [
+    {
+     "texto": "Você já quis uma IA que não só responde, mas consulta seus dados, usa ferramentas e resolve a tarefa sozinha?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Isso é um agente de IA. E o LangChain é uma das formas mais populares de criar um.",
+     "falado": "Isso é um agente de IA. E o Lang Tchéin é uma das formas mais populares de criar um.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele é o número 31 entre os repositórios de IA mais estrelados do GitHub, com cerca de 151 mil estrelas.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que ele faz e como começar. E no final eu mostro quando ele não vale a pena.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "A ideia em uma frase",
+   "texto": "O modelo de IA é o cérebro. O LangChain dá as mãos: ferramentas, dados e memória para ele agir.",
+   "falas": [
+    {
+     "texto": "Primeiro, o que é um agente. Um modelo de IA, como o GPT ou o Claude, é um cérebro que só sabe conversar.",
+     "falado": "Primeiro, o que é um agente. Um modelo de IA, como o G P T ou o Cláude, é um cérebro que só sabe conversar.",
+     "mostra": null
+    },
+    {
+     "texto": "Um agente é esse cérebro com mãos: ele decide qual ferramenta usar, usa, olha o resultado e segue até terminar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E o LangChain é um framework: uma caixa de peças prontas para montar isso em Python, sem começar do zero.",
+     "falado": "E o Lang Tchéin é um framework: uma caixa de peças prontas para montar isso em Páiton, sem começar do zero.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "As peças da caixa",
+   "itens": [
+    "Modelos: GPT, Claude, Gemini e outros, do mesmo jeito",
+    "Ferramentas: funções que o agente pode chamar",
+    "RAG: a IA responde com base nos seus documentos",
+    "Memória: o agente lembra do que já aconteceu",
+    "Troque de modelo sem reescrever o projeto"
+   ],
+   "falas": [
+    {
+     "texto": "A primeira peça são os modelos: GPT, Claude, Gemini e outros, todos pelo mesmo padrão de código.",
+     "falado": "A primeira peça são os modelos: G P T, Cláude, Djêmini e outros, todos pelo mesmo padrão de código.",
+     "mostra": 0
+    },
+    {
+     "texto": "Depois, as ferramentas: funções que o agente chama, como fazer uma busca ou consultar um banco de dados.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Tem também o RAG: é como dar uma apostila para a IA, que procura nos seus documentos antes de responder.",
+     "falado": "Tem também o R A G: é como dar uma apostila para a IA, que procura nos seus documentos antes de responder.",
+     "mostra": 2
+    },
+    {
+     "texto": "A memória é um bloco de notas: o agente lembra do que já aconteceu na conversa.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E, com tudo no mesmo padrão, dá para trocar de modelo sem reescrever o projeto.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Na prática: o primeiro passo",
+   "linhas": [
+    "# instalar, como mostra o README (com o uv):",
+    "$ uv add langchain",
+    "# em Python: escolha o modelo pelo nome",
+    "from langchain.chat_models import init_chat_model",
+    "model = init_chat_model(\"openai:gpt-5.5\")",
+    "result = model.invoke(\"Hello, world!\")",
+    "# outro provedor: troque o nome e configure a chave",
+    "# para JavaScript e TypeScript: LangChain.js"
+   ],
+   "falas": [
+    {
+     "texto": "Na prática, você precisa saber programar. A instalação do README é uma linha, com o gerenciador de pacotes uv.",
+     "falado": "Na prática, você precisa saber programar. A instalação do rídmi é uma linha, com o gerenciador de pacotes iú vi.",
+     "mostra": 1
+    },
+    {
+     "texto": "Depois vêm três linhas: importar a função, escolher o modelo pelo nome, aqui um da OpenAI, e mandar uma mensagem.",
+     "falado": "Depois vêm três linhas: importar a função, escolher o modelo pelo nome, aqui um da Ópen Ei Ái, e mandar uma mensagem.",
+     "mostra": 3
+    },
+    {
+     "texto": "O nome do modelo é só um texto. Para usar outro provedor, você muda esse texto, instala a integração dele e configura a chave de acesso.",
+     "falado": "",
+     "mostra": 6
+    },
+    {
+     "texto": "E se você programa em JavaScript ou TypeScript, existe a versão LangChain.js, com a mesma ideia.",
+     "falado": "E se você programa em Djava Scrípt ou Táip Scrípt, existe a versão Lang Tchéin J S, com a mesma ideia.",
+     "mostra": 7
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "A família em volta",
+   "itens": [
+    "LangGraph: controle fino de cada passo do agente",
+    "Deep Agents: planeja, usa arquivos e chama subagentes",
+    "LangSmith: mostra o que o agente fez, para testar",
+    "Centenas de integrações com modelos e ferramentas"
+   ],
+   "falas": [
+    {
+     "texto": "O LangChain também é a porta de entrada para uma família de projetos.",
+     "falado": "O Lang Tchéin também é a porta de entrada para uma família de projetos.",
+     "mostra": 0
+    },
+    {
+     "texto": "O LangGraph é para quem quer controle fino: você desenha cada passo do agente, como num fluxograma.",
+     "falado": "O Lang Gráf é para quem quer controle fino: você desenha cada passo do agente, como num fluxograma.",
+     "mostra": 0
+    },
+    {
+     "texto": "O Deep Agents vem pronto para tarefas longas: planeja, usa arquivos e chama subagentes, ajudantes que cuidam de uma parte e devolvem só o resultado.",
+     "falado": "O Díp Êidjents vem pronto para tarefas longas: planeja, usa arquivos e chama subagentes, ajudantes que cuidam de uma parte e devolvem só o resultado.",
+     "mostra": 1
+    },
+    {
+     "texto": "E o LangSmith é como a caixa-preta de um avião: mostra cada passo do agente. É um serviço da empresa, fora do código aberto.",
+     "falado": "E o Lang Smíf é como a caixa-preta de um avião: mostra cada passo do agente. É um serviço da empresa, fora do código aberto.",
+     "mostra": 2
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Vale a pena para você?",
+   "esquerda": {
+    "titulo": "Vale a pena",
+    "itens": [
+     "Agente ou chat que consulta seus dados",
+     "Testar vários modelos sem refazer tudo",
+     "Precisa de muitas integrações prontas"
+    ]
+   },
+   "direita": {
+    "titulo": "Talvez não precise",
+    "itens": [
+     "Só uma pergunta simples para um modelo",
+     "Cada camada a mais é algo a entender",
+     "Não programa? Blocos visuais, como o Langflow"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Agora, o prometido. Vale a pena se você quer um agente ou um chat que consulta os seus dados.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Vale também se quer testar vários modelos sem refazer tudo, ou se precisa de muitas integrações prontas.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Mas se o seu app só faz uma pergunta simples para um modelo, chamar a API dele direto pode bastar.",
+     "falado": "Mas se o seu app só faz uma pergunta simples para um modelo, chamar a A P I dele direto pode bastar.",
+     "mostra": 3
+    },
+    {
+     "texto": "Um framework é mais uma camada: quando algo dá erro, você precisa entender o seu código e o dele.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "E se você não programa, montar arrastando blocos, como no Langflow, que mostrei no episódio 28, pode ser mais fácil.",
+     "falado": "E se você não programa, montar arrastando blocos, como no Lengflôu, que mostrei no episódio 28, pode ser mais fácil.",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Cuidados antes de começar",
+   "itens": [
+    "O LangChain é grátis; o uso dos modelos, em geral, não",
+    "Tutoriais antigos podem ter código que mudou",
+    "Agente com ferramentas age de verdade: limite o acesso",
+    "Chave de API fora do código"
+   ],
+   "falas": [
+    {
+     "texto": "Cuidados. O LangChain é grátis, com licença MIT, que permite uso comercial. Mas os modelos das empresas cobram por uso: acompanhe o gasto.",
+     "falado": "Cuidados. O Lang Tchéin é grátis, com licença M I T, que permite uso comercial. Mas os modelos das empresas cobram por uso: acompanhe o gasto.",
+     "mostra": 0
+    },
+    {
+     "texto": "O projeto existe desde 2022 e mudou bastante. Tutoriais antigos podem mostrar código que não funciona mais; prefira a documentação oficial.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Agente com ferramentas age de verdade: dê só o acesso necessário e revise o que ele faz.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E guarde as chaves de acesso dos modelos fora do código: quem tem a sua chave gasta por você.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do projeto",
+   "falas": [
+    {
+     "texto": "Os números: cerca de 151 mil estrelas e mais de 25 mil forks, que são cópias para estudar ou modificar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Nasceu em outubro de 2022, é escrito em Python e foi atualizado ontem mesmo: um projeto bem vivo.",
+     "falado": "Nasceu em outubro de 2022, é escrito em Páiton e foi atualizado ontem mesmo: um projeto bem vivo.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Caixa de peças para criar agentes e apps com IA",
+    "Vários modelos do mesmo jeito: você não fica preso",
+    "Pede Python ou JavaScript para usar",
+    "Grátis; o uso dos modelos é pago à parte"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o LangChain é uma caixa de peças para criar agentes e apps com IA.",
+     "falado": "Resumindo: o Lang Tchéin é uma caixa de peças para criar agentes e apps com IA.",
+     "mostra": 0
+    },
+    {
+     "texto": "Fala com vários modelos do mesmo jeito, sem te prender a uma empresa.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Você precisa programar, e o uso dos modelos costuma ser pago à parte.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E você, que tarefa entregaria para um agente de IA? Me conta nos comentários.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Amanhã é a vez do Awesome LLM Apps: mais de 100 agentes e apps de IA de código aberto, prontos para você estudar. Até amanhã!",
+     "falado": "Amanhã é a vez do Ósom L L M Éps: mais de cem agentes e apps de IA de código aberto, prontos para você estudar. Até amanhã!",
+     "mostra": 3
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Trocar o GPT pelo Claude sem reescrever o seu app de IA? | LangChain",
+  "gancho": "Troque de IA sem reescrever o app",
+  "itens": [
+   "Um padrão de código, vários modelos",
+   "GPT, Claude, Gemini e outros",
+   "Grátis e de código aberto"
+  ],
+  "falas": [
+   {
+    "texto": "Seu app de IA ficou preso a uma empresa só?",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O LangChain, com 151 mil estrelas no GitHub, fala com vários modelos de IA pelo mesmo padrão de código.",
+    "falado": "O Lang Tchéin, com 151 mil estrelas no GitHub, fala com vários modelos de IA pelo mesmo padrão de código.",
+    "mostra": null
+   },
+   {
+    "texto": "No exemplo oficial, o modelo é escolhido pelo nome. Para trocar de empresa, você muda esse nome, instala a integração e configura a chave.",
+    "falado": "No exemplo oficial, o modelo é escolhido pelo nome. Para trocar de empresa, você muda esse nome, instala a integração e configura a chave.",
+    "mostra": null
+   },
+   {
+    "texto": "Assim, o mesmo projeto pode usar GPT, Claude ou Gemini, e o resto do código continua igual.",
+    "falado": "Assim, o mesmo projeto pode usar G P T, Cláude ou Djêmini, e o resto do código continua igual.",
+    "mostra": null
+   },
+   {
+    "texto": "E o LangChain é grátis e de código aberto.",
+    "falado": "E o Lang Tchéin é grátis e de código aberto.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 31,
+ "rank": 31,
+ "total_fila": 396,
+ "dados": {
+  "nome": "langchain-ai/langchain",
+  "descricao": "The agent engineering platform.",
+  "estrelas": 151196,
+  "forks": 25391,
+  "linguagem": "Python",
+  "licenca": "MIT",
+  "topicos": [
+   "agents",
+   "ai",
+   "ai-agents",
+   "anthropic",
+   "chatgpt",
+   "deepagents",
+   "enterprise",
+   "framework",
+   "gemini",
+   "generative-ai",
+   "langchain",
+   "langgraph",
+   "llm",
+   "multiagent",
+   "open-source",
+   "openai",
+   "pydantic",
+   "python",
+   "rag",
+   "typescript"
+  ],
+  "homepage": "https://docs.langchain.com/langchain/",
+  "criado_em": "2022-10-17",
+  "ultimo_push": "2026-12-26",
+  "url": "https://github.com/langchain-ai/langchain"
+ },
+ "proximo": "Shubhamsaboo/awesome-llm-apps",
+ "gerado_em": "2026-12-27",
+ "palavras": 698
+}
