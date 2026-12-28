@@ -1,6 +1,17 @@
 # 🎬 Backend e APIs
 
-32 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+33 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [LangChain e LangGraph do zero: fluxos de IA com Python e Ollama](https://youtu.be/8dRDYFw3pJo)
+**Code AMAUC** · 26 min · 🇺🇸 inglês · iniciante · 308 views
+
+Tutorial para iniciantes que explica LangChain e LangGraph a partir dos fundamentos e monta dois exemplos de fluxo de IA em Python com modelos locais no Ollama.
+
+**Por que assistir:** Deixa clara a diferença entre os dois frameworks antes de escolher um para orquestrar agentes.
+
+Repositório relacionado: [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)
+
+---
 
 ### [Agente de voz confiável para alertas de fraude com LiveKit](https://youtu.be/MC47mAURG-w)
 **LiveKit** · 35 min · 🇺🇸 inglês · intermediário · 614 views

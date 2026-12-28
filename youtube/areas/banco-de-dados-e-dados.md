@@ -1,6 +1,17 @@
 # 🎬 Banco de dados e dados
 
-23 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+24 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+
+### [Hindsight: memória persistente e open source para agentes de IA](https://youtu.be/PfzC3mQ08Lw)
+**Anas | Build Online** · 8 min · 🇺🇸 inglês · intermediário · 332 views
+
+Apresenta o Hindsight, projeto open source com licença MIT que dá aos agentes de IA memória estruturada e persistente, com recuperação híbrida em menos de 100 ms.
+
+**Por que assistir:** Ajuda a avaliar se vale adotar uma camada de memória open source nos seus agentes.
+
+Repositório relacionado: [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
+
+---
 
 ### [Granite Docling V2 com RAG para extrair dados de documentos complexos](https://youtu.be/8M1Bl5oMiP0)
 **Gao Dalie (高達烈)** · 10 min · 🇺🇸 inglês · intermediário · 3 mil views

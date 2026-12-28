@@ -1,6 +1,17 @@
 # 🎬 Testes e QA
 
-36 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+37 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [MCP x WebMCP na prática: Playwright MCP e WebMCP com o Claude Code](https://youtu.be/dZXBiahb8rI)
+**SDET Sanjay** · 53 min · 🇺🇸 inglês · intermediário · 314 views
+
+Explica como os agentes de IA usam sites hoje via MCP e como o WebMCP permite que o próprio site diga ao agente o que ele pode fazer, com demonstrações do Playwright MCP e do WebMCP no Claude Code.
+
+**Por que assistir:** Compara duas formas de dar ao agente acesso ao navegador, útil para quem automatiza testes e fluxos web com IA.
+
+Repositório relacionado: [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)
+
+---
 
 ### [Loop de verificação no Claude Code: fazendo o Claude conferir o próprio trabalho](https://youtu.be/MrC_G2pQBso)
 **Eric Tech** · 26/12/2026 · 🇺🇸 inglês · intermediário · 28 views

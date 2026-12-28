@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-40 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+42 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [RAG por dentro: como funciona essa arquitetura](https://youtu.be/UY3EF-6aXmA)
+**Leo SDK - Inteligência Artificial** · 17 min · 🇧🇷 português · intermediário · 614 views
+
+Explicação técnica de RAG a partir de um exemplo concreto: ao buscar "Java" nos vídeos do canal, como o sistema decide qual trecho entra na janela de contexto do LLM.
+
+**Por que assistir:** Ajuda a entender a etapa de recuperação antes de montar o seu próprio RAG.
+
+---
 
 ### [Quais padrões de agentes de IA você realmente precisa?](https://youtu.be/2JahoOOwHrQ)
 **ArjanCodes** · 11 min · 🇺🇸 inglês · intermediário · 35 mil views
@@ -17,6 +26,15 @@ Diante do excesso de termos em frameworks e artigos sobre agentes, Arjan discute
 Curso de pouco mais de duas horas que parte de um chatbot RAG simples e mostra como transformá-lo em uma aplicação de IA pronta para produção, com o código publicado no GitHub.
 
 **Por que assistir:** Cobre as decisões de arquitetura que separam um protótipo de RAG de um sistema em produção.
+
+---
+
+### [Seis padrões para coordenar agentes de IA](https://youtu.be/6dutPp422mE)
+**ByteByteGo** · 26/12/2026 · 🇺🇸 inglês · intermediário · 39 mil views
+
+Passa por seis formas de coordenar agentes (sequencial, handoff, orquestrador e trabalhadores, gerador e verificador, chat em grupo e blackboard), de uma checagem de fatura em duas etapas a um quadro de tarefas compartilhado para construir um compilador.
+
+**Por que assistir:** Ajuda a decidir quando dividir o trabalho entre vários agentes e qual padrão de coordenação usar em cada caso.
 
 ---
 

@@ -826,6 +826,27 @@
   "url": "https://youtu.be/6RVG04Zzmss",
   "views": 215
  },
+ "6dutPp422mE": {
+  "area": "Arquitetura de software",
+  "canal": "ByteByteGo",
+  "canal_id": "UCZgt6AzoyjslHTC9dz0UoTw",
+  "duracao_s": null,
+  "entrada": "2026-12-28",
+  "fontes": [
+   "canal @ByteByteGo"
+  ],
+  "id": "6dutPp422mE",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a decidir quando dividir o trabalho entre vários agentes e qual padrão de coordenação usar em cada caso.",
+  "publicado": "2026-12-26",
+  "repo": "",
+  "resumo": "Passa por seis formas de coordenar agentes (sequencial, handoff, orquestrador e trabalhadores, gerador e verificador, chat em grupo e blackboard), de uma checagem de fatura em duas etapas a um quadro de tarefas compartilhado para construir um compilador.",
+  "titulo": "Top 6 AI Agent Design Patterns",
+  "titulo_pt": "Seis padrões para coordenar agentes de IA",
+  "url": "https://youtu.be/6dutPp422mE",
+  "views": 39331
+ },
  "6qQN_xW_0rc": {
   "area": "Engenharia e produtividade",
   "canal": "Better Stack",
@@ -1058,6 +1079,27 @@
   "url": "https://youtu.be/8Ofrox5ycgQ",
   "views": 16546
  },
+ "8QZApnwwHa8": {
+  "area": "Engenharia e produtividade",
+  "canal": "André Lug | Autoridade com IA",
+  "canal_id": "UCO_wisVMKeWvbKZOGgYMeBA",
+  "duracao_s": 578,
+  "entrada": "2026-12-28",
+  "fontes": [
+   "busca \"mempalace ai memory\" (repo MemPalace/mempalace)"
+  ],
+  "id": "8QZApnwwHa8",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Resolve sem custo um problema comum de perda de contexto entre sessões.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Mostra que o Claude Code apaga por padrão as conversas com mais de 30 dias, como mudar esse prazo e sete opções gratuitas de memória para manter o contexto do projeto, além da que já vem ativada.",
+  "titulo": "Did Claude Code forget your project? 7 free memory options (plus the one already enabled)",
+  "titulo_pt": "Claude Code esqueceu o projeto? Sete opções gratuitas de memória",
+  "url": "https://youtu.be/8QZApnwwHa8",
+  "views": 369
+ },
  "8RVGk9jGY40": {
   "area": "Engenharia e produtividade",
   "canal": "THE AI WAY",
@@ -1120,6 +1162,27 @@
   "titulo_pt": "Testando os modelos Granite Docling V2 da IBM em 110 páginas",
   "url": "https://youtu.be/8YHbaulLXAM",
   "views": 7140
+ },
+ "8dRDYFw3pJo": {
+  "area": "Backend e APIs",
+  "canal": "Code AMAUC",
+  "canal_id": "UCV-QApkn8zAol5q5VdEXiAQ",
+  "duracao_s": 1568,
+  "entrada": "2026-12-28",
+  "fontes": [
+   "busca \"langgraph tutorial\" (repo langchain-ai/langgraph)"
+  ],
+  "id": "8dRDYFw3pJo",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Deixa clara a diferença entre os dois frameworks antes de escolher um para orquestrar agentes.",
+  "publicado": null,
+  "repo": "langchain-ai/langgraph",
+  "resumo": "Tutorial para iniciantes que explica LangChain e LangGraph a partir dos fundamentos e monta dois exemplos de fluxo de IA em Python com modelos locais no Ollama.",
+  "titulo": "LangChain and LangGraph Explained | Build AI Workflows with Python & Ollama",
+  "titulo_pt": "LangChain e LangGraph do zero: fluxos de IA com Python e Ollama",
+  "url": "https://youtu.be/8dRDYFw3pJo",
+  "views": 308
  },
  "8guZ2QbuBA8": {
   "area": "Arquitetura de software",
@@ -2921,6 +2984,27 @@
   "url": "https://youtu.be/P2TpxgP387k",
   "views": 1464
  },
+ "PPJ1KcW5Dhg": {
+  "area": "Engenharia e produtividade",
+  "canal": "Alex - a1crew",
+  "canal_id": "UC4H0cmgTsb0E4xeBBtd7jaQ",
+  "duracao_s": 1538,
+  "entrada": "2026-12-28",
+  "fontes": [
+   "busca \"ai software architecture\""
+  ],
+  "id": "PPJ1KcW5Dhg",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a escolher entre MCP, CLI e skills olhando o custo de contexto, e não só a conveniência.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Compara CLIs, skills em Markdown e servidores MCP como formas de dar ferramentas a agentes, medindo o consumo de tokens de cada abordagem na mesma tarefa no GitHub.",
+  "titulo": "CLI vs Skills vs MCP: The 42x Token Trap",
+  "titulo_pt": "CLI, skills ou MCP: quanto cada um custa em tokens",
+  "url": "https://youtu.be/PPJ1KcW5Dhg",
+  "views": 14457
+ },
  "PZLC3WKuvK8": {
   "area": "Engenharia e produtividade",
   "canal": "Cole Medin",
@@ -2941,6 +3025,27 @@
   "titulo_pt": "Por que programar mais rápido com IA não faz entregar mais rápido",
   "url": "https://youtu.be/PZLC3WKuvK8",
   "views": 4572
+ },
+ "PfzC3mQ08Lw": {
+  "area": "Banco de dados e dados",
+  "canal": "Anas | Build Online",
+  "canal_id": "UCLg-Cnh_WGQrsXpgragMChA",
+  "duracao_s": 502,
+  "entrada": "2026-12-28",
+  "fontes": [
+   "busca \"hindsight agent memory\" (repo hindsightai/hindsight)"
+  ],
+  "id": "PfzC3mQ08Lw",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a avaliar se vale adotar uma camada de memória open source nos seus agentes.",
+  "publicado": null,
+  "repo": "hindsightai/hindsight",
+  "resumo": "Apresenta o Hindsight, projeto open source com licença MIT que dá aos agentes de IA memória estruturada e persistente, com recuperação híbrida em menos de 100 ms.",
+  "titulo": "This Open Source AI Memory Is Absolutely WILD! 🤯",
+  "titulo_pt": "Hindsight: memória persistente e open source para agentes de IA",
+  "url": "https://youtu.be/PfzC3mQ08Lw",
+  "views": 332
  },
  "PtyXJMDYf9s": {
   "area": "Engenharia e produtividade",
@@ -3344,6 +3449,27 @@
   "titulo_pt": "LangExtract: extração de dados de documentos com IA",
   "url": "https://youtu.be/UY08tdt1a6o",
   "views": 343
+ },
+ "UY3EF-6aXmA": {
+  "area": "Arquitetura de software",
+  "canal": "Leo SDK - Inteligência Artificial",
+  "canal_id": "UCOSt2cApLqqZg58LRbDvGHw",
+  "duracao_s": 1049,
+  "entrada": "2026-12-28",
+  "fontes": [
+   "busca \"rag na prática\""
+  ],
+  "id": "UY3EF-6aXmA",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a entender a etapa de recuperação antes de montar o seu próprio RAG.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Explicação técnica de RAG a partir de um exemplo concreto: ao buscar \"Java\" nos vídeos do canal, como o sistema decide qual trecho entra na janela de contexto do LLM.",
+  "titulo": "Retrieval-Augmented Generation (RAG): A technical deep dive into how this architecture works",
+  "titulo_pt": "RAG por dentro: como funciona essa arquitetura",
+  "url": "https://youtu.be/UY3EF-6aXmA",
+  "views": 614
  },
  "UbuQ-Imk-0M": {
   "area": "Arquitetura de software",
@@ -4089,6 +4215,27 @@
   "url": "https://youtu.be/_slIAc-CU60",
   "views": 15566
  },
+ "a2yueEeZ3Uw": {
+  "area": "Segurança e cibersegurança",
+  "canal": "h4ck0rman",
+  "canal_id": "UC8Oz1K4pdHJAQlxk2LGq9Sg",
+  "duracao_s": 402,
+  "entrada": "2026-12-28",
+  "fontes": [
+   "busca \"testes automatizados com ia\""
+  ],
+  "id": "a2yueEeZ3Uw",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a escolher qual agente de pentest open source testar na sua aplicação, com base numa comparação lado a lado.",
+  "publicado": null,
+  "repo": "vxcontrol/pentagi",
+  "resumo": "Torneio que coloca ARTEX, Strix, Decepticon e PentAGI, agentes autônomos de teste de invasão, para competir nas mesmas condições e medir o desempenho real de cada um.",
+  "titulo": "I Tested 4 AI Hacking Agents to Find the Best One",
+  "titulo_pt": "Quatro agentes de pentest com IA comparados: ARTEX, Strix, Decepticon e PentAGI",
+  "url": "https://youtu.be/a2yueEeZ3Uw",
+  "views": 151201
+ },
  "a6PmeNeV3xU": {
   "area": "Backend e APIs",
   "canal": "Rasmus Wulff Jensen",
@@ -4405,6 +4552,27 @@
   "url": "https://youtu.be/dYtydVLu3fw",
   "views": 9528
  },
+ "dZXBiahb8rI": {
+  "area": "Testes e QA",
+  "canal": "SDET Sanjay",
+  "canal_id": "UCSR5pvCXqM6BrrqYPAcKRVg",
+  "duracao_s": 3171,
+  "entrada": "2026-12-28",
+  "fontes": [
+   "busca \"chrome devtools mcp\" (repo ChromeDevTools/chrome-devtools-mcp)"
+  ],
+  "id": "dZXBiahb8rI",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Compara duas formas de dar ao agente acesso ao navegador, útil para quem automatiza testes e fluxos web com IA.",
+  "publicado": null,
+  "repo": "microsoft/playwright-mcp",
+  "resumo": "Explica como os agentes de IA usam sites hoje via MCP e como o WebMCP permite que o próprio site diga ao agente o que ele pode fazer, com demonstrações do Playwright MCP e do WebMCP no Claude Code.",
+  "titulo": "MCP vs WebMCP Explained: Playwright MCP and WebMCP Demo with Claude Code #playwright 1.64",
+  "titulo_pt": "MCP x WebMCP na prática: Playwright MCP e WebMCP com o Claude Code",
+  "url": "https://youtu.be/dZXBiahb8rI",
+  "views": 314
+ },
  "doT2Ngir3KA": {
   "area": "Arquitetura de software",
   "canal": "Cole Medin",
@@ -4553,6 +4721,28 @@
   "titulo_pt": "Fazendo agentes de código perguntarem antes de codar",
   "url": "https://youtu.be/fIU3hu16UXY",
   "views": 2900
+ },
+ "fb1tnXO9Bow": {
+  "area": "Design e UI/UX",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2026-12-28",
+  "fontes": [
+   "canal Better Stack",
+   "busca \"figma mcp design to code\""
+  ],
+  "id": "fb1tnXO9Bow",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra até onde já dá para levar o fluxo entre design e código com agentes e onde ainda há perdas, como camadas de texto alteradas.",
+  "publicado": "2026-12-27",
+  "repo": "",
+  "resumo": "Mostra o OpenPencil, editor open source que lê e grava arquivos reais do Figma, e o Claude Code desenhando via MCP um app a partir de um UI kit da comunidade, com o arquivo levado de volta ao Figma para ver o que se preserva.",
+  "titulo": "Someone Built Figma, but for Coding Agents",
+  "titulo_pt": "OpenPencil: alternativa open source ao Figma feita para agentes de código",
+  "url": "https://youtu.be/fb1tnXO9Bow",
+  "views": 63688
  },
  "ft1asCiFVGM": {
   "area": "Testes e QA",
@@ -4916,6 +5106,27 @@
   "titulo_pt": "Aider, OpenCode, Goose e Cline: comparação de agentes de código open source",
   "url": "https://youtu.be/k4eC6zjBupw",
   "views": 917
+ },
+ "k8qfjj4RpR8": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Java Techie",
+  "canal_id": "UCORuRdpN2QTCKnsuEaeK-kQ",
+  "duracao_s": null,
+  "entrada": "2026-12-28",
+  "fontes": [
+   "canal Java Techie"
+  ],
+  "id": "k8qfjj4RpR8",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Exemplo concreto de uso de um servidor MCP para levar uma aplicação do ambiente local para a nuvem.",
+  "publicado": "2026-12-27",
+  "repo": "",
+  "resumo": "Compara o deploy tradicional com o feito por IA e mostra como conectar o Claude Desktop ao MCP da Cloudflare para construir, testar e publicar uma aplicação no Cloudflare Workers com comandos em linguagem natural.",
+  "titulo": "🚀 AI Automates Cloud Deployment | No Manual Setup!",
+  "titulo_pt": "Deploy na Cloudflare com o Claude Desktop e o MCP da Cloudflare",
+  "url": "https://youtu.be/k8qfjj4RpR8",
+  "views": 104
  },
  "kRwA22lOX3c": {
   "area": "Engenharia e produtividade",

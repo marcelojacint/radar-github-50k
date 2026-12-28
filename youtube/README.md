@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**310 vídeos** no catálogo · atualizado em 27/12/2026 · 46 canais seguidos
+**320 vídeos** no catálogo · atualizado em 28/12/2026 · 47 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 40 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 104 vídeo(s)
-- [Design e UI/UX](areas/design-e-ui-ux.md) — 16 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 42 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 106 vídeo(s)
+- [Design e UI/UX](areas/design-e-ui-ux.md) — 17 vídeo(s)
 - [Frontend](areas/frontend.md) — 16 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 32 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 23 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 20 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 36 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 23 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 33 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 24 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 21 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 37 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 24 vídeo(s)
 
 ## Últimos que entraram
+
+### [Claude Code esqueceu o projeto? Sete opções gratuitas de memória](https://youtu.be/8QZApnwwHa8)
+**André Lug | Autoridade com IA** · 10 min · 🇧🇷 português · iniciante · 369 views
+
+Mostra que o Claude Code apaga por padrão as conversas com mais de 30 dias, como mudar esse prazo e sete opções gratuitas de memória para manter o contexto do projeto, além da que já vem ativada.
+
+**Por que assistir:** Resolve sem custo um problema comum de perda de contexto entre sessões.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [LangChain e LangGraph do zero: fluxos de IA com Python e Ollama](https://youtu.be/8dRDYFw3pJo)
+**Code AMAUC** · 26 min · 🇺🇸 inglês · iniciante · 308 views
+
+Tutorial para iniciantes que explica LangChain e LangGraph a partir dos fundamentos e monta dois exemplos de fluxo de IA em Python com modelos locais no Ollama.
+
+**Por que assistir:** Deixa clara a diferença entre os dois frameworks antes de escolher um para orquestrar agentes.
+
+Repositório relacionado: [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) · Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [CLI, skills ou MCP: quanto cada um custa em tokens](https://youtu.be/PPJ1KcW5Dhg)
+**Alex - a1crew** · 26 min · 🇺🇸 inglês · intermediário · 14 mil views
+
+Compara CLIs, skills em Markdown e servidores MCP como formas de dar ferramentas a agentes, medindo o consumo de tokens de cada abordagem na mesma tarefa no GitHub.
+
+**Por que assistir:** Ajuda a escolher entre MCP, CLI e skills olhando o custo de contexto, e não só a conveniência.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Hindsight: memória persistente e open source para agentes de IA](https://youtu.be/PfzC3mQ08Lw)
+**Anas | Build Online** · 8 min · 🇺🇸 inglês · intermediário · 332 views
+
+Apresenta o Hindsight, projeto open source com licença MIT que dá aos agentes de IA memória estruturada e persistente, com recuperação híbrida em menos de 100 ms.
+
+**Por que assistir:** Ajuda a avaliar se vale adotar uma camada de memória open source nos seus agentes.
+
+Repositório relacionado: [hindsightai/hindsight](https://github.com/hindsightai/hindsight) · Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [RAG por dentro: como funciona essa arquitetura](https://youtu.be/UY3EF-6aXmA)
+**Leo SDK - Inteligência Artificial** · 17 min · 🇧🇷 português · intermediário · 614 views
+
+Explicação técnica de RAG a partir de um exemplo concreto: ao buscar "Java" nos vídeos do canal, como o sistema decide qual trecho entra na janela de contexto do LLM.
+
+**Por que assistir:** Ajuda a entender a etapa de recuperação antes de montar o seu próprio RAG.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Quatro agentes de pentest com IA comparados: ARTEX, Strix, Decepticon e PentAGI](https://youtu.be/a2yueEeZ3Uw)
+**h4ck0rman** · 7 min · 🇺🇸 inglês · intermediário · 151 mil views
+
+Torneio que coloca ARTEX, Strix, Decepticon e PentAGI, agentes autônomos de teste de invasão, para competir nas mesmas condições e medir o desempenho real de cada um.
+
+**Por que assistir:** Ajuda a escolher qual agente de pentest open source testar na sua aplicação, com base numa comparação lado a lado.
+
+Repositório relacionado: [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [MCP x WebMCP na prática: Playwright MCP e WebMCP com o Claude Code](https://youtu.be/dZXBiahb8rI)
+**SDET Sanjay** · 53 min · 🇺🇸 inglês · intermediário · 314 views
+
+Explica como os agentes de IA usam sites hoje via MCP e como o WebMCP permite que o próprio site diga ao agente o que ele pode fazer, com demonstrações do Playwright MCP e do WebMCP no Claude Code.
+
+**Por que assistir:** Compara duas formas de dar ao agente acesso ao navegador, útil para quem automatiza testes e fluxos web com IA.
+
+Repositório relacionado: [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) · Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [OpenPencil: alternativa open source ao Figma feita para agentes de código](https://youtu.be/fb1tnXO9Bow)
+**Better Stack** · 27/12/2026 · 🇺🇸 inglês · intermediário · 64 mil views
+
+Mostra o OpenPencil, editor open source que lê e grava arquivos reais do Figma, e o Claude Code desenhando via MCP um app a partir de um UI kit da comunidade, com o arquivo levado de volta ao Figma para ver o que se preserva.
+
+**Por que assistir:** Mostra até onde já dá para levar o fluxo entre design e código com agentes e onde ainda há perdas, como camadas de texto alteradas.
+
+Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
+
+### [Deploy na Cloudflare com o Claude Desktop e o MCP da Cloudflare](https://youtu.be/k8qfjj4RpR8)
+**Java Techie** · 27/12/2026 · 🇺🇸 inglês · iniciante · 104 views
+
+Compara o deploy tradicional com o feito por IA e mostra como conectar o Claude Desktop ao MCP da Cloudflare para construir, testar e publicar uma aplicação no Cloudflare Workers com comandos em linguagem natural.
+
+**Por que assistir:** Exemplo concreto de uso de um servidor MCP para levar uma aplicação do ambiente local para a nuvem.
+
+Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [Seis padrões para coordenar agentes de IA](https://youtu.be/6dutPp422mE)
+**ByteByteGo** · 26/12/2026 · 🇺🇸 inglês · intermediário · 39 mil views
+
+Passa por seis formas de coordenar agentes (sequencial, handoff, orquestrador e trabalhadores, gerador e verificador, chat em grupo e blackboard), de uma checagem de fatura em duas etapas a um quadro de tarefas compartilhado para construir um compilador.
+
+**Por que assistir:** Ajuda a decidir quando dividir o trabalho entre vários agentes e qual padrão de coordenação usar em cada caso.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
 
 ### [Quais padrões de agentes de IA você realmente precisa?](https://youtu.be/2JahoOOwHrQ)
 **ArjanCodes** · 11 min · 🇺🇸 inglês · intermediário · 35 mil views
@@ -237,116 +347,6 @@ Mostra os projetos da nova experiência da AWS, em que cada projeto tem sua pró
 **Por que assistir:** Ensina a separar recursos, acessos e custos de cada aplicação ou experimento na AWS desde o começo.
 
 Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Meu fluxo de desenvolvimento com agentes de IA: skills, hooks e planos](https://youtu.be/ul0cPZ7q2rY)
-**Fernanda Kipper** · 50 min · 🇧🇷 português · intermediário · 23 mil views
-
-Fernanda Kipper mostra o próprio fluxo de desenvolvimento com agentes de IA, passando por skills, hooks e planos, e compartilha as configurações que usa.
-
-**Por que assistir:** É um fluxo real, em português, de quem programa com agentes no dia a dia, com configurações prontas para comparar com as suas.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [OpenCode 2.6.7: modo persistente que trabalha até os testes passarem](https://youtu.be/Si-_P7AR4-4)
-**AI Stack Engineer** · 24/12/2026 · 🇺🇸 inglês · intermediário · 873 views
-
-Mostra as novidades do OpenCode 2.6.7: o modo persistente em mais modelos, que segue trabalhando até os testes passarem, a exportação da sessão em Markdown, a prévia de HTML no visualizador de arquivos e o modo para leitor de tela.
-
-**Por que assistir:** Em poucos minutos dá para ver na prática o que mudou no agente de código open source e se o modo persistente serve para o seu fluxo.
-
-Repositório relacionado: [anomalyco/opencode](https://github.com/anomalyco/opencode) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Sete complementos para o Claude Code e o cuidado com cada um](https://youtu.be/8RVGk9jGY40)
-**THE AI WAY** · 23/12/2026 · 🇺🇸 inglês · iniciante · 2 mil views
-
-Apresenta sete repositórios do GitHub para o Claude Code, agrupados pela função, com o que cada um faz, como instalar e uma ressalva antes de usar; o primeiro é o context-mode, que tira a saída das ferramentas do contexto do agente.
-
-**Por que assistir:** Ajuda a escolher complementos para o Claude Code já sabendo o porém de cada um, como a licença Elastic do context-mode.
-
-Repositório relacionado: [mksglu/context-mode](https://github.com/mksglu/context-mode) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Site 3D com rolagem animada usando Google Antigravity e Nano Banana 3](https://youtu.be/Bro2ON-_dVs)
-**Matheus Battisti - Hora de Codar** · 23/12/2026 · 🇧🇷 português · iniciante · 6 mil views
-
-Mostra três sites 3D feitos com o Google Antigravity e o Nano Banana 3, instala uma skill gratuita e monta do zero, ao vivo, o site de um mouse que se desmonta conforme a página rola, explicando o pedido que gera as imagens do produto.
-
-**Por que assistir:** Mostra em português o caminho completo de um efeito de rolagem 3D feito com agente, da skill aos ajustes finais.
-
-Área: [Frontend](areas/frontend.md)
-
----
-
-### [Código pronto para desenvolvimento com agentes — This Dot Labs](https://youtu.be/0DQwjoPqolw)
-**AI Native Dev** · 22/12/2026 · 🇺🇸 inglês · intermediário · 538 views
-
-Tracy Lee e Coston Perkins, da This Dot Labs, defendem que o gargalo do desenvolvimento com agentes costuma ser o código-base e usam o padrão strangler para passar cada etapa a fluxos que misturam scripts e agentes: setup do app em um comando, padrões determinísticos, juízes LLM, CI local, PRs com evidências e resposta a sinais de produção.
-
-**Por que assistir:** Traz uma lista prática do que preparar no repositório para que os agentes entreguem PRs que não precisam ser revertidos.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Avaliando skills de agentes: o Haiku com a skill certa superou o Fable — Tessl](https://youtu.be/J-pkc26AD-4)
-**AI Native Dev** · 22/12/2026 · 🇺🇸 inglês · avançado · 760 views
-
-Dru Knox e Simon Rendon Arango, da Tessl, mostram como avaliaram a própria skill que transforma ticket em PR, partindo de uma linha de base sem skill, comparando evals rápidas com replays completos de tickets reais e explicando por que a versão inchada piorava todos os modelos.
-
-**Por que assistir:** Mostra com números que uma skill enxuta e bem avaliada deixa modelos menores melhores e mais baratos, com 12% a menos de custo por ticket e a mesma qualidade de PR.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Agentes que provam a mudança antes do merge: skills de verificação e de risco](https://youtu.be/KMOu8deASIY)
-**Warp** · 21/12/2026 · 🇺🇸 inglês · intermediário · 994 views
-
-Adiciona à fábrica de software uma skill de verificação que usa computer use para navegar no app e anexar capturas ou gravações de tela a cada PR, e uma skill que avalia o risco do merge (alinhamento, raio de impacto, verificação, custo de reverter e detecção de erros) antes da revisão humana.
-
-**Por que assistir:** Dá um modelo concreto para revisar PRs de agentes mais rápido, exigindo evidência de que a mudança funciona.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Como montar uma fábrica de software com agentes, passo a passo](https://youtu.be/xOApfT-zMQ0)
-**Warp** · 16/12/2026 · 🇺🇸 inglês · intermediário · 52 mil views
-
-A Warp monta do zero uma fábrica de software, uma configuração única para os agentes de código do time com fluxos, skills e permissões, escrita em YAML e Markdown com os Factory Blueprints e a Open Factory Spec, de licença MIT.
-
-**Por que assistir:** Mostra como transformar o uso solto de agentes numa configuração versionada e compartilhada pelo time.
-
-Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Sua fábrica de software é entrega contínua — Bryan Finster (ACI Worldwide)](https://youtu.be/QZ0YH0QQjV8)
-**AI Native Dev** · 15/12/2026 · 🇺🇸 inglês · intermediário · 1 mil views
-
-Bryan Finster, arquiteto principal da ACI Worldwide, defende que uma fábrica de software com agentes é entrega contínua: lotes pequenos, definição clara de pronto e um ciclo automatizado de revisão que roda verificações determinísticas primeiro, aplicado numa empresa de pagamentos de 50 anos.
-
-**Por que assistir:** Lembra que agentes que geram código mais rápido do que se revisa só ajudam com lotes pequenos e verificação automatizada, e mostra como aplicar isso numa empresa tradicional.
-
-Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Vercel: quando a maior parte do tráfego vem de agentes — Malte Ubl](https://youtu.be/W9BHpWDTo70)
-**AI Native Dev** · 15/12/2026 · 🇺🇸 inglês · intermediário · 2 mil views
-
-O CTO da Vercel, Malte Ubl, explica por que a CLI e o servidor MCP passaram à frente da interface quando os agentes de código viraram o público principal, e fala de mensagens de erro escritas para modelos, infraestrutura sem ações destrutivas e por que a autenticação é a parte difícil do MCP.
-
-**Por que assistir:** Ajuda quem mantém APIs e ferramentas para desenvolvedores a tratar o agente como usuário principal, da CLI às mensagens de erro.
-
-Área: [Backend e APIs](areas/backend-e-apis.md)
 
 ---
 

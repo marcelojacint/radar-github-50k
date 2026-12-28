@@ -1,6 +1,17 @@
 # 🎬 Segurança e cibersegurança
 
-20 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+21 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Quatro agentes de pentest com IA comparados: ARTEX, Strix, Decepticon e PentAGI](https://youtu.be/a2yueEeZ3Uw)
+**h4ck0rman** · 7 min · 🇺🇸 inglês · intermediário · 151 mil views
+
+Torneio que coloca ARTEX, Strix, Decepticon e PentAGI, agentes autônomos de teste de invasão, para competir nas mesmas condições e medir o desempenho real de cada um.
+
+**Por que assistir:** Ajuda a escolher qual agente de pentest open source testar na sua aplicação, com base numa comparação lado a lado.
+
+Repositório relacionado: [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)
+
+---
 
 ### [Pentest com agentes de IA: custo por execução, modelos e uso local](https://youtu.be/Xmwzp6xVEcI)
 **Kai** · 28 min · 🇺🇸 inglês · intermediário · 21 mil views

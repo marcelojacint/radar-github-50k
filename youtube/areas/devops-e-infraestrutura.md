@@ -1,6 +1,15 @@
 # 🎬 DevOps e infraestrutura
 
-23 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+24 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Deploy na Cloudflare com o Claude Desktop e o MCP da Cloudflare](https://youtu.be/k8qfjj4RpR8)
+**Java Techie** · 27/12/2026 · 🇺🇸 inglês · iniciante · 104 views
+
+Compara o deploy tradicional com o feito por IA e mostra como conectar o Claude Desktop ao MCP da Cloudflare para construir, testar e publicar uma aplicação no Cloudflare Workers com comandos em linguagem natural.
+
+**Por que assistir:** Exemplo concreto de uso de um servidor MCP para levar uma aplicação do ambiente local para a nuvem.
+
+---
 
 ### [Como organizar projetos na AWS com a nova experiência de projetos](https://youtu.be/DKeg7wfrgAQ)
 **AWS Developers** · 24/12/2026 · 🇺🇸 inglês · iniciante · 1 mil views

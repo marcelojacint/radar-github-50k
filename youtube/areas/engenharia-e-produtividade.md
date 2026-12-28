@@ -1,6 +1,24 @@
 # 🎬 Engenharia e produtividade
 
-104 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+106 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Claude Code esqueceu o projeto? Sete opções gratuitas de memória](https://youtu.be/8QZApnwwHa8)
+**André Lug | Autoridade com IA** · 10 min · 🇧🇷 português · iniciante · 369 views
+
+Mostra que o Claude Code apaga por padrão as conversas com mais de 30 dias, como mudar esse prazo e sete opções gratuitas de memória para manter o contexto do projeto, além da que já vem ativada.
+
+**Por que assistir:** Resolve sem custo um problema comum de perda de contexto entre sessões.
+
+---
+
+### [CLI, skills ou MCP: quanto cada um custa em tokens](https://youtu.be/PPJ1KcW5Dhg)
+**Alex - a1crew** · 26 min · 🇺🇸 inglês · intermediário · 14 mil views
+
+Compara CLIs, skills em Markdown e servidores MCP como formas de dar ferramentas a agentes, medindo o consumo de tokens de cada abordagem na mesma tarefa no GitHub.
+
+**Por que assistir:** Ajuda a escolher entre MCP, CLI e skills olhando o custo de contexto, e não só a conveniência.
+
+---
 
 ### [Claude Code x OpenBot: duelo de equipes de agentes](https://youtu.be/LUmCO9FhSWA)
 **mano deyvin** · 22 min · 🇧🇷 português · intermediário · 63 mil views

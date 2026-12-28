@@ -1,6 +1,15 @@
 # 🎬 Design e UI/UX
 
-16 vídeo(s) · atualizado em 27/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+17 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [OpenPencil: alternativa open source ao Figma feita para agentes de código](https://youtu.be/fb1tnXO9Bow)
+**Better Stack** · 27/12/2026 · 🇺🇸 inglês · intermediário · 64 mil views
+
+Mostra o OpenPencil, editor open source que lê e grava arquivos reais do Figma, e o Claude Code desenhando via MCP um app a partir de um UI kit da comunidade, com o arquivo levado de volta ao Figma para ver o que se preserva.
+
+**Por que assistir:** Mostra até onde já dá para levar o fluxo entre design e código com agentes e onde ainda há perdas, como camadas de texto alteradas.
+
+---
 
 ### [OpenDesign: designs consistentes e com a sua marca usando IA local](https://youtu.be/bPVpaIeSROI)
 **AsapGuide** · 11 min · 🇺🇸 inglês · iniciante · 553 views
