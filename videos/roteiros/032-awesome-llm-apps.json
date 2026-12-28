@@ -1,0 +1,376 @@
+{
+ "repo": "Shubhamsaboo/awesome-llm-apps",
+ "titulo_youtube": "100+ agentes e apps de IA com código ABERTO para copiar | Awesome LLM Apps",
+ "descricao_youtube": "Quer uma IA que analisa sua planilha, planeja sua viagem ou prepara sua reunião, mas não sabe por onde começar? O Awesome LLM Apps, com cerca de 150 mil estrelas no GitHub, reúne mais de 100 agentes de IA, skills e apps de RAG com código aberto, feitos com GPT, Claude, Gemini e modelos locais. Você vai ver o que tem lá dentro, dois jeitos de começar (um deles é uma skill para o Claude Code) e o cuidado que você precisa ter antes de instalar skills feitas por outras pessoas.",
+ "tags": [
+  "Awesome LLM Apps",
+  "agentes de IA",
+  "inteligência artificial",
+  "exemplos de agentes de IA",
+  "RAG",
+  "Claude Code",
+  "agent skills",
+  "ChatGPT",
+  "Gemini",
+  "Python",
+  "programar com IA",
+  "código aberto"
+ ],
+ "capa": {
+  "linha1": "Copie 100+ apps de IA",
+  "linha2": "Código aberto para aprender"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Alguém já fez essa IA. E deixou o código aberto",
+   "subtitulo": "Mais de 100 agentes, skills e apps de RAG para estudar, copiar e adaptar",
+   "falas": [
+    {
+     "texto": "Quer uma IA que analisa sua planilha, planeja sua viagem ou prepara sua reunião? Tem mais de cem exemplos assim, com o código aberto.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Eles estão no Awesome LLM Apps, o número 32 entre os repositórios de IA mais estrelados do GitHub, com cerca de 150 mil estrelas.",
+     "falado": "Eles estão no Ósam Éle Éle Ême Éps, o número 32 entre os repositórios de IA mais estrelados do GitHub, com cerca de 150 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que tem lá dentro, como começar e para quem serve.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E no final eu conto o cuidado que você precisa ter antes de instalar qualquer skill feita por outra pessoa.",
+     "falado": "E no final eu conto o cuidado que você precisa ter antes de instalar qualquer skíl feita por outra pessoa.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que tem nessa prateleira",
+   "itens": [
+    "Agentes prontos: planilha, viagem, reunião, finanças e mais",
+    "Times de agentes que dividem um trabalho, cada um com sua função",
+    "RAG: a IA consulta os seus documentos antes de responder",
+    "Cursos práticos em Python, do primeiro agente aos times"
+   ],
+   "falas": [
+    {
+     "texto": "Pensa nele como um livro de receitas: cada pasta é um app de IA com o código completo.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "A maior parte são agentes: IAs que usam ferramentas e seguem os passos até terminar a tarefa.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Tem times de agentes, como uma pequena equipe em que cada um cuida de uma parte do trabalho.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Tem RAG: é como deixar a IA abrir a sua pasta de arquivos antes de responder, em vez de responder de cabeça.",
+     "falado": "Tem R A G: é como deixar a IA abrir a sua pasta de arquivos antes de responder, em vez de responder de cabeça.",
+     "mostra": 2
+    },
+    {
+     "texto": "E tem cursos práticos em Python, do primeiro agente até times inteiros.",
+     "falado": "E tem cursos práticos em Páiton, do primeiro agente até times inteiros.",
+     "mostra": 3
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O que é uma skill",
+   "texto": "Uma skill é um manual de instruções que ensina uma tarefa nova ao seu agente de IA. Você instala com um comando e pede com suas palavras.",
+   "falas": [
+    {
+     "texto": "A primeira seção da lista hoje é a de skills, para agentes de programação como o Claude Code, o Codex e o Cursor.",
+     "falado": "A primeira seção da lista hoje é a de skíls, para agentes de programação como o Cláude Code, o Códex e o Cârsor.",
+     "mostra": null
+    },
+    {
+     "texto": "Uma skill é como um manual que você entrega ao agente: ela ensina uma tarefa nova, com os passos e os scripts para fazer.",
+     "falado": "Uma skíl é como um manual que você entrega ao agente: ela ensina uma tarefa nova, com os passos e os scrípts para fazer.",
+     "mostra": null
+    },
+    {
+     "texto": "Tem uma que mostra onde o leitor desistiria do seu texto, e outra que faz a IA mostrar a fonte de cada número.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Na prática: dois jeitos de começar",
+   "linhas": [
+    "# 1) instalar uma skill no seu agente de código",
+    "$ npx skills add <endereço da skill no GitHub>",
+    "# exemplo do README: .../agent_skills/project-graveyard",
+    "# 2) rodar um app completo, como o ExcaliFlow Live",
+    "$ git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git",
+    "$ cd awesome-llm-apps/voice_ai_agents/excaliflow_live",
+    "$ npm install",
+    "$ npm start",
+    "# abra http://127.0.0.1:4188; voz pede GEMINI_API_KEY"
+   ],
+   "falas": [
+    {
+     "texto": "O README sugere dois caminhos. O primeiro: instalar uma skill com um comando, usando o npx, que vem com o Node.js.",
+     "falado": "O rídmi sugere dois caminhos. O primeiro: instalar uma skíl com um comando, usando o N P X, que vem com o Node J S.",
+     "mostra": 1
+    },
+    {
+     "texto": "O exemplo é o Project Graveyard, o cemitério de projetos: ele lê o histórico das suas pastas e diz por que cada projeto parado morreu.",
+     "falado": "O exemplo é o Próject Grêiviard, o cemitério de projetos: ele lê o histórico das suas pastas e diz por que cada projeto parado morreu.",
+     "mostra": 2
+    },
+    {
+     "texto": "O segundo: baixar o repositório e rodar um app inteiro, como o ExcaliFlow Live, que desenha um diagrama enquanto você fala.",
+     "falado": "O segundo: baixar o repositório e rodar um app inteiro, como o Excali Flôu Láive, que desenha um diagrama enquanto você fala.",
+     "mostra": 4
+    },
+    {
+     "texto": "São quatro comandos, e ele pede o Node.js 22 ou mais novo.",
+     "falado": "São quatro comandos, e ele pede o Node J S 22 ou mais novo.",
+     "mostra": 7
+    },
+    {
+     "texto": "Para desenhar, abra o endereço no navegador. A voz pede uma chave da API do Gemini, e o uso pode ser cobrado.",
+     "falado": "Para desenhar, abra o endereço no navegador. A voz pede uma chave da A P I do Djêmini, e o uso pode ser cobrado.",
+     "mostra": 8
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Para quem serve",
+   "esquerda": {
+    "titulo": "Se você usa IA no chat",
+    "itens": [
+     "Um cardápio de ideias do que dá para fazer",
+     "Skills: um comando, se você já usa um agente",
+     "Os apps pedem um pouco de terminal"
+    ]
+   },
+   "direita": {
+    "titulo": "Se você programa",
+    "itens": [
+     "Código para ler, estudar e adaptar",
+     "GPT, Claude, Gemini e modelos locais",
+     "Licença Apache 2.0: dá para usar até em produto"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Se você só usa IA no chat, ele já vale como um cardápio de ideias.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "As skills são a parte mais fácil: se você já usa o Claude Code, é um comando.",
+     "falado": "As skíls são a parte mais fácil: se você já usa o Cláude Code, é um comando.",
+     "mostra": 1
+    },
+    {
+     "texto": "Os apps pedem um pouco de terminal, e a própria IA pode te guiar nesse passo.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Se você programa, é material de estudo: você vê como alguém já resolveu e adapta para o seu caso.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Tem exemplos com GPT, Claude, Gemini e modelos locais, que rodam no seu computador pelo Ollama.",
+     "falado": "Tem exemplos com G P T, Cláude, Djêmini e modelos locais, que rodam no seu computador pelo Olhama.",
+     "mostra": 4
+    },
+    {
+     "texto": "E a licença Apache 2.0 deixa usar até em produto, mantendo o aviso de licença.",
+     "falado": "E a licença Apáchi 2.0 deixa usar até em produto, mantendo o aviso de licença.",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Antes de usar: os cuidados",
+   "itens": [
+    "São exemplos para aprender, não produtos prontos",
+    "Muitos usam API paga: o código é grátis, o uso não",
+    "Finanças, saúde e jurídico: são demonstrações",
+    "Skill de terceiro: leia o SKILL.md antes de instalar"
+   ],
+   "falas": [
+    {
+     "texto": "Agora os cuidados: são exemplos para estudar. Teste antes de usar com dados reais.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Muitos usam a API de um modelo, como OpenAI, Gemini ou Claude: o código é grátis, mas o uso pode ser cobrado.",
+     "falado": "Muitos usam a A P I de um modelo, como Ópen Ei Ái, Djêmini ou Cláude: o código é grátis, mas o uso pode ser cobrado.",
+     "mostra": 1
+    },
+    {
+     "texto": "Os agentes de finanças, saúde e área jurídica são demonstrações. Não substituem um profissional.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E o cuidado que eu prometi: uma skill é um manual que o seu agente vai seguir, com acesso ao seu computador.",
+     "falado": "E o cuidado que eu prometi: uma skíl é um manual que o seu agente vai seguir, com acesso ao seu computador.",
+     "mostra": 3
+    },
+    {
+     "texto": "Antes de instalar uma skill de outra pessoa, abra o arquivo SKILL.md e leia o que ela manda o agente fazer.",
+     "falado": "Antes de instalar uma skíl de outra pessoa, abra o arquivo skíl ponto ême dê e leia o que ela manda o agente fazer.",
+     "mostra": 3
+    },
+    {
+     "texto": "O Project Graveyard diz que roda sem internet. Confira isso no arquivo, não só no anúncio.",
+     "falado": "O Próject Grêiviard diz que roda sem internet. Confira isso no arquivo, não só no anúncio.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha do Awesome LLM Apps",
+   "falas": [
+    {
+     "texto": "Na ficha: cerca de 150 mil estrelas e mais de 22 mil forks, que são cópias que outras pessoas fizeram para mexer no código.",
+     "falado": "Na ficha: cerca de 150 mil estrelas e mais de 22 mil fórks, que são cópias que outras pessoas fizeram para mexer no código.",
+     "mostra": null
+    },
+    {
+     "texto": "Foi criado em abril de 2024, usa principalmente Python e recebeu atualização ontem.",
+     "falado": "Foi criado em abril de 2024, usa principalmente Páiton e recebeu atualização ontem.",
+     "mostra": null
+    },
+    {
+     "texto": "E o README promete exemplos novos toda semana.",
+     "falado": "E o rídmi promete exemplos novos toda semana.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Mais de 100 apps de IA com código aberto",
+    "Agentes, times, RAG, skills e cursos",
+    "Skill: um comando. App: alguns comandos e uma chave",
+    "API pode custar; exemplo não é produto pronto",
+    "Leia o SKILL.md antes de instalar"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Awesome LLM Apps reúne mais de cem apps de IA, todos com o código aberto.",
+     "falado": "Resumindo: o Ósam Éle Éle Ême Éps reúne mais de cem apps de IA, todos com o código aberto.",
+     "mostra": 0
+    },
+    {
+     "texto": "Tem agentes, times de agentes, RAG, skills e cursos.",
+     "falado": "Tem agentes, times de agentes, R A G, skíls e cursos.",
+     "mostra": 2
+    },
+    {
+     "texto": "Só lembre que muita coisa usa API paga, e que toda skill merece ser lida antes de instalar.",
+     "falado": "Só lembre que muita coisa usa A P I paga, e que toda skíl merece ser lida antes de instalar.",
+     "mostra": 4
+    },
+    {
+     "texto": "E você: qual tarefa do seu dia a dia você queria que uma IA fizesse sozinha? Me conta nos comentários.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã tem um repositório que ensina o seu agente de código a criar telas no estilo de marcas famosas: o Awesome Design MD. Até lá!",
+     "falado": "Amanhã tem um repositório que ensina o seu agente de código a criar telas no estilo de marcas famosas: o Ósam Dizáin ême dê. Até lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Essa skill de IA faz a AUTÓPSIA dos projetos que você largou | Awesome LLM Apps",
+  "gancho": "A IA que faz autópsia de projeto largado",
+  "itens": [
+   "Lê o histórico do git de cada projeto",
+   "Diz a causa: pagamento, medo de publicar...",
+   "E aponta qual ainda dá para salvar"
+  ],
+  "falas": [
+   {
+    "texto": "Sabe aquela pasta cheia de projetos que você começou e largou?",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Tem uma skill de IA que faz a autópsia de cada um, lendo só o histórico do git.",
+    "falado": "Tem uma skíl de IA que faz a autópsia de cada um, lendo só o histórico do guít.",
+    "mostra": null
+   },
+   {
+    "texto": "Ela diz a causa da morte: travou na parte do pagamento, nunca foi publicado, ou perdeu para um projeto mais novo.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "E no fim aponta qual deles está mais perto de ficar pronto, com os passos para terminar.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Ela se chama Project Graveyard e faz parte do Awesome LLM Apps, um dos repositórios de IA mais estrelados do GitHub.",
+    "falado": "Ela se chama Próject Grêiviard e faz parte do Ósam Éle Éle Ême Éps, um dos repositórios de IA mais estrelados do GitHub.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo está no canal. Segue lá: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 32,
+ "rank": 32,
+ "total_fila": 396,
+ "dados": {
+  "nome": "Shubhamsaboo/awesome-llm-apps",
+  "descricao": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+  "estrelas": 149555,
+  "forks": 22089,
+  "linguagem": "Python",
+  "licenca": "Apache-2.0",
+  "topicos": [
+   "agents",
+   "llms",
+   "python",
+   "rag"
+  ],
+  "homepage": "https://x.com/Saboo_Shubham_",
+  "criado_em": "2024-04-29",
+  "ultimo_push": "2026-12-27",
+  "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+ },
+ "proximo": "VoltAgent/awesome-design-md",
+ "gerado_em": "2026-12-28",
+ "palavras": 698
+}

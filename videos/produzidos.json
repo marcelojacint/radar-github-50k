@@ -942,5 +942,19 @@
   "views": 0,
   "curtidas": 0,
   "stats_em": "2026-12-27"
+ },
+ "Shubhamsaboo/awesome-llm-apps": {
+  "episodio": 32,
+  "repo": "Shubhamsaboo/awesome-llm-apps",
+  "arquivo": "videos/roteiros/032-awesome-llm-apps.json",
+  "status": "roteiro",
+  "data": "2026-12-28",
+  "titulo": "100+ agentes e apps de IA com código ABERTO para copiar | Awesome LLM Apps",
+  "abertura": "Alguém já fez essa IA. E deixou o código aberto",
+  "capa": {
+   "linha1": "Copie 100+ apps de IA",
+   "linha2": "Código aberto para aprender"
+  },
+  "short_titulo": "Essa skill de IA faz a AUTÓPSIA dos projetos que você largou | Awesome LLM Apps"
  }
 }
