@@ -947,7 +947,7 @@
   "episodio": 32,
   "repo": "Shubhamsaboo/awesome-llm-apps",
   "arquivo": "videos/roteiros/032-awesome-llm-apps.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-28",
   "titulo": "100+ agentes e apps de IA com código ABERTO para copiar | Awesome LLM Apps",
   "abertura": "Alguém já fez essa IA. E deixou o código aberto",
@@ -955,6 +955,19 @@
    "linha1": "Copie 100+ apps de IA",
    "linha2": "Código aberto para aprender"
   },
-  "short_titulo": "Essa skill de IA faz a AUTÓPSIA dos projetos que você largou | Awesome LLM Apps"
+  "short_titulo": "Essa skill de IA faz a AUTÓPSIA dos projetos que você largou | Awesome LLM Apps #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-032",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/50",
+  "duracao": 255.5,
+  "renderizado_em": "2026-12-28",
+  "short_pronto": true,
+  "youtube_id": "xAW2obrB3vw",
+  "youtube": "https://youtu.be/xAW2obrB3vw",
+  "agendado_para": "2026-12-28T06:00:00-03:00",
+  "postado_em": "2026-12-28",
+  "capa_ok": true,
+  "short_youtube_id": "fsdD362oft4",
+  "short_youtube": "https://youtube.com/shorts/fsdD362oft4",
+  "short_agendado_para": "2026-12-28T18:00:00-03:00"
  }
 }
