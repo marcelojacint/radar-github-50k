@@ -1,11 +1,11 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 27/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 28/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [golang/go](https://github.com/golang/go) | 138,6 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,2 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [golang/go](https://github.com/golang/go) | 138,7 mil | Go | A linguagem de programação Go. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,3 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,2 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
 | [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
 | [python/cpython](https://github.com/python/cpython) | 77 mil | Python | A linguagem de programação Python (CPython). |
@@ -23,7 +23,7 @@ Atualizado em 27/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [vlang/v](https://github.com/vlang/v) | 38,3 mil | V | Linguagem compilada simples, rápida e segura para software de fácil manutenção. |
 | [raysan5/raylib](https://github.com/raysan5/raylib) | 36,1 mil | C | Biblioteca simples e fácil para programar videogames em C. |
 | [nothings/stb](https://github.com/nothings/stb) | 35,3 mil | C | Bibliotecas de arquivo único e domínio público para C/C++. |
-| [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 34,2 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
+| [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 34,3 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
 | [carbon-language/carbon-lang](https://github.com/carbon-language/carbon-lang) | 34 mil | C++ | Repositório principal da linguagem experimental Carbon. |
 | [meta/folly](https://github.com/meta/folly) | 30,6 mil | C++ | Biblioteca C++ open source desenvolvida e usada pelo Facebook. |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | 30,2 mil | Java | Conjunto de utilitários para Java. |
@@ -31,7 +31,7 @@ Atualizado em 27/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [ml-explore/mlx](https://github.com/ml-explore/mlx) | 29,6 mil | C++ | MLX: framework de arrays para chips Apple silicon. |
 | [meta/zstd](https://github.com/meta/zstd) | 28,6 mil | C | Zstandard: algoritmo de compressão rápido em tempo real. |
 | [taichi-dev/taichi](https://github.com/taichi-dev/taichi) | 28,5 mil | C++ | Programação de GPU produtiva, portátil e de alto desempenho em Python. |
-| [emscripten-core/emscripten](https://github.com/emscripten-core/emscripten) | 27,8 mil | C++ | Compilador de LLVM para WebAssembly. |
+| [emscripten-core/emscripten](https://github.com/emscripten-core/emscripten) | 27,9 mil | C++ | Compilador de LLVM para WebAssembly. |
 | [libuv/libuv](https://github.com/libuv/libuv) | 27,4 mil | C | Biblioteca multiplataforma de E/S assíncrona. |
 | [jashkenas/underscore](https://github.com/jashkenas/underscore) | 27,3 mil | JavaScript | Cinto de utilidades para JavaScript. |
 | [ai/nanoid](https://github.com/ai/nanoid) | 27,1 mil | JavaScript | Gerador minúsculo, seguro e amigável a URLs de IDs únicos para JavaScript. |
@@ -43,7 +43,7 @@ Atualizado em 27/12/2026 · 56 repositórios · [voltar ao catálogo](../CATALOG
 | [zloirock/core-js](https://github.com/zloirock/core-js) | 25,5 mil | JavaScript | Biblioteca padrão modular de polyfills para JavaScript. |
 | [v8/v8](https://github.com/v8/v8) | 25,4 mil | C++ | Espelho oficial do repositório do V8, motor JavaScript do Chrome. |
 | [ramda/ramda](https://github.com/ramda/ramda) | 24 mil | JavaScript | Ramda: biblioteca de programação funcional prática em JavaScript. |
-| [ruby/ruby](https://github.com/ruby/ruby) | 23,9 mil | Ruby | Ruby: a linguagem de programação. |
+| [ruby/ruby](https://github.com/ruby/ruby) | 24 mil | Ruby | Ruby: a linguagem de programação. |
 | [openjdk/jdk](https://github.com/openjdk/jdk) | 23,6 mil | Java | Desenvolvimento principal do JDK (OpenJDK). |
 | [RustPython/RustPython](https://github.com/RustPython/RustPython) | 22,6 mil | Rust | RustPython: interpretador Python escrito em Rust. |
 | [micropython/micropython](https://github.com/micropython/micropython) | 22,4 mil | C | MicroPython: implementação enxuta do Python para microcontroladores. |
