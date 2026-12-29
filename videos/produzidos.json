@@ -781,8 +781,8 @@
   "short_agendado_para": "2026-12-22T18:00:00-03:00",
   "views": 9,
   "curtidas": 0,
-  "stats_em": "2026-12-28",
-  "short_views": 34,
+  "stats_em": "2026-12-29",
+  "short_views": 35,
   "short_curtidas": 0
  },
  "anthropics/claude-code": {
@@ -813,7 +813,7 @@
   "short_agendado_para": "2026-12-23T18:00:00-03:00",
   "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-28",
+  "stats_em": "2026-12-29",
   "short_views": 24,
   "short_curtidas": 0
  },
@@ -845,7 +845,7 @@
   "short_agendado_para": "2026-12-24T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-28",
+  "stats_em": "2026-12-29",
   "short_views": 21,
   "short_curtidas": 1
  },
@@ -877,7 +877,7 @@
   "short_agendado_para": "2026-12-25T18:00:00-03:00",
   "views": 2,
   "curtidas": 0,
-  "stats_em": "2026-12-28",
+  "stats_em": "2026-12-29",
   "short_views": 28,
   "short_curtidas": 1
  },
@@ -909,8 +909,8 @@
   "short_agendado_para": "2026-12-26T18:00:00-03:00",
   "views": 9,
   "curtidas": 0,
-  "stats_em": "2026-12-28",
-  "short_views": 27,
+  "stats_em": "2026-12-29",
+  "short_views": 29,
   "short_curtidas": 0
  },
  "langchain-ai/langchain": {
@@ -941,7 +941,7 @@
   "short_agendado_para": "2026-12-27T18:00:00-03:00",
   "views": 0,
   "curtidas": 0,
-  "stats_em": "2026-12-28",
+  "stats_em": "2026-12-29",
   "short_views": 13,
   "short_curtidas": 0
  },
@@ -973,9 +973,9 @@
   "short_agendado_para": "2026-12-28T18:00:00-03:00",
   "views": 0,
   "curtidas": 0,
-  "stats_em": "2026-12-28",
-  "short_views": 0,
-  "short_curtidas": 0
+  "stats_em": "2026-12-29",
+  "short_views": 24,
+  "short_curtidas": 1
  },
  "VoltAgent/awesome-design-md": {
   "episodio": 33,
@@ -1002,6 +1002,9 @@
   "capa_ok": true,
   "short_youtube_id": "qxHFUjfQ41Y",
   "short_youtube": "https://youtube.com/shorts/qxHFUjfQ41Y",
-  "short_agendado_para": "2026-12-29T18:00:00-03:00"
+  "short_agendado_para": "2026-12-29T18:00:00-03:00",
+  "views": 0,
+  "curtidas": 0,
+  "stats_em": "2026-12-29"
  }
 }
