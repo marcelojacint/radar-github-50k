@@ -1032,6 +1032,10 @@
    "busca": "OpenAI Symphony agents",
    "desde": "2026-12-16"
   },
+  "openbot-hub/openbot": {
+   "busca": "OpenBot agentes Codex Claude",
+   "desde": "2026-12-29"
+  },
   "openclaw/openclaw": {
    "busca": "openclaw",
    "desde": "2026-11-27"

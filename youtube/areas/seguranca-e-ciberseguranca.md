@@ -1,6 +1,15 @@
 # 🎬 Segurança e cibersegurança
 
-21 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+22 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Tendências de cibersegurança para 2027: agentes de IA e criptografia pós-quântica](https://youtu.be/Yw-A3DE1V0w)
+**IBM Technology** · 28/12/2026 · 🇺🇸 inglês · iniciante · 32 mil views
+
+Jeff Crume, da IBM, revisa as previsões de 2026 e explica como agentes de IA mudam ataques, injeção de prompt, fuga de sandbox, descoberta de zero-days e monitoramento, além de passkeys, identidades não humanas, criptografia pós-quântica e agilidade criptográfica.
+
+**Por que assistir:** Dá um mapa dos riscos de segurança que sistemas com agentes de IA precisam considerar no próximo ano.
+
+---
 
 ### [Quatro agentes de pentest com IA comparados: ARTEX, Strix, Decepticon e PentAGI](https://youtu.be/a2yueEeZ3Uw)
 **h4ck0rman** · 7 min · 🇺🇸 inglês · intermediário · 151 mil views

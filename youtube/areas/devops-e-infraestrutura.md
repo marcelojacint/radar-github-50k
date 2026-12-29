@@ -1,6 +1,24 @@
 # 🎬 DevOps e infraestrutura
 
-24 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+26 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Agentes do GitHub Copilot na nuvem: sandboxes, Workbench e Agent Merge](https://youtu.be/88iUjrr3LQo)
+**GitHub** · 27/12/2026 · 🇺🇸 inglês · intermediário · 5 mil views
+
+Sessão do GitHub Copilot Day com demonstrações dos agentes na nuvem: sandbox ligado a uma VPN Tailscale por segredo do repositório, arquivos e terminais no Workbench, prévia do app por encaminhamento de porta e o Agent Merge respondendo às revisões humanas.
+
+**Por que assistir:** Mostra como tirar o trabalho dos agentes da máquina local sem perder acesso a recursos privados nem a revisão de código.
+
+---
+
+### [DFlash2: como funciona e como avaliar para os seus casos](https://youtu.be/a40aNSnpexI)
+**Sam Witteveen** · 27/12/2026 · 🇺🇸 inglês · avançado · 28 mil views
+
+Sam Witteveen explica o DFlash2, técnica de rascunho para acelerar a geração de LLMs, a partir do artigo original, e mostra como avaliá-lo para os seus casos de uso.
+
+**Por que assistir:** Útil para quem roda modelos locais ou em produção e quer saber se vale adotar a técnica para ganhar velocidade.
+
+---
 
 ### [Deploy na Cloudflare com o Claude Desktop e o MCP da Cloudflare](https://youtu.be/k8qfjj4RpR8)
 **Java Techie** · 27/12/2026 · 🇺🇸 inglês · iniciante · 104 views

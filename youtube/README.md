@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**320 vídeos** no catálogo · atualizado em 28/12/2026 · 47 canais seguidos
+**330 vídeos** no catálogo · atualizado em 29/12/2026 · 48 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
 - [Arquitetura de software](areas/arquitetura-de-software.md) — 42 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 106 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 111 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 17 vídeo(s)
 - [Frontend](areas/frontend.md) — 16 vídeo(s)
 - [Backend e APIs](areas/backend-e-apis.md) — 33 vídeo(s)
-- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 24 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 21 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 37 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 24 vídeo(s)
+- [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 25 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 22 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 38 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 26 vídeo(s)
 
 ## Últimos que entraram
+
+### [Como o Loom refez o app em seis semanas com Codex e Cursor](https://youtu.be/8-PWQD1OAfk)
+**How I AI** · 27 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Estudo de caso em que um engenheiro e um designer do Loom, da Atlassian, tiveram seis semanas para reconstruir o aplicativo usando Codex e Cursor.
+
+**Por que assistir:** Mostra como uma dupla de engenharia e design organizou o trabalho com agentes de código num projeto real e com prazo.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Blood x Rust: a linguagem da equipe do OpenCode](https://youtu.be/rWNlhVv4S3c)
+**Prompt Engineering** · 11 min · 🇺🇸 inglês · intermediário · 41 mil views
+
+Apresenta o Blood, linguagem de programação que a Anomaly, equipe por trás do OpenCode, abriu como código aberto, e a compara com Rust.
+
+**Por que assistir:** Ajuda a entender o que uma linguagem pensada para agentes de código muda em relação a uma linguagem de sistemas já consolidada.
+
+Repositório relacionado: [anomalyco/blood](https://github.com/anomalyco/blood) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Dez dicas do criador do Claude Code aplicadas na prática](https://youtu.be/K3etTv1XqnQ)
+**Matheus Battisti - Hora de Codar** · 28/12/2026 · 🇧🇷 português · intermediário · 2 mil views
+
+Reúne dez dicas que Boris Cherny, criador do Claude Code, publicou sobre como usa a ferramenta hoje, e aplica cada uma num sistema de reservas criado do zero.
+
+**Por que assistir:** Traz o fluxo de trabalho de quem criou a ferramenta, demonstrado num projeto completo e em português.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Agente que vê a tela e conversa por voz enquanto você programa, com GPT-Live 1.2](https://youtu.be/XZcVa0TcgEE)
+**IndyDevDan** · 28/12/2026 · 🇺🇸 inglês · avançado · 7 mil views
+
+IndyDevDan monta um agente em tempo real que vê a tela, ouve e responde por voz usando o GPT-Live 1.2, junto com Pi, Astra e Herdr, e publica o código do projeto.
+
+**Por que assistir:** Mostra com código aberto como encaixar um agente multimodal de baixo custo no fluxo de desenvolvimento do dia a dia.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Tendências de cibersegurança para 2027: agentes de IA e criptografia pós-quântica](https://youtu.be/Yw-A3DE1V0w)
+**IBM Technology** · 28/12/2026 · 🇺🇸 inglês · iniciante · 32 mil views
+
+Jeff Crume, da IBM, revisa as previsões de 2026 e explica como agentes de IA mudam ataques, injeção de prompt, fuga de sandbox, descoberta de zero-days e monitoramento, além de passkeys, identidades não humanas, criptografia pós-quântica e agilidade criptográfica.
+
+**Por que assistir:** Dá um mapa dos riscos de segurança que sistemas com agentes de IA precisam considerar no próximo ano.
+
+Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [App web que se testa sozinho com automações do GitHub Copilot](https://youtu.be/lXG4i35W9-E)
+**GitHub** · 28/12/2026 · 🇺🇸 inglês · intermediário · 883 views
+
+Mostra uma cadeia de automações do GitHub Copilot que usa o app como um usuário real, abre relatórios de bug com capturas de tela, reproduz as falhas e propõe correções, com regras do repositório e aprovação humana antes do merge.
+
+**Por que assistir:** Dá um modelo concreto de ciclo de testes com agentes que encontra bugs antes do cliente sem tirar o controle humano do merge.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Agentes do GitHub Copilot na nuvem: sandboxes, Workbench e Agent Merge](https://youtu.be/88iUjrr3LQo)
+**GitHub** · 27/12/2026 · 🇺🇸 inglês · intermediário · 5 mil views
+
+Sessão do GitHub Copilot Day com demonstrações dos agentes na nuvem: sandbox ligado a uma VPN Tailscale por segredo do repositório, arquivos e terminais no Workbench, prévia do app por encaminhamento de porta e o Agent Merge respondendo às revisões humanas.
+
+**Por que assistir:** Mostra como tirar o trabalho dos agentes da máquina local sem perder acesso a recursos privados nem a revisão de código.
+
+Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [DFlash2: como funciona e como avaliar para os seus casos](https://youtu.be/a40aNSnpexI)
+**Sam Witteveen** · 27/12/2026 · 🇺🇸 inglês · avançado · 28 mil views
+
+Sam Witteveen explica o DFlash2, técnica de rascunho para acelerar a geração de LLMs, a partir do artigo original, e mostra como avaliá-lo para os seus casos de uso.
+
+**Por que assistir:** Útil para quem roda modelos locais ou em produção e quer saber se vale adotar a técnica para ganhar velocidade.
+
+Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [MemKernel: memória de longo prazo para agentes sem banco vetorial](https://youtu.be/nEkQ_v6_K88)
+**Kai** · 27/12/2026 · 🇺🇸 inglês · intermediário · 27 mil views
+
+Explica o MemKernel, camada de memória open source para agentes em um único arquivo, como funciona sem banco vetorial, o que guarda e o que perde nos testes, e como se compara ao Mem0 e ao Honcho.
+
+**Por que assistir:** Ajuda a decidir se o problema de memória do seu agente pede uma ferramenta nova ou só um bom CLAUDE.md, com números de teste e limitações.
+
+Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
+
+---
+
+### [Sete hooks para o Claude Code cumprir regras sempre](https://youtu.be/v7IzyZGuDn8)
+**André Lug | Autoridade com IA** · 22/12/2026 · 🇧🇷 português · intermediário · 280 views
+
+Explica onde ficam os hooks do Claude Code e mostra sete regras prontas, como proteger arquivos sensíveis, formatar com Prettier, impedir que apague uma pasta inteira e não parar antes de terminar, que valem até no modo que pula as permissões.
+
+**Por que assistir:** Ensina a transformar regras do projeto em barreiras que o agente não consegue ignorar.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
 
 ### [Claude Code esqueceu o projeto? Sete opções gratuitas de memória](https://youtu.be/8QZApnwwHa8)
 **André Lug | Autoridade com IA** · 10 min · 🇧🇷 português · iniciante · 369 views
@@ -237,116 +347,6 @@ Apresenta o llmfit, ferramenta de código aberto que ajuda a escolher os modelos
 **Por que assistir:** Evita tentativa e erro na hora de escolher um modelo local que caiba no hardware disponível.
 
 Repositório relacionado: [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Agentes de IA no desenvolvimento: por que testes e especificações importam](https://youtu.be/7JijpVdK1vw)
-**Kotlin by JetBrains** · 26 min · 🇺🇸 inglês · intermediário · 3 mil views
-
-Sessão do canal Kotlin by JetBrains sobre construir software com agentes de IA e o papel dos testes e das especificações nesse processo, ligada ao módulo de desenvolvimento guiado por testes e por especificação do curso de Kotlin.
-
-**Por que assistir:** Reforça a prática de dar ao agente testes e especificações claros, o que reduz retrabalho no código gerado.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Harness engineering: a engenharia em volta do modelo nos agentes de IA](https://youtu.be/SOfSwa44Bgk)
-**ByteMonk** · 14 min · 🇺🇸 inglês · intermediário · 77 mil views
-
-O ByteMonk explica o conceito de harness engineering, apresentado como a próxima evolução dos agentes de IA: o trabalho de engenharia em torno do modelo que faz o agente funcionar de forma confiável.
-
-**Por que assistir:** Organiza em 14 minutos um conceito que aparece cada vez mais em discussões de arquitetura de agentes.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Pentest com agentes de IA: custo por execução, modelos e uso local](https://youtu.be/Xmwzp6xVEcI)
-**Kai** · 28 min · 🇺🇸 inglês · intermediário · 21 mil views
-
-Apresenta uma ferramenta de pentest com IA que funciona como um agente de código voltado a ataques e discute quanto custa cada execução, quais modelos se recusam a ajudar e se dá para rodá-la na própria GPU.
-
-**Por que assistir:** Dá uma noção prática de custo e de limites antes de adotar pentest automatizado com agentes.
-
-Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [Databricks Unity Ontology: ensinando ao agente o significado dos seus dados](https://youtu.be/_OA8Of8yR0g)
-**Syed Humair** · 24 min · 🇺🇸 inglês · intermediário · 8 mil views
-
-Apresenta o Unity Ontology (antes chamado Genie Ontology), que a Databricks abriu como open source para dizer ao agente de IA o que significam os termos de negócio usados nos dados.
-
-**Por que assistir:** Ajuda quem coloca agentes para consultar bancos de dados a dar contexto de negócio e evitar respostas erradas.
-
-Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [Claude Code e LiveKit Agent Evals para corrigir agentes de voz a partir de chamadas com falha](https://youtu.be/hL3HNxT3OUo)
-**LiveKit and codeSTACKr** · 4 min · 🇺🇸 inglês · intermediário · 8 mil views
-
-Mostra como usar o Claude Code, ou outro agente de código que roda comandos e fala MCP, junto com o LiveKit Agent Evals para corrigir um agente de voz em Python a partir das chamadas que falharam.
-
-**Por que assistir:** Em 4 minutos mostra um ciclo de correção guiado por avaliações, útil para quem mantém agentes de voz em produção.
-
-Repositório relacionado: [livekit/livekit](https://github.com/livekit/livekit) · Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Como analisar traces de agentes em escala para criar evals](https://youtu.be/ke0Hx4tf7xQ)
-**Hamel Husain** · 53 min · 🇺🇸 inglês · avançado · 2 mil views
-
-Hamel Husain recebe a pesquisadora de ciência da computação Shreya Shankar para mostrar como analisar traces de agentes de IA em grande volume e transformar o que aparece neles em avaliações (evals).
-
-**Por que assistir:** Dá um método para descobrir onde um agente em produção falha a partir dos traces, em vez de adivinhar o que testar.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Imersão IA, aula 2: do fluxo de trabalho ao merge com IA](https://youtu.be/vNNP_hJuFyw)
-**Full Cycle** · 2h01 · 🇧🇷 português · intermediário · 4 mil views
-
-Segunda aula da Imersão IA da Full Cycle, sobre o fluxo de desenvolvimento com IA, da tarefa até o merge.
-
-**Por que assistir:** É uma aula longa em português sobre como encaixar a IA no fluxo real de entrega de código; também divulga o MBA da Full Cycle.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Graphify: a base de código como grafo de conhecimento](https://youtu.be/vn3iuFfzmcs)
-**NeuralNine** · 28 min · 🇺🇸 inglês · intermediário · 9 mil views
-
-Mostra o Graphify, ferramenta que transforma uma base de código em um grafo de conhecimento, em um vídeo de 28 minutos do NeuralNine.
-
-**Por que assistir:** Ajuda a avaliar se um grafo do projeto facilita a navegação em códigos grandes, para você e para os agentes de código.
-
-Repositório relacionado: [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Copilot Fusion: como o GitHub roteia e combina modelos para equilibrar qualidade e custo](https://youtu.be/8guZ2QbuBA8)
-**GitHub** · 25/12/2026 · 🇺🇸 inglês · avançado · 41 views
-
-Nhu Do, do GitHub, explica a engenharia por trás do roteamento e da orquestração de modelos no Copilot Fusion: o classificador de intenção Hydra, o roteamento fixo em conversas de vários turnos e os padrões de execução simples, em cascata e com crítica.
-
-**Por que assistir:** Mostra padrões concretos para equilibrar qualidade, latência e custo quando um produto usa vários LLMs em produção.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Como organizar projetos na AWS com a nova experiência de projetos](https://youtu.be/DKeg7wfrgAQ)
-**AWS Developers** · 24/12/2026 · 🇺🇸 inglês · iniciante · 1 mil views
-
-Mostra os projetos da nova experiência da AWS, em que cada projeto tem sua própria conta: cria um projeto, roda a mesma função Lambda em dois projetos para comparar o ID da conta e faz login pelo terminal com aws login.
-
-**Por que assistir:** Ensina a separar recursos, acessos e custos de cada aplicação ou experimento na AWS desde o começo.
-
-Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
 
 ---
 

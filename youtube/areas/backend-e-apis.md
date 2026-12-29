@@ -1,6 +1,6 @@
 # 🎬 Backend e APIs
 
-33 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+33 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
 
 ### [LangChain e LangGraph do zero: fluxos de IA com Python e Ollama](https://youtu.be/8dRDYFw3pJo)
 **Code AMAUC** · 26 min · 🇺🇸 inglês · iniciante · 308 views

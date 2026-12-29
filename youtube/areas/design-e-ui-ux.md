@@ -1,6 +1,6 @@
 # 🎬 Design e UI/UX
 
-17 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+17 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
 
 ### [OpenPencil: alternativa open source ao Figma feita para agentes de código](https://youtu.be/fb1tnXO9Bow)
 **Better Stack** · 27/12/2026 · 🇺🇸 inglês · intermediário · 64 mil views

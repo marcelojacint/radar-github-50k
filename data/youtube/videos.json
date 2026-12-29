@@ -974,6 +974,27 @@
   "url": "https://youtu.be/7lx_yNe7LSQ",
   "views": 12562
  },
+ "8-PWQD1OAfk": {
+  "area": "Engenharia e produtividade",
+  "canal": "How I AI",
+  "canal_id": "UCRYY7IEbkHLH_ScJCu9eWDQ",
+  "duracao_s": 1644,
+  "entrada": "2026-12-29",
+  "fontes": [
+   "busca \"cursor ai workflow\""
+  ],
+  "id": "8-PWQD1OAfk",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como uma dupla de engenharia e design organizou o trabalho com agentes de código num projeto real e com prazo.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Estudo de caso em que um engenheiro e um designer do Loom, da Atlassian, tiveram seis semanas para reconstruir o aplicativo usando Codex e Cursor.",
+  "titulo": "How Loom rebuilt its app in just 6 weeks with Codex and Cursor",
+  "titulo_pt": "Como o Loom refez o app em seis semanas com Codex e Cursor",
+  "url": "https://youtu.be/8-PWQD1OAfk",
+  "views": 1091
+ },
  "85Avki4ihNE": {
   "area": "Design e UI/UX",
   "canal": "Create With AI",
@@ -994,6 +1015,27 @@
   "titulo_pt": "Claude Code com e sem skills de web design",
   "url": "https://youtu.be/85Avki4ihNE",
   "views": 58365
+ },
+ "88iUjrr3LQo": {
+  "area": "DevOps e infraestrutura",
+  "canal": "GitHub",
+  "canal_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
+  "duracao_s": null,
+  "entrada": "2026-12-29",
+  "fontes": [
+   "canal @GitHub"
+  ],
+  "id": "88iUjrr3LQo",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como tirar o trabalho dos agentes da máquina local sem perder acesso a recursos privados nem a revisão de código.",
+  "publicado": "2026-12-27",
+  "repo": "",
+  "resumo": "Sessão do GitHub Copilot Day com demonstrações dos agentes na nuvem: sandbox ligado a uma VPN Tailscale por segredo do repositório, arquivos e terminais no Workbench, prévia do app por encaminhamento de porta e o Agent Merge respondendo às revisões humanas.",
+  "titulo": "Agentic work is moving to the cloud | GitHub Copilot Day",
+  "titulo_pt": "Agentes do GitHub Copilot na nuvem: sandboxes, Workbench e Agent Merge",
+  "url": "https://youtu.be/88iUjrr3LQo",
+  "views": 5352
  },
  "8JS4ffthdOA": {
   "area": "Engenharia e produtividade",
@@ -2457,6 +2499,27 @@
   "url": "https://youtu.be/JyeQ3-q8rE4",
   "views": 5553
  },
+ "K3etTv1XqnQ": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-29",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar"
+  ],
+  "id": "K3etTv1XqnQ",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Traz o fluxo de trabalho de quem criou a ferramenta, demonstrado num projeto completo e em português.",
+  "publicado": "2026-12-28",
+  "repo": "",
+  "resumo": "Reúne dez dicas que Boris Cherny, criador do Claude Code, publicou sobre como usa a ferramenta hoje, e aplica cada uma num sistema de reservas criado do zero.",
+  "titulo": "O criador do Claude Code mostrou COMO USAR em 2027 (o jeito dele mudou)",
+  "titulo_pt": "Dez dicas do criador do Claude Code aplicadas na prática",
+  "url": "https://youtu.be/K3etTv1XqnQ",
+  "views": 1513
+ },
  "KIgVuvexq6Q": {
   "area": "Engenharia e produtividade",
   "canal": "Better Stack",
@@ -3788,6 +3851,27 @@
   "url": "https://youtu.be/XIO9luFZ_ys",
   "views": 6209
  },
+ "XZcVa0TcgEE": {
+  "area": "Engenharia e produtividade",
+  "canal": "IndyDevDan",
+  "canal_id": "UC_x36zCEGilGpB1m-V4gmjg",
+  "duracao_s": null,
+  "entrada": "2026-12-29",
+  "fontes": [
+   "canal @IndyDevDan"
+  ],
+  "id": "XZcVa0TcgEE",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Mostra com código aberto como encaixar um agente multimodal de baixo custo no fluxo de desenvolvimento do dia a dia.",
+  "publicado": "2026-12-28",
+  "repo": "",
+  "resumo": "IndyDevDan monta um agente em tempo real que vê a tela, ouve e responde por voz usando o GPT-Live 1.2, junto com Pi, Astra e Herdr, e publica o código do projeto.",
+  "titulo": "GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr",
+  "titulo_pt": "Agente que vê a tela e conversa por voz enquanto você programa, com GPT-Live 1.2",
+  "url": "https://youtu.be/XZcVa0TcgEE",
+  "views": 7069
+ },
  "Xmwzp6xVEcI": {
   "area": "Segurança e cibersegurança",
   "canal": "Kai",
@@ -3937,6 +4021,27 @@
   "titulo_pt": "Seu CLAUDE.md pode estar piorando o Claude, segundo a Anthropic",
   "url": "https://youtu.be/YafF4wKPeJ0",
   "views": 19531
+ },
+ "Yw-A3DE1V0w": {
+  "area": "Segurança e cibersegurança",
+  "canal": "IBM Technology",
+  "canal_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+  "duracao_s": null,
+  "entrada": "2026-12-29",
+  "fontes": [
+   "canal IBM Technology"
+  ],
+  "id": "Yw-A3DE1V0w",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Dá um mapa dos riscos de segurança que sistemas com agentes de IA precisam considerar no próximo ano.",
+  "publicado": "2026-12-28",
+  "repo": "",
+  "resumo": "Jeff Crume, da IBM, revisa as previsões de 2026 e explica como agentes de IA mudam ataques, injeção de prompt, fuga de sandbox, descoberta de zero-days e monitoramento, além de passkeys, identidades não humanas, criptografia pós-quântica e agilidade criptográfica.",
+  "titulo": "Cybersecurity Trends 2027: What's Next for AI & Quantum Security?",
+  "titulo_pt": "Tendências de cibersegurança para 2027: agentes de IA e criptografia pós-quântica",
+  "url": "https://youtu.be/Yw-A3DE1V0w",
+  "views": 31856
  },
  "Z2G0aEpTXsQ": {
   "area": "Engenharia e produtividade",
@@ -4235,6 +4340,27 @@
   "titulo_pt": "Quatro agentes de pentest com IA comparados: ARTEX, Strix, Decepticon e PentAGI",
   "url": "https://youtu.be/a2yueEeZ3Uw",
   "views": 151201
+ },
+ "a40aNSnpexI": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Sam Witteveen",
+  "canal_id": "UC55ODQSvARtgSyc8ThfiepQ",
+  "duracao_s": null,
+  "entrada": "2026-12-29",
+  "fontes": [
+   "canal @samwitteveenai"
+  ],
+  "id": "a40aNSnpexI",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Útil para quem roda modelos locais ou em produção e quer saber se vale adotar a técnica para ganhar velocidade.",
+  "publicado": "2026-12-27",
+  "repo": "",
+  "resumo": "Sam Witteveen explica o DFlash2, técnica de rascunho para acelerar a geração de LLMs, a partir do artigo original, e mostra como avaliá-lo para os seus casos de uso.",
+  "titulo": "Understanding DFlash2",
+  "titulo_pt": "DFlash2: como funciona e como avaliar para os seus casos",
+  "url": "https://youtu.be/a40aNSnpexI",
+  "views": 27557
  },
  "a6PmeNeV3xU": {
   "area": "Backend e APIs",
@@ -5318,6 +5444,27 @@
   "url": "https://youtu.be/lOqIh3iZy6U",
   "views": 214145
  },
+ "lXG4i35W9-E": {
+  "area": "Testes e QA",
+  "canal": "GitHub",
+  "canal_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
+  "duracao_s": null,
+  "entrada": "2026-12-29",
+  "fontes": [
+   "canal @GitHub"
+  ],
+  "id": "lXG4i35W9-E",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Dá um modelo concreto de ciclo de testes com agentes que encontra bugs antes do cliente sem tirar o controle humano do merge.",
+  "publicado": "2026-12-28",
+  "repo": "",
+  "resumo": "Mostra uma cadeia de automações do GitHub Copilot que usa o app como um usuário real, abre relatórios de bug com capturas de tela, reproduz as falhas e propõe correções, com regras do repositório e aprovação humana antes do merge.",
+  "titulo": "Building a self-testing web app with GitHub Copilot automations",
+  "titulo_pt": "App web que se testa sozinho com automações do GitHub Copilot",
+  "url": "https://youtu.be/lXG4i35W9-E",
+  "views": 883
+ },
  "ldHUe6a5WZU": {
   "area": "Engenharia e produtividade",
   "canal": "AI Stack Engineer",
@@ -5446,6 +5593,27 @@
   "titulo_pt": "20 servidores MCP gratuitos para o Claude Code, em ordem de estrelas no GitHub",
   "url": "https://youtu.be/mqQp9nRMQfQ",
   "views": 621
+ },
+ "nEkQ_v6_K88": {
+  "area": "Banco de dados e dados",
+  "canal": "Kai",
+  "canal_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+  "duracao_s": null,
+  "entrada": "2026-12-29",
+  "fontes": [
+   "canal Kai"
+  ],
+  "id": "nEkQ_v6_K88",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a decidir se o problema de memória do seu agente pede uma ferramenta nova ou só um bom CLAUDE.md, com números de teste e limitações.",
+  "publicado": "2026-12-27",
+  "repo": "",
+  "resumo": "Explica o MemKernel, camada de memória open source para agentes em um único arquivo, como funciona sem banco vetorial, o que guarda e o que perde nos testes, e como se compara ao Mem0 e ao Honcho.",
+  "titulo": "MemKernel | Is This The End of Vector Databases?",
+  "titulo_pt": "MemKernel: memória de longo prazo para agentes sem banco vetorial",
+  "url": "https://youtu.be/nEkQ_v6_K88",
+  "views": 27168
  },
  "nKSgdPWPeco": {
   "area": "Banco de dados e dados",
@@ -5915,6 +6083,27 @@
   "url": "https://youtu.be/rS8xUeWd3iM",
   "views": 454
  },
+ "rWNlhVv4S3c": {
+  "area": "Engenharia e produtividade",
+  "canal": "Prompt Engineering",
+  "canal_id": "UCDq7SjbgRKty5TgGafW8Clg",
+  "duracao_s": 657,
+  "entrada": "2026-12-29",
+  "fontes": [
+   "busca \"opencode ai\" (repo anomalyco/opencode)"
+  ],
+  "id": "rWNlhVv4S3c",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a entender o que uma linguagem pensada para agentes de código muda em relação a uma linguagem de sistemas já consolidada.",
+  "publicado": null,
+  "repo": "anomalyco/blood",
+  "resumo": "Apresenta o Blood, linguagem de programação que a Anomaly, equipe por trás do OpenCode, abriu como código aberto, e a compara com Rust.",
+  "titulo": "Blood vs Rust: OpenCode's Agent Languag",
+  "titulo_pt": "Blood x Rust: a linguagem da equipe do OpenCode",
+  "url": "https://youtu.be/rWNlhVv4S3c",
+  "views": 40783
+ },
  "rjI-Xieb9v8": {
   "area": "Testes e QA",
   "canal": "Claude",
@@ -6364,6 +6553,27 @@
   "titulo_pt": "O que é harness engineering",
   "url": "https://youtu.be/v5Uqw_HnVL4",
   "views": 69038
+ },
+ "v7IzyZGuDn8": {
+  "area": "Engenharia e produtividade",
+  "canal": "André Lug | Autoridade com IA",
+  "canal_id": "UCO_wisVMKeWvbKZOGgYMeBA",
+  "duracao_s": null,
+  "entrada": "2026-12-29",
+  "fontes": [
+   "canal André Lug | Autoridade com IA"
+  ],
+  "id": "v7IzyZGuDn8",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ensina a transformar regras do projeto em barreiras que o agente não consegue ignorar.",
+  "publicado": "2026-12-22",
+  "repo": "",
+  "resumo": "Explica onde ficam os hooks do Claude Code e mostra sete regras prontas, como proteger arquivos sensíveis, formatar com Prettier, impedir que apague uma pasta inteira e não parar antes de terminar, que valem até no modo que pula as permissões.",
+  "titulo": "7 hooks do Claude Code que ele nunca ignora (cole e pronto)",
+  "titulo_pt": "Sete hooks para o Claude Code cumprir regras sempre",
+  "url": "https://youtu.be/v7IzyZGuDn8",
+  "views": 280
  },
  "vEoWZKTOzJs": {
   "area": "Engenharia e produtividade",

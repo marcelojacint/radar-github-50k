@@ -1,6 +1,6 @@
 # 🎬 Banco de dados e dados
 
-24 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+25 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
 
 ### [Hindsight: memória persistente e open source para agentes de IA](https://youtu.be/PfzC3mQ08Lw)
 **Anas | Build Online** · 8 min · 🇺🇸 inglês · intermediário · 332 views
@@ -10,6 +10,15 @@ Apresenta o Hindsight, projeto open source com licença MIT que dá aos agentes 
 **Por que assistir:** Ajuda a avaliar se vale adotar uma camada de memória open source nos seus agentes.
 
 Repositório relacionado: [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
+
+---
+
+### [MemKernel: memória de longo prazo para agentes sem banco vetorial](https://youtu.be/nEkQ_v6_K88)
+**Kai** · 27/12/2026 · 🇺🇸 inglês · intermediário · 27 mil views
+
+Explica o MemKernel, camada de memória open source para agentes em um único arquivo, como funciona sem banco vetorial, o que guarda e o que perde nos testes, e como se compara ao Mem0 e ao Honcho.
+
+**Por que assistir:** Ajuda a decidir se o problema de memória do seu agente pede uma ferramenta nova ou só um bom CLAUDE.md, com números de teste e limitações.
 
 ---
 

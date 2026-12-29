@@ -1,6 +1,6 @@
 # 🎬 Arquitetura de software
 
-42 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+42 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
 
 ### [RAG por dentro: como funciona essa arquitetura](https://youtu.be/UY3EF-6aXmA)
 **Leo SDK - Inteligência Artificial** · 17 min · 🇧🇷 português · intermediário · 614 views

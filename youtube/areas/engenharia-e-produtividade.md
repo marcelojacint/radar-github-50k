@@ -1,6 +1,44 @@
 # 🎬 Engenharia e produtividade
 
-106 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+111 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Como o Loom refez o app em seis semanas com Codex e Cursor](https://youtu.be/8-PWQD1OAfk)
+**How I AI** · 27 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Estudo de caso em que um engenheiro e um designer do Loom, da Atlassian, tiveram seis semanas para reconstruir o aplicativo usando Codex e Cursor.
+
+**Por que assistir:** Mostra como uma dupla de engenharia e design organizou o trabalho com agentes de código num projeto real e com prazo.
+
+---
+
+### [Blood x Rust: a linguagem da equipe do OpenCode](https://youtu.be/rWNlhVv4S3c)
+**Prompt Engineering** · 11 min · 🇺🇸 inglês · intermediário · 41 mil views
+
+Apresenta o Blood, linguagem de programação que a Anomaly, equipe por trás do OpenCode, abriu como código aberto, e a compara com Rust.
+
+**Por que assistir:** Ajuda a entender o que uma linguagem pensada para agentes de código muda em relação a uma linguagem de sistemas já consolidada.
+
+Repositório relacionado: [anomalyco/blood](https://github.com/anomalyco/blood)
+
+---
+
+### [Dez dicas do criador do Claude Code aplicadas na prática](https://youtu.be/K3etTv1XqnQ)
+**Matheus Battisti - Hora de Codar** · 28/12/2026 · 🇧🇷 português · intermediário · 2 mil views
+
+Reúne dez dicas que Boris Cherny, criador do Claude Code, publicou sobre como usa a ferramenta hoje, e aplica cada uma num sistema de reservas criado do zero.
+
+**Por que assistir:** Traz o fluxo de trabalho de quem criou a ferramenta, demonstrado num projeto completo e em português.
+
+---
+
+### [Agente que vê a tela e conversa por voz enquanto você programa, com GPT-Live 1.2](https://youtu.be/XZcVa0TcgEE)
+**IndyDevDan** · 28/12/2026 · 🇺🇸 inglês · avançado · 7 mil views
+
+IndyDevDan monta um agente em tempo real que vê a tela, ouve e responde por voz usando o GPT-Live 1.2, junto com Pi, Astra e Herdr, e publica o código do projeto.
+
+**Por que assistir:** Mostra com código aberto como encaixar um agente multimodal de baixo custo no fluxo de desenvolvimento do dia a dia.
+
+---
 
 ### [Claude Code esqueceu o projeto? Sete opções gratuitas de memória](https://youtu.be/8QZApnwwHa8)
 **André Lug | Autoridade com IA** · 10 min · 🇧🇷 português · iniciante · 369 views
@@ -137,6 +175,15 @@ Theo, criador do T3 Code, passa pelos pontos que ainda o incomodam no próprio p
 **Por que assistir:** Visão do autor sobre limitações e decisões do T3 Code, útil para quem avalia ou usa a ferramenta com vários agentes de código.
 
 Repositório relacionado: [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+
+---
+
+### [Sete hooks para o Claude Code cumprir regras sempre](https://youtu.be/v7IzyZGuDn8)
+**André Lug | Autoridade com IA** · 22/12/2026 · 🇧🇷 português · intermediário · 280 views
+
+Explica onde ficam os hooks do Claude Code e mostra sete regras prontas, como proteger arquivos sensíveis, formatar com Prettier, impedir que apague uma pasta inteira e não parar antes de terminar, que valem até no modo que pula as permissões.
+
+**Por que assistir:** Ensina a transformar regras do projeto em barreiras que o agente não consegue ignorar.
 
 ---
 

@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-37 vídeo(s) · atualizado em 28/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+38 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [App web que se testa sozinho com automações do GitHub Copilot](https://youtu.be/lXG4i35W9-E)
+**GitHub** · 28/12/2026 · 🇺🇸 inglês · intermediário · 883 views
+
+Mostra uma cadeia de automações do GitHub Copilot que usa o app como um usuário real, abre relatórios de bug com capturas de tela, reproduz as falhas e propõe correções, com regras do repositório e aprovação humana antes do merge.
+
+**Por que assistir:** Dá um modelo concreto de ciclo de testes com agentes que encontra bugs antes do cliente sem tirar o controle humano do merge.
+
+---
 
 ### [MCP x WebMCP na prática: Playwright MCP e WebMCP com o Claude Code](https://youtu.be/dZXBiahb8rI)
 **SDET Sanjay** · 53 min · 🇺🇸 inglês · intermediário · 314 views
