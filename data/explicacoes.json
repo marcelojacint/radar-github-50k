@@ -6435,6 +6435,23 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1332461149": {
+  "categoria": "Gestão de agentes e produtividade",
+  "foco": true,
+  "gerado_em": "2026-12-29",
+  "gerado_por": "claude (tarefa agendada)",
+  "maturidade": "Projeto recente (criado em agosto de 2026), com crescimento rápido de estrelas e licença fora do padrão; confira os termos e as permissões que os agentes recebem na máquina antes de adotar.",
+  "por_que_importa": "Centraliza vários agentes de código numa única interface, o que facilita comparar respostas e dividir tarefas entre eles sem alternar entre terminais e ferramentas diferentes.",
+  "resumo": "Aplicativo de desktop local-first para rodar uma equipe de agentes de IA no próprio computador, reunindo Codex, Claude Code, Gemini e Grok num só espaço de trabalho.",
+  "segmentos": [
+   {
+    "como_usar": "Abrir no mesmo workspace os agentes que o time já assina e distribuir entre eles tarefas de código em paralelo",
+    "relevancia": "alta",
+    "segmento": "Engenharia e produtividade"
+   }
+  ],
+  "versao": 2
+ },
  "133251103": {
   "categoria": "DevOps e Cloud",
   "gerado_em": "2026-11-26",
@@ -7959,6 +7976,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Desenvolvimento principal do JDK (OpenJDK).",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "1493371032": {
+  "categoria": "MCP, ferramentas e integrações",
+  "categoria_geral": "Linguagens e runtimes",
+  "foco": false,
+  "gerado_em": "2026-12-29",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Nova linguagem de programação compilada que promete alto desempenho para construir qualquer tipo de software, com suporte a tipos de refinamento.",
   "segmentos": [],
   "traduzido": true
  },
@@ -17581,11 +17610,12 @@
  "45250726": {
   "categoria": "Conhecimento do código e diagramas",
   "categoria_geral": "Backend e APIs",
+  "foco": false,
   "gerado_em": "2026-11-27",
   "gerado_por": "regras",
   "maturidade": "",
   "por_que_importa": "",
-  "resumo": "Gera documentação de referência de APIs a partir de especificações OpenAPI/Swagger.",
+  "resumo": "Gera documentação de referência de APIs a partir de especificações OpenAPI/Swagger, com suporte a AsyncAPI, GraphQL, gRPC e MCP.",
   "segmentos": [],
   "traduzido": true
  },
@@ -23586,6 +23616,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "696444975": {
+  "categoria": "Outros",
+  "categoria_geral": "Ferramentas de desenvolvimento",
+  "foco": false,
+  "gerado_em": "2026-12-29",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Superfamília de fontes monoespaçadas para código, criada pelo GitHub Next.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "69662720": {
   "categoria": "Treino e frameworks de ML",
   "categoria_geral": "Outros",
@@ -27306,6 +27348,18 @@
    }
   ],
   "versao": 2
+ },
+ "889784913": {
+  "categoria": "Outros",
+  "categoria_geral": "Mobile e Desktop",
+  "foco": false,
+  "gerado_em": "2026-12-29",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Alternativa multiplataforma ao Xcode para compilar e publicar apps iOS com SwiftPM no Linux, no Windows e no macOS.",
+  "segmentos": [],
+  "traduzido": true
  },
  "890017796": {
   "categoria": "Design e interfaces com IA",
