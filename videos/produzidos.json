@@ -981,7 +981,7 @@
   "episodio": 33,
   "repo": "VoltAgent/awesome-design-md",
   "arquivo": "videos/roteiros/033-awesome-design-md.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-29",
   "titulo": "Um arquivo e o Claude Code cria telas no estilo de sites FAMOSOS (awesome-design-md)",
   "abertura": "Um arquivo de texto muda o visual que a IA cria",
@@ -989,6 +989,19 @@
    "linha1": "Dê estilo às telas da IA",
    "linha2": "Com um só arquivo de texto"
   },
-  "short_titulo": "Alguém transformou o visual de sites FAMOSOS em texto para a IA ler | awesome-design-md"
+  "short_titulo": "Alguém transformou o visual de sites FAMOSOS em texto para a IA ler | awesome-design-md #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-033",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/51",
+  "duracao": 275.9,
+  "renderizado_em": "2026-12-29",
+  "short_pronto": true,
+  "youtube_id": "hb9UuVgpfN0",
+  "youtube": "https://youtu.be/hb9UuVgpfN0",
+  "agendado_para": "2026-12-29T06:00:00-03:00",
+  "postado_em": "2026-12-29",
+  "capa_ok": true,
+  "short_youtube_id": "qxHFUjfQ41Y",
+  "short_youtube": "https://youtube.com/shorts/qxHFUjfQ41Y",
+  "short_agendado_para": "2026-12-29T18:00:00-03:00"
  }
 }
