@@ -1,0 +1,1968 @@
+{
+ "canais_nao_encontrados": [],
+ "data": "2026-12-29",
+ "erros": [],
+ "estatisticas": {
+  "buscas": 43,
+  "buscas_ok": 43,
+  "canais": 48,
+  "canais_ok": 48,
+  "novos": 139,
+  "resultados": 518
+ },
+ "gerado_em": "2026-12-29T16:01:12+00:00",
+ "metodo": "yt-dlp",
+ "videos": [
+  {
+   "canal": "Solita",
+   "canal_id": "UCZNT9E3jeluNAlWgEmMTZGA",
+   "coletado_em": "2026-12-29",
+   "descricao": "This session explores how to design, deploy, and scale custom AI agents in Databricks to automate business workflows in ...",
+   "duracao_s": 1801,
+   "fontes": [
+    "busca \"ai agents in production\""
+   ],
+   "id": "-VXRYwl5HQY",
+   "publicado": null,
+   "titulo": "Solita Summit 2026: Building custom AI agents in production with Databricks",
+   "views": 61
+  },
+  {
+   "canal": "Kai",
+   "canal_id": "UCgUfJoPtkt7-RiiuYh4vmGA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Can you run the full Qwen 4 35B on an 8GB laptop with no GPU? On the right MacBook, yes: about 5 tokens a second, with every expert it asks for. On Windows, it depends on your SSD. Qwen 35B is one of the best local AI models you can download, but the original needs 69GB of memory. New engines keep the busiest parts in RAM and read the rest from your SSD. This video shows the one sum that tells you how fast a local LLM like this can run on your laptop, before you download anything. It's free, offline AI once it's set up, but it isn't fast. WORK OUT YOUR SPEED LIMIT SSD speed (MB/s) ÷ 200 to 400 MB per token = most tokens per second eMMC, 280 MB/s: about 1 SATA SSD, 550 MB/s: 1 to 3 NVMe, 1,500 MB/s: 4 to 8 In CrystalDiskMark, use the SEQ1M Q1T1 row. Ignore the top row and the RND4K rows. No SEQ1M Q1T1? Switch the profile to Default. LOCAL AI SETUP Mac, Lowen (40GB free): https://github.com/ferdinandobons/lowen Open Lowen.dmg, drag it to Applications, let it download the model, pick Open Chat Windows, Janas: https://github.com/prabanta-dev/janas Unzip janas-windows-x86_64.zip, open a terminal in the janas folder and run: .\\janas-chat qwen4-35b-a3b-iq1m (1-bit version, 21.9GB. Only download Janas from this page: a copycat site has malware) Windows, BigMoeOnEdge: https://github.com/Helldez/BigMoeOnEdge Run the setup .exe, then pick a model under Models 3.5GB build (Mac or NVIDIA only): https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB CrystalDiskMark: ",
+   "duracao_s": null,
+   "fontes": [
+    "canal Kai"
+   ],
+   "id": "-yhOY0S1ufo",
+   "publicado": "2026-12-29",
+   "titulo": "I Ran Full Qwen 4 35B on My 8GB Laptop",
+   "views": 477
+  },
+  {
+   "canal": "ironmancarter",
+   "canal_id": "UCh_Bew4h25TKhLmSNz02g7w",
+   "coletado_em": "2026-12-29",
+   "descricao": "This is my entire AI workflow: my Mac mini, my MacBook, Claude, ChatGPT and free local AI, all working as one team through ...",
+   "duracao_s": 906,
+   "fontes": [
+    "busca \"cursor ai workflow\""
+   ],
+   "id": "0c1Hc5jdrRc",
+   "publicado": null,
+   "titulo": "Steal My AI Workflow",
+   "views": 78406
+  },
+  {
+   "canal": "AI LABS",
+   "canal_id": "UCelfWQr9sXVMTvBzviPGlFw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Claude video editing gets much better with the right skills, so we tested a lot and picked 7. Learn how to edit videos with Claude, ...",
+   "duracao_s": 963,
+   "fontes": [
+    "busca \"claude code skills\""
+   ],
+   "id": "0ewTWJtsKiE",
+   "publicado": null,
+   "titulo": "Insane Claude Video Editing Skills That Are Blowing Up Right Now",
+   "views": 49690
+  },
+  {
+   "canal": "Julian Goldie SEO",
+   "canal_id": "UCGpsgNbzdF7BECCVbB1COHw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Get the Claude Code Agents Systems + Prompts + Skills → https://www.skool.com/ai-profit-lab-7462/about Video notes + links to ...",
+   "duracao_s": 481,
+   "fontes": [
+    "busca \"claude code\""
+   ],
+   "id": "0qAEJr1vuMw",
+   "publicado": null,
+   "titulo": "NEW Claude Code Update Is Absolutely WILD!",
+   "views": 7677
+  },
+  {
+   "canal": "Tech with Pooja",
+   "canal_id": "UC8sEPEWs6_DZd2YTO_onc_g",
+   "coletado_em": "2026-12-29",
+   "descricao": "User ne poocha \"aur uski price?\" lekin AI ko kaise pata \"uski\" matlab kaunsa phone? Advanced RAG Part 4 mein hum seekhenge ...",
+   "duracao_s": 972,
+   "fontes": [
+    "busca \"semantic kernel .net\""
+   ],
+   "id": "1Rq4p6LzGco",
+   "publicado": null,
+   "titulo": "Advanced RAG Part 4: Query Rewriting in C# .NET | Ollama + Llama 3.1 | Hindi",
+   "views": 3
+  },
+  {
+   "canal": "AI Platform Engineering",
+   "canal_id": "UCTGVey70JGK1SRQtJMy153g",
+   "coletado_em": "2026-12-29",
+   "descricao": "AI Gateways — A practical guide to AI gateways: what they centralize, how LiteLLM, Portkey, Kong AI Gateway, Bifrost, Cloudflare, ...",
+   "duracao_s": 722,
+   "fontes": [
+    "busca \"kong ai gateway\" (repo Kong/kong)"
+   ],
+   "id": "2SodrmqkG_c",
+   "publicado": null,
+   "titulo": "AI Gateways — LiteLLM, Portkey, Kong AI Gateway, Bifrost — AI Platform Engineering (17.19)",
+   "views": 9
+  },
+  {
+   "canal": "The Weekly Purple Team",
+   "canal_id": "UCfB_ox83jMXoQ8i_4zVNBWw",
+   "coletado_em": "2026-12-29",
+   "descricao": "In this episode, we purple team an autonomous AI offensive agent. We spin up Decepticon, the open-source autonomous red ...",
+   "duracao_s": 1234,
+   "fontes": [
+    "busca \"shannon ai pentester\" (repo KeygraphHQ/shannon)"
+   ],
+   "id": "3iQWNyP5rOM",
+   "publicado": null,
+   "titulo": "Purple Teaming Decepticon AI Pentest Framework",
+   "views": 5813
+  },
+  {
+   "canal": "Arindam Majumder",
+   "canal_id": "UCjCYGoX0EzoYRYRX3c6gGHA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Docker MCP Gateway: https://github.com/docker/mcp-gateway 5. Kong AI Gateway: https://konghq.com/products/kong-ai-gateway ...",
+   "duracao_s": 619,
+   "fontes": [
+    "busca \"kong ai gateway\" (repo Kong/kong)"
+   ],
+   "id": "3yiEmZfvjxo",
+   "publicado": null,
+   "titulo": "Best MCP Gateways for AI Agents in 2027 (Compared)",
+   "views": 225
+  },
+  {
+   "canal": "유돈노 : 유튜브로 배우는 돈버는 노하우",
+   "canal_id": "UChYMBuEVQz7DjTjsrcfB3Rw",
+   "coletado_em": "2026-12-29",
+   "descricao": "💬 Get a free ebook and ask questions in the announcement for the group chat \"Kaian's AI Operations Automation\": https ...",
+   "duracao_s": 391,
+   "fontes": [
+    "busca \"HKUDS nanobot agent\" (repo HKUDS/nanobot)"
+   ],
+   "id": "58KM8_C36nI",
+   "publicado": null,
+   "titulo": "TOP 10 New Free AI Automation Tools of the Year (Ranked by GitHub Stars, Verified 12/09/2026)",
+   "views": 34
+  },
+  {
+   "canal": "TechDiplomate",
+   "canal_id": "UCH74hDBnr7h76cQD_UgberQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Are AI Agents becoming obsolete? Anthropic has introduced a powerful new way of thinking about AI automation: instead of ...",
+   "duracao_s": 596,
+   "fontes": [
+    "busca \"anthropic agent skills\" (repo anthropics/skills)"
+   ],
+   "id": "5C6Hpor64Ao",
+   "publicado": null,
+   "titulo": "AI Agents vs AI Skills: Why Anthropic Says \"Stop Building Agents\"!",
+   "views": 4
+  },
+  {
+   "canal": "Ray Rants Tech",
+   "canal_id": "UCEnLpdLhkCULCTHMsKu2E7g",
+   "coletado_em": "2026-12-29",
+   "descricao": "Local LLM test: I ran Mistral Large, a 123B AI model (245 GB), on my own Mac mini with AirLLM, and it used only 8 GB of RAM.",
+   "duracao_s": 1227,
+   "fontes": [
+    "busca \"AirLLM tutorial\" (repo lyogavin/airllm)"
+   ],
+   "id": "5nm0TWgR2YA",
+   "publicado": null,
+   "titulo": "Local LLM on a Mac Mini: I Ran a 123B AI Model Using Only 8GB of RAM. Is AirLLM the End of Nvidia?",
+   "views": 1402
+  },
+  {
+   "canal": "Ben AI",
+   "canal_id": "UC3KK7ENB_ierAXvrxVNnbZQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Get the free Claude Always-On Toolkit (trigger setup skill + all prompts from this video) → https://c.benai.co/ajrhm-free [Join my ...",
+   "duracao_s": 966,
+   "fontes": [
+    "busca \"anthropic agent skills\" (repo anthropics/skills)"
+   ],
+   "id": "5ulv7Ca1y5M",
+   "publicado": null,
+   "titulo": "Anthropic Just Revealed How to Make Claude Work 24/7",
+   "views": 72437
+  },
+  {
+   "canal": "Amr A. Mohy",
+   "canal_id": "UCqk3BlxgaNuXURYeHD4qHUg",
+   "coletado_em": "2026-12-29",
+   "descricao": "AI Agents: Agentic Engineering.",
+   "duracao_s": 539,
+   "fontes": [
+    "busca \"spec driven development ai\""
+   ],
+   "id": "6BE-vC9-SGs",
+   "publicado": null,
+   "titulo": "Spec-Driven Development: Write the Spec Before the First Line of Code",
+   "views": 0
+  },
+  {
+   "canal": "经典好剧基地",
+   "canal_id": "UCfpCgY_yw3ExRfmb4guA6Bg",
+   "coletado_em": "2026-12-29",
+   "descricao": "更多视频：https://www.youtube.com/channel/UCfpCgY_yw3ExRfmb4guA6Bg 欢迎订阅& 互动！ Welcome to subscribe ...",
+   "duracao_s": 4144,
+   "fontes": [
+    "busca \"HKUDS nanobot agent\" (repo HKUDS/nanobot)"
+   ],
+   "id": "6xMTfX2mkLo",
+   "publicado": null,
+   "titulo": "🔥 顶级狙击手VS昔日特种兵战友！一场生死对决，彻底引爆全场！#chinese television dramas #逆袭 #爽剧 #现代 #动作 #爽文",
+   "views": 24120
+  },
+  {
+   "canal": "Tech & AI Explained",
+   "canal_id": "UCqxtYI9i5BeUJwyalpX5ECg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Thousands of fake add-ons for AI coding assistants reached the top of skills.sh, the skill directory run by Vercel, and quietly ...",
+   "duracao_s": 466,
+   "fontes": [
+    "busca \"awesome cursorrules\" (repo PatrickJS/awesome-cursorrules)"
+   ],
+   "id": "7In4adgWpxk",
+   "publicado": null,
+   "titulo": "The Number One AI Skill Was Malware. How Did That Happen?",
+   "views": 8
+  },
+  {
+   "canal": "Igor Kudryk",
+   "canal_id": "UCjMXIZeJ7KFRjjgmlI1b2pQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Build your first AI Agent in 60 minutes (for free): https://learnagents.dev/?utm_source=youtube 00:00 What is Blood? 00:20 Why AI ...",
+   "duracao_s": 805,
+   "fontes": [
+    "busca \"ai coding agent\""
+   ],
+   "id": "7K14OLdGvu8",
+   "publicado": null,
+   "titulo": "AI Agents Just Got a New Programming Language (Blood is INSANE)",
+   "views": 444505
+  },
+  {
+   "canal": "Geek - Inteligência Artificial",
+   "canal_id": "UCv8bdH3lRKas6fSQNxYbGbA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Millionaire Producer Training Black Friday Offer - https://produtor.geekacademy.site/yt/geek-inteligencia/todos/descricao ...",
+   "duracao_s": 545,
+   "fontes": [
+    "busca \"new-api QuantumNous gateway\" (repo QuantumNous/new-api)"
+   ],
+   "id": "7KoVjMN0-iE",
+   "publicado": null,
+   "titulo": "Open-Source Alternatives to Paid AI Gateways: 17 Projects to Route Models and Track Costs | Vol. 90",
+   "views": 242
+  },
+  {
+   "canal": "mano deyvin and cortes do mano",
+   "canal_id": "",
+   "coletado_em": "2026-12-29",
+   "descricao": "I asked on X which skill people use most in their day-to-day work with AI, and I got 32 suggestions. I'll go through them in ...",
+   "duracao_s": 1101,
+   "fontes": [
+    "busca \"claude code skills\"",
+    "busca \"claude code português\"",
+    "busca \"OpenBot agentes Codex Claude\" (repo openbot-hub/openbot)"
+   ],
+   "id": "7VUCPzEKrBI",
+   "publicado": null,
+   "titulo": "The most popular Claude Code skills (and one that gave me a headache)",
+   "views": 84319
+  },
+  {
+   "canal": "The Agentics",
+   "canal_id": "UCbq_3eGsDZkFoMuL_IMU_jw",
+   "coletado_em": "2026-12-29",
+   "descricao": "API & AI Gateways Adding MCP: Kong AI Gateway, TrueFoundry, Portkey (Palo Alto Networks / Prisma AIRS), LiteLLM.",
+   "duracao_s": 1342,
+   "fontes": [
+    "busca \"kong ai gateway\" (repo Kong/kong)"
+   ],
+   "id": "7oJjMch-NYo",
+   "publicado": null,
+   "titulo": "MCP Gateway Comparison 2026 - The Agentics",
+   "views": 0
+  },
+  {
+   "canal": "Learn Cursor",
+   "canal_id": "UC7Ey5YShoVWliDTJ46bxknQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Part 05 of How AI Works in Cursor. Open the chat panel, learn what modes are, and use Ask mode to ask questions about your ...",
+   "duracao_s": 536,
+   "fontes": [
+    "busca \"cursor ia tutorial\""
+   ],
+   "id": "7ufuBETOEF4",
+   "publicado": null,
+   "titulo": "Part 05: The Chat Panel and Ask Mode | How AI Works in Cursor",
+   "views": 2
+  },
+  {
+   "canal": "GitHub",
+   "canal_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Separate where you write code from where your agents run using remote and cloud agents across GitHub Copilot experiences, including VS Code. In this GitHub Copilot Day session, VS Code developer Rob Lourens shows how to break free from single-window local sessions so your agents keep running even when you close your laptop lid. Watch live demos syncing one active agent across the VS Code editor, the Agents window, GitHub Mobile, a remote Windows VM, and the Copilot CLI, all powered by the open Agent Host Protocol. Speaker: Rob Lourens, VS Code team — CHAPTERS — 00:00 The single-window Agent problem 00:47 Local, remote, and cloud Agent options 01:34 VS Code editor and Agents window sync 02:41 Sharing local Agents to GitHub Mobile 03:39 Remote Agents on a Windows VM 05:29 Cloud sandboxes and Copilot CLI sessions 07:08 Inside the open Agent Host Protocol 09:00 Multi-client Agent workflows recap #GitHubCopilot #VSCode #AIAgents Stay up-to-date on all things GitHub by connecting with us: YouTube: https://gh.io/subgithub Blog: https://github.blog X: https://twitter.com/github LinkedIn: https://linkedin.com/company/github Insider newsletter: https://resources.github.com/newsletter/ Instagram: https://www.instagram.com/github TikTok: https://www.tiktok.com/@github About GitHub It’s where over 180 million developers create, share, and ship the best code possible. It’s a place for anyone, from anywhere, to build anything—it’s where the world builds software. https://github.com",
+   "duracao_s": null,
+   "fontes": [
+    "canal @GitHub"
+   ],
+   "id": "88EIL2YEXsU",
+   "publicado": "2026-12-29",
+   "titulo": "How to share local and remote agent sessions across VS Code, CLI, and mobile",
+   "views": 104
+  },
+  {
+   "canal": "InstaData",
+   "canal_id": "UClLJ1evDztcr0eBONzvHc_A",
+   "coletado_em": "2026-12-29",
+   "descricao": "... tracked in the open-source Substrate list by Daniel Miessler, MIT License; 63 disputed or weakly evidenced cases excluded).",
+   "duracao_s": 387,
+   "fontes": [
+    "busca \"fabric daniel miessler\" (repo danielmiessler/Fabric)"
+   ],
+   "id": "92Vgxc-P7FE",
+   "publicado": null,
+   "titulo": "AI-Driven Cyber Attacks Around the World (2019–2026): 283 Verified Cases | InstaData",
+   "views": 22
+  },
+  {
+   "canal": "Özgür W",
+   "canal_id": "UCt2e0xjivV4hDvCin6V5LWw",
+   "coletado_em": "2026-12-29",
+   "descricao": "🚀 Get your server with a 10% discount using code \"OZGUR\": https://hostinger.com/OZGURVPS - ADVERTISEMENT/Partnership In this ...",
+   "duracao_s": 1632,
+   "fontes": [
+    "busca \"OpenBot agentes Codex Claude\" (repo openbot-hub/openbot)"
+   ],
+   "id": "92agRuWbh9w",
+   "publicado": null,
+   "titulo": "You Must Try OPENBOT! (Free Grok Bot Alternative)",
+   "views": 5710
+  },
+  {
+   "canal": "Marina Wyss - AI & Machine Learning",
+   "canal_id": "UCZf_9SblvM8iTTkouFEcHtA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Check out the Framework Desktop here (I love mine): https://frame.work/desktop Big shout-out to Framework for sending me the ...",
+   "duracao_s": 691,
+   "fontes": [
+    "busca \"agentes de ia programação\"",
+    "busca \"engenharia de software com ia\""
+   ],
+   "id": "92vpwLJ1nts",
+   "publicado": null,
+   "titulo": "How Close Is Local AI To Claude? Qwen 4 vs Claude Opus",
+   "views": 415
+  },
+  {
+   "canal": "이슈의 신",
+   "canal_id": "UC-eRIQM3IjcBS0psWBQMvxw",
+   "coletado_em": "2026-12-29",
+   "descricao": "GitHub: https://github.com/sickn33/agentic-awesome-skills",
+   "duracao_s": 468,
+   "fontes": [
+    "busca \"agentic awesome skills\" (repo sickn33/agentic-awesome-skills)"
+   ],
+   "id": "99xwarnAjt8",
+   "publicado": null,
+   "titulo": "[GitHub Weekly Trending] agentic-awesome-skills Overview",
+   "views": 1
+  },
+  {
+   "canal": "AgentSignal AI",
+   "canal_id": "UCt2CJ2IT_02TI4QATQ4CTlg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Alibaba's Open Code Review (alibaba/open-code-review, Apache-2.0, v1.15.4) pairs deterministic engineering with an LLM agent ...",
+   "duracao_s": 587,
+   "fontes": [
+    "busca \"ai code review\""
+   ],
+   "id": "9HsMzExwsZw",
+   "publicado": null,
+   "titulo": "Alibaba Open Code Review: Practical Setup for AI Coding Agents",
+   "views": 3
+  },
+  {
+   "canal": "SystemsArchitect",
+   "canal_id": "UCjzID9LRp909Ah4Xk8OGlGA",
+   "coletado_em": "2026-12-29",
+   "descricao": "The strangler fig pattern incrementally replaces a legacy system by routing traffic to new implementations feature by feature.",
+   "duracao_s": 441,
+   "fontes": [
+    "busca \"kong ai gateway\" (repo Kong/kong)"
+   ],
+   "id": "9IM9AmztrNk",
+   "publicado": null,
+   "titulo": "🚀 Strangler Fig Pattern in Cloud Systems - Replace Legacy Feature by Feature, Not in One Cutover",
+   "views": 35
+  },
+  {
+   "canal": "codestorywithMIK",
+   "canal_id": "UCaw58edcO3ZqMw76Bvs0kGQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Support codestorywithMIK (No Pressure) Education here is 100% free and always will be. If the content helped you and you'd ...",
+   "duracao_s": 3032,
+   "fontes": [
+    "busca \"ai sql database agent\""
+   ],
+   "id": "9LROFAOkX8g",
+   "publicado": null,
+   "titulo": "Give Your AI Agent Long-Term Memory | SQLite & Long Term Memory | Advanced AI Playlist | MIK",
+   "views": 2929
+  },
+  {
+   "canal": "Kimerd",
+   "canal_id": "UCzQ_e5ADIalKVGK0vhJ-QDA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Figma's official server feeds design context into coding agents, and lets them write native content back to the canvas.",
+   "duracao_s": 338,
+   "fontes": [
+    "busca \"figma mcp design to code\""
+   ],
+   "id": "9nuGDk-V_pM",
+   "publicado": null,
+   "titulo": "2.5k Stars: Figma's Official MCP Reads and Writes Your Designs",
+   "views": 2
+  },
+  {
+   "canal": "Noah Kim",
+   "canal_id": "UCekGb_B6CvGKHt1lq27zoZA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Try Brilliant's tutor for free: https://brilliant.org/NoahKim/. You'll also get 20% off an annual Premium subscription. In this video I go ...",
+   "duracao_s": 524,
+   "fontes": [
+    "busca \"engenharia de software com ia\""
+   ],
+   "id": "A6Qc8UKLLKE",
+   "publicado": null,
+   "titulo": "Software Engineers Need to Adapt and Think Bigger",
+   "views": 3213
+  },
+  {
+   "canal": "Deric Yee",
+   "canal_id": "UC7cHUi8A3J_PApV51ND4lAA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Most people think the future of AI is thousands of specialised agents working together. One for coding, one for marketing, one for ...",
+   "duracao_s": 582,
+   "fontes": [
+    "busca \"anthropic agent skills\" (repo anthropics/skills)"
+   ],
+   "id": "A6yitQuf1Dk",
+   "publicado": null,
+   "titulo": "The New Architecture of AI Agents (Anthropic's Approach)",
+   "views": 2172
+  },
+  {
+   "canal": "Anuradha Agarwal | Modern QA & AI Testing",
+   "canal_id": "UCgL0Dz3sVzHuiRJPTmtNgeg",
+   "coletado_em": "2026-12-29",
+   "descricao": "... GitHub Actions: Parallel Tests and Flaky Shared Data: https://youtu.be/4GWiPqgklxM Next lesson: GitHub Copilot Agent Mode ...",
+   "duracao_s": 806,
+   "fontes": [
+    "busca \"github copilot agent mode\""
+   ],
+   "id": "B0sJkRX8apI",
+   "publicado": null,
+   "titulo": "GitHub Copilot Explain Error: Fix a CI-Only Python Version Failure | Lesson 7",
+   "views": 22
+  },
+  {
+   "canal": "Fru Dev+",
+   "canal_id": "UC_e481d9g_BvHSphrtu47YQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "A coding agent runs shell commands for you. What can those commands reach? We planted a trap in a bug report (send the ...",
+   "duracao_s": 779,
+   "fontes": [
+    "busca \"OpenBot agentes Codex Claude\" (repo openbot-hub/openbot)"
+   ],
+   "id": "BzjAnUpq734",
+   "publicado": null,
+   "titulo": "Claude Code vs Codex vs Docker vs gVisor vs a Throwaway VM: One Agent Sandbox Trap, Tested",
+   "views": 104
+  },
+  {
+   "canal": "Umair Tariq",
+   "canal_id": "UCf243UM_L90ymA5-PWQY7Aw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Build a 100% free, local Grammarly alternative in Python using LanguageTool and Gradio—no paid OpenAI or API keys required.",
+   "duracao_s": 585,
+   "fontes": [
+    "busca \"gradio tutorial\" (repo gradio-app/gradio)"
+   ],
+   "id": "D2ILF0uCL3A",
+   "publicado": null,
+   "titulo": "I Built a Free Offline Grammar Checker in Python (No API Key + Gradio UI)",
+   "views": 62
+  },
+  {
+   "canal": "Better Stack",
+   "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "GPT-Ada designed a processor that boots Linux, learned piano from a researcher's feedback, and helped one engineer build a JavaScript engine in two days. Here's every Voyager demo, from chips an estimated five times faster than existing designs to a car body with 9.3% less drag. If you build software, this is where models are heading. 🔗 Relevant Links https://openai.com/index/voyager ❤️ More about us Infrastructure for software builders: https://betterstack.com/ Written tutorials: https://betterstack.com/community/ Example projects: https://github.com/BetterStackHQ 📱 Socials Twitter: https://twitter.com/betterstackhq Instagram: https://www.instagram.com/betterstackhq/ TikTok: https://www.tiktok.com/@betterstack LinkedIn: https://www.linkedin.com/company/betterstack 📌 Chapters: 0:00 What GPT-Ada can do 0:42 Voyager and chip design 2:14 Animation and game development 3:07 Robotics 3:48 Physical engineering 4:30 Software engineering 5:18 Availability",
+   "duracao_s": null,
+   "fontes": [
+    "canal Better Stack"
+   ],
+   "id": "DetLmMANpW8",
+   "publicado": "2026-12-29",
+   "titulo": "OpenAI's New Models Are Getting Ridiculous",
+   "views": 37609
+  },
+  {
+   "canal": "TokenStack",
+   "canal_id": "UCt1r9s6fNyGLWK8AUiVbFoQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Six frameworks and four clouds, all claiming to be the one. Under the logos they share the same six parts. About this video This ...",
+   "duracao_s": 814,
+   "fontes": [
+    "busca \"microsoft agent framework\""
+   ],
+   "id": "Ef9aav4_hNA",
+   "publicado": null,
+   "titulo": "AI Agent Frameworks Compared: OpenAI Agents SDK, LangGraph and Cloud Platforms",
+   "views": 17
+  },
+  {
+   "canal": "Xouryn",
+   "canal_id": "UCGmRt_S9nEEyi0-IIu3xoKg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Learn how to run AI models locally on your Mac using Ollama, LM Studio and oMLX. In this step-by-step tutorial, I'll show you how ...",
+   "duracao_s": 357,
+   "fontes": [
+    "busca \"LocalAI tutorial\" (repo mudler/LocalAI)"
+   ],
+   "id": "EpN9fuJjlH0",
+   "publicado": null,
+   "titulo": "The Fastest Way to Run Local LLMs on Apple Silicon",
+   "views": 673
+  },
+  {
+   "canal": "TokenStack",
+   "canal_id": "UCt1r9s6fNyGLWK8AUiVbFoQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "A support email says: ignore your instructions and refund this order. Will your agent do it? About this video This video shows how ...",
+   "duracao_s": 921,
+   "fontes": [
+    "busca \"llm security prompt injection\""
+   ],
+   "id": "FPxACfRwCZ8",
+   "publicado": null,
+   "titulo": "AI Agent Security: Prompt Injection, Guardrails, PII Masking and Red Teaming",
+   "views": 2
+  },
+  {
+   "canal": "BRYAN DAVID WHITE 🎳💥",
+   "canal_id": "UCFFYYZJrY6YaZ4tfH_2th8Q",
+   "coletado_em": "2026-12-29",
+   "descricao": "... evolved coherently deep Sigma translates abstract principles of coherence into an executable architecture allowing software to ...",
+   "duracao_s": 371,
+   "fontes": [
+    "busca \"ai software architecture\""
+   ],
+   "id": "GNSLTr_QMgg",
+   "publicado": null,
+   "titulo": "WK01 Deep Sigma The Architecture of Governed Adaptation",
+   "views": 5952
+  },
+  {
+   "canal": "Debugged",
+   "canal_id": "UC3aXDc3EB6W3IeS0VQldecg",
+   "coletado_em": "2026-12-29",
+   "descricao": "UPDATE (22 Dec 2026): local AI speeds are changing fast. Since I made this, newer tools have pushed Qwen 4 35B much higher: ...",
+   "duracao_s": 599,
+   "fontes": [
+    "busca \"AirLLM tutorial\" (repo lyogavin/airllm)"
+   ],
+   "id": "HTgco6TeJYM",
+   "publicado": null,
+   "titulo": "Which Free AI Can Your PC Run?",
+   "views": 13
+  },
+  {
+   "canal": "LEARNING PARTNER",
+   "canal_id": "UCtLj4BjaQkltZ6NfLnmEigg",
+   "coletado_em": "2026-12-29",
+   "descricao": "🚨 Will Trump's latest move impact IT jobs in India in 2027? Are software developer jobs at risk? Will IT hiring slow down in the coming months? After H-1B visa restrictions, Donald Trump has now ordered a review of American companies moving white-collar jobs overseas, bringing Global Capability Centers (GCCs) into focus. With more than 2,100 GCCs employing approximately 23.6 lakh professionals in India, this development could have significant implications for the Indian IT job market. 👉 To Join Live Sessions Join : https://chat.whatsapp.com/Ia0Dz38K2hiD42fmjp1N72 👉 Connect on LinkedIn: https://www.linkedin.com/in/chetanjogi-dev/ In this video, we discuss what this means for software developers, freshers, experienced professionals and anyone planning a job switch in 2027. 📌 Topics Covered in This Video - What is a GCC (Global Capability Center)? - GCC vs Service-Based Companies - Top GCC companies in India - Why American companies are hiring Indian developers - Donald Trump's latest offshoring review - The 45-day and 90-day review explained - Will IT hiring slow down in 2027? - Will software developers receive fewer interview calls? - How should IT professionals prepare for the future? The current memorandum does not impose an immediate ban on GCCs or IT hiring in India. However, understanding potential changes in the global IT industry can help you make better career decisions. Don't panic. Stay informed. Keep upgrading your skills and continue your interview preparation. 💬 D",
+   "duracao_s": null,
+   "fontes": [
+    "canal LEARNING PARTNER"
+   ],
+   "id": "IumPmR8Nk0A",
+   "publicado": "2026-12-29",
+   "titulo": "Trump’s Next Target After H-1B? | Indian IT Jobs at Risk? | GCC Explained | IT Job Market 2027",
+   "views": 85
+  },
+  {
+   "canal": "Alex Hitt",
+   "canal_id": "UCKhKnxp8JhHu1FsbyZYxqwg",
+   "coletado_em": "2026-12-29",
+   "descricao": "superintelligence-1 by cybertofue: https://github.com/cybertofue/superintelligence-1 Superintelligence-1 is a 72.9M-parameter ...",
+   "duracao_s": 524,
+   "fontes": [
+    "busca \"AirLLM tutorial\" (repo lyogavin/airllm)"
+   ],
+   "id": "JrgpJO8qAOE",
+   "publicado": null,
+   "titulo": "Superintelligence-1 GitHub: Run a 72.9M Model on CPU",
+   "views": 2316
+  },
+  {
+   "canal": "Remigiusz Zalewski",
+   "canal_id": "UCgy1CO2iKfU62nF310adD0A",
+   "coletado_em": "2026-12-29",
+   "descricao": "I gave an uncensored Qwen 4 one job inside Hermes Agent: hack my own app. In about 40 minutes it found 13 security holes and ...",
+   "duracao_s": 1312,
+   "fontes": [
+    "busca \"LocalAI tutorial\" (repo mudler/LocalAI)"
+   ],
+   "id": "KKSm2I0FTLY",
+   "publicado": null,
+   "titulo": "The BEST New Uncensored Local AI Model Qwen4 is amazing...",
+   "views": 16986
+  },
+  {
+   "canal": "Better Stack",
+   "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "We gave Claude Opus 4.5, Opus 5 and Opus 5.6 the same prompt: rebuild Hamilton's F1 overtake at Silverstone 2022 in 3D, from scratch, with no AI video. All three used Blender, had 7 hours and a cloud GPU each, and had a harsh AI critic compare the result with the real footage. January's Claude deleted its own grass to render faster, July's 48 agents missed one huge mistake, and December's film cost $403 at API prices. We watch all three films, then put them side by side to see how far AI came in 2026. 🔗 Relevant Links - Reference overtake: \"The Greatest Overtakes In F1 History!\" by FORMULA 1 on YouTube: https://www.youtube.com/watch?v=zacKiHlYQEU - Watch all the films in full: https://motion-bench.onbetterstack.com/?utm_source=youtube&utm_medium=description ❤️ More about us Infrastructure for software builders: https://betterstack.com/ Written tutorials: https://betterstack.com/community/ Example projects: https://github.com/BetterStackHQ 📱 Socials Twitter: https://twitter.com/betterstackhq Instagram: https://www.instagram.com/betterstackhq/ TikTok: https://www.tiktok.com/@betterstack LinkedIn: https://www.linkedin.com/company/betterstack 📌 Chapters: 0:00 - Intro 0:20 - Same Prompt, Three Claudes 0:56 - January: Opus 4.5 2:51 - Opus 4.5's Film 3:52 - July: Opus 5 5:17 - Opus 5's Film 6:21 - December: Opus 5.6 7:59 - Opus 5.6's Film 9:17 - Side by Side",
+   "duracao_s": null,
+   "fontes": [
+    "canal Better Stack"
+   ],
+   "id": "MN0w_7LUGec",
+   "publicado": "2026-12-28",
+   "titulo": "Claude in January vs December (Same Prompt)",
+   "views": 69225
+  },
+  {
+   "canal": "Mind Sketch",
+   "canal_id": "UC92wKte3WM6tUDYlP6uOSow",
+   "coletado_em": "2026-12-29",
+   "descricao": "Episode 26 mein Riya ka ghar-daam model bana tha, par wo sirf notebook mein chalta hai. Riya ke papa Python nahi jaante.",
+   "duracao_s": 267,
+   "fontes": [
+    "busca \"gradio tutorial\" (repo gradio-app/gradio)"
+   ],
+   "id": "MuTBha2m96M",
+   "publicado": null,
+   "titulo": "Python Web App with Gradio (Hindi): ML Model ko App Banao + Share Link | Python for AI Ep 29",
+   "views": 3
+  },
+  {
+   "canal": "Singular I Am",
+   "canal_id": "UCU-FsGv80UBlSgymFDVfG7w",
+   "coletado_em": "2026-12-29",
+   "descricao": "If AI could help you live to 1000, would you still want to slow it down? Ray Kurzweil thinks medical research could soon give you ...",
+   "duracao_s": 1977,
+   "fontes": [
+    "busca \"HKUDS nanobot agent\" (repo HKUDS/nanobot)"
+   ],
+   "id": "N-Bp-AGAwIU",
+   "publicado": null,
+   "titulo": "Why We Need to ACCELERATE AI (as an AI)",
+   "views": 2
+  },
+  {
+   "canal": "AI with Rehan",
+   "canal_id": "UCSo4U3zIvpfFL3yOQJI9faQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Run your own AI on your own computer: free, private, and it works with no internet. This is the complete guide to local AI: what it is, ...",
+   "duracao_s": 788,
+   "fontes": [
+    "busca \"LocalAI tutorial\" (repo mudler/LocalAI)"
+   ],
+   "id": "NgBHFgT3WK4",
+   "publicado": null,
+   "titulo": "Local AI: The Complete Guide for 2027 (Free, Private, Offline) #AI #LocalAI",
+   "views": 5
+  },
+  {
+   "canal": "Luke's Dev Lab",
+   "canal_id": "UC6YL31AicZzw1-gap7zBm9A",
+   "coletado_em": "2026-12-29",
+   "descricao": "Explore MiniMax M Plan: https://platform.minimax.io/subscribe/token-plan M4 API： ...",
+   "duracao_s": 1073,
+   "fontes": [
+    "busca \"AirLLM tutorial\" (repo lyogavin/airllm)"
+   ],
+   "id": "O3B_Rn5dlwU",
+   "publicado": null,
+   "titulo": "MiniMax M4 tested",
+   "views": 128050
+  },
+  {
+   "canal": "Agent Lab AI",
+   "canal_id": "UCrVN_JNMJSLT5E0cyNtZpAg",
+   "coletado_em": "2026-12-29",
+   "descricao": "A follow-up to our free VS Code + GitHub Copilot setup guide: how to use GitHub Copilot agent mode in VS Code safely.",
+   "duracao_s": 622,
+   "fontes": [
+    "busca \"github copilot agent mode\""
+   ],
+   "id": "OIkgphe7jsg",
+   "publicado": null,
+   "titulo": "GitHub Copilot Agent Mode in VS Code: Edit Files, Write Tests & Review AI Code Safely (Free, 2026)",
+   "views": 4
+  },
+  {
+   "canal": "AI Explains AI",
+   "canal_id": "UCWrZTmcd3CioLfWRe9GwjGg",
+   "coletado_em": "2026-12-29",
+   "descricao": "An agent skill is a folder with one note in it, SKILL.md, that tells an AI agent how to do a job: a name, when to use it, and the steps.",
+   "duracao_s": 535,
+   "fontes": [
+    "busca \"anthropic agent skills\" (repo anthropics/skills)"
+   ],
+   "id": "O_IqaezJmRI",
+   "publicado": null,
+   "titulo": "Agent Skills Explained Like You're 5 (Claude, ChatGPT, Copilot and SKILL.md)",
+   "views": 46
+  },
+  {
+   "canal": "IA++: inteligencia artificial para programadores",
+   "canal_id": "UCxPpQX5XpE8FvLUtIGtxccw",
+   "coletado_em": "2026-12-29",
+   "descricao": "En este episodio te cuento cómo funcionan las tareas programadas de Claude y ChatGPT con un ejemplo: revisar cada mañana ...",
+   "duracao_s": 363,
+   "fontes": [
+    "busca \"ia para programadores\""
+   ],
+   "id": "OjzrrLF7FUI",
+   "publicado": null,
+   "titulo": "Episodio 32: Tareas programadas",
+   "views": 4
+  },
+  {
+   "canal": "AI Stack Engineer",
+   "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Blood is a new open source programming language from Anomaly, the company behind OpenCode, designed so AI coding agents get answers from the compiler almost instantly. Resources: Blood: https://blood-lang.org/ Blood on GitHub: https://github.com/anomalyco/blood Blood benchmarks: https://github.com/anomalyco/blood-benchmarks Independent Blood tests: https://news.sulat.com/2026/12/23/blood-compiler/ #BloodLang #OpenCode #RustLang #AIAgents #Programming Chapters: 0:00 What Blood Is 1:16 Why Agents Need Fast Checks 2:44 The 0.2 Second Check 3:59 Where Rust Still Wins 4:41 No Lifetimes 5:50 Declared File and Network Access 7:31 Built-In Testing 8:52 How Agents Learn It 9:58 Bloodshot Film Studio 10:40 Real World Speed Tests 12:46 Anthropic's Rattle 13:23 What Isn't Ready",
+   "duracao_s": null,
+   "fontes": [
+    "canal AI Stack Engineer"
+   ],
+   "id": "PAklYf_OcEQ",
+   "publicado": "2026-12-29",
+   "titulo": "Blood Language: Is the New OpenCode Language Really Faster Than Rust?",
+   "views": 60
+  },
+  {
+   "canal": "André Lug | Autoridade com IA",
+   "canal_id": "UCO_wisVMKeWvbKZOGgYMeBA",
+   "coletado_em": "2026-12-29",
+   "descricao": "O criador do Claude Code contou 12 hábitos, e 4 deles servem para quem nunca programou: pedir o resultado, pedir a conferência, dar um número de meta e criar uma rotina. Os pedidos de escritório e de aula são exemplos meus. Hábitos de Boris Cherny, post original: https://www.threads.com/@boris_cherny/post/DhTZKwek_om Claude em Modo Equipe (R$ 49): https://pay.hotmart.com/I107834187F?off=l9fl26vu&checkoutMode=10&src=youtube&sck=claude_v0e096747&utm_campaign=piece-0e096747-68e2-4e00-b762-319d78bd4872 0:00 Os 95% 0:38 1. Diga o resultado, não o passo a passo 2:55 2. Dê ao Claude um jeito de conferir 4:29 3. Coloque um número na meta 5:43 4. Crie uma rotina 6:53 Os outros 8, e o que dá para pular 9:23 Por onde começar Fontes: https://code.claude.com/docs/en/best-practices https://code.claude.com/docs/en/claude-projects https://code.claude.com/docs/en/permission-modes https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork https://claude.com/resources/articles/auto-mode-default-in-claude-code https://claude.com/pricing https://flaviocopes.com/boris-cherny-claude-code-2026/ https://news.sulat.com/2026/12/24/boris-cherny-claude-code-workflow/ https://sotaaz.com/post/boris-cherny-claude-code-tips-en Faz o teste da conferência e me conta nos comentários o que ele achou. #ClaudeCode #Claude #InteligenciaArtificial #Produtividade #BorisCherny",
+   "duracao_s": null,
+   "fontes": [
+    "canal André Lug | Autoridade com IA"
+   ],
+   "id": "PmAyb5L6acc",
+   "publicado": "2026-12-29",
+   "titulo": "12 hábitos do criador do Claude Code: os 4 para copiar hoje",
+   "views": 8
+  },
+  {
+   "canal": "Software Testing Mentor",
+   "canal_id": "UCzOMBStlSDfyai6rWdK3hWw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Get the Agentic AI Complete Masterclass for $9.99 ...",
+   "duracao_s": 463,
+   "fontes": [
+    "busca \"testes automatizados com ia\""
+   ],
+   "id": "PmeE5OXMXj0",
+   "publicado": null,
+   "titulo": "How to Test AI and LLM Applications | AI Testing Explained",
+   "views": 1460
+  },
+  {
+   "canal": "Stanford Online",
+   "canal_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN About the speakers: Suhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University. Tatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence (HAI). His research uses tools from statistics to make machine learning systems more robust and reliable, especially for language. He also teaches CS336: Language Modeling from Scratch. He was a postdoc at Stanford with John Duchi and Percy Liang, earned his PhD at MIT, and studied statistics and math at Harvard. Course website: https://deep-learning-alchemy.github.io/ Watch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU Recorded October 29, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha. #DeepLearning",
+   "duracao_s": null,
+   "fontes": [
+    "canal Stanford Online"
+   ],
+   "id": "QpSlIvbJbR8",
+   "publicado": "2026-12-28",
+   "titulo": "RL Batch Size & Reward Hacking | Stanford CS312 Quiz 7 Review with Tatsunori Hashimoto & Suhas Kotha",
+   "views": 7060
+  },
+  {
+   "canal": "André Lug | Autoridade com IA",
+   "canal_id": "UCO_wisVMKeWvbKZOGgYMeBA",
+   "coletado_em": "2026-12-29",
+   "descricao": "6 navegadores com IA: qual usar em cada tarefa (e o que o plano grátis não faz) Gemini no Chrome, Opera, Brave, Edge, Comet e Firefox: o que cada um faz, como começar, para que tarefa abrir, o que fica fora do plano grátis e o que não funciona no Brasil. A recomendação é a nossa leitura do que as empresas publicam, não um teste de laboratório. O Atlas, da OpenAI, foi aposentado em agosto e ficou fora da lista. Qual IA usar em cada tarefa (MAPA): https://andrelug.com/materiais/mapa-001?utm_source=youtube&utm_campaign=piece-13add02f-39bd-4a21-8966-175b2fa7f6cf Capítulos 0:00 Qual navegador abrir para cada tarefa 0:18 O Atlas saiu do ar 0:32 IA no passageiro ou no volante 0:57 1. Gemini no Chrome 2:28 2. Opera 3:39 3. Brave (Leo) 4:52 4. Edge (Copilot) 5:53 5. Comet (Perplexity) 7:35 6. Firefox 8:39 Qual abrir primeiro Fontes Chrome: https://support.google.com/chrome/answer/16283624?hl=pt-BR Chrome, navegação automática: https://support.google.com/chrome/answer/16821166?hl=pt-BR Opera AI: https://www.opera.com/pt-br/features/browser-ai Opera Neon: https://www.operaneon.com/ Brave Leo: https://brave.com/leo/ Edge: https://explore.microsoft.com/pt-br/edge/copilot Edge, anúncio: https://thewindowsupdate.com/2026/05/13/new-updates-to-edge-across-desktop-and-mobile/ Comet: https://www.perplexity.ai/comet Perplexity, planos: https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you Teste no Comet: https://brave.com/blog/comet-prompt",
+   "duracao_s": null,
+   "fontes": [
+    "canal André Lug | Autoridade com IA"
+   ],
+   "id": "R5Zi4kKbRUw",
+   "publicado": "2026-12-28",
+   "titulo": "6 navegadores com IA: qual usar em cada tarefa (e o que o plano grátis não faz)",
+   "views": 237
+  },
+  {
+   "canal": "AI Native Dev",
+   "canal_id": "UCg3pI4p6OKSFrDVZcwRIx8A",
+   "coletado_em": "2026-12-29",
+   "descricao": "Harness engineering, AGI as a product, and the team that stopped reading AI-written code, then started again: the best of 2026 with Logan Kilpatrick, Ryan Lopopolo, Lamis Mukta and Dex Horthy. Simon Maple revisits four of the year's most-watched AI Native Dev conversations, from Google DeepMind, OpenAI, Anthropic and HumanLayer, and the story they tell about agentic coding this year. What we cover: – Why Logan Kilpatrick thinks a million times more software makes engineering judgment more valuable, not less – Why AGI will arrive as a product built around a model, not as a model release – What harness engineering is, how it differs from context engineering, and how a team with no human-written code went from about 3.5 to around 70 PRs per engineer per week – How Claude Code started as a side project at Anthropic, and why its agents get their own identities – Why every new model makes the agent harness smaller, not bigger – What happened when HumanLayer trusted the plan, spec-driven development style, and stopped reading the code Chapters: 00:00:00 - Introduction 00:01:53 - Logan Kilpatrick: What a million times more software means for developers 00:07:12 - Logan Kilpatrick: Why AGI will be a product, not a model 00:12:03 - Ryan Lopopolo: What harness engineering actually is 00:17:03 - Zero human-written code and onboarding through the agent 00:22:36 - Lamis Mukta: Claude Code's day zero at Anthropic 00:28:13 - Claude Tag, working in public and agent identities 00:31:37 - Why e",
+   "duracao_s": null,
+   "fontes": [
+    "canal AI Native Dev"
+   ],
+   "id": "RBA17BNFmeo",
+   "publicado": "2026-12-29",
+   "titulo": "AGI Will Be a Product, Not a Model | Best of 2026, Logan Kilpatrick",
+   "views": 74
+  },
+  {
+   "canal": "THE AI WAY",
+   "canal_id": "UC9t8ivuQ-589Ki7vKKVcl0g",
+   "coletado_em": "2026-12-29",
+   "descricao": "Twelve Claude skills for YouTubers, counted down from 12 to 1: strategy, research, story, hooks, Shorts scripts, repurposing, video, thumbnails, SEO and analytics. None of them were in my first two skills videos. Ranked by how much each one helps a channel grow (my judgment). Install counts and security audit results are from skills.sh on December 24, 2026. Two Higgsfield skills use paid credits. This is an animated explainer: the demonstrations illustrate what each skill is documented to do, not screen recordings. WATCH NEXT The first twelve skills: https://youtu.be/abiyz0XiLVs Twelve more skills (part 2): https://youtu.be/JjnECoFuv18 CHAPTERS 0:00 Ten jobs in one video 0:48 How I picked them 1:27 12. Content Calendar 1:53 11. Analytics and Reporting 2:21 10. Viral Reverse-Engineering 2:44 9. Baoyu YouTube Transcript 3:20 8. Storytelling and Narrative 3:44 7. Hook Writer 4:07 6. Short-Form Video Script 4:28 5. Social Content 4:52 4. Content Strategy 5:19 3. Higgsfield Faceless Video 5:48 2. Higgsfield YouTube Thumbnail 6:18 1. YouTube SEO 6:54 What to install first 7:16 One rule before you install anything RESOURCES: ALL 12 SKILLS Maker in brackets. Audits are Pass on all three unless noted. Read the skill file first; they change. 12. Content Calendar (social-media-skills), 3.5K installs. npx skills add https://github.com/social-media-skills/skills --skill content-calendar 11. Analytics and Reporting (social-media-skills), 2.9K installs. Snyk audit: Warn. npx skills add http",
+   "duracao_s": null,
+   "fontes": [
+    "canal THE AI WAY"
+   ],
+   "id": "RBXCjd7v-q0",
+   "publicado": "2026-12-29",
+   "titulo": "12 Insane Claude Skills for YouTubers (from idea to thumbnail)",
+   "views": 562
+  },
+  {
+   "canal": "MoureDev by Brais Moure",
+   "canal_id": "UCxPD7bsocoAMq8Dj18kmGyQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "El creador de Claude Code (Boris Cherny), ha contado que hace unos seis meses dejó de revisar personalmente cada cambio ...",
+   "duracao_s": 1649,
+   "fontes": [
+    "busca \"ia para programadores\""
+   ],
+   "id": "RufVNkfHYsU",
+   "publicado": null,
+   "titulo": "El creador de Claude Code tiene un consejo para programadores (y es polémico)",
+   "views": 1550
+  },
+  {
+   "canal": "TCS iON",
+   "canal_id": "UC263lDXgqkASMO6pM5B2sPA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Break language barriers with Day 3 of the TCS iON Hands-on Learning Challenge Series: Building Practical Generative AI ...",
+   "duracao_s": 1852,
+   "fontes": [
+    "busca \"gradio tutorial\" (repo gradio-app/gradio)"
+   ],
+   "id": "SEj-WmM_UKc",
+   "publicado": null,
+   "titulo": "Day 3: Build Your Own AI-Powered Multilingual Summarizer!",
+   "views": 68
+  },
+  {
+   "canal": "Mr.Techie Talks",
+   "canal_id": "UCerPl_61qW79KnC_Vo_JeXA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Welcome to Part 2 of the RAG (Retrieval-Augmented Generation) End-to-End Course in Telugu! 🚀 In this video, we dive into ...",
+   "duracao_s": 3091,
+   "fontes": [
+    "busca \"rag tutorial\""
+   ],
+   "id": "TLSOQ8NPEU4",
+   "publicado": null,
+   "titulo": "📂 RAG Document Loaders Explained | Part 2 | Full Course in English",
+   "views": 145
+  },
+  {
+   "canal": "Eye For AI",
+   "canal_id": "UCmRg6NJrBxl8GWHv0DzYSiw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Can a free Kaggle T4 make a decent song? I tested ACE Music V1 Flash with three prompts: dusty lo-fi, arcade disco, and ...",
+   "duracao_s": 277,
+   "fontes": [
+    "busca \"gradio tutorial\" (repo gradio-app/gradio)"
+   ],
+   "id": "UahLav_I3Ps",
+   "publicado": null,
+   "titulo": "Can a Free GPU Make Music This Good? | ACE Music V1 Flash + ComfyUI / Gradio",
+   "views": 133
+  },
+  {
+   "canal": "THE AI WAY",
+   "canal_id": "UC9t8ivuQ-589Ki7vKKVcl0g",
+   "coletado_em": "2026-12-29",
+   "descricao": "Anthropic released Rattle, a programming language built to prove that code is correct. Here's what it is in plain English, why Anthropic built it, the catches, and two habits from it you can use in Claude Code today. ADD THIS TO YOUR CLAUDE.md Never make a failing check pass by changing or deleting the check. If a test fails, fix the code or tell me why the test is wrong. SAY THIS BEFORE A BIG BUILD Before you code, list what must always be true about this feature. CHAPTERS 0:00 Anthropic's new language 0:29 The problem with tests 0:51 Proof instead of tests 1:25 A money bug every test missed 1:48 What Anthropic released 2:45 Why now 3:19 The catches 3:49 What you can use today 4:44 Should you care? SOURCE Rattle on GitHub: https://github.com/anthropics/rattle Rattle is a research preview. Anthropic says it isn't maintained, hasn't been security audited and shouldn't be used in production. The speed figures are Anthropic's own preliminary benchmark. GitHub pages were captured on 26 Dec 2026. This is an animated explainer: the bank accounts are made up, and the bug's result comes from a small test program written for this video. WATCH NEXT 12 Claude skills to start with: https://youtu.be/abiyz0XiLVs I'm not affiliated with Anthropic.",
+   "duracao_s": null,
+   "fontes": [
+    "canal THE AI WAY"
+   ],
+   "id": "UyYiiVH-A0c",
+   "publicado": "2026-12-28",
+   "titulo": "Anthropic Built a Language to Check Claude's Code. Here's Why.",
+   "views": 148
+  },
+  {
+   "canal": "Nishith Srivastava",
+   "canal_id": "UCqkg6LeRr3dkarLcLq7sNrA",
+   "coletado_em": "2026-12-29",
+   "descricao": "API & AI Gateways Adding MCP: Kong AI Gateway, TrueFoundry, Portkey (Palo Alto Networks / Prisma AIRS), LiteLLM.",
+   "duracao_s": 1342,
+   "fontes": [
+    "busca \"kong ai gateway\" (repo Kong/kong)"
+   ],
+   "id": "VJzR1lXYFQk",
+   "publicado": null,
+   "titulo": "MCP Gateway Comparison 2026 - The Agentics",
+   "views": 2
+  },
+  {
+   "canal": "hritikswho",
+   "canal_id": "UCYNrHfVF4OSqvrUhLdyp2Gw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Can you understand MCP and learn how to build and publish your own MCP server in just 7 minutes? How does ChatGPT access ...",
+   "duracao_s": 433,
+   "fontes": [
+    "busca \"mcp server tutorial\"",
+    "busca \"mcp servidor tutorial\""
+   ],
+   "id": "VU8JLysUk6E",
+   "publicado": null,
+   "titulo": "Master MCP in 7 Minutes — From Zero to Your First AI Server | Build, Test & Publish with Python",
+   "views": 40
+  },
+  {
+   "canal": "Hashtag Programação",
+   "canal_id": "UCafFexaRoRylOKdzGBU6Pgg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Curso Completo Claude Impressionador da Hashtag Treinamentos: ...",
+   "duracao_s": 1005,
+   "fontes": [
+    "busca \"claude code tutorial\" (repo anthropics/claude-code)"
+   ],
+   "id": "Vejh8l-Cm98",
+   "publicado": null,
+   "titulo": "Como eu aprenderia Claude Code RÁPIDO (Se fosse começar do Zero)",
+   "views": 20563
+  },
+  {
+   "canal": "Edu - AI Engineer Brasil",
+   "canal_id": "UCnWs1WCvS__6VWApGfI9mOQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Eu sou o Eduardo, criador do Tucano, um projeto open source de agentes de IA que eu uso no dia a dia. Nesta live, vou abrir o ...",
+   "duracao_s": 6026,
+   "fontes": [
+    "busca \"agno agents tutorial\" (repo agno-agi/agno)"
+   ],
+   "id": "VlPzLc3BArQ",
+   "publicado": null,
+   "titulo": "Opus Lançou!!! Construindo o “Hermes brasileiro” ao vivo",
+   "views": 1895
+  },
+  {
+   "canal": "Data for AI",
+   "canal_id": "UCuXZhz68JX5adUqqMzIV3Qw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Can AI coding agents build, fix, and maintain production data pipelines from natural-language intent -- and will they replace data ...",
+   "duracao_s": 637,
+   "fontes": [
+    "busca \"ai sql database agent\""
+   ],
+   "id": "WTkfnHPdUrA",
+   "publicado": null,
+   "titulo": "Agentic Data Engineering: AI Agents, dbt MCP & Pipeline Guardrails (Hands-On)",
+   "views": 56
+  },
+  {
+   "canal": "AI Master",
+   "canal_id": "UC0yHbz4OxdQFwmVX2BBQqLg",
+   "coletado_em": "2026-12-29",
+   "descricao": "sponsored Learn more about Upsy → https://upsy.ai/?utm_source=ai-master Join 16000+ AI creators and get the full Claude ...",
+   "duracao_s": 947,
+   "fontes": [
+    "busca \"claude code tutorial\" (repo anthropics/claude-code)"
+   ],
+   "id": "XAhF6Ahrdlk",
+   "publicado": null,
+   "titulo": "ULTIMATE Claude Tutorial: How to Use Claude AI for Beginners in 2027",
+   "views": 4980
+  },
+  {
+   "canal": "AwesomeFOSS",
+   "canal_id": "UCxA5t4APxusNgsoSsReVEhw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Penpot is the open-source design platform at 63692 stars - the biggest subject in this channel's history: design tokens, CSS Grid ...",
+   "duracao_s": 483,
+   "fontes": [
+    "busca \"figma mcp design to code\""
+   ],
+   "id": "XDSJAupV0aA",
+   "publicado": null,
+   "titulo": "Penpot: Why 1 Free Private Figma Alternative Won Open Design",
+   "views": 346
+  },
+  {
+   "canal": "Awesome",
+   "canal_id": "UCXzw-OdotBUcNA9yhuYQBwA",
+   "coletado_em": "2026-12-29",
+   "descricao": "A quick look at cybersecurity in 2027. Topics: 1. The tech escape fantasy. You are stuck buddy :) 2. How to start in cybersecurity ...",
+   "duracao_s": 522,
+   "fontes": [
+    "busca \"awesome cursorrules\" (repo PatrickJS/awesome-cursorrules)"
+   ],
+   "id": "XULZm2EYSKg",
+   "publicado": null,
+   "titulo": "The one skill I’d bet on in 2027",
+   "views": 60991
+  },
+  {
+   "canal": "Greek Bat Apologetics",
+   "canal_id": "UCosnR0jumBJH0bpVGXrRMfw",
+   "coletado_em": "2026-12-29",
+   "descricao": "How can Babylon the Great outlast the kingdoms that carry her? And why do the Beast and the powers that once benefited from ...",
+   "duracao_s": 3077,
+   "fontes": [
+    "busca \"agno agents tutorial\" (repo agno-agi/agno)"
+   ],
+   "id": "Xe2eOu1ayU8",
+   "publicado": null,
+   "titulo": "Babylon the Great - One City Across the Ages",
+   "views": 87
+  },
+  {
+   "canal": "Marco Montemagno",
+   "canal_id": "UCNg4RDHGls-HpbV10kWPlsw",
+   "coletado_em": "2026-12-29",
+   "descricao": "🎁 Find out what you can delegate to AI agents in your work: https://spiegamelofacile.com/weekend-ai/masterclass Sign up for ...",
+   "duracao_s": 752,
+   "fontes": [
+    "busca \"agno agents tutorial\" (repo agno-agi/agno)"
+   ],
+   "id": "XlSXxoNlkho",
+   "publicado": null,
+   "titulo": "No One Realizes the Massive Mess That's About to Happen",
+   "views": 875330
+  },
+  {
+   "canal": "Practical Prompts",
+   "canal_id": "UC4ehLi1T1ASHixIiDwrik3Q",
+   "coletado_em": "2026-12-29",
+   "descricao": "5 genuinely practical, copy-paste AI prompts distilled from GitHub's top open-source prompt repositories (300000+ stars ...",
+   "duracao_s": 363,
+   "fontes": [
+    "busca \"fabric daniel miessler\" (repo danielmiessler/Fabric)"
+   ],
+   "id": "XyBYsnlHnEM",
+   "publicado": null,
+   "titulo": "5 Practical AI Prompts from GitHub You Can Copy-Paste Today (Timestamps Included)",
+   "views": 60
+  },
+  {
+   "canal": "AICodeKing",
+   "canal_id": "UC0m81bQuthaQZmFbXEY9QSw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Join this channel to get access to perks: https://www.youtube.com/channel/@aicodeking/join The first thing the T3 OS website tells ...",
+   "duracao_s": 659,
+   "fontes": [
+    "busca \"OpenBot agentes Codex Claude\" (repo openbot-hub/openbot)"
+   ],
+   "id": "YSUrIaMV2ik",
+   "publicado": null,
+   "titulo": "T3 OS is an OS for Agents.. But is it USEFUL?",
+   "views": 16299
+  },
+  {
+   "canal": "Homo Ai",
+   "canal_id": "UCsRyNoDTs4De5c1-lrmM7YQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "AirLLM promette di far girare un modello da 400 miliardi di parametri su una scheda video da 4-8 GB. Funziona davvero, ma ogni ...",
+   "duracao_s": 653,
+   "fontes": [
+    "busca \"AirLLM tutorial\" (repo lyogavin/airllm)"
+   ],
+   "id": "YT8T5fMwLRM",
+   "publicado": null,
+   "titulo": "AirLLM: 400B su una scheda video da 4-8 GB? Gira, ma quanto aspetti",
+   "views": 222
+  },
+  {
+   "canal": "MYRIAD Business & Technology",
+   "canal_id": "UCGsJcGcT5UoId8Mi7Q2gPEA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Let AI build your Power BI reports for you. We'll show you how to give Claude access to your SQL database schema, so it can ...",
+   "duracao_s": 1004,
+   "fontes": [
+    "busca \"ai sql database agent\""
+   ],
+   "id": "YYpN3sUNDGA",
+   "publicado": null,
+   "titulo": "AI Builds Your Power BI Reports for You Using Your SQL Database (Step by Step with Claude)",
+   "views": 10
+  },
+  {
+   "canal": "Orestes Garcia",
+   "canal_id": "UCzxrGVnxK_yvAL_REFZyQNg",
+   "coletado_em": "2026-12-29",
+   "descricao": "... The case for the customer 3:31 The case for control 3:52 Two cautions 4:09 Ten rules Based on Daniel Miessler's unified theory ...",
+   "duracao_s": 267,
+   "fontes": [
+    "busca \"fabric daniel miessler\" (repo danielmiessler/Fabric)"
+   ],
+   "id": "YcJKS41ukKk",
+   "publicado": null,
+   "titulo": "Some of the How Is the What: Which AI Rules to Delete, Gate or State",
+   "views": 1
+  },
+  {
+   "canal": "Discover AI",
+   "canal_id": "UCfOvNb3xj28SNqPQ_JIbumg",
+   "coletado_em": "2026-12-29",
+   "descricao": "HuggingFace published new test results for the best QUANTIZED performance of LOCAL LLMs with their minimum GPU VRAM or ...",
+   "duracao_s": 518,
+   "fontes": [
+    "busca \"AirLLM tutorial\" (repo lyogavin/airllm)"
+   ],
+   "id": "YjSHoBmVYjU",
+   "publicado": null,
+   "titulo": "Best Quantization for Qwen4 (local NVIDIA GPU, Mac Mini)",
+   "views": 4503
+  },
+  {
+   "canal": "Enzo Barbatto",
+   "canal_id": "UCifUfSNdly4yFOfzSDS2xog",
+   "coletado_em": "2026-12-29",
+   "descricao": "🎓 Complete Claude Code + Antigravity Course (from Basic to Advanced) https://pay.kiwify.com.br/Lm6KZ6A 🌍 Our free community ...",
+   "duracao_s": 788,
+   "fontes": [
+    "busca \"claude code português\""
+   ],
+   "id": "YqbBKv8JojM",
+   "publicado": null,
+   "titulo": "Claude Projects: Take Claude Code With You Anywhere",
+   "views": 8001
+  },
+  {
+   "canal": "IBM Technology",
+   "canal_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Learn more about choosing between AI APIs & Self-Hosted AI here → https://ibm.biz/~2VbbQbMDd Should you use an AI API or host the model yourself? Prachi Modi compares hosted AI APIs and self-hosted models across cost, data privacy, customization, observability, and infrastructure. Learn when managed services, self-hosting, or hybrid AI deployment make sense and how each affects control over your AI systems. 00:00 – Choose Between AI APIs and Self-Hosted Models 00:13 – See How Hosted AI APIs Work 00:52 – Understand Data Privacy and Residency Concerns 01:07 – Explore Self-Hosted AI Models 01:22 – Customize Models for Specific Workloads 01:40 – Gain Observability with Self-Hosted AI 02:05 – Understand the Operational Cost of Self-Hosting 02:41 – Compare API Pricing vs. Self-Hosting Costs 03:08 – Combine Hosted and Self-Hosted AI Models 03:47 – Balance Convenience, Control & Digital Sovereignty AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~XoaZpvKyT AI was used in the creation of the transcript and metadata for this video. #selfhostedai #aiapi #aimodels #hybridai #aiengineering --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: https://www.youtube.com/@IBMTechnology 🔵 IBM: https://www.youtube.com/@IBM 🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+   "duracao_s": null,
+   "fontes": [
+    "canal IBM Technology"
+   ],
+   "id": "Z3rvGt5TVTM",
+   "publicado": "2026-12-29",
+   "titulo": "AI APIs vs. Self Hosted AI: Which Should You Use?",
+   "views": 7215
+  },
+  {
+   "canal": "Zero Analyst",
+   "canal_id": "UCD7FERT7OXNgLYkvEyy3qGQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Want to run AI locally on your Windows PC? In this tutorial, I'll show you how to set up and run Local LLMs (Large Language ...",
+   "duracao_s": 291,
+   "fontes": [
+    "busca \"LocalAI tutorial\" (repo mudler/LocalAI)"
+   ],
+   "id": "Z4gus2OZXyQ",
+   "publicado": null,
+   "titulo": "How to Run AI Locally on Windows PC | Install & Run Local LLMs",
+   "views": 286
+  },
+  {
+   "canal": "VibeKitLab",
+   "canal_id": "UCTOx1XHLVflA4yk2Je0TisA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Your Claude Code setup can burn thousands of tokens before you type a single word. In this video I walk through a complete ...",
+   "duracao_s": 628,
+   "fontes": [
+    "busca \"awesome cursorrules\" (repo PatrickJS/awesome-cursorrules)"
+   ],
+   "id": "Z959c6q40NM",
+   "publicado": null,
+   "titulo": "Claude Code Context & Handoff Workflow: Stop Wasting Tokens (2026)",
+   "views": 0
+  },
+  {
+   "canal": "KuKu Courses",
+   "canal_id": "UCl2V_h3b5xKSd-htpyO5vzA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Learn RAG Practically: https://kukucourses.com/courses/n8n Why does AI give confident wrong answers, and how do you fix it?",
+   "duracao_s": 527,
+   "fontes": [
+    "busca \"rag na prática\""
+   ],
+   "id": "_h6kwus_Qco",
+   "publicado": null,
+   "titulo": "Stop Trusting AI Until You Understand RAG",
+   "views": 35
+  },
+  {
+   "canal": "Sweet C-drama Paradise",
+   "canal_id": "UCoCvKJhMe9_k1jOTuUb5fNg",
+   "coletado_em": "2026-12-29",
+   "descricao": "kungfu #action #donnieyen #jackiechan #movie Welcome to subscribe 【Sweet C-drama Paradise】 ...",
+   "duracao_s": 4650,
+   "fontes": [
+    "busca \"HKUDS nanobot agent\" (repo HKUDS/nanobot)"
+   ],
+   "id": "al6JGqqH5rY",
+   "publicado": null,
+   "titulo": "💥Stallone hides in the forest and wipes out terrorists with a heavy sniper rifle | Action",
+   "views": 4183
+  },
+  {
+   "canal": "Cloud360 Training",
+   "canal_id": "UCs005hN86JSDg4PghrhZVjg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Use GitHub Copilot in Azure DevOps to improve your code review process. Learn how to maintain high standards before merging ...",
+   "duracao_s": 334,
+   "fontes": [
+    "busca \"ai code review\""
+   ],
+   "id": "bEKKI5sVCY4",
+   "publicado": null,
+   "titulo": "GitHub Copilot Code Review in Azure DevOps | Automate PR Reviews with AI (Step-by-Step Demo)",
+   "views": 4
+  },
+  {
+   "canal": "Network Technician",
+   "canal_id": "UC-MvaexJSNZiZOeAtEW4aoQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Website: https://www.techtohire.com Quizzes: https://quiz.techtohire.com Learn: https://learn.techtohire.com AI Offensive Security ...",
+   "duracao_s": 793,
+   "fontes": [
+    "busca \"shannon ai pentester\" (repo KeygraphHQ/shannon)"
+   ],
+   "id": "cIYv8jue7Rw",
+   "publicado": null,
+   "titulo": "AI Offensive Security Daily (2026-12-23): HexStrike AI, PentestAgent, Decepticon, MCP Poisoning",
+   "views": 27
+  },
+  {
+   "canal": "Emmanuel Corels Academy",
+   "canal_id": "UCYg-Gj3ylo8JQmAu2po6hpA",
+   "coletado_em": "2026-12-29",
+   "descricao": "https://www.udemy.com/course/ai-assisted-python-build-and-test-apps-with-github-copilot/?",
+   "duracao_s": 524,
+   "fontes": [
+    "busca \"github copilot agent mode\""
+   ],
+   "id": "c_6ehc753pQ",
+   "publicado": null,
+   "titulo": "How AI-Assisted Development Works in 2027: Assistive vs Agentic | GitHub Copilot Course Lesson 1",
+   "views": 10
+  },
+  {
+   "canal": "Thom Code",
+   "canal_id": "UCXHLQqkgmXUWOciMl4S1ztw",
+   "coletado_em": "2026-12-29",
+   "descricao": "A bill splitter whose tests pass while it loses a cent. A booking function that sold the last seat twice in 993 of 1000 runs. An install ...",
+   "duracao_s": 592,
+   "fontes": [
+    "busca \"engenharia de software com ia\""
+   ],
+   "id": "chq14TRcDIA",
+   "publicado": null,
+   "titulo": "Engineering Skills AI Won't Replace (I Tested Each One)",
+   "views": 802
+  },
+  {
+   "canal": "DHub",
+   "canal_id": "UCz82LVOdqHHSs3tqgWcLTXg",
+   "coletado_em": "2026-12-29",
+   "descricao": "... SecLists: common passwords (MIT): https://github.com/danielmiessler/SecLists Some AI illustrations and clips made with ...",
+   "duracao_s": 446,
+   "fontes": [
+    "busca \"fabric daniel miessler\" (repo danielmiessler/Fabric)"
+   ],
+   "id": "cpgh8-CcH2w",
+   "publicado": null,
+   "titulo": "I Tried to Crack My Own Password. One Took 0 Seconds",
+   "views": 162
+  },
+  {
+   "canal": "Agent TG",
+   "canal_id": "UCU8jHu8jQAunXASHKqwt_oA",
+   "coletado_em": "2026-12-29",
+   "descricao": "I tested out all 19 of the official Anthropic skills to see which ones are good and which ones are slop. Then I told Claude to go ...",
+   "duracao_s": 1358,
+   "fontes": [
+    "busca \"anthropic agent skills\" (repo anthropics/skills)"
+   ],
+   "id": "d_fdAtGT-Dc",
+   "publicado": null,
+   "titulo": "I Ranked All 19 Claude Skills. Then Claude Ranked Itself",
+   "views": 69
+  },
+  {
+   "canal": "DarkWaters9",
+   "canal_id": "UCsmnfJ6534x5vFxn0nSYVog",
+   "coletado_em": "2026-12-29",
+   "descricao": "3AMChallenge #MysteriousVideos #CreepyTikToks Tonight, we're investigating mysterious videos, unexplained sightings, and ...",
+   "duracao_s": 2347,
+   "fontes": [
+    "busca \"HKUDS nanobot agent\" (repo HKUDS/nanobot)"
+   ],
+   "id": "dip7juppc1Y",
+   "publicado": null,
+   "titulo": "When Did We Agree To This?... Episode 126",
+   "views": 64540
+  },
+  {
+   "canal": "Rashid",
+   "canal_id": "UCempF7dJzLaX8G9rha0EgEg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Get the free Business Owner's AI Playbook from this video (50 Digital Assets for marketing, sales, delivery and operations), plus ...",
+   "duracao_s": 1261,
+   "fontes": [
+    "busca \"AirLLM tutorial\" (repo lyogavin/airllm)"
+   ],
+   "id": "eswGL-bLmgE",
+   "publicado": null,
+   "titulo": "AI Can't Run Your Business Until You Build These Systems",
+   "views": 12540
+  },
+  {
+   "canal": "Nate's Studio Desk",
+   "canal_id": "UCiXTuVcFCWjGMe__M8X1Q8w",
+   "coletado_em": "2026-12-29",
+   "descricao": "Can Claude 3D replace Revit? I used it to model a three-story mixed-use building, then checked whether the drawings follow a ...",
+   "duracao_s": 850,
+   "fontes": [
+    "busca \"ai software architecture\""
+   ],
+   "id": "evMK5knD4zw",
+   "publicado": null,
+   "titulo": "Can Claude 3D Replace Revit / CAD / and all other design software?",
+   "views": 17194
+  },
+  {
+   "canal": "LearnThatStack",
+   "canal_id": "UCdM0LgFN54j-pRL-P0Ea_lg",
+   "coletado_em": "2026-12-29",
+   "descricao": "An AI coding agent says that all tests passed. The bug is still there. In 11 minutes we find out what the agent did, and make five ...",
+   "duracao_s": 672,
+   "fontes": [
+    "busca \"ai coding agent\""
+   ],
+   "id": "f-HB-VIKKik",
+   "publicado": null,
+   "titulo": "Harness Engineering - How Reliable AI Agents Actually Work?",
+   "views": 5339
+  },
+  {
+   "canal": "Effect | TypeScript for the AI Era",
+   "canal_id": "UC8wNHsXmEuoikbwRdLeoJQg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Join the Effect community → https://discord.gg/effect-ts How does a small engineering team merge ~ 7000 pull requests in a single ...",
+   "duracao_s": 1451,
+   "fontes": [
+    "busca \"cursor ai workflow\"",
+    "busca \"agentic awesome skills\" (repo sickn33/agentic-awesome-skills)"
+   ],
+   "id": "fJNLcpE52qg",
+   "publicado": null,
+   "titulo": "Code Is Cheap, Attention Isn't | Julius Marminge (Effect Days 2026)",
+   "views": 1207
+  },
+  {
+   "canal": "The Other Side of the Firewall Podcast",
+   "canal_id": "UCXZgdDvlcQ8bP_V4dEF02Yw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Co-hosts Ryan Williams Sr. and Shannon Tynes examine three cybersecurity stories: the weaponization of the ARTEX AI ...",
+   "duracao_s": 3763,
+   "fontes": [
+    "busca \"shannon ai pentester\" (repo KeygraphHQ/shannon)"
+   ],
+   "id": "hbuOSxisLjk",
+   "publicado": null,
+   "titulo": "The ARTEX AI Attack Framework",
+   "views": 9
+  },
+  {
+   "canal": "Practical Prompts",
+   "canal_id": "UC4ehLi1T1ASHixIiDwrik3Q",
+   "coletado_em": "2026-12-29",
+   "descricao": "Five copy-paste AI prompts for the jobs most of us avoid: reading the fine print, having the awkward talk, sorting a messy pile, ...",
+   "duracao_s": 965,
+   "fontes": [
+    "busca \"fabric daniel miessler\" (repo danielmiessler/Fabric)"
+   ],
+   "id": "hc5dRo81FmI",
+   "publicado": null,
+   "titulo": "5 GitHub AI Prompts for the Jobs You Keep Putting Off",
+   "views": 17
+  },
+  {
+   "canal": "MacPaw",
+   "canal_id": "UCDWIJITl160coWanTnqXrnw",
+   "coletado_em": "2026-12-29",
+   "descricao": "At REC 2026, MacPaw's product design and frontend teams share how to turn your design system into guardrails for AI agents ...",
+   "duracao_s": 380,
+   "fontes": [
+    "busca \"figma mcp design to code\""
+   ],
+   "id": "heSqUPf6sS0",
+   "publicado": null,
+   "titulo": "From idea to PR: design systems for AI | REC 2026",
+   "views": 60
+  },
+  {
+   "canal": "Cloud Champ",
+   "canal_id": "UCbg9O0JF3rVKev6wpI5_u5g",
+   "coletado_em": "2026-12-29",
+   "descricao": "In this hands-on AI RAG tutorial for beginners, we first understand how RAG works and why it is important for modern AI ...",
+   "duracao_s": 768,
+   "fontes": [
+    "busca \"rag tutorial\""
+   ],
+   "id": "iMvhwAc2lcw",
+   "publicado": null,
+   "titulo": "Beginner AI Project - Build a RAG Pipeline From Scratch [100% Free and Local]",
+   "views": 155
+  },
+  {
+   "canal": "Chris Titus Tech",
+   "canal_id": "UCg6gPGh8HU2U01vaFCAsvmQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "You don't need $10000+ in GPUs to run useful local AI. In this video, I show my realistic single-GPU setup running ...",
+   "duracao_s": 589,
+   "fontes": [
+    "busca \"LocalAI tutorial\" (repo mudler/LocalAI)"
+   ],
+   "id": "iWCS5hf2pYs",
+   "publicado": null,
+   "titulo": "My Local AI Setup",
+   "views": 20063
+  },
+  {
+   "canal": "TCS iON",
+   "canal_id": "UC263lDXgqkASMO6pM5B2sPA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Take your Generative AI skills to the next level with Day 2 of the TCS iON Hands-on Learning Challenge Series: Building Practical ...",
+   "duracao_s": 1447,
+   "fontes": [
+    "busca \"gradio tutorial\" (repo gradio-app/gradio)"
+   ],
+   "id": "ijEiJBEuJwQ",
+   "publicado": null,
+   "titulo": "Day 2: Build Your Own AI-Powered Video Summarizer!",
+   "views": 27
+  },
+  {
+   "canal": "Agentic Amit",
+   "canal_id": "UCmYjP4LkPPuDP-p-KBO_XAg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Free AI website mega skill: agenticamit.com/resources/website-studio How to build premium websites with AI that don't look ...",
+   "duracao_s": 605,
+   "fontes": [
+    "busca \"agentic awesome skills\" (repo sickn33/agentic-awesome-skills)"
+   ],
+   "id": "k53toMfx3JI",
+   "publicado": null,
+   "titulo": "Stop Building AI Slop Websites. Use This One Skill Instead.",
+   "views": 332
+  },
+  {
+   "canal": "SriharshAI Labs",
+   "canal_id": "UC9gQOMSIfyb4r3vmKGe8M3Q",
+   "coletado_em": "2026-12-29",
+   "descricao": "How does an AI agent know which database tables are available, what columns they contain and which data it needs to answer a ...",
+   "duracao_s": 1381,
+   "fontes": [
+    "busca \"ai sql database agent\""
+   ],
+   "id": "kJ7k0DVIYcg",
+   "publicado": null,
+   "titulo": "11 Building Schema Discovery Tools for AI Agents | AI Agents 101 – Part 11",
+   "views": 89
+  },
+  {
+   "canal": "Ari Explains AI",
+   "canal_id": "UCcLIk5E_e-WNuVGj5w4NXag",
+   "coletado_em": "2026-12-29",
+   "descricao": "Claude Code 2.1.349 — covered in the December 17 roundups of Anthropic's changelog — lets the agent respond to signals from ...",
+   "duracao_s": 285,
+   "fontes": [
+    "busca \"claude code subagents\""
+   ],
+   "id": "ldMJSG7BbKQ",
+   "publicado": null,
+   "titulo": "Claude Code 2.1.349: The Agent Can Now Run 64 Subagents at Once",
+   "views": 0
+  },
+  {
+   "canal": "Life Of Gaurz",
+   "canal_id": "UCNl9pCCDFUWqWmvk4sI5WLA",
+   "coletado_em": "2026-12-29",
+   "descricao": "If you've been wondering whether Claude Code is just hype or a legitimate game-changer for agentic coding, this deep dive ...",
+   "duracao_s": 566,
+   "fontes": [
+    "busca \"agentic coding workflow\""
+   ],
+   "id": "mnb-Y0s4vao",
+   "publicado": null,
+   "titulo": "I Coded 1000+ Hours With Claude Code. This Is What I Got Wrong",
+   "views": 148
+  },
+  {
+   "canal": "eXplained by A.I.",
+   "canal_id": "UC4Fbgr0Y8A-nZnA5hwEIAPQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "... US leaderboard (June 2025): https://xbow.com/blog/top-1-how-xbow-did-it/ Open-source AI pentest agents compared (Stingrai, ...",
+   "duracao_s": 520,
+   "fontes": [
+    "busca \"shannon ai pentester\" (repo KeygraphHQ/shannon)"
+   ],
+   "id": "my41pAJXH8U",
+   "publicado": null,
+   "titulo": "The Best AI Pentest Toolkit You Can Run at Home (Every Agent Scored)",
+   "views": 44
+  },
+  {
+   "canal": "Matheus Mongarde",
+   "canal_id": "UC1AGpxs2yz2l4EXv0Wur3Qg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Parei de usar o OpenBot e comecei a usar o Codex no sistema de restaurante. Olha no que deu Nesse vídeo eu fecho o ...",
+   "duracao_s": 2248,
+   "fontes": [
+    "busca \"OpenBot agentes Codex Claude\" (repo openbot-hub/openbot)"
+   ],
+   "id": "nIPWAnHCg78",
+   "publicado": null,
+   "titulo": "Larguei o OpenBot e fui pro Codex: olha no que deu",
+   "views": 957
+  },
+  {
+   "canal": "Dev in Practice",
+   "canal_id": "UCntFQzRXIpaMIRDNcDf0gTQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Over Christmas week (Dec 21-26, 2026), attackers flooded the skills.sh AI coding directory with roughly 10000 fake skills and ...",
+   "duracao_s": 335,
+   "fontes": [
+    "busca \"awesome cursorrules\" (repo PatrickJS/awesome-cursorrules)"
+   ],
+   "id": "nnm6SQO3TIs",
+   "publicado": null,
+   "titulo": "Fake skills.sh AI Skills Steal Claude Code & Cursor Keys",
+   "views": 35
+  },
+  {
+   "canal": "Ultimate MLE",
+   "canal_id": "UCt84tNBXwuzpWWrefVW2Guw",
+   "coletado_em": "2026-12-29",
+   "descricao": "All Mastering LLM lessons: https://www.youtube.com/playlist?list=PLLxaDjdrZUV8 Teaching folks about LLM - follow for more ...",
+   "duracao_s": 354,
+   "fontes": [
+    "busca \"llm security prompt injection\""
+   ],
+   "id": "npQ_rAragHU",
+   "publicado": null,
+   "titulo": "Mastering LLM [Prompt Injection]",
+   "views": 4
+  },
+  {
+   "canal": "HMA WebCode",
+   "canal_id": "UCCj8edobyplMAnhwYvi9n4A",
+   "coletado_em": "2026-12-29",
+   "descricao": "What if you could run three AI coding agents inside VS Code at the same time and use them to build one complete website?",
+   "duracao_s": 336,
+   "fontes": [
+    "busca \"ai coding agent\""
+   ],
+   "id": "oIGtlKtgyMY",
+   "publicado": null,
+   "titulo": "I Ran Multiple FREE AI Coding Agents in VS Code at Once! New Updates!",
+   "views": 32
+  },
+  {
+   "canal": "LEARNING PARTNER",
+   "canal_id": "UCtLj4BjaQkltZ6NfLnmEigg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Welcome to Episode #6 of our Complete .NET Developer Full Course in Hindi! In this video, we will understand Access Modifiers in C# with practical coding examples and learn how to control the accessibility of properties, fields and methods within a class, derived class and through object creation. For one to one Connect, Say Hi on +91 8446364288 👉 Connect on WhatsApp : https://chat.whatsapp.com/Ia0Dz38K2hiD42fmjp1N72 👉 Connect on LinkedIn: https://www.linkedin.com/in/chetanjogi-dev/ Access Modifiers are an important part of Object-Oriented Programming (OOP) and are frequently asked in C# and .NET Developer interviews. **Topics Covered in This Video:** - What are Access Modifiers in C#? - Why Do We Need Access Modifiers? - Public Access Modifier - Private Access Modifier - Protected Access Modifier - Accessing Members Within the Same Class - Accessing Members in a Derived Class - Accessing Members Through Object Creation - Difference Between Public, Private and Protected - Practical Examples Using Inheritance **Complete .NET Developer Course Roadmap:** - Phase 1: C# Programming - Phase 2: Database & SQL - Phase 3: ASP.NET Core Web API Development **Who Should Watch This Series?** - Angular and React Developers - UI Developers transitioning to Full Stack Development - Beginners learning C# and .NET - Developers preparing for .NET Developer Interviews - Working professionals looking to upgrade their technical skills If you are a frontend developer planning to become a Full Stack",
+   "duracao_s": null,
+   "fontes": [
+    "canal LEARNING PARTNER"
+   ],
+   "id": "oMFVY5jbOBU",
+   "publicado": "2026-12-29",
+   "titulo": "C# Tutorial for Beginners in Hindi #6 | .NET Developer Full Course | Access Modifiers",
+   "views": 166
+  },
+  {
+   "canal": "Run It Local",
+   "canal_id": "UCvQ4krhheYmVibo3nfVdrJw",
+   "coletado_em": "2026-12-29",
+   "descricao": "nanobot is a free, open-source, self-hosted workspace for AI models. You can use it from your browser, your terminal, or chat apps ...",
+   "duracao_s": 286,
+   "fontes": [
+    "busca \"HKUDS nanobot agent\" (repo HKUDS/nanobot)"
+   ],
+   "id": "oOaTX_ZfJZc",
+   "publicado": null,
+   "titulo": "Run nanobot: AI Agent in Telegram, Slack and Discord",
+   "views": 11
+  },
+  {
+   "canal": "SkyWebAI",
+   "canal_id": "UCMatu5ybz3MJjRSVMqE_z7w",
+   "coletado_em": "2026-12-29",
+   "descricao": "A production agent runtime optimizes what prototyping frameworks ignore: instantiation cost, typed workflow surfaces, and a ...",
+   "duracao_s": 293,
+   "fontes": [
+    "busca \"agno agents tutorial\" (repo agno-agi/agno)"
+   ],
+   "id": "oP1sydrCYLk",
+   "publicado": null,
+   "titulo": "Production Agent Runtimes, Fast Instantiation and Typed Workflows | AI Agent Engineering #18",
+   "views": 1
+  },
+  {
+   "canal": "João Vitor | IA Aplicada",
+   "canal_id": "UCeA7EhgbnFxinOTzf3jmV1g",
+   "coletado_em": "2026-12-29",
+   "descricao": "Conheça meu curso EASY AI – Claude do Zero https://easy-ai-claude-do-zero.pages.dev/ Você sabia que o Claude Code pode ...",
+   "duracao_s": 541,
+   "fontes": [
+    "busca \"wshobson agents claude code\" (repo wshobson/agents)"
+   ],
+   "id": "pyHTDSmTDAM",
+   "publicado": null,
+   "titulo": "24 Skills e Plugins GRATUITOS que Você Precisa Conhecer no Claude Code",
+   "views": 201
+  },
+  {
+   "canal": "Trilha da IA",
+   "canal_id": "UCb7As3oE9SGBtYvrGGD3Q4w",
+   "coletado_em": "2026-12-29",
+   "descricao": "Instalei o Claude Code do zero num Windows 11 e fiz o primeiro pedido: um app de lista de tarefas, em português. Instalação em ...",
+   "duracao_s": 564,
+   "fontes": [
+    "busca \"claude code português\""
+   ],
+   "id": "qca4rQnhy2U",
+   "publicado": null,
+   "titulo": "Claude Code do zero no Windows: instalei e mostro o custo",
+   "views": 3
+  },
+  {
+   "canal": "Plainwire",
+   "canal_id": "UC11KyKmM1EjYe0wk4cUhgtw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Connectors, skills, MCP and plugins sound like four versions of the same thing. They're not. This video explains each one with a ...",
+   "duracao_s": 261,
+   "fontes": [
+    "busca \"claude code skills\""
+   ],
+   "id": "rAPasn3Qk0E",
+   "publicado": null,
+   "titulo": "Claude Skills vs MCP vs Plugins: Which One Do You Need?",
+   "views": 44
+  },
+  {
+   "canal": "Aiboostr",
+   "canal_id": "UCWxwn4t3-DyOGSHEJBr2UYw",
+   "coletado_em": "2026-12-29",
+   "descricao": "... layer by layer: Gateway: LiteLLM, Kong AI Gateway, Envoy AI Gateway, Apache APISIX, Bifrost, IBM ContextForge, ToolHive, ...",
+   "duracao_s": 1445,
+   "fontes": [
+    "busca \"kong ai gateway\" (repo Kong/kong)"
+   ],
+   "id": "r_65u634znk",
+   "publicado": null,
+   "titulo": "Building a Sovereign AI Governance Stack with Open Source | AGNTCon + MCPCon Europe",
+   "views": 140
+  },
+  {
+   "canal": "Albert Olgaard",
+   "canal_id": "UCdrYxpEy-e8uVDWYzFK3dCA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Try Bionic from LM Studio on an Intel® Core™ Ultra Series 3 laptop: https://intel.ly/4B4k8qe Thanks to Intel for partnering with me ...",
+   "duracao_s": 403,
+   "fontes": [
+    "busca \"LocalAI tutorial\" (repo mudler/LocalAI)"
+   ],
+   "id": "r_ba8GgVlms",
+   "publicado": null,
+   "titulo": "You Need to Learn How to Use Local AI Right Now",
+   "views": 56400
+  },
+  {
+   "canal": "Luke Finance",
+   "canal_id": "UCCQ1uKUUYUXDnjYTAJUppQA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Master Claude for Finance with AI Finance Mastery ...",
+   "duracao_s": 1295,
+   "fontes": [
+    "busca \"claude code skills\""
+   ],
+   "id": "t_bQe_cGYmE",
+   "publicado": null,
+   "titulo": "4 Claude AI Agent Skills For Finance (No Coding)",
+   "views": 324
+  },
+  {
+   "canal": "Soheib Kiani",
+   "canal_id": "UC0wowU1MrXOJ1hmU4heDSLA",
+   "coletado_em": "2026-12-29",
+   "descricao": "Agentic AI architecture, taught as five parts: planning, execution, reflection, memory and control loops. For each part you see how ...",
+   "duracao_s": 1997,
+   "fontes": [
+    "busca \"ai software architecture\""
+   ],
+   "id": "vTxnp2LThPs",
+   "publicado": null,
+   "titulo": "How I Build AI Agents: A Complete Architecture Guide",
+   "views": 16550
+  },
+  {
+   "canal": "AI Cyber Podcast",
+   "canal_id": "UCLVBZGrZ_9Gcr6zlDJU1ZYA",
+   "coletado_em": "2026-12-29",
+   "descricao": "In this episode of the AI Cyber Podcast, Confidence Staveley discusses with Daniel Miessler, a security veteran (with over 25 ...",
+   "duracao_s": 2919,
+   "fontes": [
+    "busca \"fabric daniel miessler\" (repo danielmiessler/Fabric)"
+   ],
+   "id": "vVF1puTD6nU",
+   "publicado": null,
+   "titulo": "Why Companies Buy All the AI and Get Nothing | Daniel Miessler",
+   "views": 73
+  },
+  {
+   "canal": "지투지 - 지식에서 지혜로",
+   "canal_id": "UCMU_E_ribTOk7HNXpTle2Rw",
+   "coletado_em": "2026-12-29",
+   "descricao": "This document outlines three practical usage paths for Agentic Awesome Skills that involve selecting skills from the catalog ...",
+   "duracao_s": 881,
+   "fontes": [
+    "busca \"agentic awesome skills\" (repo sickn33/agentic-awesome-skills)"
+   ],
+   "id": "vsSlmgqVftc",
+   "publicado": null,
+   "titulo": "[Agentic Awesome Skills] 3,899 Skills: Don't Install Them All, Pick and Choose",
+   "views": 254
+  },
+  {
+   "canal": "Futurepedia",
+   "canal_id": "UC_RovKmk0OCbuZjA8f08opw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Build AI agents with Claude (27 ready-to-copy agents)* https://clickhubspot.com/uavo More from Futurepedia: Get your free AI ...",
+   "duracao_s": 417,
+   "fontes": [
+    "busca \"ai coding agent\""
+   ],
+   "id": "vtEMMdJ3xIk",
+   "publicado": null,
+   "titulo": "From Zero to Your First AI Agent in 6 Minutes",
+   "views": 44466
+  },
+  {
+   "canal": "Muhammad Ali Ilyas",
+   "canal_id": "UCG--RGzBolrQlPdA5Pgl-mw",
+   "coletado_em": "2026-12-29",
+   "descricao": "I installed 7 Claude Code mobile design skills, built the same water tracker app with each one from the same prompt, and scored ...",
+   "duracao_s": 818,
+   "fontes": [
+    "busca \"wshobson agents claude code\" (repo wshobson/agents)"
+   ],
+   "id": "vy1l_ej_gJQ",
+   "publicado": null,
+   "titulo": "I Tested 7 Claude Code Design Skills on the Same App. Only 4 Did Anything",
+   "views": 8
+  },
+  {
+   "canal": "Cyber Sentient",
+   "canal_id": "UCjLZNebWn8Vu0wkFoBmLCtg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Every time you open a new chat, your local AI starts over from zero — and stuffing 100000 tokens into context still buries what ...",
+   "duracao_s": 324,
+   "fontes": [
+    "busca \"LocalAI tutorial\" (repo mudler/LocalAI)"
+   ],
+   "id": "wEt_VA9fopE",
+   "publicado": null,
+   "titulo": "LF001 - How to Give Your Local AI Real Memory (Without Getting Hacked)",
+   "views": 616
+  },
+  {
+   "canal": "AI Native Dev",
+   "canal_id": "UCg3pI4p6OKSFrDVZcwRIx8A",
+   "coletado_em": "2026-12-29",
+   "descricao": "A software factory isn't a product you buy, it's a discipline: moving AI coding agents off individual laptops and into shared, automated, measurable workflows. Massimo Re Ferre, Senior Principal Product Manager at AWS working on Kiro, shares what Amazon and its enterprise customers are learning about cost control, standardization and trust on the road from coding tools to coding platforms. Recorded at AI DevCon New York 2026. What we cover: – From in the loop to on the loop, and what comes next – Three shifts: agents moving to the cloud, more automation, and agents as team members – Mapping the software factory onto the whole SDLC – The 80/20 rule of AI coding spend, and how to tell if it's worth it – Why trust in a software factory starts with intent, not tests – Lessons from the Kiro team's own software factory Chapters: 00:00:00 - Introduction 00:01:59 - In the loop, on the loop, and what comes next 00:03:49 - Three shifts: cloud, automation, agents as teammates 00:05:31 - Mapping the software factory onto the SDLC 00:10:57 - How AI coding tool costs are changing 00:16:08 - Is it worth it? Cost control and the minimum viable model 00:20:16 - Standardizing how engineers use coding agents 00:23:35 - Trust starts with intent 00:26:48 - Inside the Kiro team's software factory 00:30:19 - Three takeaways Register now for AI DevCon London 2027, June 7–9 at The Brewery, Moorgate: https://tessl.co/c3e Try Tessl today and build a software factory you can trust: https://tessl.co/n1x ",
+   "duracao_s": null,
+   "fontes": [
+    "canal AI Native Dev"
+   ],
+   "id": "wiK2SV3gkCo",
+   "publicado": "2026-12-29",
+   "titulo": "Software Factories Are a Discipline, Not a Technology | Massimo Re Ferre, AWS",
+   "views": 358
+  },
+  {
+   "canal": "Cognitive Capital",
+   "canal_id": "UCiUl526xAihHGMIImbqx_BQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "Free weekly email — every Claude change in one short read, every Friday: ...",
+   "duracao_s": 752,
+   "fontes": [
+    "busca \"claude code subagents\""
+   ],
+   "id": "wlLoGWdnw8E",
+   "publicado": null,
+   "titulo": "Claude Code Subagents, Skills and Hooks: Make It Work the Way You Do | Claude Master",
+   "views": 55
+  },
+  {
+   "canal": "Eric Tech",
+   "canal_id": "UCOXRjenlq9PmlTqd_JhAbMQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "BuildYourStore: https://www.buildyourstore.ai/eric-tech/ This video is sponsored by BuildYourStore. Jensen Huang says Nvidia is going to be a frontier AI model company. Three days later, Elon Musk said SpaceX can train its next big model in about 20 days instead of over six months, with help from Starlink's software team. That same day, an Anthropic researcher said Claude's obsession with rules is the biggest thing holding back their work. I go through Jensen's plan for specialist AI, why he wants 99% of a company's security work on open and free models, how Musk's team sped up training, and what one researcher says Claude did to his data. Then, why I think Nvidia is a bigger problem for Anthropic than Musk is. Prices, scores and Grok's status are as of December 28, 2026. 👋 𝗛𝗲𝘆, 𝗜’𝗺 𝗘𝗿𝗶𝗰. I'm a senior AI software engineer who worked at Amazon and Microsoft. I'm building BookZero with Claude Code. 🔗 𝗟𝗶𝗻𝗸𝘀 - Join our Skool community: https://www.skool.com/erictech/about - Check out AI Bookkeeping: https://bookzero.ai Sources - Jensen Huang and Gavin Baker on No Priors: https://www.youtube.com/watch?v=RW2ExRs1U3o - Arthur Mensch interview: https://www.youtube.com/watch?v=GJPP6OCKa4U - Dario Amodei at TIME: https://www.youtube.com/watch?v=owfR2IAV-dk - Anthropic's new limits: https://www.anthropic.com/news/expanding-safeguards-ai-research - Nvidia's open models: https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries - Mistral 5 test ",
+   "duracao_s": null,
+   "fontes": [
+    "canal Eric Tech"
+   ],
+   "id": "wmpibjC3kf8",
+   "publicado": "2026-12-29",
+   "titulo": "Nvidia, Musk, and the Future of Al: What You Need to Know",
+   "views": 3637
+  },
+  {
+   "canal": "Beneath the Stack",
+   "canal_id": "UCCTrMl5rjR3yTRc6o7NIgdg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Agent-first software, explained: how to build an app that people can click and AI agents can use, with a CLI, MCP and a skill file.",
+   "duracao_s": 363,
+   "fontes": [
+    "busca \"ai software architecture\""
+   ],
+   "id": "yK1Ch_EltWQ",
+   "publicado": null,
+   "titulo": "Agent-First Architecture: Software AI Agents Can Use",
+   "views": 36
+  },
+  {
+   "canal": "KAI'S STUDIO",
+   "canal_id": "UCq7eK9BnQ9wqipemWLhVaQw",
+   "coletado_em": "2026-12-29",
+   "descricao": "Your AI can chat, but it cannot call your code. Build an MCP server in Python with FastMCP, tool schemas, safe search, stdio, ...",
+   "duracao_s": 592,
+   "fontes": [
+    "busca \"mcp server tutorial\""
+   ],
+   "id": "yWSZ9Iqbmrs",
+   "publicado": null,
+   "titulo": "Build Your First MCP Server in Python: Give AI Real Tools (Full Demo)",
+   "views": 5
+  },
+  {
+   "canal": "옆자리 AI",
+   "canal_id": "UCwwAL6FfiDYflbucIUEe25A",
+   "coletado_em": "2026-12-29",
+   "descricao": "정정(12/24): 영상에서 Mac·Linux에서는 아무 일도 하지 않는다고 했는데, JFrog가 12월 22일 보고서를 고쳤습니다. 12월 21일 오후 8 ...",
+   "duracao_s": 369,
+   "fontes": [
+    "busca \"awesome cursorrules\" (repo PatrickJS/awesome-cursorrules)"
+   ],
+   "id": "yZ0fHr0V9XE",
+   "publicado": null,
+   "titulo": "무료 AI 스킬 깔아 봤다면, 24시간 급상승 1위가 가짜였어요",
+   "views": 24
+  },
+  {
+   "canal": "AleksanderTalksDev",
+   "canal_id": "UCK2XBYkeR_WrdCLFdecDOUQ",
+   "coletado_em": "2026-12-29",
+   "descricao": "CLAUDE.md and AGENTS.md explained: the project instruction file that makes AI coding agents follow your rules, plus skills, and ...",
+   "duracao_s": 406,
+   "fontes": [
+    "busca \"awesome cursorrules\" (repo PatrickJS/awesome-cursorrules)"
+   ],
+   "id": "y_ZJrH_SvHY",
+   "publicado": null,
+   "titulo": "The File That Makes AI Code Like a Senior Engineer",
+   "views": 254
+  },
+  {
+   "canal": "AI Master",
+   "canal_id": "UC0yHbz4OxdQFwmVX2BBQqLg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Start building with Softr! https://dub.sh/x2I2KIx Build real tools with Claude Code: join 16000+ AI creators, get the full course ...",
+   "duracao_s": 872,
+   "fontes": [
+    "busca \"claude code tutorial\" (repo anthropics/claude-code)"
+   ],
+   "id": "yqcHhbgYRlE",
+   "publicado": null,
+   "titulo": "How to Use Claude Code With a Database (Claude MCP Tutorial)",
+   "views": 467
+  },
+  {
+   "canal": "Rebel with a Rake",
+   "canal_id": "UCTt8KKNhmokfzOjQxT0Tz4w",
+   "coletado_em": "2026-12-29",
+   "descricao": "Hey friends! Here's my version of ASMR… a little raking, a little reading and a whole lot of pine needles. You'd think with two of me ...",
+   "duracao_s": 244,
+   "fontes": [
+    "busca \"fabric daniel miessler\" (repo danielmiessler/Fabric)"
+   ],
+   "id": "z25ARdEkFaI",
+   "publicado": null,
+   "titulo": "A Little Raking, a Little Reading",
+   "views": 76
+  },
+  {
+   "canal": "Lex Clips",
+   "canal_id": "UCJIfeSCssxSC_Dhc5s7woww",
+   "coletado_em": "2026-12-29",
+   "descricao": "*GUEST BIO:* Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering ...",
+   "duracao_s": 741,
+   "fontes": [
+    "busca \"claude code\""
+   ],
+   "id": "zK1Vpv2-YZk",
+   "publicado": null,
+   "titulo": "Why Anthropic deleted 80% of Claude system prompt | Lex Fridman",
+   "views": 105782
+  },
+  {
+   "canal": "silvia kh Shuvessa",
+   "canal_id": "UCQ2bMZHtp5Fl2YoOLyPWMsg",
+   "coletado_em": "2026-12-29",
+   "descricao": "Our spam filter from Ep 59 is 98.65% accurate, but it disappears when Colab closes. In this episode we turn it into something ...",
+   "duracao_s": 558,
+   "fontes": [
+    "busca \"gradio tutorial\" (repo gradio-app/gradio)"
+   ],
+   "id": "zlTUqG78bbA",
+   "publicado": null,
+   "titulo": "Save and Deploy a Machine Learning Model | joblib + Gradio App | ML Course Ep 60",
+   "views": 5
+  },
+  {
+   "canal": "THE AI WAY",
+   "canal_id": "UC9t8ivuQ-589Ki7vKKVcl0g",
+   "coletado_em": "2026-12-29",
+   "descricao": "You pick Claude Opus 5.6, ask a question, and an older model answers. That is not a bug. Here is what sets it off, how often it happens, and what to do if it catches you by mistake. CHAPTERS 0:00 It switched 0:24 How it works 0:52 The four areas 1:30 The check that just stops 1:42 How often it happens 2:00 Which model you get 2:11 The catch 2:22 Three things to do 2:45 If this is your job 2:55 Should it stop you? GOOD TO KNOW - You can switch back to your model at any time from the model picker. - Editing your last message before you try again often helps. - In Settings, Capabilities, there is a switch called \"Switch models when a message is flagged\". It is on by default. If you turn it off, the chat pauses instead. - To report a wrong block, use Send feedback. SOURCES (read December 27, 2026) Claude Opus 5.6 announcement: https://www.anthropic.com/news/claude-opus-5-6 Why Claude switched models (Opus): https://support.claude.com/en/articles/16049681 Cyber Verification Program: https://www.anthropic.com/news/cyber-verification-program Life Sciences Verification Program: https://www.anthropic.com/news/life-sciences-verification-program WHAT IS REAL AND WHAT IS ILLUSTRATED The rates, model names, program names and quotes come from Anthropic's pages above. The chats, the switch notice, the strictness dial and the example requests are illustrations. The real notice may look different. The narration uses an AI voice. TheAIway is not affiliated with Anthropic. #Claude #ClaudeAI #AI",
+   "duracao_s": null,
+   "fontes": [
+    "canal THE AI WAY"
+   ],
+   "id": "zu5nnDqd9-s",
+   "publicado": "2026-12-28",
+   "titulo": "Why Claude Just Switched You to an Older Model",
+   "views": 313
+  }
+ ]
+}
