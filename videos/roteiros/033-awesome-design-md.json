@@ -1,0 +1,394 @@
+{
+ "repo": "VoltAgent/awesome-design-md",
+ "titulo_youtube": "Um arquivo e o Claude Code cria telas no estilo de sites FAMOSOS (awesome-design-md)",
+ "descricao_youtube": "Pediu uma tela para a IA e ela saiu sem a cara que você imaginou? O awesome-design-md, com cerca de 147 mil estrelas no GitHub, reúne arquivos DESIGN.md com o estilo visual de sites como Claude, Vercel e Cursor, para o Claude Code ou outro agente de IA seguir na hora de criar sites e apps. Você vai ver o que vai dentro desse arquivo, como usar em três passos, sem instalar nada, e o cuidado que quase ninguém comenta antes de usar o visual de uma marca.",
+ "tags": [
+  "awesome-design-md",
+  "Claude Code",
+  "inteligência artificial",
+  "DESIGN.md",
+  "design com IA",
+  "agentes de IA",
+  "criar site com IA",
+  "vibe coding",
+  "design system",
+  "UI design",
+  "programar com IA",
+  "Google Stitch"
+ ],
+ "capa": {
+  "linha1": "Dê estilo às telas da IA",
+  "linha2": "Com um só arquivo de texto"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Um arquivo de texto muda o visual que a IA cria",
+   "subtitulo": "Arquivos DESIGN.md com o estilo de sites famosos, para o seu agente de IA seguir",
+   "falas": [
+    {
+     "texto": "Você pede uma tela para a IA e ela até funciona, mas não tem a cara que você imaginou?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Um único arquivo de texto ajuda nisso. E o awesome-design-md tem uma coleção inteira deles.",
+     "falado": "Um único arquivo de texto ajuda nisso. E o Ósam Dizáin ême dê tem uma coleção inteira deles.",
+     "mostra": null
+    },
+    {
+     "texto": "Ele é o número 33 entre os repositórios de IA mais estrelados do GitHub, com cerca de 147 mil estrelas.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que tem nesse arquivo, como usar e para quem serve.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E no final eu mostro o cuidado que quase ninguém comenta antes de usar o visual de uma marca famosa.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Só o pedido x pedido com guia",
+   "esquerda": {
+    "titulo": "Só o pedido",
+    "itens": [
+     "A IA escolhe cores e fontes no chute",
+     "Cada tela sai de um jeito",
+     "Visual genérico, parecido com tantos outros"
+    ]
+   },
+   "direita": {
+    "titulo": "Pedido + DESIGN.md",
+    "itens": [
+     "Cores, fontes e botões já definidos",
+     "Todas as telas seguem as mesmas regras",
+     "O estilo que você escolheu como referência"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Um agente de IA, como o Claude Code ou o Cursor, é um assistente que cria e edita os arquivos do seu projeto.",
+     "falado": "Um agente de IA, como o Cláude Code ou o Cârsor, é um assistente que cria e edita os arquivos do seu projeto.",
+     "mostra": null
+    },
+    {
+     "texto": "Quando você só pede uma tela, ele escolhe as cores e as fontes no chute.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Cada página sai de um jeito, e o visual fica genérico.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Com um DESIGN.md na pasta, o agente já sabe as cores, as fontes e o formato dos botões.",
+     "falado": "Com um dizáin ême dê na pasta, o agente já sabe as cores, as fontes e o formato dos botões.",
+     "mostra": 4
+    },
+    {
+     "texto": "Aí todas as telas seguem as mesmas regras, no estilo que você escolheu como referência.",
+     "falado": "",
+     "mostra": 5
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O que vai dentro do arquivo",
+   "itens": [
+    "O clima: sério, divertido, minimalista...",
+    "Cores com função: fundo, destaque, texto, alerta",
+    "Fontes, com tamanhos, pesos e espaço entre linhas",
+    "Botões, cartões e campos, em cada situação",
+    "Layout, espaços e uma lista do que evitar"
+   ],
+   "falas": [
+    {
+     "texto": "Por dentro, o DESIGN.md é um design system em texto: o manual de identidade visual de uma marca, com as regras que deixam tudo com a mesma cara.",
+     "falado": "Por dentro, o dizáin ême dê é um dizáin sístem em texto: o manual de identidade visual de uma marca, com as regras que deixam tudo com a mesma cara.",
+     "mostra": null
+    },
+    {
+     "texto": "Começa pelo clima: se o visual é sério, divertido ou minimalista.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Depois, as cores, cada uma com a sua função: fundo, destaque, texto, alerta.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Tem as fontes e os componentes: botões, cartões e campos, até como ficam quando você passa o mouse.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E fecha com o layout, os espaços, o que fazer e o que evitar, e dicas de como pedir para o agente.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "A coleção",
+   "texto": "Claude, Vercel, Cursor, GitHub, Ollama e dezenas de outros sites, cada um com o seu DESIGN.md pronto para usar",
+   "falas": [
+    {
+     "texto": "A coleção tem dezenas de estilos, separados por área: IA, programação, bancos de dados e mais.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "O do Claude tem um tom terracota quente e um layout de revista. O da Vercel é preto e branco, bem preciso.",
+     "falado": "O do Cláude tem um tom terracota quente e um layout de revista. O da Vercél é preto e branco, bem preciso.",
+     "mostra": null
+    },
+    {
+     "texto": "O do Ollama parece um terminal, todo monocromático. E o do Cursor é escuro, com detalhes em degradê.",
+     "falado": "O do Olhama parece um terminal, todo monocromático. E o do Cârsor é escuro, com detalhes em degradê.",
+     "mostra": null
+    },
+    {
+     "texto": "Os arquivos foram montados analisando os sites públicos dessas empresas.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Na prática: três passos",
+   "linhas": [
+    "# 1) escolha um estilo na lista do README",
+    "# 2) salve o arquivo na pasta principal do projeto",
+    "meu-projeto/DESIGN.md",
+    "# 3) peça a tela ao agente, com as suas palavras:",
+    "Crie a página inicial seguindo o DESIGN.md"
+   ],
+   "falas": [
+    {
+     "texto": "Na prática, não tem nada para instalar. Primeiro, escolha um estilo na lista do README.",
+     "falado": "Na prática, não tem nada para instalar. Primeiro, escolha um estilo na lista do rídmi.",
+     "mostra": 0
+    },
+    {
+     "texto": "Depois, salve o arquivo com o nome DESIGN.md na raiz do projeto, a pasta principal.",
+     "falado": "Depois, salve o arquivo com o nome dizáin ême dê na raiz do projeto, a pasta principal.",
+     "mostra": 2
+    },
+    {
+     "texto": "E peça a tela ao agente, com as suas palavras, mandando seguir o DESIGN.md.",
+     "falado": "E peça a tela ao agente, com as suas palavras, mandando seguir o dizáin ême dê.",
+     "mostra": 4
+    },
+    {
+     "texto": "Dica: o AGENTS.md diz ao agente como construir o projeto; o DESIGN.md, como ele deve parecer. Os dois cabem na mesma pasta.",
+     "falado": "Dica: o êidjents ême dê diz ao agente como construir o projeto; o dizáin ême dê, como ele deve parecer. Os dois cabem na mesma pasta.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Para quem faz sentido",
+   "itens": [
+    "Quem cria sites e apps com IA e não tem designer",
+    "Ponto de partida: troque cores e fontes depois",
+    "Modelo para escrever o DESIGN.md da sua marca"
+   ],
+   "falas": [
+    {
+     "texto": "Serve para quem cria sites e apps com IA, o tal vibe coding, e não tem um designer por perto.",
+     "falado": "Serve para quem cria sites e apps com IA, o tal váib côuding, e não tem um dizáiner por perto.",
+     "mostra": null
+    },
+    {
+     "texto": "É um ponto de partida: você começa num estilo pronto e troca as cores e as fontes pelas da sua marca.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E, se você já tem um visual, eles servem de modelo para escrever o DESIGN.md do seu projeto.",
+     "falado": "E, se você já tem um visual, eles servem de modelo para escrever o dizáin ême dê do seu projeto.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "O cuidado que quase ninguém comenta",
+   "itens": [
+    "São leituras dos sites, não o manual oficial das marcas",
+    "Nome, logo e fontes têm dono: use como inspiração",
+    "Páginas de apresentação mostram pouco de formulários",
+    "O arquivo orienta, não garante: confira o resultado"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, o prometido. Esses arquivos são leituras dos sites públicos, não o manual oficial das empresas. E os sites mudam.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "A licença MIT vale para o conteúdo do repositório, não para as marcas: nome, logo e fontes têm dono.",
+     "falado": "A licença M I T vale para o conteúdo do repositório, não para as marcas: nome, logo e fontes têm dono.",
+     "mostra": 1
+    },
+    {
+     "texto": "Então use como inspiração, não para fazer um site igualzinho ao de outra empresa.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Outro ponto: muitos estilos vêm de páginas de apresentação, que mostram pouco de formulários, tabelas e erros.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E o arquivo orienta, mas não garante: o agente pode ignorar uma regra. Confira o resultado, inclusive se dá para ler bem.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha do awesome-design-md",
+   "falas": [
+    {
+     "texto": "Na ficha: cerca de 147 mil estrelas e mais de 15 mil forks, que são cópias que outras pessoas fizeram do repositório.",
+     "falado": "Na ficha: cerca de 147 mil estrelas e mais de 15 mil fórks, que são cópias que outras pessoas fizeram do repositório.",
+     "mostra": null
+    },
+    {
+     "texto": "São só arquivos de texto, sem linguagem de programação. Licença MIT, mantido pelo time do VoltAgent.",
+     "falado": "São só arquivos de texto, sem linguagem de programação. Licença M I T, mantido pelo time do Vôlt Êidjent.",
+     "mostra": null
+    },
+    {
+     "texto": "Foi criado no fim de março de 2026, tem só uns nove meses, e teve atualização há pouco mais de uma semana.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "DESIGN.md: o manual de estilo que a IA lê",
+    "Dezenas de estilos de sites conhecidos",
+    "Três passos: escolher, salvar na pasta e pedir",
+    "Inspiração, não cópia de marca",
+    "O arquivo orienta: confira o resultado"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o awesome-design-md reúne arquivos DESIGN.md, o manual de estilo que o seu agente de IA lê.",
+     "falado": "Resumindo: o Ósam Dizáin ême dê reúne arquivos dizáin ême dê, o manual de estilo que o seu agente de IA lê.",
+     "mostra": 0
+    },
+    {
+     "texto": "São dezenas de estilos, e usar leva três passos: escolher, salvar e pedir.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Só lembre: é inspiração, não cópia de marca, e vale conferir o que a IA entregou.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "E você: qual site tem o visual que você gostaria que a sua IA seguisse? Me conta nos comentários.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "Amanhã tem o gstack: o Claude Code do Garry Tan, com 23 ferramentas que fazem papel de CEO, designer e QA. Uma equipe inteira no seu agente. Até lá!",
+     "falado": "Amanhã tem o G Stack: o Cláude Code do Gári Tân, com 23 ferramentas que fazem papel de C E O, dizáiner e Q A. Uma equipe inteira no seu agente. Até lá!",
+     "mostra": 4
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Alguém transformou o visual de sites FAMOSOS em texto para a IA ler | awesome-design-md",
+  "gancho": "O visual de sites famosos, em texto",
+  "itens": [
+   "Cores com função: fundo, destaque, texto",
+   "Fontes, botões, espaços e o que evitar",
+   "Você salva na pasta e o agente segue"
+  ],
+  "falas": [
+   {
+    "texto": "E se a sua IA lesse o visual de um site famoso antes de criar a sua tela?",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Um repositório gigante do GitHub descreve o estilo de sites como o do Claude e o da Vercel em texto, com cada cor e a sua função.",
+    "falado": "Um repositório gigante do GitHub descreve o estilo de sites como o do Cláude e o da Vercél em texto, com cada cor e a sua função.",
+    "mostra": null
+   },
+   {
+    "texto": "Tem as fontes, os botões, os espaços e até a lista do que evitar.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Você salva esse DESIGN.md na pasta do projeto, pede a tela, e o agente de IA segue o estilo.",
+    "falado": "Você salva esse dizáin ême dê na pasta do projeto, pede a tela, e o agente de IA segue o estilo.",
+    "mostra": null
+   },
+   {
+    "texto": "O nome é awesome-design-md. O vídeo completo, com o cuidado de usar o visual de uma marca, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "O nome é Ósam Dizáin ême dê. O vídeo completo, com o cuidado de usar o visual de uma marca, está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 33,
+ "rank": 33,
+ "total_fila": 396,
+ "dados": {
+  "nome": "VoltAgent/awesome-design-md",
+  "descricao": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+  "estrelas": 147479,
+  "forks": 15694,
+  "linguagem": "",
+  "licenca": "MIT",
+  "topicos": [
+   "awesome-list",
+   "design-md",
+   "design-system",
+   "design-tokens",
+   "figma",
+   "landing-page",
+   "vibe-coding",
+   "vibe-design",
+   "vibecoding"
+  ],
+  "homepage": "https://getdesign.md/design-md-pro",
+  "criado_em": "2026-03-31",
+  "ultimo_push": "2026-12-21",
+  "url": "https://github.com/VoltAgent/awesome-design-md"
+ },
+ "proximo": "garrytan/gstack",
+ "gerado_em": "2026-12-29",
+ "palavras": 716
+}

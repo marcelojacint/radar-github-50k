@@ -976,5 +976,19 @@
   "stats_em": "2026-12-28",
   "short_views": 0,
   "short_curtidas": 0
+ },
+ "VoltAgent/awesome-design-md": {
+  "episodio": 33,
+  "repo": "VoltAgent/awesome-design-md",
+  "arquivo": "videos/roteiros/033-awesome-design-md.json",
+  "status": "roteiro",
+  "data": "2026-12-29",
+  "titulo": "Um arquivo e o Claude Code cria telas no estilo de sites FAMOSOS (awesome-design-md)",
+  "abertura": "Um arquivo de texto muda o visual que a IA cria",
+  "capa": {
+   "linha1": "Dê estilo às telas da IA",
+   "linha2": "Com um só arquivo de texto"
+  },
+  "short_titulo": "Alguém transformou o visual de sites FAMOSOS em texto para a IA ler | awesome-design-md"
  }
 }
