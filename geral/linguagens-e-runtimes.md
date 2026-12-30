@@ -1,18 +1,18 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 29/12/2026 · 57 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 30/12/2026 · 57 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [golang/go](https://github.com/golang/go) | 138,7 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,4 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,5 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,3 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
 | [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
 | [python/cpython](https://github.com/python/cpython) | 77 mil | Python | A linguagem de programação Python (CPython). |
 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,8 mil | Swift | A linguagem de programação Swift. |
 | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 67,3 mil | Python | Coleção de acessos a modelos de linguagem sem custo, por meio de provedores de terceiros. |
 | [FuelLabs/sway](https://github.com/FuelLabs/sway) | 61,3 mil | Rust | Linguagem para escrever contratos inteligentes confiáveis e eficientes. |
-| [typst/typst](https://github.com/typst/typst) | 58,1 mil | Rust | Typst: sistema de composição de documentos baseado em marcação, poderoso e fácil de aprender. |
+| [typst/typst](https://github.com/typst/typst) | 58,2 mil | Rust | Typst: sistema de composição de documentos baseado em marcação, poderoso e fácil de aprender. |
 | [JetBrains/kotlin](https://github.com/JetBrains/kotlin) | 53,7 mil | Kotlin | A linguagem de programação Kotlin. |
 | [charlax/professional-programming](https://github.com/charlax/professional-programming) | 51,7 mil | Python | Coleção de recursos de aprendizado para engenheiros de software curiosos. |
 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49,4 mil | Julia | A linguagem de programação Julia, voltada a computação numérica de alto desempenho. |
@@ -42,9 +42,10 @@ Atualizado em 29/12/2026 · 57 repositórios · [voltar ao catálogo](../CATALOG
 | [argotorg/solidity](https://github.com/argotorg/solidity) | 25,8 mil | C++ | Solidity, a linguagem de programação de contratos inteligentes. |
 | [zloirock/core-js](https://github.com/zloirock/core-js) | 25,5 mil | JavaScript | Biblioteca padrão modular de polyfills para JavaScript. |
 | [v8/v8](https://github.com/v8/v8) | 25,4 mil | C++ | Espelho oficial do repositório do V8, motor JavaScript do Chrome. |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 25,3 mil | C | Nova linguagem de programação compilada que promete alto desempenho para construir qualquer tipo de software, com suporte a tipos de refinamento. |
 | [ramda/ramda](https://github.com/ramda/ramda) | 24 mil | JavaScript | Ramda: biblioteca de programação funcional prática em JavaScript. |
-| [ruby/ruby](https://github.com/ruby/ruby) | 24 mil | Ruby | Ruby: a linguagem de programação. |
-| [openjdk/jdk](https://github.com/openjdk/jdk) | 23,6 mil | Java | Desenvolvimento principal do JDK (OpenJDK). |
+| [ruby/ruby](https://github.com/ruby/ruby) | 23,9 mil | Ruby | Ruby: a linguagem de programação. |
+| [openjdk/jdk](https://github.com/openjdk/jdk) | 23,7 mil | Java | Desenvolvimento principal do JDK (OpenJDK). |
 | [RustPython/RustPython](https://github.com/RustPython/RustPython) | 22,6 mil | Rust | RustPython: interpretador Python escrito em Rust. |
 | [micropython/micropython](https://github.com/micropython/micropython) | 22,4 mil | C | MicroPython: implementação enxuta do Python para microcontroladores. |
 | [meta/flow](https://github.com/meta/flow) | 22,3 mil | Rust | Flow (Meta): adiciona tipagem estática ao JavaScript. |
@@ -54,7 +55,6 @@ Atualizado em 29/12/2026 · 57 repositórios · [voltar ao catálogo](../CATALOG
 | [oracle/graal](https://github.com/oracle/graal) | 21,8 mil | Java | GraalVM: compila aplicações Java em executáveis nativos que iniciam na hora e usam menos recursos. |
 | [samber/lo](https://github.com/samber/lo) | 21,5 mil | Go | lo: biblioteca de utilitários no estilo Lodash para Go, baseada em generics. |
 | [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | 21,3 mil | Rust | Wasmer: sandboxes rápidas e leves baseadas em WebAssembly para apps e agentes de IA. |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 21 mil | C | Nova linguagem de programação compilada que promete alto desempenho para construir qualquer tipo de software, com suporte a tipos de refinamento. |
 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,8 mil | C# | Roslyn: compilador .NET para C# e Visual Basic com APIs de análise de código. |
 | [python/mypy](https://github.com/python/mypy) | 20,8 mil | Python | mypy: verificador de tipos estáticos opcional para Python. |
 | [toml-lang/toml](https://github.com/toml-lang/toml) | 20,7 mil |  | TOML: linguagem de configuração mínima e óbvia. |

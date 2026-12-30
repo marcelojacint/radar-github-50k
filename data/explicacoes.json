@@ -7758,6 +7758,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1461522454": {
+  "categoria": "Outros",
+  "categoria_geral": "Sistemas operacionais e infraestrutura",
+  "foco": false,
+  "gerado_em": "2026-12-30",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Substituto do shell do Windows escrito em Rust, com barra de tarefas, gerenciador de arquivos, busca NTFS, gerenciador de tarefas e limpador de disco em um único instalador.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "146327667": {
   "categoria": "Frameworks de agentes e orquestração",
   "categoria_geral": "DevOps e Cloud",
@@ -7820,6 +7832,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Cria uma API REST falsa completa em menos de 30 segundos, sem programar.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "1480643791": {
+  "categoria": "Plataformas de IA e automação",
+  "categoria_geral": "Apps prontos e self-hosted",
+  "foco": false,
+  "gerado_em": "2026-12-30",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Ferramenta de área de trabalho remota de baixíssima latência, com host nativo de 0,5 MB para macOS, Windows e Linux, que funciona via Tailscale ou rede local.",
   "segmentos": [],
   "traduzido": true
  },
