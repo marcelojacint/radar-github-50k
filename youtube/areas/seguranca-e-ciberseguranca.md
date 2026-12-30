@@ -1,6 +1,26 @@
 # 🎬 Segurança e cibersegurança
 
-22 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+24 vídeo(s) · atualizado em 30/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Purple team contra o Decepticon, agente autônomo de pentest](https://youtu.be/3iQWNyP5rOM)
+**The Weekly Purple Team** · 21 min · 🇺🇸 inglês · avançado · 6 mil views
+
+O episódio sobe o Decepticon, framework open source de red team autônomo com IA, e faz um exercício de purple team com ele, olhando o ataque do agente também pelo lado de quem defende.
+
+**Por que assistir:** Mostra o que um agente ofensivo autônomo faz num ambiente de teste e ajuda a pensar em como detectar esse tipo de ataque.
+
+Repositório relacionado: [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+---
+
+### [Que dados as CLIs de IA enviam pela rede: Codex CLI, Gemini CLI e Claude](https://youtu.be/dPhFN6Uwito)
+**Local Explained** · 44 min · 🇺🇸 inglês · intermediário · 7 mil views
+
+Análise do tráfego de rede de ferramentas de IA da Anthropic, da OpenAI e do Google: mostra que o Codex CLI falou com um único domínio e o que acontece quando os servidores de telemetria são bloqueados, como no caso do Gemini CLI.
+
+**Por que assistir:** Ajuda a saber que dados os agentes de código mandam para fora e se dá para bloquear a telemetria sem quebrar o uso.
+
+---
 
 ### [Tendências de cibersegurança para 2027: agentes de IA e criptografia pós-quântica](https://youtu.be/Yw-A3DE1V0w)
 **IBM Technology** · 28/12/2026 · 🇺🇸 inglês · iniciante · 32 mil views

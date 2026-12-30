@@ -1,6 +1,46 @@
 # 🎬 Engenharia e produtividade
 
-111 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+115 vídeo(s) · atualizado em 30/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [As skills mais usadas no Claude Code, a partir de 32 sugestões da comunidade](https://youtu.be/7VUCPzEKrBI)
+**mano deyvin and cortes do mano** · 18 min · 🇧🇷 português · intermediário · 84 mil views
+
+Deyvin perguntou no X quais skills as pessoas mais usam no dia a dia com IA, recebeu 32 sugestões e passa por elas, incluindo uma que deu dor de cabeça.
+
+**Por que assistir:** Ajuda a escolher, em português, quais skills vale instalar a partir do que outros devs usam de verdade.
+
+---
+
+### [Como aprender Claude Code do zero, rápido](https://youtu.be/Vejh8l-Cm98)
+**Hashtag Programação** · 17 min · 🇧🇷 português · iniciante · 21 mil views
+
+A Hashtag Programação mostra o caminho que seguiria para aprender Claude Code rapidamente, começando do zero.
+
+**Por que assistir:** Serve de ponto de partida em português para quem ainda não usa o Claude Code.
+
+Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code)
+
+---
+
+### [Código é barato, atenção não: um time pequeno e cerca de 7 mil PRs](https://youtu.be/fJNLcpE52qg)
+**Effect | TypeScript for the AI Era** · 24 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Palestra de Julius Marminge no Effect Days 2026 sobre como uma equipe pequena chegou a mergear cerca de 7 mil pull requests, num cenário em que escrever código ficou barato e a atenção do time virou o recurso escasso.
+
+**Por que assistir:** Ajuda a repensar revisão e fluxo de PRs quando agentes produzem mais código do que o time consegue ler.
+
+---
+
+### [Blood: a linguagem do time do OpenCode feita para agentes de código](https://youtu.be/PAklYf_OcEQ)
+**AI Stack Engineer** · 29/12/2026 · 🇺🇸 inglês · intermediário · 60 views
+
+Apresenta o Blood, linguagem open source da Anomaly, empresa por trás do OpenCode, criada para que agentes de código recebam respostas do compilador quase na hora. Compara com Rust: a checagem em 0,2 segundo, onde o Rust ainda ganha e a ausência de lifetimes.
+
+**Por que assistir:** Ajuda a entender por que a velocidade do ciclo de checagem pesa no trabalho dos agentes e o que muda ao trocar Rust por uma linguagem desenhada para eles.
+
+Repositório relacionado: [anomalyco/blood](https://github.com/anomalyco/blood)
+
+---
 
 ### [Como o Loom refez o app em seis semanas com Codex e Cursor](https://youtu.be/8-PWQD1OAfk)
 **How I AI** · 27 min · 🇺🇸 inglês · intermediário · 1 mil views

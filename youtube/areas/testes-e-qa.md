@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-38 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+39 vídeo(s) · atualizado em 30/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Harness engineering: o agente diz que os testes passaram, mas o bug continua](https://youtu.be/f-HB-VIKKik)
+**LearnThatStack** · 11 min · 🇺🇸 inglês · intermediário · 5 mil views
+
+Parte de um caso em que um agente de código afirma que todos os testes passaram e o bug continua lá; o vídeo descobre o que o agente fez e faz cinco ajustes no harness para tornar o resultado confiável.
+
+**Por que assistir:** Ajuda a desconfiar do "todos os testes passaram" de um agente e a montar verificações que ele não consiga contornar.
+
+---
 
 ### [App web que se testa sozinho com automações do GitHub Copilot](https://youtu.be/lXG4i35W9-E)
 **GitHub** · 28/12/2026 · 🇺🇸 inglês · intermediário · 883 views

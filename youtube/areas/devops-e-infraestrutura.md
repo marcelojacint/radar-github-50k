@@ -1,6 +1,17 @@
 # 🎬 DevOps e infraestrutura
 
-26 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+27 vídeo(s) · atualizado em 30/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [AirLLM na prática: modelo de 123B num Mac mini com 8 GB de RAM](https://youtu.be/5nm0TWgR2YA)
+**Ray Rants Tech** · 20 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Teste de LLM local em que o Mistral Large, modelo de 123B parâmetros e 245 GB, roda num Mac mini com o AirLLM usando só 8 GB de RAM.
+
+**Por que assistir:** Ajuda a avaliar o que o AirLLM entrega em hardware comum antes de apostar nele para inferência local.
+
+Repositório relacionado: [lyogavin/airllm](https://github.com/lyogavin/airllm)
+
+---
 
 ### [Agentes do GitHub Copilot na nuvem: sandboxes, Workbench e Agent Merge](https://youtu.be/88iUjrr3LQo)
 **GitHub** · 27/12/2026 · 🇺🇸 inglês · intermediário · 5 mil views

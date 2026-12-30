@@ -1,6 +1,24 @@
 # 🎬 Arquitetura de software
 
-42 vídeo(s) · atualizado em 29/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+44 vídeo(s) · atualizado em 30/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Arquitetura de agentes de IA em cinco partes: planejamento, execução, reflexão, memória e controle](https://youtu.be/vTxnp2LThPs)
+**Soheib Kiani** · 33 min · 🇺🇸 inglês · intermediário · 17 mil views
+
+Guia de arquitetura de agentes de IA dividido em cinco partes (planejamento, execução, reflexão, memória e loops de controle), mostrando como cada uma funciona.
+
+**Por que assistir:** Dá um mapa das peças de um agente para quem vai projetar ou revisar um sistema agêntico.
+
+---
+
+### [API de IA ou modelo self-hosted: como escolher](https://youtu.be/Z3rvGt5TVTM)
+**IBM Technology** · 29/12/2026 · 🇺🇸 inglês · iniciante · 7 mil views
+
+Prachi Modi compara APIs de IA hospedadas e modelos self-hosted em custo, privacidade e residência de dados, customização, observabilidade e infraestrutura, e mostra quando faz sentido usar serviço gerenciado, hospedar o modelo ou combinar os dois.
+
+**Por que assistir:** Dá critérios objetivos para decidir onde rodar o LLM de um produto em produção.
+
+---
 
 ### [RAG por dentro: como funciona essa arquitetura](https://youtu.be/UY3EF-6aXmA)
 **Leo SDK - Inteligência Artificial** · 17 min · 🇧🇷 português · intermediário · 614 views

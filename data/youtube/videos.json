@@ -594,6 +594,27 @@
   "url": "https://youtu.be/3i5jiQHALH4",
   "views": 8472
  },
+ "3iQWNyP5rOM": {
+  "area": "Segurança e cibersegurança",
+  "canal": "The Weekly Purple Team",
+  "canal_id": "UCfB_ox83jMXoQ8i_4zVNBWw",
+  "duracao_s": 1234,
+  "entrada": "2026-12-30",
+  "fontes": [
+   "busca \"shannon ai pentester\" (repo KeygraphHQ/shannon)"
+  ],
+  "id": "3iQWNyP5rOM",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Mostra o que um agente ofensivo autônomo faz num ambiente de teste e ajuda a pensar em como detectar esse tipo de ataque.",
+  "publicado": null,
+  "repo": "BitterSecurity/Decepticon",
+  "resumo": "O episódio sobe o Decepticon, framework open source de red team autônomo com IA, e faz um exercício de purple team com ele, olhando o ataque do agente também pelo lado de quem defende.",
+  "titulo": "Purple Teaming Decepticon AI Pentest Framework",
+  "titulo_pt": "Purple team contra o Decepticon, agente autônomo de pentest",
+  "url": "https://youtu.be/3iQWNyP5rOM",
+  "views": 5813
+ },
  "438fSpJ-FjE": {
   "area": "Arquitetura de software",
   "canal": "AI Engineer",
@@ -784,6 +805,27 @@
   "url": "https://youtu.be/5jxA7FRxFso",
   "views": 2529
  },
+ "5nm0TWgR2YA": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Ray Rants Tech",
+  "canal_id": "UCEnLpdLhkCULCTHMsKu2E7g",
+  "duracao_s": 1227,
+  "entrada": "2026-12-30",
+  "fontes": [
+   "busca \"AirLLM tutorial\" (repo lyogavin/airllm)"
+  ],
+  "id": "5nm0TWgR2YA",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a avaliar o que o AirLLM entrega em hardware comum antes de apostar nele para inferência local.",
+  "publicado": null,
+  "repo": "lyogavin/airllm",
+  "resumo": "Teste de LLM local em que o Mistral Large, modelo de 123B parâmetros e 245 GB, roda num Mac mini com o AirLLM usando só 8 GB de RAM.",
+  "titulo": "Local LLM on a Mac Mini: I Ran a 123B AI Model Using Only 8GB of RAM. Is AirLLM the End of Nvidia?",
+  "titulo_pt": "AirLLM na prática: modelo de 123B num Mac mini com 8 GB de RAM",
+  "url": "https://youtu.be/5nm0TWgR2YA",
+  "views": 1402
+ },
  "6EtIUNOgpUM": {
   "area": "Segurança e cibersegurança",
   "canal": "CodexSecura",
@@ -931,6 +973,29 @@
   "titulo_pt": "Agente em LangChain que testa um site com Playwright",
   "url": "https://youtu.be/7SAENCs2nq4",
   "views": 1650
+ },
+ "7VUCPzEKrBI": {
+  "area": "Engenharia e produtividade",
+  "canal": "mano deyvin and cortes do mano",
+  "canal_id": "",
+  "duracao_s": 1101,
+  "entrada": "2026-12-30",
+  "fontes": [
+   "busca \"claude code skills\"",
+   "busca \"claude code português\"",
+   "busca \"OpenBot agentes Codex Claude\" (repo openbot-hub/openbot)"
+  ],
+  "id": "7VUCPzEKrBI",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a escolher, em português, quais skills vale instalar a partir do que outros devs usam de verdade.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Deyvin perguntou no X quais skills as pessoas mais usam no dia a dia com IA, recebeu 32 sugestões e passa por elas, incluindo uma que deu dor de cabeça.",
+  "titulo": "The most popular Claude Code skills (and one that gave me a headache)",
+  "titulo_pt": "As skills mais usadas no Claude Code, a partir de 32 sugestões da comunidade",
+  "url": "https://youtu.be/7VUCPzEKrBI",
+  "views": 84319
  },
  "7gGMPFzQXl0": {
   "area": "Testes e QA",
@@ -3047,6 +3112,27 @@
   "url": "https://youtu.be/P2TpxgP387k",
   "views": 1464
  },
+ "PAklYf_OcEQ": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-30",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "PAklYf_OcEQ",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a entender por que a velocidade do ciclo de checagem pesa no trabalho dos agentes e o que muda ao trocar Rust por uma linguagem desenhada para eles.",
+  "publicado": "2026-12-29",
+  "repo": "anomalyco/blood",
+  "resumo": "Apresenta o Blood, linguagem open source da Anomaly, empresa por trás do OpenCode, criada para que agentes de código recebam respostas do compilador quase na hora. Compara com Rust: a checagem em 0,2 segundo, onde o Rust ainda ganha e a ausência de lifetimes.",
+  "titulo": "Blood Language: Is the New OpenCode Language Really Faster Than Rust?",
+  "titulo_pt": "Blood: a linguagem do time do OpenCode feita para agentes de código",
+  "url": "https://youtu.be/PAklYf_OcEQ",
+  "views": 60
+ },
  "PPJ1KcW5Dhg": {
   "area": "Engenharia e produtividade",
   "canal": "Alex - a1crew",
@@ -3639,6 +3725,27 @@
   "url": "https://youtu.be/VL5UchzbXyA",
   "views": 9092
  },
+ "Vejh8l-Cm98": {
+  "area": "Engenharia e produtividade",
+  "canal": "Hashtag Programação",
+  "canal_id": "UCafFexaRoRylOKdzGBU6Pgg",
+  "duracao_s": 1005,
+  "entrada": "2026-12-30",
+  "fontes": [
+   "busca \"claude code tutorial\" (repo anthropics/claude-code)"
+  ],
+  "id": "Vejh8l-Cm98",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Serve de ponto de partida em português para quem ainda não usa o Claude Code.",
+  "publicado": null,
+  "repo": "anthropics/claude-code",
+  "resumo": "A Hashtag Programação mostra o caminho que seguiria para aprender Claude Code rapidamente, começando do zero.",
+  "titulo": "Como eu aprenderia Claude Code RÁPIDO (Se fosse começar do Zero)",
+  "titulo_pt": "Como aprender Claude Code do zero, rápido",
+  "url": "https://youtu.be/Vejh8l-Cm98",
+  "views": 20563
+ },
  "VmHqlveKkVE": {
   "area": "Banco de dados e dados",
   "canal": "StackWhiz",
@@ -4066,6 +4173,27 @@
   "titulo_pt": "Como meus fluxos de programação com IA mudaram em um ano",
   "url": "https://youtu.be/Z2G0aEpTXsQ",
   "views": 7485
+ },
+ "Z3rvGt5TVTM": {
+  "area": "Arquitetura de software",
+  "canal": "IBM Technology",
+  "canal_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+  "duracao_s": null,
+  "entrada": "2026-12-30",
+  "fontes": [
+   "canal IBM Technology"
+  ],
+  "id": "Z3rvGt5TVTM",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Dá critérios objetivos para decidir onde rodar o LLM de um produto em produção.",
+  "publicado": "2026-12-29",
+  "repo": "",
+  "resumo": "Prachi Modi compara APIs de IA hospedadas e modelos self-hosted em custo, privacidade e residência de dados, customização, observabilidade e infraestrutura, e mostra quando faz sentido usar serviço gerenciado, hospedar o modelo ou combinar os dois.",
+  "titulo": "AI APIs vs. Self Hosted AI: Which Should You Use?",
+  "titulo_pt": "API de IA ou modelo self-hosted: como escolher",
+  "url": "https://youtu.be/Z3rvGt5TVTM",
+  "views": 7215
  },
  "Zo4hSRXD1Ww": {
   "area": "Engenharia e produtividade",
@@ -4657,6 +4785,27 @@
   "url": "https://youtu.be/d9EXwn1Eshs",
   "views": 8072
  },
+ "dPhFN6Uwito": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Local Explained",
+  "canal_id": "UCfhnA8UNM2TGaTAoaaemMqA",
+  "duracao_s": 2638,
+  "entrada": "2026-12-30",
+  "fontes": [
+   "busca \"codex cli\""
+  ],
+  "id": "dPhFN6Uwito",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a saber que dados os agentes de código mandam para fora e se dá para bloquear a telemetria sem quebrar o uso.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Análise do tráfego de rede de ferramentas de IA da Anthropic, da OpenAI e do Google: mostra que o Codex CLI falou com um único domínio e o que acontece quando os servidores de telemetria são bloqueados, como no caso do Gemini CLI.",
+  "titulo": "I Caught Claude & ChatGPT Sending My Data Behind My Back",
+  "titulo_pt": "Que dados as CLIs de IA enviam pela rede: Codex CLI, Gemini CLI e Claude",
+  "url": "https://youtu.be/dPhFN6Uwito",
+  "views": 7262
+ },
  "dYtydVLu3fw": {
   "area": "Segurança e cibersegurança",
   "canal": "Cybersegurançanapratica",
@@ -4805,6 +4954,27 @@
   "url": "https://youtu.be/egFi8ZWG3Sc",
   "views": 1361
  },
+ "f-HB-VIKKik": {
+  "area": "Testes e QA",
+  "canal": "LearnThatStack",
+  "canal_id": "UCdM0LgFN54j-pRL-P0Ea_lg",
+  "duracao_s": 672,
+  "entrada": "2026-12-30",
+  "fontes": [
+   "busca \"ai coding agent\""
+  ],
+  "id": "f-HB-VIKKik",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a desconfiar do \"todos os testes passaram\" de um agente e a montar verificações que ele não consiga contornar.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Parte de um caso em que um agente de código afirma que todos os testes passaram e o bug continua lá; o vídeo descobre o que o agente fez e faz cinco ajustes no harness para tornar o resultado confiável.",
+  "titulo": "Harness Engineering - How Reliable AI Agents Actually Work?",
+  "titulo_pt": "Harness engineering: o agente diz que os testes passaram, mas o bug continua",
+  "url": "https://youtu.be/f-HB-VIKKik",
+  "views": 5339
+ },
  "f62b-iE-GFs": {
   "area": "Arquitetura de software",
   "canal": "CodeOpinion",
@@ -4847,6 +5017,28 @@
   "titulo_pt": "Fazendo agentes de código perguntarem antes de codar",
   "url": "https://youtu.be/fIU3hu16UXY",
   "views": 2900
+ },
+ "fJNLcpE52qg": {
+  "area": "Engenharia e produtividade",
+  "canal": "Effect | TypeScript for the AI Era",
+  "canal_id": "UC8wNHsXmEuoikbwRdLeoJQg",
+  "duracao_s": 1451,
+  "entrada": "2026-12-30",
+  "fontes": [
+   "busca \"cursor ai workflow\"",
+   "busca \"agentic awesome skills\" (repo sickn33/agentic-awesome-skills)"
+  ],
+  "id": "fJNLcpE52qg",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a repensar revisão e fluxo de PRs quando agentes produzem mais código do que o time consegue ler.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Palestra de Julius Marminge no Effect Days 2026 sobre como uma equipe pequena chegou a mergear cerca de 7 mil pull requests, num cenário em que escrever código ficou barato e a atenção do time virou o recurso escasso.",
+  "titulo": "Code Is Cheap, Attention Isn't | Julius Marminge (Effect Days 2026)",
+  "titulo_pt": "Código é barato, atenção não: um time pequeno e cerca de 7 mil PRs",
+  "url": "https://youtu.be/fJNLcpE52qg",
+  "views": 1207
  },
  "fb1tnXO9Bow": {
   "area": "Design e UI/UX",
@@ -6616,6 +6808,27 @@
   "titulo_pt": "Imersão IA, aula 2: do fluxo de trabalho ao merge com IA",
   "url": "https://youtu.be/vNNP_hJuFyw",
   "views": 4145
+ },
+ "vTxnp2LThPs": {
+  "area": "Arquitetura de software",
+  "canal": "Soheib Kiani",
+  "canal_id": "UC0wowU1MrXOJ1hmU4heDSLA",
+  "duracao_s": 1997,
+  "entrada": "2026-12-30",
+  "fontes": [
+   "busca \"ai software architecture\""
+  ],
+  "id": "vTxnp2LThPs",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Dá um mapa das peças de um agente para quem vai projetar ou revisar um sistema agêntico.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Guia de arquitetura de agentes de IA dividido em cinco partes (planejamento, execução, reflexão, memória e loops de controle), mostrando como cada uma funciona.",
+  "titulo": "How I Build AI Agents: A Complete Architecture Guide",
+  "titulo_pt": "Arquitetura de agentes de IA em cinco partes: planejamento, execução, reflexão, memória e controle",
+  "url": "https://youtu.be/vTxnp2LThPs",
+  "views": 16550
  },
  "vbQeG1-kQcM": {
   "area": "Backend e APIs",
