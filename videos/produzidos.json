@@ -1006,5 +1006,19 @@
   "views": 0,
   "curtidas": 0,
   "stats_em": "2026-12-29"
+ },
+ "garrytan/gstack": {
+  "episodio": 34,
+  "repo": "garrytan/gstack",
+  "arquivo": "videos/roteiros/034-gstack.json",
+  "status": "roteiro",
+  "data": "2026-12-30",
+  "titulo": "O chefe da Y Combinator criou um revisor para o SEU Claude Code | gstack",
+  "abertura": "Os testes passaram. E o bug estava lá.",
+  "capa": {
+   "linha1": "Revise o código da IA",
+   "linha2": "Do chefe da Y Combinator"
+  },
+  "short_titulo": "Esse kit de Claude Code APAGA as próprias skills quando elas perdem | gstack"
  }
 }

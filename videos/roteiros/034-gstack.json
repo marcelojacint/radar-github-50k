@@ -1,0 +1,381 @@
+{
+ "repo": "garrytan/gstack",
+ "titulo_youtube": "O chefe da Y Combinator criou um revisor para o SEU Claude Code | gstack",
+ "descricao_youtube": "Os testes passaram, mas o código que a IA escreveu ainda tinha um bug escondido? O gstack, do presidente da Y Combinator, dá ao Claude Code e ao Codex comandos para revisar mudanças, travar comandos perigosos e abrir pull requests que dizem o que foi checado. São mais de 146 mil estrelas no GitHub, e aqui você vê como começar, quanto custa uma revisão com o agente de IA e o que os testes do próprio projeto mostram sobre os ganhos e os limites.",
+ "tags": [
+  "gstack",
+  "Claude Code",
+  "agentes de IA",
+  "revisão de código com IA",
+  "programar com IA",
+  "Garry Tan",
+  "Y Combinator",
+  "Codex",
+  "skills do Claude Code",
+  "inteligência artificial",
+  "pull request",
+  "segurança de código"
+ ],
+ "capa": {
+  "linha1": "Revise o código da IA",
+  "linha2": "Do chefe da Y Combinator"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "Os testes passaram. E o bug estava lá.",
+   "subtitulo": "Comandos que revisam e conferem o código do seu agente de IA antes de ir pro ar",
+   "falas": [
+    {
+     "texto": "A IA escreveu o código, os testes passaram, e mesmo assim um cliente com cinco pedidos abria a loja e não via nenhum.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Quem pegou o erro foi o gstack, o número 34 entre os repositórios de IA mais estrelados do GitHub, com cerca de 146 mil estrelas.",
+     "falado": "Quem pegou o erro foi o Gê Stéque, o número 34 entre os repositórios de IA mais estrelados do GitHub, com cerca de 146 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Quem fez foi Garry Tan, presidente da Y Combinator, a famosa aceleradora de startups.",
+     "falado": "Quem fez foi Gári Tân, presidente da Uái Combinêitor, a famosa aceleradora de stártâps.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que ele faz e como começar. E depois eu mostro o que aconteceu quando o próprio projeto se comparou com a IA sozinha.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Um exemplo do próprio projeto",
+   "texto": "A página 1 pulava os 20 pedidos mais novos. Os testes passavam. A revisão pegou.",
+   "falas": [
+    {
+     "texto": "Esse caso é uma demonstração do próprio gstack, numa lojinha de teste com um erro plantado de propósito.",
+     "falado": "Esse caso é uma demonstração do próprio Gê Stéque, numa lojinha de teste com um erro plantado de propósito.",
+     "mostra": null
+    },
+    {
+     "texto": "A página 1 da lista pulava os 20 pedidos mais novos, e os testes automáticos passavam.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "A revisão achou e corrigiu, e ainda avisou que o teste tinha perdido as verificações que pegariam esse bug.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Três comandos para começar",
+   "itens": [
+    "/office-hours: questiona a sua ideia antes de construir",
+    "/review: revisa as mudanças e corrige o que consegue provar",
+    "/gstack-ship: testa, confere e abre o pedido de mudança"
+   ],
+   "falas": [
+    {
+     "texto": "Um agente de programação, como o Claude Code, é uma IA que mexe nos arquivos e roda comandos.",
+     "falado": "Um agente de programação, como o Cláude Côude, é uma IA que mexe nos arquivos e roda comandos.",
+     "mostra": null
+    },
+    {
+     "texto": "O gstack dá a ele comandos prontos, as skills: receitas que o agente segue quando você chama.",
+     "falado": "O Gê Stéque dá a ele comandos prontos, as skíls: receitas que o agente segue quando você chama.",
+     "mostra": null
+    },
+    {
+     "texto": "O /office-hours vem antes do código: questiona a sua ideia e escreve um documento de projeto.",
+     "falado": "O barra ófis áuers vem antes do código: questiona a sua ideia e escreve um documento de projeto.",
+     "mostra": 0
+    },
+    {
+     "texto": "O /review lê o que mudou, corrige os bugs que consegue provar e pergunta o resto.",
+     "falado": "O barra revíu lê o que mudou, corrige os bugs que consegue provar e pergunta o resto.",
+     "mostra": 1
+    },
+    {
+     "texto": "E o /gstack-ship roda os testes, procura chaves secretas esquecidas e abre o pull request, o pedido para juntar a mudança ao projeto.",
+     "falado": "E o barra Gê Stéque xíp roda os testes, procura chaves secretas esquecidas e abre o púl ríquest, o pedido para juntar a mudança ao projeto.",
+     "mostra": 2
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Uma trava contra comandos perigosos",
+   "itens": [
+    "Por padrão: recusa apagar o disco, a pasta pessoal ou pastas do sistema",
+    "/careful: pergunta antes de rm -rf, force-push ou DROP TABLE",
+    "/freeze: prende as edições do agente dentro de uma pasta"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, a trava. Por padrão, o gstack recusa comandos de desastre, como apagar um disco ou a sua pasta pessoal.",
+     "falado": "Agora, a trava. Por padrão, o Gê Stéque recusa comandos de desastre, como apagar um disco ou a sua pasta pessoal.",
+     "mostra": 0
+    },
+    {
+     "texto": "Com o /careful, ele pergunta antes de apagar pastas, sobrescrever o histórico do projeto ou apagar tabelas do banco de dados.",
+     "falado": "Com o barra kérful, ele pergunta antes de apagar pastas, sobrescrever o histórico do projeto ou apagar tabelas do banco de dados.",
+     "mostra": 1
+    },
+    {
+     "texto": "E o /freeze prende as edições do agente dentro de uma pasta só.",
+     "falado": "E o barra frízi prende as edições do agente dentro de uma pasta só.",
+     "mostra": 2
+    },
+    {
+     "texto": "Num teste que repetiu mais de 250 mil comandos de agentes, as checagens juntas pegaram 931 de 948 comandos destrutivos.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Mas, sem ninguém para responder, ele quase só avisa: bloqueou apenas 5. Pode deixar passar alguns, então mantenha o seu backup.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Com gstack ou com a IA sozinha?",
+   "esquerda": {
+    "titulo": "Com o /review",
+    "itens": [
+     "35 problemas sérios em 19 pull requests",
+     "Cerca de US$ 1,33 por revisão"
+    ]
+   },
+   "direita": {
+    "titulo": "Revisão simples da IA",
+    "itens": [
+     "Uma revisão: 25 problemas, por US$ 0,46",
+     "Quatro juntas: 44 problemas, por US$ 1,84"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Agora, a promessa. O gstack compara as próprias skills com o mesmo modelo de IA trabalhando sem elas, e publica até as derrotas.",
+     "falado": "Agora, a promessa. O Gê Stéque compara as próprias skíls com o mesmo modelo de IA trabalhando sem elas, e publica até as derrotas.",
+     "mostra": null
+    },
+    {
+     "texto": "Na revisão, com o Claude Opus 5.6, o /review achou 35 problemas sérios em 19 pull requests, por cerca de US$ 1,33 cada vez.",
+     "falado": "Na revisão, com o Cláude Ópus 5 ponto 6, o barra revíu achou 35 problemas sérios em 19 púl ríquests, por cerca de um dólar e trinta e três centavos cada vez.",
+     "mostra": 1
+    },
+    {
+     "texto": "Um pedido simples de revisão achou 25, por US$ 0,46.",
+     "falado": "Um pedido simples de revisão achou 25, por quarenta e seis centavos de dólar.",
+     "mostra": 2
+    },
+    {
+     "texto": "E quatro pedidos simples juntos acharam 44, por US$ 1,84.",
+     "falado": "E quatro pedidos simples juntos acharam 44, por um dólar e oitenta e quatro centavos.",
+     "mostra": 3
+    },
+    {
+     "texto": "Conclusão do próprio projeto: resultado incerto. As skills de testes e de design empataram ou perderam, e foram removidas. Até agora, nenhuma mostrou vantagem clara nesse modelo.",
+     "falado": "Conclusão do próprio projeto: resultado incerto. As skíls de testes e de design empataram ou perderam, e foram removidas. Até agora, nenhuma mostrou vantagem clara nesse modelo.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como começar",
+   "linhas": [
+    "# No Claude Code ou no Codex CLI, peça ao agente:",
+    "Install gstack from https://github.com/garrytan/gstack",
+    "# Depois, numa branch com mudanças ainda não enviadas:",
+    "/review",
+    "# No Codex CLI, use $ no lugar da /",
+    "# Precisa de Git e Bun 1.4.2 ou mais novo"
+   ],
+   "falas": [
+    {
+     "texto": "Para começar, abra o Claude Code ou o Codex e peça, em inglês, para instalar o gstack pelo endereço do GitHub.",
+     "falado": "Para começar, abra o Cláude Côude ou o Códex e peça, em inglês, para instalar o Gê Stéque pelo endereço do GitHub.",
+     "mostra": 1
+    },
+    {
+     "texto": "Depois, numa branch com mudanças ainda não enviadas, rode o /review. Branch é uma cópia paralela do projeto, para mexer sem estragar a principal.",
+     "falado": "Depois, numa brêntch com mudanças ainda não enviadas, rode o barra revíu. Brêntch é uma cópia paralela do projeto, para mexer sem estragar a principal.",
+     "mostra": 3
+    },
+    {
+     "texto": "No Codex, troque a barra por um cifrão.",
+     "falado": "No Códex, troque a barra por um cifrão.",
+     "mostra": 4
+    },
+    {
+     "texto": "Você vai precisar do Git e do Bun. Mac e Linux têm suporte completo; no Windows, só o básico.",
+     "falado": "Você vai precisar do Git e do Bân. Mac e Línux têm suporte completo; no Uíndous, só o básico.",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Para quem serve e o que observar",
+   "itens": [
+    "Quem já programa com Claude Code, Codex ou outro agente",
+    "Grátis, mas cada comando gasta o seu plano ou a sua API",
+    "A instalação mexe nas configurações do Claude Code",
+    "Muda rápido: confira a versão antes de seguir tutoriais"
+   ],
+   "falas": [
+    {
+     "texto": "Serve para quem já programa com um agente e quer uma revisão antes de subir o código.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "É grátis, com licença MIT, mas cada comando gasta o seu plano do Claude ou créditos da API.",
+     "falado": "É grátis, com licença M I T, mas cada comando gasta o seu plano do Cláude ou créditos da A P I.",
+     "mostra": 1
+    },
+    {
+     "texto": "A instalação também liga dois ganchos, ações automáticas, no Claude Code. Dá para desligar ao instalar.",
+     "falado": "A instalação também liga dois ganchos, ações automáticas, no Cláude Côude. Dá para desligar ao instalar.",
+     "mostra": 2
+    },
+    {
+     "texto": "E o projeto muda rápido: vídeos antigos podem mostrar skills que já foram removidas.",
+     "falado": "E o projeto muda rápido: vídeos antigos podem mostrar skíls que já foram removidas.",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "Ficha do gstack",
+   "falas": [
+    {
+     "texto": "Na ficha: cerca de 146 mil estrelas e mais de 21 mil forks, que são cópias para mexer no código.",
+     "falado": "Na ficha: cerca de 146 mil estrelas e mais de 21 mil fórks, que são cópias para mexer no código.",
+     "mostra": null
+    },
+    {
+     "texto": "Criado em março de 2026, em TypeScript, licença MIT e atualizado ontem: novo, mas muito ativo.",
+     "falado": "Criado em março de 2026, em Táip Scrípt, licença M I T e atualizado ontem: novo, mas muito ativo.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Comandos prontos para o Claude Code, o Codex e outros agentes",
+    "Revisão que corrige o que prova e pergunta o resto",
+    "Trava contra comandos destrutivos, mas sem garantia",
+    "Testes públicos: ganhos ainda incertos"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o gstack dá ao seu agente comandos para planejar, revisar e entregar código.",
+     "falado": "Resumindo: o Gê Stéque dá ao seu agente comandos para planejar, revisar e entregar código.",
+     "mostra": null
+    },
+    {
+     "texto": "A revisão corrige o que consegue provar e deixa as decisões com você.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "A trava ajuda contra comandos destrutivos, mas não substitui o backup.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E, nos testes do próprio projeto, a IA sozinha ainda empata ou até vence em alguns casos.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E você: deixaria uma IA revisar e corrigir o seu código antes de subir? Me conta nos comentários.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã é a vez do llama.cpp, que roda modelos de IA direto no seu computador, até sem placa de vídeo potente. Não perde. Até amanhã!",
+     "falado": "Amanhã é a vez do Lhama ponto cê pê pê, que roda modelos de IA direto no seu computador, até sem placa de vídeo potente. Não perde. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Esse kit de Claude Code APAGA as próprias skills quando elas perdem | gstack",
+  "gancho": "Perdeu para a IA sozinha? Foi apagada",
+  "itens": [
+   "/qa: empatou, custando o dobro",
+   "/design-review: perdeu",
+   "/review: ganho ainda incerto"
+  ],
+  "falas": [
+   {
+    "texto": "Esse kit de IA apaga as próprias ferramentas quando elas perdem.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O gstack, do chefe da Y Combinator, compara cada comando do Claude Code com a mesma IA sem ajuda. O de testes empatou, custando cerca do dobro, e saiu.",
+    "falado": "O Gê Stéque, do chefe da Uái Combinêitor, compara cada comando do Cláude Côude com a mesma IA sem ajuda. O de testes empatou, custando cerca do dobro, e saiu.",
+    "mostra": null
+   },
+   {
+    "texto": "O de design perdeu para um pedido simples e também foi apagado.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "E até a revisão, a estrela do projeto, tem resultado incerto. Eles publicam tudo, inclusive as derrotas.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 34,
+ "rank": 34,
+ "total_fila": 397,
+ "dados": {
+  "nome": "garrytan/gstack",
+  "descricao": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+  "estrelas": 146302,
+  "forks": 21570,
+  "linguagem": "TypeScript",
+  "licenca": "MIT",
+  "topicos": [
+   "agent-skills",
+   "ai-agents",
+   "claude-code",
+   "code-review",
+   "codex"
+  ],
+  "homepage": "",
+  "criado_em": "2026-03-11",
+  "ultimo_push": "2026-12-29",
+  "url": "https://github.com/garrytan/gstack"
+ },
+ "proximo": "ggml-org/llama.cpp",
+ "gerado_em": "2026-12-30",
+ "palavras": 709
+}
