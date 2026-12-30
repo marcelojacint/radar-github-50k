@@ -1011,7 +1011,7 @@
   "episodio": 34,
   "repo": "garrytan/gstack",
   "arquivo": "videos/roteiros/034-gstack.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-30",
   "titulo": "O chefe da Y Combinator criou um revisor para o SEU Claude Code | gstack",
   "abertura": "Os testes passaram. E o bug estava lá.",
@@ -1019,6 +1019,19 @@
    "linha1": "Revise o código da IA",
    "linha2": "Do chefe da Y Combinator"
   },
-  "short_titulo": "Esse kit de Claude Code APAGA as próprias skills quando elas perdem | gstack"
+  "short_titulo": "Esse kit de Claude Code APAGA as próprias skills quando elas perdem | gstack #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-034",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/53",
+  "duracao": 287.1,
+  "renderizado_em": "2026-12-30",
+  "short_pronto": true,
+  "youtube_id": "9KheUvffoGg",
+  "youtube": "https://youtu.be/9KheUvffoGg",
+  "agendado_para": "2026-12-30T06:00:00-03:00",
+  "postado_em": "2026-12-30",
+  "capa_ok": true,
+  "short_youtube_id": "6JC6qqe-UeE",
+  "short_youtube": "https://youtube.com/shorts/6JC6qqe-UeE",
+  "short_agendado_para": "2026-12-30T18:00:00-03:00"
  }
 }
