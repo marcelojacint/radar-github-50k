@@ -845,7 +845,7 @@
   "short_agendado_para": "2026-12-24T18:00:00-03:00",
   "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-30",
+  "stats_em": "2026-12-31",
   "short_views": 21,
   "short_curtidas": 1
  },
@@ -877,7 +877,7 @@
   "short_agendado_para": "2026-12-25T18:00:00-03:00",
   "views": 3,
   "curtidas": 0,
-  "stats_em": "2026-12-30",
+  "stats_em": "2026-12-31",
   "short_views": 28,
   "short_curtidas": 1
  },
@@ -907,9 +907,9 @@
   "short_youtube_id": "1HeseUf68rQ",
   "short_youtube": "https://youtube.com/shorts/1HeseUf68rQ",
   "short_agendado_para": "2026-12-26T18:00:00-03:00",
-  "views": 9,
+  "views": 10,
   "curtidas": 0,
-  "stats_em": "2026-12-30",
+  "stats_em": "2026-12-31",
   "short_views": 29,
   "short_curtidas": 0
  },
@@ -941,7 +941,7 @@
   "short_agendado_para": "2026-12-27T18:00:00-03:00",
   "views": 0,
   "curtidas": 0,
-  "stats_em": "2026-12-30",
+  "stats_em": "2026-12-31",
   "short_views": 13,
   "short_curtidas": 0
  },
@@ -971,9 +971,9 @@
   "short_youtube_id": "fsdD362oft4",
   "short_youtube": "https://youtube.com/shorts/fsdD362oft4",
   "short_agendado_para": "2026-12-28T18:00:00-03:00",
-  "views": 0,
+  "views": 1,
   "curtidas": 0,
-  "stats_em": "2026-12-30",
+  "stats_em": "2026-12-31",
   "short_views": 26,
   "short_curtidas": 1
  },
@@ -1003,9 +1003,9 @@
   "short_youtube_id": "qxHFUjfQ41Y",
   "short_youtube": "https://youtube.com/shorts/qxHFUjfQ41Y",
   "short_agendado_para": "2026-12-29T18:00:00-03:00",
-  "views": 2,
+  "views": 5,
   "curtidas": 0,
-  "stats_em": "2026-12-30",
+  "stats_em": "2026-12-31",
   "short_views": 11,
   "short_curtidas": 0
  },
@@ -1037,7 +1037,9 @@
   "short_agendado_para": "2026-12-30T18:00:00-03:00",
   "views": 1,
   "curtidas": 1,
-  "stats_em": "2026-12-30"
+  "stats_em": "2026-12-31",
+  "short_views": 12,
+  "short_curtidas": 0
  },
  "ggml-org/llama.cpp": {
   "episodio": 35,
@@ -1064,6 +1066,9 @@
   "capa_ok": true,
   "short_youtube_id": "bhCQG9oHDLM",
   "short_youtube": "https://youtube.com/shorts/bhCQG9oHDLM",
-  "short_agendado_para": "2026-12-31T18:00:00-03:00"
+  "short_agendado_para": "2026-12-31T18:00:00-03:00",
+  "views": 0,
+  "curtidas": 0,
+  "stats_em": "2026-12-31"
  }
 }
