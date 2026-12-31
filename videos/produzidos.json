@@ -1043,7 +1043,7 @@
   "episodio": 35,
   "repo": "ggml-org/llama.cpp",
   "arquivo": "videos/roteiros/035-llama-cpp.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2026-12-31",
   "titulo": "IA tipo ChatGPT OFFLINE no seu PC: o motor por trás do Ollama | llama.cpp",
   "abertura": "A internet caiu. A sua IA continua respondendo.",
@@ -1051,6 +1051,19 @@
    "linha1": "Rode IA sem internet",
    "linha2": "O motor por trás do Ollama"
   },
-  "short_titulo": "O truque que ENCOLHE uma IA para caber no seu notebook | llama.cpp"
+  "short_titulo": "O truque que ENCOLHE uma IA para caber no seu notebook | llama.cpp #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-035",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/54",
+  "duracao": 268.9,
+  "renderizado_em": "2026-12-31",
+  "short_pronto": true,
+  "youtube_id": "OwaQwE6jJw0",
+  "youtube": "https://youtu.be/OwaQwE6jJw0",
+  "agendado_para": "2026-12-31T06:00:00-03:00",
+  "postado_em": "2026-12-31",
+  "capa_ok": true,
+  "short_youtube_id": "bhCQG9oHDLM",
+  "short_youtube": "https://youtube.com/shorts/bhCQG9oHDLM",
+  "short_agendado_para": "2026-12-31T18:00:00-03:00"
  }
 }
