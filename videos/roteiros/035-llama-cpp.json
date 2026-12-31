@@ -1,0 +1,353 @@
+{
+ "repo": "ggml-org/llama.cpp",
+ "titulo_youtube": "IA tipo ChatGPT OFFLINE no seu PC: o motor por trás do Ollama | llama.cpp",
+ "descricao_youtube": "Dá para ter uma IA tipo ChatGPT rodando no seu computador, sem internet e sem mensalidade? O llama.cpp, com mais de 141 mil estrelas no GitHub, é o motor de IA local que trabalha por baixo do Ollama e do LM Studio. Aqui você entende como ele funciona, o que são GGUF e quantização, os comandos oficiais para começar e o limite de memória que decide se o seu PC aguenta.",
+ "tags": [
+  "llama.cpp",
+  "IA local",
+  "inteligência artificial",
+  "rodar IA no PC",
+  "IA offline",
+  "Ollama",
+  "LM Studio",
+  "ChatGPT offline",
+  "LLM",
+  "GGUF",
+  "modelos de IA open source",
+  "Hugging Face"
+ ],
+ "capa": {
+  "linha1": "Rode IA sem internet",
+  "linha2": "O motor por trás do Ollama"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "A internet caiu. A sua IA continua respondendo.",
+   "subtitulo": "O motor gratuito que roda modelos de IA no seu computador e trabalha por baixo do Ollama",
+   "falas": [
+    {
+     "texto": "A internet caiu, ou você não quer mandar um documento da empresa para a nuvem. Dá para ter uma IA respondendo dentro do seu computador?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Dá. E um dos projetos mais importantes para isso é o llama.cpp, o número 35 entre os repositórios de IA mais estrelados do GitHub, com cerca de 141 mil estrelas.",
+     "falado": "Dá. E um dos projetos mais importantes para isso é o lhama cê pê pê, o número 35 entre os repositórios de IA mais estrelados do GitHub, com cerca de 141 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai entender como ele funciona e como começar. E no final eu mostro a conferida simples que diz se o seu computador aguenta.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Você talvez já use sem saber",
+   "texto": "Ollama e LM Studio usam o llama.cpp por baixo. Ele nasceu em 2023, uma semana depois de um modelo da Meta vazar na internet.",
+   "falas": [
+    {
+     "texto": "Se você já usou o Ollama ou o LM Studio, provavelmente já usou o llama.cpp sem saber: os dois usam ele por baixo.",
+     "falado": "Se você já usou o Ô lhama ou o Éle Ême Estúdio, provavelmente já usou o lhama cê pê pê sem saber: os dois usam ele por baixo.",
+     "mostra": null
+    },
+    {
+     "texto": "Tudo começou em março de 2023. O desenvolvedor Georgi Gerganov criou o projeto cerca de uma semana depois que o LLaMA, um modelo de IA da Meta, vazou na internet.",
+     "falado": "Tudo começou em março de 2023. O desenvolvedor Gueórgui Guerganóv criou o projeto cerca de uma semana depois que o Lhama, um modelo de IA da Meta, vazou na internet.",
+     "mostra": null
+    },
+    {
+     "texto": "Daí vem o nome. Hoje o time faz parte da Hugging Face, e a versão 1.0, do fim de 2026, mostra que os criadores o consideram estável.",
+     "falado": "Daí vem o nome. Hoje o time faz parte da Râguin Feice, e a versão um ponto zero, do fim de 2026, mostra que os criadores o consideram estável.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Um tocador de modelos de IA",
+   "itens": [
+    "Modelo de linguagem (LLM): o arquivo com o cérebro de uma IA de texto",
+    "llama.cpp: o programa que abre esse arquivo e faz ele responder",
+    "GGUF: o formato do arquivo, como o MP4 é para o vídeo",
+    "Roda no processador comum, em Macs e em placas de vídeo"
+   ],
+   "falas": [
+    {
+     "texto": "Um modelo de linguagem, ou LLM, é o arquivo com o cérebro de uma IA de texto, a mesma tecnologia do ChatGPT.",
+     "falado": "Um modelo de linguagem, ou éle éle ême, é o arquivo com o cérebro de uma IA de texto, a mesma tecnologia do Chat Gê Pê Tê.",
+     "mostra": 0
+    },
+    {
+     "texto": "Sozinho, esse arquivo não faz nada. O llama.cpp é o tocador: assim como um player abre um vídeo, ele abre o modelo e faz ele responder.",
+     "falado": "Sozinho, esse arquivo não faz nada. O lhama cê pê pê é o tocador: assim como um pléier abre um vídeo, ele abre o modelo e faz ele responder.",
+     "mostra": 1
+    },
+    {
+     "texto": "Esses modelos vêm num formato chamado GGUF, que é para a IA o que o MP4 é para o vídeo.",
+     "falado": "Esses modelos vêm num formato chamado gê gê u éfe, que é para a IA o que o ême pê quatro é para o vídeo.",
+     "mostra": 2
+    },
+    {
+     "texto": "Ele é escrito em C e C++ e roda no processador comum, em Macs e em placas de vídeo, como as da NVIDIA.",
+     "falado": "Ele é escrito em cê e cê mais mais e roda no processador comum, em Méqs e em placas de vídeo, como as da Envídia.",
+     "mostra": 3
+    },
+    {
+     "texto": "Se curtiu entender isso, se inscreve: todo dia às seis sai um repositório novo do ranking de IA.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "O truque que faz a IA caber",
+   "esquerda": {
+    "titulo": "Modelo original",
+    "itens": [
+     "Cada número guardado com muita precisão",
+     "Arquivo enorme",
+     "Pede uma máquina potente"
+    ]
+   },
+   "direita": {
+    "titulo": "Modelo quantizado",
+    "itens": [
+     "Números com menos precisão, como uma foto em JPG",
+     "Arquivo bem menor e mais rápido",
+     "Cabe em computadores comuns",
+     "Perde um pouco de qualidade"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Um modelo de IA é feito de bilhões de números. No original, cada um é guardado com muita precisão, e o arquivo fica enorme.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "O truque se chama quantização: guardar cada número com menos precisão, por exemplo 4 bits em vez de 32.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "É como salvar uma foto em JPG: o arquivo fica bem menor e passa a caber num computador comum.",
+     "falado": "",
+     "mostra": 5
+    },
+    {
+     "texto": "Em troca, perde um pouco de detalhe. Por isso o mesmo modelo vem em vários tamanhos: o menor é mais leve, o maior costuma responder melhor.",
+     "falado": "",
+     "mostra": 6
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Na prática: os comandos oficiais",
+   "linhas": [
+    "# instalar pelo terminal",
+    "$ curl -LsSf https://llama.app/install.sh | sh",
+    "# no Windows, pelo PowerShell",
+    "$ irm https://llama.app/install.ps1 | iex",
+    "# baixar um modelo e conversar",
+    "$ llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF",
+    "# servidor no formato da API da OpenAI",
+    "$ llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF"
+   ],
+   "falas": [
+    {
+     "texto": "Para instalar, o site oficial dá um comando para o terminal, aquela tela onde você digita ordens para o computador.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "No Windows, o comando vai no PowerShell. Também dá para usar Docker ou baixar o programa pronto.",
+     "falado": "No Windows, o comando vai no Páuer Xél. Também dá para usar Dóquer ou baixar o programa pronto.",
+     "mostra": 3
+    },
+    {
+     "texto": "Depois, o llama cli baixa um modelo do Hugging Face, o site que reúne milhares de modelos abertos, e já abre a conversa.",
+     "falado": "Depois, o lhama cê éle í baixa um modelo do Râguin Feice, o site que reúne milhares de modelos abertos, e já abre a conversa.",
+     "mostra": 5
+    },
+    {
+     "texto": "E o llama serve liga um servidor no formato da API da OpenAI, que é a porta que os apps usam para conversar com uma IA.",
+     "falado": "E o lhama sérv liga um servidor no formato da á pê í da Ópen Ei Ai, que é a porta que os apps usam para conversar com uma IA.",
+     "mostra": 7
+    },
+    {
+     "texto": "Assim, muitos apps feitos para essa API podem usar o modelo do seu computador. E vem um chat embutido.",
+     "falado": "Assim, muitos apps feitos para essa á pê í podem usar o modelo do seu computador. E vem um chat embutido.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Antes de baixar, confira",
+   "itens": [
+    "O arquivo do modelo precisa caber na memória, com folga",
+    "Sem placa de vídeo funciona, mas fica mais lento",
+    "Modelo pequeno não tem a força do ChatGPT ou do Claude",
+    "O llama.cpp é MIT, mas cada modelo tem a sua licença",
+    "O instalador roda um script da internet: use o site oficial"
+   ],
+   "falas": [
+    {
+     "texto": "Agora a conferida que eu prometi: olhe o tamanho do arquivo do modelo antes de baixar.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Para rodar bem, ele tem que caber na memória RAM ou na da placa de vídeo, com folga.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Sem placa de vídeo, ele roda no processador, só que mais devagar.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "E seja realista: um modelo que cabe num notebook comum não vai responder como o ChatGPT ou o Claude.",
+     "falado": "E seja realista: um modelo que cabe num notebook comum não vai responder como o Chat Gê Pê Tê ou o Cláude.",
+     "mostra": 2
+    },
+    {
+     "texto": "O llama.cpp tem licença MIT, bem livre. Mas cada modelo tem a sua própria licença; confira antes de usar num produto.",
+     "falado": "O lhama cê pê pê tem licença ême í tê, bem livre. Mas cada modelo tem a sua própria licença; confira antes de usar num produto.",
+     "mostra": 3
+    },
+    {
+     "texto": "E o comando de instalação baixa e executa um script da internet. Copie só do site oficial, o llama.app.",
+     "falado": "E o comando de instalação baixa e executa um script da internet. Copie só do site oficial, o lhama ponto ép.",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha do llama.cpp",
+   "falas": [
+    {
+     "texto": "Na ficha: mais de 28 mil forks, que são cópias para estudar ou modificar.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E o último commit foi na véspera deste vídeo: o projeto recebe mudanças o tempo todo.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Se você não curte terminal, o Ollama e o LM Studio entregam esse mesmo motor com uma cara mais amigável.",
+     "falado": "Se você não curte terminal, o Ô lhama e o Éle Ême Estúdio entregam esse mesmo motor com uma cara mais amigável.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Roda modelos de IA no seu computador, até sem internet",
+    "Abre arquivos GGUF, encolhidos pela quantização",
+    "Comece com llama cli e llama serve",
+    "Confira a memória e a licença do modelo"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o llama.cpp roda modelos de IA no seu computador, até sem internet.",
+     "falado": "Resumindo: o lhama cê pê pê roda modelos de IA no seu computador, até sem internet.",
+     "mostra": 0
+    },
+    {
+     "texto": "Os arquivos GGUF ficam leves graças à quantização.",
+     "falado": "Os arquivos gê gê u éfe ficam leves graças à quantização.",
+     "mostra": 1
+    },
+    {
+     "texto": "Para começar, o llama cli conversa e o llama serve vira um servidor para outros apps.",
+     "falado": "Para começar, o lhama cê éle í conversa e o lhama sérv vira um servidor para outros apps.",
+     "mostra": 2
+    },
+    {
+     "texto": "E antes de baixar, confira memória e licença.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E você: usaria uma IA mais simples que roda só no seu computador, ou fica com a mais forte na nuvem? Me conta nos comentários.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã, às seis, vem o Codex: o agente de programação da OpenAI, uma IA que escreve e conserta código direto no seu terminal. Até lá!",
+     "falado": "Amanhã, às seis, vem o Códex: o agente de programação da Ópen Ei Ai, uma IA que escreve e conserta código direto no seu terminal. Até lá!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "O truque que ENCOLHE uma IA para caber no seu notebook | llama.cpp",
+  "gancho": "O truque que encolhe uma IA",
+  "itens": [
+   "Números guardados com menos precisão",
+   "Como uma foto salva em JPG",
+   "Roda no seu PC, até sem internet"
+  ],
+  "falas": [
+   {
+    "texto": "Tem um truque que faz uma IA caber no seu notebook.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Um modelo de IA é feito de bilhões de números. A quantização guarda cada um com menos precisão: 4 bits em vez de 32, por exemplo.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "É como salvar uma foto em JPG. O arquivo fica bem menor e perde só um pouco de detalhe.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "É assim que o llama.cpp, com mais de 140 mil estrelas no GitHub, roda modelos de IA no seu computador, até sem internet.",
+    "falado": "É assim que o lhama cê pê pê, com mais de 140 mil estrelas no GitHub, roda modelos de IA no seu computador, até sem internet.",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo está no canal. Segue lá, porque todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 35,
+ "rank": 35,
+ "total_fila": 397,
+ "dados": {
+  "nome": "ggml-org/llama.cpp",
+  "descricao": "LLM inference in C/C++",
+  "estrelas": 141252,
+  "forks": 28130,
+  "linguagem": "C++",
+  "licenca": "MIT",
+  "topicos": [
+   "ggml"
+  ],
+  "homepage": "https://llama.app",
+  "criado_em": "2023-03-10",
+  "ultimo_push": "2026-12-30",
+  "url": "https://github.com/ggml-org/llama.cpp"
+ },
+ "proximo": "openai/codex",
+ "gerado_em": "2026-12-31",
+ "palavras": 711
+}

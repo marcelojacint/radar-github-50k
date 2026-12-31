@@ -1038,5 +1038,19 @@
   "views": 1,
   "curtidas": 1,
   "stats_em": "2026-12-30"
+ },
+ "ggml-org/llama.cpp": {
+  "episodio": 35,
+  "repo": "ggml-org/llama.cpp",
+  "arquivo": "videos/roteiros/035-llama-cpp.json",
+  "status": "roteiro",
+  "data": "2026-12-31",
+  "titulo": "IA tipo ChatGPT OFFLINE no seu PC: o motor por trás do Ollama | llama.cpp",
+  "abertura": "A internet caiu. A sua IA continua respondendo.",
+  "capa": {
+   "linha1": "Rode IA sem internet",
+   "linha2": "O motor por trás do Ollama"
+  },
+  "short_titulo": "O truque que ENCOLHE uma IA para caber no seu notebook | llama.cpp"
  }
 }
