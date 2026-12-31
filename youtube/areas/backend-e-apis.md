@@ -1,6 +1,17 @@
 # 🎬 Backend e APIs
 
-33 vídeo(s) · atualizado em 30/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+34 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+
+### [Curso de LangChain para iniciantes: agentes e chatbot RAG em Python](https://youtu.be/ijaDepGBLJA)
+**Laxmi Kant | KGP Talkie** · 2h17 · 🇺🇸 inglês · iniciante · 3 mil views
+
+Curso completo de LangChain que vai da instalação a um app de chat que responde a partir de um PDF seu, passando pela construção de agentes, com todo o código digitado e executado na tela.
+
+**Por que assistir:** Bom ponto de partida para montar o primeiro agente e o primeiro RAG em Python com LangChain.
+
+Repositório relacionado: [langchain-ai/langchain](https://github.com/langchain-ai/langchain)
+
+---
 
 ### [LangChain e LangGraph do zero: fluxos de IA com Python e Ollama](https://youtu.be/8dRDYFw3pJo)
 **Code AMAUC** · 26 min · 🇺🇸 inglês · iniciante · 308 views

@@ -615,6 +615,27 @@
   "url": "https://youtu.be/3iQWNyP5rOM",
   "views": 5813
  },
+ "3yiEmZfvjxo": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Arindam Majumder",
+  "canal_id": "UCjCYGoX0EzoYRYRX3c6gGHA",
+  "duracao_s": 619,
+  "entrada": "2026-12-31",
+  "fontes": [
+   "busca \"kong ai gateway\" (repo Kong/kong)"
+  ],
+  "id": "3yiEmZfvjxo",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a escolher onde centralizar o acesso dos agentes a servidores MCP antes de levar isso para produção.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Compara gateways de MCP para agentes de IA, entre eles o Docker MCP Gateway e o Kong AI Gateway.",
+  "titulo": "Best MCP Gateways for AI Agents in 2027 (Compared)",
+  "titulo_pt": "Gateways de MCP para agentes de IA: comparação de opções",
+  "url": "https://youtu.be/3yiEmZfvjxo",
+  "views": 225
+ },
  "438fSpJ-FjE": {
   "area": "Arquitetura de software",
   "canal": "AI Engineer",
@@ -3070,6 +3091,27 @@
   "url": "https://youtu.be/OPQu-e30Od4",
   "views": 3390
  },
+ "P-0RfkbDBsg": {
+  "area": "Design e UI/UX",
+  "canal": "Faiz Intifada",
+  "canal_id": "UCrWK10cz2En42V_eUNMuNVQ",
+  "duracao_s": 1105,
+  "entrada": "2026-12-31",
+  "fontes": [
+   "busca \"figma mcp design to code\""
+  ],
+  "id": "P-0RfkbDBsg",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra uma opção gratuita de MCP para levar o design do Figma até o agente que escreve o código.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Tutorial de uso do Figma Console MCP, da Southleft, para dar ao agente de IA acesso ao Figma, junto com skills de UI.",
+  "titulo": "How to Use Figma MCP for Unlimited and Free Access",
+  "titulo_pt": "Figma Console MCP: acesso gratuito ao Figma pelo agente de IA",
+  "url": "https://youtu.be/P-0RfkbDBsg",
+  "views": 15389
+ },
  "P-boUImLOAk": {
   "area": "Engenharia e produtividade",
   "canal": "Grok Build",
@@ -3662,6 +3704,27 @@
   "url": "https://youtu.be/UexsaUJzmjg",
   "views": 2358
  },
+ "UoWFdaakr9Q": {
+  "area": "Arquitetura de software",
+  "canal": "Vishakha Sadhwani",
+  "canal_id": "UCAxuKh1usKOjMOXlemawS0w",
+  "duracao_s": 1350,
+  "entrada": "2026-12-31",
+  "fontes": [
+   "busca \"engenharia de software com ia\""
+  ],
+  "id": "UoWFdaakr9Q",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Dá um mapa dos pontos de arquitetura a planejar antes de levar um app de IA para produção.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Vishakha Sadhwani resume os conceitos de system design para aplicações de IA, focando no que muda entre montar um app de IA numa tarde e mantê-lo funcionando em produção.",
+  "titulo": "Give Me 22 Minutes, I'll Give You 1000+ Hours Of AI System Design Knowledge",
+  "titulo_pt": "System design para aplicações de IA em 22 minutos",
+  "url": "https://youtu.be/UoWFdaakr9Q",
+  "views": 12425
+ },
  "UrqpEhTr8Ow": {
   "area": "Banco de dados e dados",
   "canal": "NeuralNine",
@@ -3936,6 +3999,27 @@
   "titulo_pt": "Antigravity 2.0 testado: as novidades do agente do Google num projeto",
   "url": "https://youtu.be/X3mhSd_97Ys",
   "views": 13016
+ },
+ "XDSJAupV0aA": {
+  "area": "Design e UI/UX",
+  "canal": "AwesomeFOSS",
+  "canal_id": "UCxA5t4APxusNgsoSsReVEhw",
+  "duracao_s": 483,
+  "entrada": "2026-12-31",
+  "fontes": [
+   "busca \"figma mcp design to code\""
+  ],
+  "id": "XDSJAupV0aA",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ajuda a avaliar se o Penpot atende o time como ferramenta de design aberta, com recursos que conversam com o código, como tokens e CSS Grid.",
+  "publicado": null,
+  "repo": "penpot/penpot",
+  "resumo": "Visão geral do Penpot, plataforma de design open source e alternativa gratuita e privada ao Figma, passando por recursos como design tokens e layout com CSS Grid.",
+  "titulo": "Penpot: Why 1 Free Private Figma Alternative Won Open Design",
+  "titulo_pt": "Penpot: a alternativa open source ao Figma",
+  "url": "https://youtu.be/XDSJAupV0aA",
+  "views": 346
  },
  "XIO9luFZ_ys": {
   "area": "Engenharia e produtividade",
@@ -5169,6 +5253,27 @@
   "url": "https://youtu.be/gy7_neMoMJg",
   "views": 12960
  },
+ "h0be-khj9-k": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Stack Engineer",
+  "canal_id": "UCh97UguoGjmZ8fLHRZwjuYA",
+  "duracao_s": null,
+  "entrada": "2026-12-31",
+  "fontes": [
+   "canal AI Stack Engineer"
+  ],
+  "id": "h0be-khj9-k",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra uma alternativa aberta ao Claude Code para times que querem trabalhar junto com o agente na mesma sessão.",
+  "publicado": "2026-12-30",
+  "repo": "earendil-works/pi",
+  "resumo": "Apresenta o pi, agente de código open source e minimalista, compara o gasto de tokens com o do Claude Code e mostra o Pi Roam, que transforma o pi num espaço compartilhado ao vivo entre time, clientes e agente, com plugins, compartilhamento e papéis.",
+  "titulo": "Pi Roam: The Open Source AI Agent Workspace Your Whole Team Can Join",
+  "titulo_pt": "Pi Roam: o agente de código pi como espaço de trabalho compartilhado com o time",
+  "url": "https://youtu.be/h0be-khj9-k",
+  "views": 320
+ },
  "h4tHDFCPmQE": {
   "area": "Engenharia e produtividade",
   "canal": "IBM Technology",
@@ -5341,6 +5446,27 @@
   "url": "https://youtu.be/ij3yt5rBbyM",
   "views": 7559
  },
+ "ijaDepGBLJA": {
+  "area": "Backend e APIs",
+  "canal": "Laxmi Kant | KGP Talkie",
+  "canal_id": "UCTiWgVtEGSY4cuduJbMPblA",
+  "duracao_s": 8248,
+  "entrada": "2026-12-31",
+  "fontes": [
+   "busca \"rag tutorial\""
+  ],
+  "id": "ijaDepGBLJA",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Bom ponto de partida para montar o primeiro agente e o primeiro RAG em Python com LangChain.",
+  "publicado": null,
+  "repo": "langchain-ai/langchain",
+  "resumo": "Curso completo de LangChain que vai da instalação a um app de chat que responde a partir de um PDF seu, passando pela construção de agentes, com todo o código digitado e executado na tela.",
+  "titulo": "LangChain Full Course for Beginners: Build AI Agents and a RAG Chatbot in Python",
+  "titulo_pt": "Curso de LangChain para iniciantes: agentes e chatbot RAG em Python",
+  "url": "https://youtu.be/ijaDepGBLJA",
+  "views": 2601
+ },
  "jHnQycWHW-s": {
   "area": "DevOps e infraestrutura",
   "canal": "NetworkChuck",
@@ -5446,6 +5572,28 @@
   "url": "https://youtu.be/k8qfjj4RpR8",
   "views": 104
  },
+ "kJoNVHpxpvE": {
+  "area": "Testes e QA",
+  "canal": "Automation Testing with Joe Colantonio",
+  "canal_id": "UC1IuOajCAtHvLyZgkIK47dQ",
+  "duracao_s": null,
+  "entrada": "2026-12-31",
+  "fontes": [
+   "canal Automation Testing with Joe Colantonio",
+   "busca \"ai coding agent\""
+  ],
+  "id": "kJoNVHpxpvE",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ajuda a decidir quando vale montar um harness em volta do agente e como usar specs e testes determinísticos para conferir o que ele entrega.",
+  "publicado": "2026-12-30",
+  "repo": "",
+  "resumo": "Naresh Jain, da Specmatic, explica por que vê a spec como o novo código-fonte, por que quer testes determinísticos e não probabilísticos, e como \"guias e sensores\" dão ao agente a entrada certa e feedback real enquanto ele trabalha. Ele também comenta o experimento de harness comportamental que publicou no site de Martin Fowler.",
+  "titulo": "The Truth About AI Harnesses: When They Help (And When They Don't)",
+  "titulo_pt": "Harness nem sempre ajuda: specs determinísticas para manter agentes de código honestos",
+  "url": "https://youtu.be/kJoNVHpxpvE",
+  "views": 149
+ },
  "kRwA22lOX3c": {
   "area": "Engenharia e produtividade",
   "canal": "Pretty Printed",
@@ -5487,6 +5635,27 @@
   "titulo_pt": "Como analisar traces de agentes em escala para criar evals",
   "url": "https://youtu.be/ke0Hx4tf7xQ",
   "views": 2072
+ },
+ "kfDtf3JMy7Y": {
+  "area": "Frontend",
+  "canal": "JS Mastery",
+  "canal_id": "UCmXmlB4-HJytD7wek0Uo97A",
+  "duracao_s": 10090,
+  "entrada": "2026-12-31",
+  "fontes": [
+   "busca \"PostHog tutorial\" (repo PostHog/posthog)"
+  ],
+  "id": "kfDtf3JMy7Y",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra de ponta a ponta como levar um app feito com agente além do protótipo, até ter cara de produto.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Projeto completo em que o JS Mastery usa o Claude Code para construir e publicar um criador de sites com IA, com planos, checkout, times, analytics, testes A/B e cobrança.",
+  "titulo": "Build and Deploy a Website Builder with Claude Code | Analytics, A/B Tests, Billing",
+  "titulo_pt": "Criador de sites com Claude Code, do zero ao deploy: analytics, testes A/B e cobrança",
+  "url": "https://youtu.be/kfDtf3JMy7Y",
+  "views": 43162
  },
  "kh-JRyFcs60": {
   "area": "Testes e QA",
@@ -6914,6 +7083,27 @@
   "url": "https://youtu.be/wPH87B6AkeA",
   "views": 1288
  },
+ "wY8HKObTZyQ": {
+  "area": "Engenharia e produtividade",
+  "canal": "Fernanda Kipper",
+  "canal_id": "UCpKvMmsF6QrkVr_zWaLGK-A",
+  "duracao_s": 1066,
+  "entrada": "2026-12-31",
+  "fontes": [
+   "busca \"codex cli\""
+  ],
+  "id": "wY8HKObTZyQ",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "Tutorial em português para quem quer sair do zero com o Codex CLI.",
+  "publicado": null,
+  "repo": "openai/codex",
+  "resumo": "Fernanda Kipper mostra como começar a usar o Codex CLI, o agente de código da OpenAI no terminal, para programar no seu computador.",
+  "titulo": "[Remember to include keywords that appear in the description and tags]",
+  "titulo_pt": "Codex CLI: como começar a usar no seu computador",
+  "url": "https://youtu.be/wY8HKObTZyQ",
+  "views": 7398
+ },
  "wkpGBgaOCo8": {
   "area": "Frontend",
   "canal": "dotnet",
@@ -6976,6 +7166,28 @@
   "titulo_pt": "Arquitetando com IA: um jornal para Kindle feito em Go",
   "url": "https://youtu.be/xTE8sTVBGi0",
   "views": 3775
+ },
+ "xU7miB6tVz0": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Battisti - Hora de Codar",
+  "canal_id": "UCDoFiMhpOnLFq1uG4RL4xag",
+  "duracao_s": null,
+  "entrada": "2026-12-31",
+  "fontes": [
+   "canal Matheus Battisti - Hora de Codar",
+   "busca \"agentes de ia programação\""
+  ],
+  "id": "xU7miB6tVz0",
+  "idioma": "pt",
+  "nivel": "iniciante",
+  "por_que_assistir": "É um jeito rápido, em português, de entender a Blood e testá-la com um agente.",
+  "publicado": "2026-12-30",
+  "repo": "anomalyco/blood",
+  "resumo": "Matheus Battisti apresenta a Blood, linguagem open source dos criadores do OpenCode que já vem com instruções para agentes de IA, mostra como a IA aprende a usar uma linguagem que nunca viu, roda três projetos nela e ensina a instalar.",
+  "titulo": "Os agentes de IA ganharam uma linguagem de programação NOVA (Blood é absurda)",
+  "titulo_pt": "Blood na prática: como a IA aprende uma linguagem que nunca viu",
+  "url": "https://youtu.be/xU7miB6tVz0",
+  "views": 637
  },
  "xYiE5qLtfp0": {
   "area": "Segurança e cibersegurança",

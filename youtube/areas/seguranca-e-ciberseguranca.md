@@ -1,6 +1,6 @@
 # 🎬 Segurança e cibersegurança
 
-24 vídeo(s) · atualizado em 30/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+24 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
 
 ### [Purple team contra o Decepticon, agente autônomo de pentest](https://youtu.be/3iQWNyP5rOM)
 **The Weekly Purple Team** · 21 min · 🇺🇸 inglês · avançado · 6 mil views

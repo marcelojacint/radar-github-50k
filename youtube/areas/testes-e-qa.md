@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-39 vídeo(s) · atualizado em 30/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+40 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Harness nem sempre ajuda: specs determinísticas para manter agentes de código honestos](https://youtu.be/kJoNVHpxpvE)
+**Automation Testing with Joe Colantonio** · 30/12/2026 · 🇺🇸 inglês · avançado · 149 views
+
+Naresh Jain, da Specmatic, explica por que vê a spec como o novo código-fonte, por que quer testes determinísticos e não probabilísticos, e como "guias e sensores" dão ao agente a entrada certa e feedback real enquanto ele trabalha. Ele também comenta o experimento de harness comportamental que publicou no site de Martin Fowler.
+
+**Por que assistir:** Ajuda a decidir quando vale montar um harness em volta do agente e como usar specs e testes determinísticos para conferir o que ele entrega.
+
+---
 
 ### [Harness engineering: o agente diz que os testes passaram, mas o bug continua](https://youtu.be/f-HB-VIKKik)
 **LearnThatStack** · 11 min · 🇺🇸 inglês · intermediário · 5 mil views

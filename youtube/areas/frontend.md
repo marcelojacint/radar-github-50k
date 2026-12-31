@@ -1,6 +1,15 @@
 # 🎬 Frontend
 
-16 vídeo(s) · atualizado em 30/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+17 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+
+### [Criador de sites com Claude Code, do zero ao deploy: analytics, testes A/B e cobrança](https://youtu.be/kfDtf3JMy7Y)
+**JS Mastery** · 2h48 · 🇺🇸 inglês · intermediário · 43 mil views
+
+Projeto completo em que o JS Mastery usa o Claude Code para construir e publicar um criador de sites com IA, com planos, checkout, times, analytics, testes A/B e cobrança.
+
+**Por que assistir:** Mostra de ponta a ponta como levar um app feito com agente além do protótipo, até ter cara de produto.
+
+---
 
 ### [Site 3D com rolagem animada usando Google Antigravity e Nano Banana 3](https://youtu.be/Bro2ON-_dVs)
 **Matheus Battisti - Hora de Codar** · 23/12/2026 · 🇧🇷 português · iniciante · 6 mil views

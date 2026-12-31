@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**340 vídeos** no catálogo · atualizado em 30/12/2026 · 48 canais seguidos
+**350 vídeos** no catálogo · atualizado em 31/12/2026 · 49 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 44 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 115 vídeo(s)
-- [Design e UI/UX](areas/design-e-ui-ux.md) — 17 vídeo(s)
-- [Frontend](areas/frontend.md) — 16 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 33 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 45 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 118 vídeo(s)
+- [Design e UI/UX](areas/design-e-ui-ux.md) — 19 vídeo(s)
+- [Frontend](areas/frontend.md) — 17 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 34 vídeo(s)
 - [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 25 vídeo(s)
 - [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 24 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 39 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 27 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 40 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 28 vídeo(s)
 
 ## Últimos que entraram
+
+### [Gateways de MCP para agentes de IA: comparação de opções](https://youtu.be/3yiEmZfvjxo)
+**Arindam Majumder** · 10 min · 🇺🇸 inglês · intermediário · 225 views
+
+Compara gateways de MCP para agentes de IA, entre eles o Docker MCP Gateway e o Kong AI Gateway.
+
+**Por que assistir:** Ajuda a escolher onde centralizar o acesso dos agentes a servidores MCP antes de levar isso para produção.
+
+Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [Figma Console MCP: acesso gratuito ao Figma pelo agente de IA](https://youtu.be/P-0RfkbDBsg)
+**Faiz Intifada** · 18 min · 🇺🇸 inglês · intermediário · 15 mil views
+
+Tutorial de uso do Figma Console MCP, da Southleft, para dar ao agente de IA acesso ao Figma, junto com skills de UI.
+
+**Por que assistir:** Mostra uma opção gratuita de MCP para levar o design do Figma até o agente que escreve o código.
+
+Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
+
+### [System design para aplicações de IA em 22 minutos](https://youtu.be/UoWFdaakr9Q)
+**Vishakha Sadhwani** · 22 min · 🇺🇸 inglês · intermediário · 12 mil views
+
+Vishakha Sadhwani resume os conceitos de system design para aplicações de IA, focando no que muda entre montar um app de IA numa tarde e mantê-lo funcionando em produção.
+
+**Por que assistir:** Dá um mapa dos pontos de arquitetura a planejar antes de levar um app de IA para produção.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Penpot: a alternativa open source ao Figma](https://youtu.be/XDSJAupV0aA)
+**AwesomeFOSS** · 8 min · 🇺🇸 inglês · iniciante · 346 views
+
+Visão geral do Penpot, plataforma de design open source e alternativa gratuita e privada ao Figma, passando por recursos como design tokens e layout com CSS Grid.
+
+**Por que assistir:** Ajuda a avaliar se o Penpot atende o time como ferramenta de design aberta, com recursos que conversam com o código, como tokens e CSS Grid.
+
+Repositório relacionado: [penpot/penpot](https://github.com/penpot/penpot) · Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
+
+### [Curso de LangChain para iniciantes: agentes e chatbot RAG em Python](https://youtu.be/ijaDepGBLJA)
+**Laxmi Kant | KGP Talkie** · 2h17 · 🇺🇸 inglês · iniciante · 3 mil views
+
+Curso completo de LangChain que vai da instalação a um app de chat que responde a partir de um PDF seu, passando pela construção de agentes, com todo o código digitado e executado na tela.
+
+**Por que assistir:** Bom ponto de partida para montar o primeiro agente e o primeiro RAG em Python com LangChain.
+
+Repositório relacionado: [langchain-ai/langchain](https://github.com/langchain-ai/langchain) · Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Criador de sites com Claude Code, do zero ao deploy: analytics, testes A/B e cobrança](https://youtu.be/kfDtf3JMy7Y)
+**JS Mastery** · 2h48 · 🇺🇸 inglês · intermediário · 43 mil views
+
+Projeto completo em que o JS Mastery usa o Claude Code para construir e publicar um criador de sites com IA, com planos, checkout, times, analytics, testes A/B e cobrança.
+
+**Por que assistir:** Mostra de ponta a ponta como levar um app feito com agente além do protótipo, até ter cara de produto.
+
+Área: [Frontend](areas/frontend.md)
+
+---
+
+### [Codex CLI: como começar a usar no seu computador](https://youtu.be/wY8HKObTZyQ)
+**Fernanda Kipper** · 18 min · 🇧🇷 português · iniciante · 7 mil views
+
+Fernanda Kipper mostra como começar a usar o Codex CLI, o agente de código da OpenAI no terminal, para programar no seu computador.
+
+**Por que assistir:** Tutorial em português para quem quer sair do zero com o Codex CLI.
+
+Repositório relacionado: [openai/codex](https://github.com/openai/codex) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Pi Roam: o agente de código pi como espaço de trabalho compartilhado com o time](https://youtu.be/h0be-khj9-k)
+**AI Stack Engineer** · 30/12/2026 · 🇺🇸 inglês · intermediário · 320 views
+
+Apresenta o pi, agente de código open source e minimalista, compara o gasto de tokens com o do Claude Code e mostra o Pi Roam, que transforma o pi num espaço compartilhado ao vivo entre time, clientes e agente, com plugins, compartilhamento e papéis.
+
+**Por que assistir:** Mostra uma alternativa aberta ao Claude Code para times que querem trabalhar junto com o agente na mesma sessão.
+
+Repositório relacionado: [earendil-works/pi](https://github.com/earendil-works/pi) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Harness nem sempre ajuda: specs determinísticas para manter agentes de código honestos](https://youtu.be/kJoNVHpxpvE)
+**Automation Testing with Joe Colantonio** · 30/12/2026 · 🇺🇸 inglês · avançado · 149 views
+
+Naresh Jain, da Specmatic, explica por que vê a spec como o novo código-fonte, por que quer testes determinísticos e não probabilísticos, e como "guias e sensores" dão ao agente a entrada certa e feedback real enquanto ele trabalha. Ele também comenta o experimento de harness comportamental que publicou no site de Martin Fowler.
+
+**Por que assistir:** Ajuda a decidir quando vale montar um harness em volta do agente e como usar specs e testes determinísticos para conferir o que ele entrega.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Blood na prática: como a IA aprende uma linguagem que nunca viu](https://youtu.be/xU7miB6tVz0)
+**Matheus Battisti - Hora de Codar** · 30/12/2026 · 🇧🇷 português · iniciante · 637 views
+
+Matheus Battisti apresenta a Blood, linguagem open source dos criadores do OpenCode que já vem com instruções para agentes de IA, mostra como a IA aprende a usar uma linguagem que nunca viu, roda três projetos nela e ensina a instalar.
+
+**Por que assistir:** É um jeito rápido, em português, de entender a Blood e testá-la com um agente.
+
+Repositório relacionado: [anomalyco/blood](https://github.com/anomalyco/blood) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
 
 ### [Purple team contra o Decepticon, agente autônomo de pentest](https://youtu.be/3iQWNyP5rOM)
 **The Weekly Purple Team** · 21 min · 🇺🇸 inglês · avançado · 6 mil views
@@ -237,116 +347,6 @@ Explica onde ficam os hooks do Claude Code e mostra sete regras prontas, como pr
 **Por que assistir:** Ensina a transformar regras do projeto em barreiras que o agente não consegue ignorar.
 
 Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Claude Code esqueceu o projeto? Sete opções gratuitas de memória](https://youtu.be/8QZApnwwHa8)
-**André Lug | Autoridade com IA** · 10 min · 🇧🇷 português · iniciante · 369 views
-
-Mostra que o Claude Code apaga por padrão as conversas com mais de 30 dias, como mudar esse prazo e sete opções gratuitas de memória para manter o contexto do projeto, além da que já vem ativada.
-
-**Por que assistir:** Resolve sem custo um problema comum de perda de contexto entre sessões.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [LangChain e LangGraph do zero: fluxos de IA com Python e Ollama](https://youtu.be/8dRDYFw3pJo)
-**Code AMAUC** · 26 min · 🇺🇸 inglês · iniciante · 308 views
-
-Tutorial para iniciantes que explica LangChain e LangGraph a partir dos fundamentos e monta dois exemplos de fluxo de IA em Python com modelos locais no Ollama.
-
-**Por que assistir:** Deixa clara a diferença entre os dois frameworks antes de escolher um para orquestrar agentes.
-
-Repositório relacionado: [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) · Área: [Backend e APIs](areas/backend-e-apis.md)
-
----
-
-### [CLI, skills ou MCP: quanto cada um custa em tokens](https://youtu.be/PPJ1KcW5Dhg)
-**Alex - a1crew** · 26 min · 🇺🇸 inglês · intermediário · 14 mil views
-
-Compara CLIs, skills em Markdown e servidores MCP como formas de dar ferramentas a agentes, medindo o consumo de tokens de cada abordagem na mesma tarefa no GitHub.
-
-**Por que assistir:** Ajuda a escolher entre MCP, CLI e skills olhando o custo de contexto, e não só a conveniência.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Hindsight: memória persistente e open source para agentes de IA](https://youtu.be/PfzC3mQ08Lw)
-**Anas | Build Online** · 8 min · 🇺🇸 inglês · intermediário · 332 views
-
-Apresenta o Hindsight, projeto open source com licença MIT que dá aos agentes de IA memória estruturada e persistente, com recuperação híbrida em menos de 100 ms.
-
-**Por que assistir:** Ajuda a avaliar se vale adotar uma camada de memória open source nos seus agentes.
-
-Repositório relacionado: [hindsightai/hindsight](https://github.com/hindsightai/hindsight) · Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [RAG por dentro: como funciona essa arquitetura](https://youtu.be/UY3EF-6aXmA)
-**Leo SDK - Inteligência Artificial** · 17 min · 🇧🇷 português · intermediário · 614 views
-
-Explicação técnica de RAG a partir de um exemplo concreto: ao buscar "Java" nos vídeos do canal, como o sistema decide qual trecho entra na janela de contexto do LLM.
-
-**Por que assistir:** Ajuda a entender a etapa de recuperação antes de montar o seu próprio RAG.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Quatro agentes de pentest com IA comparados: ARTEX, Strix, Decepticon e PentAGI](https://youtu.be/a2yueEeZ3Uw)
-**h4ck0rman** · 7 min · 🇺🇸 inglês · intermediário · 151 mil views
-
-Torneio que coloca ARTEX, Strix, Decepticon e PentAGI, agentes autônomos de teste de invasão, para competir nas mesmas condições e medir o desempenho real de cada um.
-
-**Por que assistir:** Ajuda a escolher qual agente de pentest open source testar na sua aplicação, com base numa comparação lado a lado.
-
-Repositório relacionado: [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [MCP x WebMCP na prática: Playwright MCP e WebMCP com o Claude Code](https://youtu.be/dZXBiahb8rI)
-**SDET Sanjay** · 53 min · 🇺🇸 inglês · intermediário · 314 views
-
-Explica como os agentes de IA usam sites hoje via MCP e como o WebMCP permite que o próprio site diga ao agente o que ele pode fazer, com demonstrações do Playwright MCP e do WebMCP no Claude Code.
-
-**Por que assistir:** Compara duas formas de dar ao agente acesso ao navegador, útil para quem automatiza testes e fluxos web com IA.
-
-Repositório relacionado: [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) · Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [OpenPencil: alternativa open source ao Figma feita para agentes de código](https://youtu.be/fb1tnXO9Bow)
-**Better Stack** · 27/12/2026 · 🇺🇸 inglês · intermediário · 64 mil views
-
-Mostra o OpenPencil, editor open source que lê e grava arquivos reais do Figma, e o Claude Code desenhando via MCP um app a partir de um UI kit da comunidade, com o arquivo levado de volta ao Figma para ver o que se preserva.
-
-**Por que assistir:** Mostra até onde já dá para levar o fluxo entre design e código com agentes e onde ainda há perdas, como camadas de texto alteradas.
-
-Área: [Design e UI/UX](areas/design-e-ui-ux.md)
-
----
-
-### [Deploy na Cloudflare com o Claude Desktop e o MCP da Cloudflare](https://youtu.be/k8qfjj4RpR8)
-**Java Techie** · 27/12/2026 · 🇺🇸 inglês · iniciante · 104 views
-
-Compara o deploy tradicional com o feito por IA e mostra como conectar o Claude Desktop ao MCP da Cloudflare para construir, testar e publicar uma aplicação no Cloudflare Workers com comandos em linguagem natural.
-
-**Por que assistir:** Exemplo concreto de uso de um servidor MCP para levar uma aplicação do ambiente local para a nuvem.
-
-Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [Seis padrões para coordenar agentes de IA](https://youtu.be/6dutPp422mE)
-**ByteByteGo** · 26/12/2026 · 🇺🇸 inglês · intermediário · 39 mil views
-
-Passa por seis formas de coordenar agentes (sequencial, handoff, orquestrador e trabalhadores, gerador e verificador, chat em grupo e blackboard), de uma checagem de fatura em duas etapas a um quadro de tarefas compartilhado para construir um compilador.
-
-**Por que assistir:** Ajuda a decidir quando dividir o trabalho entre vários agentes e qual padrão de coordenação usar em cada caso.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
 
 ---
 

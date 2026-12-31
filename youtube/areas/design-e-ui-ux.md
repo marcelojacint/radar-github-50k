@@ -1,6 +1,26 @@
 # 🎬 Design e UI/UX
 
-17 vídeo(s) · atualizado em 30/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+19 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [Figma Console MCP: acesso gratuito ao Figma pelo agente de IA](https://youtu.be/P-0RfkbDBsg)
+**Faiz Intifada** · 18 min · 🇺🇸 inglês · intermediário · 15 mil views
+
+Tutorial de uso do Figma Console MCP, da Southleft, para dar ao agente de IA acesso ao Figma, junto com skills de UI.
+
+**Por que assistir:** Mostra uma opção gratuita de MCP para levar o design do Figma até o agente que escreve o código.
+
+---
+
+### [Penpot: a alternativa open source ao Figma](https://youtu.be/XDSJAupV0aA)
+**AwesomeFOSS** · 8 min · 🇺🇸 inglês · iniciante · 346 views
+
+Visão geral do Penpot, plataforma de design open source e alternativa gratuita e privada ao Figma, passando por recursos como design tokens e layout com CSS Grid.
+
+**Por que assistir:** Ajuda a avaliar se o Penpot atende o time como ferramenta de design aberta, com recursos que conversam com o código, como tokens e CSS Grid.
+
+Repositório relacionado: [penpot/penpot](https://github.com/penpot/penpot)
+
+---
 
 ### [OpenPencil: alternativa open source ao Figma feita para agentes de código](https://youtu.be/fb1tnXO9Bow)
 **Better Stack** · 27/12/2026 · 🇺🇸 inglês · intermediário · 64 mil views

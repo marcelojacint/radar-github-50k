@@ -1,6 +1,39 @@
 # 🎬 Engenharia e produtividade
 
-115 vídeo(s) · atualizado em 30/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+118 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Codex CLI: como começar a usar no seu computador](https://youtu.be/wY8HKObTZyQ)
+**Fernanda Kipper** · 18 min · 🇧🇷 português · iniciante · 7 mil views
+
+Fernanda Kipper mostra como começar a usar o Codex CLI, o agente de código da OpenAI no terminal, para programar no seu computador.
+
+**Por que assistir:** Tutorial em português para quem quer sair do zero com o Codex CLI.
+
+Repositório relacionado: [openai/codex](https://github.com/openai/codex)
+
+---
+
+### [Pi Roam: o agente de código pi como espaço de trabalho compartilhado com o time](https://youtu.be/h0be-khj9-k)
+**AI Stack Engineer** · 30/12/2026 · 🇺🇸 inglês · intermediário · 320 views
+
+Apresenta o pi, agente de código open source e minimalista, compara o gasto de tokens com o do Claude Code e mostra o Pi Roam, que transforma o pi num espaço compartilhado ao vivo entre time, clientes e agente, com plugins, compartilhamento e papéis.
+
+**Por que assistir:** Mostra uma alternativa aberta ao Claude Code para times que querem trabalhar junto com o agente na mesma sessão.
+
+Repositório relacionado: [earendil-works/pi](https://github.com/earendil-works/pi)
+
+---
+
+### [Blood na prática: como a IA aprende uma linguagem que nunca viu](https://youtu.be/xU7miB6tVz0)
+**Matheus Battisti - Hora de Codar** · 30/12/2026 · 🇧🇷 português · iniciante · 637 views
+
+Matheus Battisti apresenta a Blood, linguagem open source dos criadores do OpenCode que já vem com instruções para agentes de IA, mostra como a IA aprende a usar uma linguagem que nunca viu, roda três projetos nela e ensina a instalar.
+
+**Por que assistir:** É um jeito rápido, em português, de entender a Blood e testá-la com um agente.
+
+Repositório relacionado: [anomalyco/blood](https://github.com/anomalyco/blood)
+
+---
 
 ### [As skills mais usadas no Claude Code, a partir de 32 sugestões da comunidade](https://youtu.be/7VUCPzEKrBI)
 **mano deyvin and cortes do mano** · 18 min · 🇧🇷 português · intermediário · 84 mil views

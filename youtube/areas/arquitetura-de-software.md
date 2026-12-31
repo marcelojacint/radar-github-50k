@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-44 vídeo(s) · atualizado em 30/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+45 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [System design para aplicações de IA em 22 minutos](https://youtu.be/UoWFdaakr9Q)
+**Vishakha Sadhwani** · 22 min · 🇺🇸 inglês · intermediário · 12 mil views
+
+Vishakha Sadhwani resume os conceitos de system design para aplicações de IA, focando no que muda entre montar um app de IA numa tarde e mantê-lo funcionando em produção.
+
+**Por que assistir:** Dá um mapa dos pontos de arquitetura a planejar antes de levar um app de IA para produção.
+
+---
 
 ### [Arquitetura de agentes de IA em cinco partes: planejamento, execução, reflexão, memória e controle](https://youtu.be/vTxnp2LThPs)
 **Soheib Kiani** · 33 min · 🇺🇸 inglês · intermediário · 17 mil views
