@@ -1,14 +1,14 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 30/12/2026 · 57 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 31/12/2026 · 57 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [golang/go](https://github.com/golang/go) | 138,7 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,5 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [golang/go](https://github.com/golang/go) | 138,8 mil | Go | A linguagem de programação Go. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,6 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,3 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
 | [denoland/deno](https://github.com/denoland/deno) | 109,1 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
-| [python/cpython](https://github.com/python/cpython) | 77 mil | Python | A linguagem de programação Python (CPython). |
+| [python/cpython](https://github.com/python/cpython) | 77,1 mil | Python | A linguagem de programação Python (CPython). |
 | [swiftlang/swift](https://github.com/swiftlang/swift) | 70,8 mil | Swift | A linguagem de programação Swift. |
 | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 67,3 mil | Python | Coleção de acessos a modelos de linguagem sem custo, por meio de provedores de terceiros. |
 | [FuelLabs/sway](https://github.com/FuelLabs/sway) | 61,3 mil | Rust | Linguagem para escrever contratos inteligentes confiáveis e eficientes. |
@@ -26,6 +26,7 @@ Atualizado em 30/12/2026 · 57 repositórios · [voltar ao catálogo](../CATALOG
 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 34,3 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
 | [carbon-language/carbon-lang](https://github.com/carbon-language/carbon-lang) | 34 mil | C++ | Repositório principal da linguagem experimental Carbon. |
 | [meta/folly](https://github.com/meta/folly) | 30,6 mil | C++ | Biblioteca C++ open source desenvolvida e usada pelo Facebook. |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 30,2 mil | C | Nova linguagem de programação compilada que promete alto desempenho para construir qualquer tipo de software, com suporte a tipos de refinamento. |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | 30,2 mil | Java | Conjunto de utilitários para Java. |
 | [gabime/spdlog](https://github.com/gabime/spdlog) | 30 mil | C++ | Biblioteca de logging rápida para C++. |
 | [ml-explore/mlx](https://github.com/ml-explore/mlx) | 29,7 mil | C++ | MLX: framework de arrays para chips Apple silicon. |
@@ -37,12 +38,11 @@ Atualizado em 30/12/2026 · 57 repositórios · [voltar ao catálogo](../CATALOG
 | [ai/nanoid](https://github.com/ai/nanoid) | 27,1 mil | JavaScript | Gerador minúsculo, seguro e amigável a URLs de IDs únicos para JavaScript. |
 | [elixir-lang/elixir](https://github.com/elixir-lang/elixir) | 26,8 mil | Elixir | Linguagem de programação Elixir. |
 | [google/flatbuffers](https://github.com/google/flatbuffers) | 26,7 mil | C++ | Biblioteca de serialização eficiente em memória. |
-| [bendlang/bend](https://github.com/bendlang/bend) | 26,5 mil | TypeScript | Bend 2: linguagem rápida que bloqueia erros de IA por meio de provas formais. |
+| [bendlang/bend](https://github.com/bendlang/bend) | 26,6 mil | TypeScript | Bend 2: linguagem rápida que bloqueia erros de IA por meio de provas formais. |
 | [fmtlib/fmt](https://github.com/fmtlib/fmt) | 26 mil | C++ | Biblioteca moderna de formatação de texto para C++. |
 | [argotorg/solidity](https://github.com/argotorg/solidity) | 25,8 mil | C++ | Solidity, a linguagem de programação de contratos inteligentes. |
 | [zloirock/core-js](https://github.com/zloirock/core-js) | 25,5 mil | JavaScript | Biblioteca padrão modular de polyfills para JavaScript. |
 | [v8/v8](https://github.com/v8/v8) | 25,4 mil | C++ | Espelho oficial do repositório do V8, motor JavaScript do Chrome. |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 25,3 mil | C | Nova linguagem de programação compilada que promete alto desempenho para construir qualquer tipo de software, com suporte a tipos de refinamento. |
 | [ramda/ramda](https://github.com/ramda/ramda) | 24 mil | JavaScript | Ramda: biblioteca de programação funcional prática em JavaScript. |
 | [ruby/ruby](https://github.com/ruby/ruby) | 23,9 mil | Ruby | Ruby: a linguagem de programação. |
 | [openjdk/jdk](https://github.com/openjdk/jdk) | 23,7 mil | Java | Desenvolvimento principal do JDK (OpenJDK). |
