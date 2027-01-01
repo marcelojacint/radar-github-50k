@@ -1075,7 +1075,7 @@
   "episodio": 36,
   "repo": "openai/codex",
   "arquivo": "videos/roteiros/036-codex.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2027-01-01",
   "titulo": "Você pede e a IA EDITA seu código no terminal | Codex, o agente da OpenAI",
   "abertura": "E se a IA mexesse no código por você?",
@@ -1083,6 +1083,19 @@
    "linha1": "Peça e a IA programa",
    "linha2": "O agente aberto da OpenAI"
   },
-  "short_titulo": "Uma IA que mexe no seu código e pede LICENÇA para ir além | Codex da OpenAI"
+  "short_titulo": "Uma IA que mexe no seu código e pede LICENÇA para ir além | Codex da OpenAI #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-036",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/55",
+  "duracao": 282.3,
+  "renderizado_em": "2027-01-01",
+  "short_pronto": true,
+  "youtube_id": "ibff1SCWzRI",
+  "youtube": "https://youtu.be/ibff1SCWzRI",
+  "agendado_para": "2027-01-01T06:00:00-03:00",
+  "postado_em": "2027-01-01",
+  "capa_ok": true,
+  "short_youtube_id": "QWTwbrhWVfM",
+  "short_youtube": "https://youtube.com/shorts/QWTwbrhWVfM",
+  "short_agendado_para": "2027-01-01T18:00:00-03:00"
  }
 }
