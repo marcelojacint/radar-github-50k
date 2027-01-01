@@ -1,6 +1,6 @@
 # 🎬 Backend e APIs
 
-34 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+35 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
 
 ### [Curso de LangChain para iniciantes: agentes e chatbot RAG em Python](https://youtu.be/ijaDepGBLJA)
 **Laxmi Kant | KGP Talkie** · 2h17 · 🇺🇸 inglês · iniciante · 3 mil views
@@ -10,6 +10,15 @@ Curso completo de LangChain que vai da instalação a um app de chat que respond
 **Por que assistir:** Bom ponto de partida para montar o primeiro agente e o primeiro RAG em Python com LangChain.
 
 Repositório relacionado: [langchain-ai/langchain](https://github.com/langchain-ai/langchain)
+
+---
+
+### [OAuth 2 em 6 minutos, com agentes de IA](https://youtu.be/BNmd3Idxx24)
+**ByteByteGo** · 30/12/2026 · 🇺🇸 inglês · iniciante · 26 mil views
+
+Segue o fluxo authorization code do OAuth 2, do login à primeira chamada de API, para mostrar como um agente acessa a agenda sem saber a senha, e por que a permissão de editar a agenda não diz ao agente qual reunião mover.
+
+**Por que assistir:** Explica rápido a base de autorização de qualquer agente que chama APIs de terceiros e o limite do que um escopo de permissão garante.
 
 ---
 

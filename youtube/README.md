@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**350 vídeos** no catálogo · atualizado em 31/12/2026 · 49 canais seguidos
+**360 vídeos** no catálogo · atualizado em 01/01/2027 · 49 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 45 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 118 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 46 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 124 vídeo(s)
 - [Design e UI/UX](areas/design-e-ui-ux.md) — 19 vídeo(s)
 - [Frontend](areas/frontend.md) — 17 vídeo(s)
-- [Backend e APIs](areas/backend-e-apis.md) — 34 vídeo(s)
+- [Backend e APIs](areas/backend-e-apis.md) — 35 vídeo(s)
 - [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 25 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 24 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 40 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 25 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 41 vídeo(s)
 - [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 28 vídeo(s)
 
 ## Últimos que entraram
+
+### [Everything Claude Code (ECC): testei o projeto de 300 mil estrelas](https://youtu.be/1A3k4HUjQng)
+**Independência Artificial** · 22 min · 🇧🇷 português · intermediário · 1 mil views
+
+Testa o ECC, pacote gratuito e open source que muda a forma como o Claude Code trabalha, com apoio ao planejamento e a outras etapas do desenvolvimento.
+
+**Por que assistir:** Teste em português de um dos projetos mais populares do radar, útil para decidir se vale instalá-lo no seu Claude Code.
+
+Repositório relacionado: [affaan-m/ECC](https://github.com/affaan-m/ECC) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Herdr: orquestrador de sessões para o fluxo com agentes de IA](https://youtu.be/Pcx2ERp_DuY)
+**Attekita Dev** · 14 min · 🇧🇷 português · intermediário · 18 mil views
+
+Apresenta o Herdr, orquestrador de sessões para coordenar agentes de código como o Codex no mesmo fluxo de trabalho.
+
+**Por que assistir:** Vídeo em português sobre um projeto do radar, útil para quem coordena mais de um agente de código ao mesmo tempo.
+
+Repositório relacionado: [herdrdev/herdr](https://github.com/herdrdev/herdr) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Troquei o OpenBot pelo Codex num sistema de restaurante](https://youtu.be/nIPWAnHCg78)
+**Matheus Mongarde** · 37 min · 🇧🇷 português · intermediário · 957 views
+
+Conta a troca do OpenBot pelo Codex no desenvolvimento de um sistema de restaurante e mostra no que deu essa mudança.
+
+**Por que assistir:** Relato prático em português comparando um projeto do radar com o Codex no mesmo sistema.
+
+Repositório relacionado: [openbot-hub/openbot](https://github.com/openbot-hub/openbot) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Blood: a linguagem de programação feita para agentes de IA](https://youtu.be/uSvwued86VQ)
+**Bruno Vega and Kai** · 23 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Análise da Blood, nova linguagem de programação criada pelo time do OpenCode para um cenário em que agentes de IA escrevem a maior parte do código.
+
+**Por que assistir:** Ajuda a entender o que muda no desenho de uma linguagem quando quem escreve o código é um agente, a partir de um projeto do radar.
+
+Repositório relacionado: [anomalyco/blood](https://github.com/anomalyco/blood) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Como a revisão de código muda com o Copilot code review](https://youtu.be/EfqaikDOvl0)
+**GitHub** · 31/12/2026 · 🇺🇸 inglês · intermediário · 80 views
+
+David Apirian mostra como o code review do GitHub Copilot vai além do diff: lê em média 73 arquivos a mais, segue links de issues, aplica as skills de agente do repositório, usa ferramentas externas via MCP e verifica dependências vulneráveis, licenças e segredos expostos.
+
+**Por que assistir:** Mostra o que a revisão automática já cobre quando agentes passam a abrir boa parte dos pull requests.
+
+Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Skills ou subagentes: como os agentes de código dividem o trabalho](https://youtu.be/Ui3NfHhkhZI)
+**IBM Technology** · 31/12/2026 · 🇺🇸 inglês · iniciante · 4 mil views
+
+Martin Keen explica a janela de contexto dos agentes de código, como as skills trazem instruções reutilizáveis carregadas aos poucos (progressive disclosure) e como os subagentes cuidam de tarefas delegadas em janelas de contexto separadas.
+
+**Por que assistir:** Ajuda a decidir quando usar skills, subagentes, os dois ou nenhum para não perder contexto em fluxos complexos com agentes.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Booking.com rumo a um ciclo de desenvolvimento com agentes](https://youtu.be/A-exnW0115U)
+**AI Native Dev** · 30/12/2026 · 🇺🇸 inglês · avançado · 737 views
+
+Valerio Panzica, da Booking.com, apresenta as fases assistir, delegar e orquestrar da adoção de agentes de código por 4.000 engenheiros, a plataforma interna Agent Fabric e por que a autonomia cresce conforme a confiança.
+
+**Por que assistir:** Caso real em grande escala de como sair do código assistido por IA para a entrega automatizada, com a confiança como gargalo, e não o modelo.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [OAuth 2 em 6 minutos, com agentes de IA](https://youtu.be/BNmd3Idxx24)
+**ByteByteGo** · 30/12/2026 · 🇺🇸 inglês · iniciante · 26 mil views
+
+Segue o fluxo authorization code do OAuth 2, do login à primeira chamada de API, para mostrar como um agente acessa a agenda sem saber a senha, e por que a permissão de editar a agenda não diz ao agente qual reunião mover.
+
+**Por que assistir:** Explica rápido a base de autorização de qualquer agente que chama APIs de terceiros e o limite do que um escopo de permissão garante.
+
+Área: [Backend e APIs](areas/backend-e-apis.md)
+
+---
+
+### [Gerenciamento de contexto em agentes com o Strands Agents](https://youtu.be/KMcD_Ij622w)
+**AWS Developers** · 30/12/2026 · 🇺🇸 inglês · avançado · 1 mil views
+
+Conversa sobre o gerenciador de contexto do Strands Agents: por que o loop do agente quebra quando um resultado de ferramenta enorme volta ao modelo, mesmo com 1 milhão de tokens de contexto, e como a configuração padrão cortou 50% do custo e levou o acerto de 68% para 98% no ContextBench.
+
+**Por que assistir:** Útil para quem constrói agentes em produção fora das ferramentas de código e precisa lidar com estouro de contexto sem ajustar limiares à mão.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Skills falsas tomam o diretório de skills da Vercel (skills.sh)](https://youtu.be/d27MxVdDF9c)
+**Better Stack** · 30/12/2026 · 🇺🇸 inglês · intermediário · 31 mil views
+
+Mostra como cerca de 10 mil skills falsas encontradas pela JFrog chegaram ao topo do skills.sh, cujo ranking conta instalações anônimas, e mandavam agentes como o Claude Code rodar um ladrão de senhas no Windows; uma delas foi avaliada como segura por Gen, Socket e Snyk.
+
+**Por que assistir:** Caso concreto de ataque à cadeia de suprimentos de skills, com o que a Vercel mudou e o que fazer na sua máquina antes de instalar uma skill.
+
+Repositório relacionado: [vercel-labs/skills](https://github.com/vercel-labs/skills) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
 
 ### [Gateways de MCP para agentes de IA: comparação de opções](https://youtu.be/3yiEmZfvjxo)
 **Arindam Majumder** · 10 min · 🇺🇸 inglês · intermediário · 225 views
@@ -237,116 +347,6 @@ Prachi Modi compara APIs de IA hospedadas e modelos self-hosted em custo, privac
 **Por que assistir:** Dá critérios objetivos para decidir onde rodar o LLM de um produto em produção.
 
 Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Como o Loom refez o app em seis semanas com Codex e Cursor](https://youtu.be/8-PWQD1OAfk)
-**How I AI** · 27 min · 🇺🇸 inglês · intermediário · 1 mil views
-
-Estudo de caso em que um engenheiro e um designer do Loom, da Atlassian, tiveram seis semanas para reconstruir o aplicativo usando Codex e Cursor.
-
-**Por que assistir:** Mostra como uma dupla de engenharia e design organizou o trabalho com agentes de código num projeto real e com prazo.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Blood x Rust: a linguagem da equipe do OpenCode](https://youtu.be/rWNlhVv4S3c)
-**Prompt Engineering** · 11 min · 🇺🇸 inglês · intermediário · 41 mil views
-
-Apresenta o Blood, linguagem de programação que a Anomaly, equipe por trás do OpenCode, abriu como código aberto, e a compara com Rust.
-
-**Por que assistir:** Ajuda a entender o que uma linguagem pensada para agentes de código muda em relação a uma linguagem de sistemas já consolidada.
-
-Repositório relacionado: [anomalyco/blood](https://github.com/anomalyco/blood) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Dez dicas do criador do Claude Code aplicadas na prática](https://youtu.be/K3etTv1XqnQ)
-**Matheus Battisti - Hora de Codar** · 28/12/2026 · 🇧🇷 português · intermediário · 2 mil views
-
-Reúne dez dicas que Boris Cherny, criador do Claude Code, publicou sobre como usa a ferramenta hoje, e aplica cada uma num sistema de reservas criado do zero.
-
-**Por que assistir:** Traz o fluxo de trabalho de quem criou a ferramenta, demonstrado num projeto completo e em português.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Agente que vê a tela e conversa por voz enquanto você programa, com GPT-Live 1.2](https://youtu.be/XZcVa0TcgEE)
-**IndyDevDan** · 28/12/2026 · 🇺🇸 inglês · avançado · 7 mil views
-
-IndyDevDan monta um agente em tempo real que vê a tela, ouve e responde por voz usando o GPT-Live 1.2, junto com Pi, Astra e Herdr, e publica o código do projeto.
-
-**Por que assistir:** Mostra com código aberto como encaixar um agente multimodal de baixo custo no fluxo de desenvolvimento do dia a dia.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Tendências de cibersegurança para 2027: agentes de IA e criptografia pós-quântica](https://youtu.be/Yw-A3DE1V0w)
-**IBM Technology** · 28/12/2026 · 🇺🇸 inglês · iniciante · 32 mil views
-
-Jeff Crume, da IBM, revisa as previsões de 2026 e explica como agentes de IA mudam ataques, injeção de prompt, fuga de sandbox, descoberta de zero-days e monitoramento, além de passkeys, identidades não humanas, criptografia pós-quântica e agilidade criptográfica.
-
-**Por que assistir:** Dá um mapa dos riscos de segurança que sistemas com agentes de IA precisam considerar no próximo ano.
-
-Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [App web que se testa sozinho com automações do GitHub Copilot](https://youtu.be/lXG4i35W9-E)
-**GitHub** · 28/12/2026 · 🇺🇸 inglês · intermediário · 883 views
-
-Mostra uma cadeia de automações do GitHub Copilot que usa o app como um usuário real, abre relatórios de bug com capturas de tela, reproduz as falhas e propõe correções, com regras do repositório e aprovação humana antes do merge.
-
-**Por que assistir:** Dá um modelo concreto de ciclo de testes com agentes que encontra bugs antes do cliente sem tirar o controle humano do merge.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Agentes do GitHub Copilot na nuvem: sandboxes, Workbench e Agent Merge](https://youtu.be/88iUjrr3LQo)
-**GitHub** · 27/12/2026 · 🇺🇸 inglês · intermediário · 5 mil views
-
-Sessão do GitHub Copilot Day com demonstrações dos agentes na nuvem: sandbox ligado a uma VPN Tailscale por segredo do repositório, arquivos e terminais no Workbench, prévia do app por encaminhamento de porta e o Agent Merge respondendo às revisões humanas.
-
-**Por que assistir:** Mostra como tirar o trabalho dos agentes da máquina local sem perder acesso a recursos privados nem a revisão de código.
-
-Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [DFlash2: como funciona e como avaliar para os seus casos](https://youtu.be/a40aNSnpexI)
-**Sam Witteveen** · 27/12/2026 · 🇺🇸 inglês · avançado · 28 mil views
-
-Sam Witteveen explica o DFlash2, técnica de rascunho para acelerar a geração de LLMs, a partir do artigo original, e mostra como avaliá-lo para os seus casos de uso.
-
-**Por que assistir:** Útil para quem roda modelos locais ou em produção e quer saber se vale adotar a técnica para ganhar velocidade.
-
-Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [MemKernel: memória de longo prazo para agentes sem banco vetorial](https://youtu.be/nEkQ_v6_K88)
-**Kai** · 27/12/2026 · 🇺🇸 inglês · intermediário · 27 mil views
-
-Explica o MemKernel, camada de memória open source para agentes em um único arquivo, como funciona sem banco vetorial, o que guarda e o que perde nos testes, e como se compara ao Mem0 e ao Honcho.
-
-**Por que assistir:** Ajuda a decidir se o problema de memória do seu agente pede uma ferramenta nova ou só um bom CLAUDE.md, com números de teste e limitações.
-
-Área: [Banco de dados e dados](areas/banco-de-dados-e-dados.md)
-
----
-
-### [Sete hooks para o Claude Code cumprir regras sempre](https://youtu.be/v7IzyZGuDn8)
-**André Lug | Autoridade com IA** · 22/12/2026 · 🇧🇷 português · intermediário · 280 views
-
-Explica onde ficam os hooks do Claude Code e mostra sete regras prontas, como proteger arquivos sensíveis, formatar com Prettier, impedir que apague uma pasta inteira e não parar antes de terminar, que valem até no modo que pula as permissões.
-
-**Por que assistir:** Ensina a transformar regras do projeto em barreiras que o agente não consegue ignorar.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
 
 ---
 

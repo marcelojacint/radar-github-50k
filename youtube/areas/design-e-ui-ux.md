@@ -1,6 +1,6 @@
 # 🎬 Design e UI/UX
 
-19 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+19 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
 
 ### [Figma Console MCP: acesso gratuito ao Figma pelo agente de IA](https://youtu.be/P-0RfkbDBsg)
 **Faiz Intifada** · 18 min · 🇺🇸 inglês · intermediário · 15 mil views

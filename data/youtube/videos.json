@@ -194,6 +194,27 @@
   "url": "https://youtu.be/0q0UbO4oqgQ",
   "views": 20849
  },
+ "1A3k4HUjQng": {
+  "area": "Engenharia e produtividade",
+  "canal": "Independência Artificial",
+  "canal_id": "UCEbn49gbV9aBKOED4uAtMrA",
+  "duracao_s": 1348,
+  "entrada": "2027-01-01",
+  "fontes": [
+   "busca \"claude code português\""
+  ],
+  "id": "1A3k4HUjQng",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Teste em português de um dos projetos mais populares do radar, útil para decidir se vale instalá-lo no seu Claude Code.",
+  "publicado": null,
+  "repo": "affaan-m/ECC",
+  "resumo": "Testa o ECC, pacote gratuito e open source que muda a forma como o Claude Code trabalha, com apoio ao planejamento e a outras etapas do desenvolvimento.",
+  "titulo": "Everything Claude Code (ECC): I tested the project with 300,000 stars",
+  "titulo_pt": "Everything Claude Code (ECC): testei o projeto de 300 mil estrelas",
+  "url": "https://youtu.be/1A3k4HUjQng",
+  "views": 1458
+ },
  "1BtdgYX_DFI": {
   "area": "Backend e APIs",
   "canal": "nomadcoder",
@@ -1503,6 +1524,27 @@
   "url": "https://youtu.be/9yP8ti_fthg",
   "views": 31182
  },
+ "A-exnW0115U": {
+  "area": "Engenharia e produtividade",
+  "canal": "AI Native Dev",
+  "canal_id": "UCg3pI4p6OKSFrDVZcwRIx8A",
+  "duracao_s": null,
+  "entrada": "2027-01-01",
+  "fontes": [
+   "canal AI Native Dev"
+  ],
+  "id": "A-exnW0115U",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Caso real em grande escala de como sair do código assistido por IA para a entrega automatizada, com a confiança como gargalo, e não o modelo.",
+  "publicado": "2026-12-30",
+  "repo": "",
+  "resumo": "Valerio Panzica, da Booking.com, apresenta as fases assistir, delegar e orquestrar da adoção de agentes de código por 4.000 engenheiros, a plataforma interna Agent Fabric e por que a autonomia cresce conforme a confiança.",
+  "titulo": "How Booking.com Is Moving to an Agentic SDLC | Valerio Panzica",
+  "titulo_pt": "Booking.com rumo a um ciclo de desenvolvimento com agentes",
+  "url": "https://youtu.be/A-exnW0115U",
+  "views": 737
+ },
  "A7gTve1Cgr0": {
   "area": "Engenharia e produtividade",
   "canal": "Matheus Battisti - Hora de Codar",
@@ -1691,6 +1733,27 @@
   "titulo_pt": "Migrações com agentes usando regras do ast-grep e skills descartáveis",
   "url": "https://youtu.be/BLXKd0IUqM8",
   "views": 7553
+ },
+ "BNmd3Idxx24": {
+  "area": "Backend e APIs",
+  "canal": "ByteByteGo",
+  "canal_id": "UCZgt6AzoyjslHTC9dz0UoTw",
+  "duracao_s": null,
+  "entrada": "2027-01-01",
+  "fontes": [
+   "canal @ByteByteGo"
+  ],
+  "id": "BNmd3Idxx24",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Explica rápido a base de autorização de qualquer agente que chama APIs de terceiros e o limite do que um escopo de permissão garante.",
+  "publicado": "2026-12-30",
+  "repo": "",
+  "resumo": "Segue o fluxo authorization code do OAuth 2, do login à primeira chamada de API, para mostrar como um agente acessa a agenda sem saber a senha, e por que a permissão de editar a agenda não diz ao agente qual reunião mover.",
+  "titulo": "OAuth 2 Explained in 6 Minutes (with AI Agents)",
+  "titulo_pt": "OAuth 2 em 6 minutos, com agentes de IA",
+  "url": "https://youtu.be/BNmd3Idxx24",
+  "views": 25917
  },
  "BTHDcCXdQ9Q": {
   "area": "Frontend",
@@ -2073,6 +2136,28 @@
   "titulo_pt": "De pastas de arquivos a um banco de dados para agentes",
   "url": "https://youtu.be/EQHbmhPT4oY",
   "views": 4019
+ },
+ "EfqaikDOvl0": {
+  "area": "Testes e QA",
+  "canal": "GitHub",
+  "canal_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
+  "duracao_s": null,
+  "entrada": "2027-01-01",
+  "fontes": [
+   "canal @GitHub",
+   "busca \"github copilot agent mode\""
+  ],
+  "id": "EfqaikDOvl0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra o que a revisão automática já cobre quando agentes passam a abrir boa parte dos pull requests.",
+  "publicado": "2026-12-31",
+  "repo": "",
+  "resumo": "David Apirian mostra como o code review do GitHub Copilot vai além do diff: lê em média 73 arquivos a mais, segue links de issues, aplica as skills de agente do repositório, usa ferramentas externas via MCP e verifica dependências vulneráveis, licenças e segredos expostos.",
+  "titulo": "How code review is changing | GitHub Copilot Day",
+  "titulo_pt": "Como a revisão de código muda com o Copilot code review",
+  "url": "https://youtu.be/EfqaikDOvl0",
+  "views": 80
  },
  "Epzs7kyUYW8": {
   "area": "Engenharia e produtividade",
@@ -2648,6 +2733,27 @@
   "url": "https://youtu.be/KMOu8deASIY",
   "views": 994
  },
+ "KMcD_Ij622w": {
+  "area": "Arquitetura de software",
+  "canal": "AWS Developers",
+  "canal_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
+  "duracao_s": null,
+  "entrada": "2027-01-01",
+  "fontes": [
+   "canal AWS Developers"
+  ],
+  "id": "KMcD_Ij622w",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Útil para quem constrói agentes em produção fora das ferramentas de código e precisa lidar com estouro de contexto sem ajustar limiares à mão.",
+  "publicado": "2026-12-30",
+  "repo": "",
+  "resumo": "Conversa sobre o gerenciador de contexto do Strands Agents: por que o loop do agente quebra quando um resultado de ferramenta enorme volta ao modelo, mesmo com 1 milhão de tokens de contexto, e como a configuração padrão cortou 50% do custo e levou o acerto de 68% para 98% no ContextBench.",
+  "titulo": "Solving Context Management in Agents",
+  "titulo_pt": "Gerenciamento de contexto em agentes com o Strands Agents",
+  "url": "https://youtu.be/KMcD_Ij622w",
+  "views": 1134
+ },
  "KZW4Z11MnuM": {
   "area": "Testes e QA",
   "canal": "Developers Digest",
@@ -3217,6 +3323,27 @@
   "url": "https://youtu.be/PZLC3WKuvK8",
   "views": 4572
  },
+ "Pcx2ERp_DuY": {
+  "area": "Engenharia e produtividade",
+  "canal": "Attekita Dev",
+  "canal_id": "UCetRsdZxDQDcgVDJd6erz6g",
+  "duracao_s": 820,
+  "entrada": "2027-01-01",
+  "fontes": [
+   "busca \"agentes de ia programação\""
+  ],
+  "id": "Pcx2ERp_DuY",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Vídeo em português sobre um projeto do radar, útil para quem coordena mais de um agente de código ao mesmo tempo.",
+  "publicado": null,
+  "repo": "herdrdev/herdr",
+  "resumo": "Apresenta o Herdr, orquestrador de sessões para coordenar agentes de código como o Codex no mesmo fluxo de trabalho.",
+  "titulo": "Herdr: The session orchestrator for your AI agent workflow",
+  "titulo_pt": "Herdr: orquestrador de sessões para o fluxo com agentes de IA",
+  "url": "https://youtu.be/Pcx2ERp_DuY",
+  "views": 17895
+ },
  "PfzC3mQ08Lw": {
   "area": "Banco de dados e dados",
   "canal": "Anas | Build Online",
@@ -3703,6 +3830,29 @@
   "titulo_pt": "O que é preciso para operar uma empresa com enxames de agentes — Karan Vaidya, Composio",
   "url": "https://youtu.be/UexsaUJzmjg",
   "views": 2358
+ },
+ "Ui3NfHhkhZI": {
+  "area": "Engenharia e produtividade",
+  "canal": "IBM Technology",
+  "canal_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+  "duracao_s": null,
+  "entrada": "2027-01-01",
+  "fontes": [
+   "canal IBM Technology",
+   "busca \"agentic coding workflow\"",
+   "busca \"ai coding agent\""
+  ],
+  "id": "Ui3NfHhkhZI",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Ajuda a decidir quando usar skills, subagentes, os dois ou nenhum para não perder contexto em fluxos complexos com agentes.",
+  "publicado": "2026-12-31",
+  "repo": "",
+  "resumo": "Martin Keen explica a janela de contexto dos agentes de código, como as skills trazem instruções reutilizáveis carregadas aos poucos (progressive disclosure) e como os subagentes cuidam de tarefas delegadas em janelas de contexto separadas.",
+  "titulo": "Skills vs. Subagents: How AI Coding Agents Divide Work",
+  "titulo_pt": "Skills ou subagentes: como os agentes de código dividem o trabalho",
+  "url": "https://youtu.be/Ui3NfHhkhZI",
+  "views": 3576
  },
  "UoWFdaakr9Q": {
   "area": "Arquitetura de software",
@@ -4848,6 +4998,27 @@
   "url": "https://youtu.be/cjLU4JhC0ms",
   "views": 232
  },
+ "d27MxVdDF9c": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Better Stack",
+  "canal_id": "UCkVfrGwV-iG9bSsgCbrNPxQ",
+  "duracao_s": null,
+  "entrada": "2027-01-01",
+  "fontes": [
+   "canal Better Stack"
+  ],
+  "id": "d27MxVdDF9c",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Caso concreto de ataque à cadeia de suprimentos de skills, com o que a Vercel mudou e o que fazer na sua máquina antes de instalar uma skill.",
+  "publicado": "2026-12-30",
+  "repo": "vercel-labs/skills",
+  "resumo": "Mostra como cerca de 10 mil skills falsas encontradas pela JFrog chegaram ao topo do skills.sh, cujo ranking conta instalações anônimas, e mandavam agentes como o Claude Code rodar um ladrão de senhas no Windows; uma delas foi avaliada como segura por Gen, Socket e Snyk.",
+  "titulo": "Vercel's Skill Directory Just Got Hijacked",
+  "titulo_pt": "Skills falsas tomam o diretório de skills da Vercel (skills.sh)",
+  "url": "https://youtu.be/d27MxVdDF9c",
+  "views": 30741
+ },
  "d9EXwn1Eshs": {
   "area": "Testes e QA",
   "canal": "AI Engineer",
@@ -5976,6 +6147,27 @@
   "url": "https://youtu.be/nEkQ_v6_K88",
   "views": 27168
  },
+ "nIPWAnHCg78": {
+  "area": "Engenharia e produtividade",
+  "canal": "Matheus Mongarde",
+  "canal_id": "UC1AGpxs2yz2l4EXv0Wur3Qg",
+  "duracao_s": 2248,
+  "entrada": "2027-01-01",
+  "fontes": [
+   "busca \"OpenBot agentes Codex Claude\" (repo openbot-hub/openbot)"
+  ],
+  "id": "nIPWAnHCg78",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Relato prático em português comparando um projeto do radar com o Codex no mesmo sistema.",
+  "publicado": null,
+  "repo": "openbot-hub/openbot",
+  "resumo": "Conta a troca do OpenBot pelo Codex no desenvolvimento de um sistema de restaurante e mostra no que deu essa mudança.",
+  "titulo": "Larguei o OpenBot e fui pro Codex: olha no que deu",
+  "titulo_pt": "Troquei o OpenBot pelo Codex num sistema de restaurante",
+  "url": "https://youtu.be/nIPWAnHCg78",
+  "views": 957
+ },
  "nKSgdPWPeco": {
   "area": "Banco de dados e dados",
   "canal": "Nathan Cole AI",
@@ -6760,6 +6952,27 @@
   "titulo_pt": "OpenPencil: editor de design open source que abre arquivos do Figma e aceita agentes via MCP",
   "url": "https://youtu.be/uB9e0v1Xz5A",
   "views": 822
+ },
+ "uSvwued86VQ": {
+  "area": "Engenharia e produtividade",
+  "canal": "Bruno Vega and Kai",
+  "canal_id": "",
+  "duracao_s": 1408,
+  "entrada": "2027-01-01",
+  "fontes": [
+   "busca \"ai coding agent\""
+  ],
+  "id": "uSvwued86VQ",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a entender o que muda no desenho de uma linguagem quando quem escreve o código é um agente, a partir de um projeto do radar.",
+  "publicado": null,
+  "repo": "anomalyco/blood",
+  "resumo": "Análise da Blood, nova linguagem de programação criada pelo time do OpenCode para um cenário em que agentes de IA escrevem a maior parte do código.",
+  "titulo": "Blood : AI Agent New Programming Language... full analysis",
+  "titulo_pt": "Blood: a linguagem de programação feita para agentes de IA",
+  "url": "https://youtu.be/uSvwued86VQ",
+  "views": 1006
  },
  "ueLPr_YjAnY": {
   "area": "Segurança e cibersegurança",

@@ -1,6 +1,6 @@
 # 🎬 DevOps e infraestrutura
 
-28 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+28 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
 
 ### [Gateways de MCP para agentes de IA: comparação de opções](https://youtu.be/3yiEmZfvjxo)
 **Arindam Majumder** · 10 min · 🇺🇸 inglês · intermediário · 225 views

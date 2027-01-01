@@ -1,6 +1,59 @@
 # 🎬 Engenharia e produtividade
 
-118 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+124 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Everything Claude Code (ECC): testei o projeto de 300 mil estrelas](https://youtu.be/1A3k4HUjQng)
+**Independência Artificial** · 22 min · 🇧🇷 português · intermediário · 1 mil views
+
+Testa o ECC, pacote gratuito e open source que muda a forma como o Claude Code trabalha, com apoio ao planejamento e a outras etapas do desenvolvimento.
+
+**Por que assistir:** Teste em português de um dos projetos mais populares do radar, útil para decidir se vale instalá-lo no seu Claude Code.
+
+Repositório relacionado: [affaan-m/ECC](https://github.com/affaan-m/ECC)
+
+---
+
+### [Herdr: orquestrador de sessões para o fluxo com agentes de IA](https://youtu.be/Pcx2ERp_DuY)
+**Attekita Dev** · 14 min · 🇧🇷 português · intermediário · 18 mil views
+
+Apresenta o Herdr, orquestrador de sessões para coordenar agentes de código como o Codex no mesmo fluxo de trabalho.
+
+**Por que assistir:** Vídeo em português sobre um projeto do radar, útil para quem coordena mais de um agente de código ao mesmo tempo.
+
+Repositório relacionado: [herdrdev/herdr](https://github.com/herdrdev/herdr)
+
+---
+
+### [Troquei o OpenBot pelo Codex num sistema de restaurante](https://youtu.be/nIPWAnHCg78)
+**Matheus Mongarde** · 37 min · 🇧🇷 português · intermediário · 957 views
+
+Conta a troca do OpenBot pelo Codex no desenvolvimento de um sistema de restaurante e mostra no que deu essa mudança.
+
+**Por que assistir:** Relato prático em português comparando um projeto do radar com o Codex no mesmo sistema.
+
+Repositório relacionado: [openbot-hub/openbot](https://github.com/openbot-hub/openbot)
+
+---
+
+### [Blood: a linguagem de programação feita para agentes de IA](https://youtu.be/uSvwued86VQ)
+**Bruno Vega and Kai** · 23 min · 🇺🇸 inglês · intermediário · 1 mil views
+
+Análise da Blood, nova linguagem de programação criada pelo time do OpenCode para um cenário em que agentes de IA escrevem a maior parte do código.
+
+**Por que assistir:** Ajuda a entender o que muda no desenho de uma linguagem quando quem escreve o código é um agente, a partir de um projeto do radar.
+
+Repositório relacionado: [anomalyco/blood](https://github.com/anomalyco/blood)
+
+---
+
+### [Skills ou subagentes: como os agentes de código dividem o trabalho](https://youtu.be/Ui3NfHhkhZI)
+**IBM Technology** · 31/12/2026 · 🇺🇸 inglês · iniciante · 4 mil views
+
+Martin Keen explica a janela de contexto dos agentes de código, como as skills trazem instruções reutilizáveis carregadas aos poucos (progressive disclosure) e como os subagentes cuidam de tarefas delegadas em janelas de contexto separadas.
+
+**Por que assistir:** Ajuda a decidir quando usar skills, subagentes, os dois ou nenhum para não perder contexto em fluxos complexos com agentes.
+
+---
 
 ### [Codex CLI: como começar a usar no seu computador](https://youtu.be/wY8HKObTZyQ)
 **Fernanda Kipper** · 18 min · 🇧🇷 português · iniciante · 7 mil views
@@ -10,6 +63,15 @@ Fernanda Kipper mostra como começar a usar o Codex CLI, o agente de código da 
 **Por que assistir:** Tutorial em português para quem quer sair do zero com o Codex CLI.
 
 Repositório relacionado: [openai/codex](https://github.com/openai/codex)
+
+---
+
+### [Booking.com rumo a um ciclo de desenvolvimento com agentes](https://youtu.be/A-exnW0115U)
+**AI Native Dev** · 30/12/2026 · 🇺🇸 inglês · avançado · 737 views
+
+Valerio Panzica, da Booking.com, apresenta as fases assistir, delegar e orquestrar da adoção de agentes de código por 4.000 engenheiros, a plataforma interna Agent Fabric e por que a autonomia cresce conforme a confiança.
+
+**Por que assistir:** Caso real em grande escala de como sair do código assistido por IA para a entrega automatizada, com a confiança como gargalo, e não o modelo.
 
 ---
 

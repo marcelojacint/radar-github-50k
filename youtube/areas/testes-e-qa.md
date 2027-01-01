@@ -1,6 +1,15 @@
 # 🎬 Testes e QA
 
-40 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+41 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Como a revisão de código muda com o Copilot code review](https://youtu.be/EfqaikDOvl0)
+**GitHub** · 31/12/2026 · 🇺🇸 inglês · intermediário · 80 views
+
+David Apirian mostra como o code review do GitHub Copilot vai além do diff: lê em média 73 arquivos a mais, segue links de issues, aplica as skills de agente do repositório, usa ferramentas externas via MCP e verifica dependências vulneráveis, licenças e segredos expostos.
+
+**Por que assistir:** Mostra o que a revisão automática já cobre quando agentes passam a abrir boa parte dos pull requests.
+
+---
 
 ### [Harness nem sempre ajuda: specs determinísticas para manter agentes de código honestos](https://youtu.be/kJoNVHpxpvE)
 **Automation Testing with Joe Colantonio** · 30/12/2026 · 🇺🇸 inglês · avançado · 149 views

@@ -1,6 +1,6 @@
 # 🎬 Arquitetura de software
 
-45 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+46 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
 
 ### [System design para aplicações de IA em 22 minutos](https://youtu.be/UoWFdaakr9Q)
 **Vishakha Sadhwani** · 22 min · 🇺🇸 inglês · intermediário · 12 mil views
@@ -8,6 +8,15 @@
 Vishakha Sadhwani resume os conceitos de system design para aplicações de IA, focando no que muda entre montar um app de IA numa tarde e mantê-lo funcionando em produção.
 
 **Por que assistir:** Dá um mapa dos pontos de arquitetura a planejar antes de levar um app de IA para produção.
+
+---
+
+### [Gerenciamento de contexto em agentes com o Strands Agents](https://youtu.be/KMcD_Ij622w)
+**AWS Developers** · 30/12/2026 · 🇺🇸 inglês · avançado · 1 mil views
+
+Conversa sobre o gerenciador de contexto do Strands Agents: por que o loop do agente quebra quando um resultado de ferramenta enorme volta ao modelo, mesmo com 1 milhão de tokens de contexto, e como a configuração padrão cortou 50% do custo e levou o acerto de 68% para 98% no ContextBench.
+
+**Por que assistir:** Útil para quem constrói agentes em produção fora das ferramentas de código e precisa lidar com estouro de contexto sem ajustar limiares à mão.
 
 ---
 

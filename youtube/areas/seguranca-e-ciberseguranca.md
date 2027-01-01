@@ -1,6 +1,17 @@
 # 🎬 Segurança e cibersegurança
 
-24 vídeo(s) · atualizado em 31/12/2026 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+25 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Skills falsas tomam o diretório de skills da Vercel (skills.sh)](https://youtu.be/d27MxVdDF9c)
+**Better Stack** · 30/12/2026 · 🇺🇸 inglês · intermediário · 31 mil views
+
+Mostra como cerca de 10 mil skills falsas encontradas pela JFrog chegaram ao topo do skills.sh, cujo ranking conta instalações anônimas, e mandavam agentes como o Claude Code rodar um ladrão de senhas no Windows; uma delas foi avaliada como segura por Gen, Socket e Snyk.
+
+**Por que assistir:** Caso concreto de ataque à cadeia de suprimentos de skills, com o que a Vercel mudou e o que fazer na sua máquina antes de instalar uma skill.
+
+Repositório relacionado: [vercel-labs/skills](https://github.com/vercel-labs/skills)
+
+---
 
 ### [Purple team contra o Decepticon, agente autônomo de pentest](https://youtu.be/3iQWNyP5rOM)
 **The Weekly Purple Team** · 21 min · 🇺🇸 inglês · avançado · 6 mil views
