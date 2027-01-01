@@ -1,0 +1,371 @@
+{
+ "repo": "openai/codex",
+ "titulo_youtube": "Você pede e a IA EDITA seu código no terminal | Codex, o agente da OpenAI",
+ "descricao_youtube": "Cansou de copiar e colar código entre o ChatGPT e o seu projeto? O Codex, agente de IA de código aberto da OpenAI com mais de 140 mil estrelas no GitHub, lê o seu projeto, edita os arquivos e roda comandos direto no terminal. Aqui você vê como instalar, como a sandbox protege o seu computador, onde ele se encaixa se você já usa o Claude Code e o detalhe que a frase \"roda no seu computador\" esconde.",
+ "tags": [
+  "Codex",
+  "agente de IA",
+  "programar com IA",
+  "OpenAI Codex",
+  "Codex CLI",
+  "Claude Code",
+  "ChatGPT",
+  "inteligência artificial",
+  "agente de programação",
+  "terminal",
+  "código aberto",
+  "automação"
+ ],
+ "capa": {
+  "linha1": "Peça e a IA programa",
+  "linha2": "O agente aberto da OpenAI"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "E se a IA mexesse no código por você?",
+   "subtitulo": "O agente de programação da OpenAI que trabalha dentro do seu terminal",
+   "falas": [
+    {
+     "texto": "Você cola o erro no ChatGPT, copia a resposta, cola no código, e o erro volta. E se a IA fizesse isso sozinha?",
+     "falado": "Você cola o erro no Chat G P T, copia a resposta, cola no código, e o erro volta. E se a IA fizesse isso sozinha?",
+     "mostra": null
+    },
+    {
+     "texto": "É isso que o Codex, da OpenAI, faz. Ele é o número 36 entre os repositórios de IA mais estrelados do GitHub, com cerca de 141 mil estrelas.",
+     "falado": "É isso que o Códex, da Open Ei Ai, faz. Ele é o número 36 entre os repositórios de IA mais estrelados do GitHub, com cerca de 141 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver o que ele faz, como começar e onde entra se já usa o Claude Code. E no final, o que a frase \"roda no seu computador\" esconde.",
+     "falado": "Você vai ver o que ele faz, como começar e onde entra se já usa o Cláude Côud. E no final, o que a frase roda no seu computador esconde.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Chat ou agente: qual a diferença?",
+   "esquerda": {
+    "titulo": "IA no chat",
+    "itens": [
+     "Você explica o problema e cola o código",
+     "Ela responde com uma sugestão",
+     "Quem copia, cola e testa é você"
+    ]
+   },
+   "direita": {
+    "titulo": "Agente no terminal",
+    "itens": [
+     "Você descreve a tarefa em uma frase",
+     "Ele abre os arquivos do projeto sozinho",
+     "Edita, roda comandos e mostra o que mudou"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Primeiro, o que é um agente de IA. No chat, você explica o problema e cola o código.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "A IA responde com uma sugestão. É como um consultor ao telefone: dá a dica, mas não põe a mão na massa.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Quem copia, cola e testa é você.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Um agente é diferente: é um ajudante do seu lado. Você descreve a tarefa em uma frase.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Ele mesmo abre os arquivos do projeto e procura onde precisa mexer.",
+     "falado": "",
+     "mostra": 4
+    },
+    {
+     "texto": "Depois edita o código, roda comandos, como os testes, e mostra o que mudou.",
+     "falado": "",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Como o Codex trabalha",
+   "itens": [
+    "Vive no terminal, a janela onde você digita comandos",
+    "Lê os arquivos que importam antes de mudar algo",
+    "Segue as regras que você escreve no AGENTS.md",
+    "Se liga a outras ferramentas pelo MCP"
+   ],
+   "falas": [
+    {
+     "texto": "O Codex vive no terminal, a janela onde você digita comandos em vez de clicar.",
+     "falado": "O Códex vive no terminal, a janela onde você digita comandos em vez de clicar.",
+     "mostra": 0
+    },
+    {
+     "texto": "Você pede, por exemplo: corrige o botão de login no celular. Ele lê os arquivos certos antes de mexer.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Um arquivo AGENTS.md na pasta guarda as regras da casa, como rodar os testes. É o bilhete para quem vai cuidar da sua casa.",
+     "falado": "Um arquivo Êidjents ponto ême dê na pasta guarda as regras da casa, como rodar os testes. É o bilhete para quem vai cuidar da sua casa.",
+     "mostra": 2
+    },
+    {
+     "texto": "E ele aceita MCP, uma espécie de tomada padrão que liga o agente a outras ferramentas, como as de um serviço de nuvem.",
+     "falado": "E ele aceita M C P, uma espécie de tomada padrão que liga o agente a outras ferramentas, como as de um serviço de nuvem.",
+     "mostra": 3
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": 3
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Ele pede licença",
+   "texto": "Por padrão, o Codex trabalha preso à pasta do projeto e pede sua permissão para ir além, como usar a internet.",
+   "falas": [
+    {
+     "texto": "Agora o mais importante: ele mexe de verdade no seu computador. Por isso existe uma proteção chamada sandbox, a caixa de areia.",
+     "falado": "Agora o mais importante: ele mexe de verdade no seu computador. Por isso existe uma proteção chamada sénd bóks, a caixa de areia.",
+     "mostra": null
+    },
+    {
+     "texto": "É como o cercadinho de uma criança. Por padrão, ele mexe na pasta do projeto e pede permissão para sair dela ou usar a internet.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Dá para deixar mais travado, só lendo, ou mais solto. Mas liberar tudo é entregar a chave de casa: só faça se souber o que está fazendo.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como começar",
+   "linhas": [
+    "# Instalar com o npm (precisa do Node.js)",
+    "$ npm install -g @openai/codex",
+    "# ou com o Homebrew",
+    "$ brew install --cask codex",
+    "# Na pasta do seu projeto:",
+    "$ codex",
+    "# Escolha: Sign in with ChatGPT"
+   ],
+   "falas": [
+    {
+     "texto": "Para instalar, o jeito mais comum é pelo npm, o instalador de pacotes do Node.js. É um comando só.",
+     "falado": "Para instalar, o jeito mais comum é pelo N P M, o instalador de pacotes do Nôudi J S. É um comando só.",
+     "mostra": 1
+    },
+    {
+     "texto": "Também dá pelo Homebrew, e a documentação oficial traz instalador para Mac, Linux e Windows.",
+     "falado": "Também dá pelo Rôum briu, e a documentação oficial traz instalador para Méc, Línux e Uíndous.",
+     "mostra": 3
+    },
+    {
+     "texto": "Depois, abra o terminal na pasta do seu projeto e digite codex.",
+     "falado": "Depois, abra o terminal na pasta do seu projeto e digite códex.",
+     "mostra": 5
+    },
+    {
+     "texto": "Na primeira vez, entre com a conta do ChatGPT para usar o seu plano, como o Plus ou o Pro. Ou use uma chave de API, cobrada pelo uso.",
+     "falado": "Na primeira vez, entre com a conta do Chat G P T para usar o seu plano, como o Plâs ou o Pró. Ou use uma chave de A P I, cobrada pelo uso.",
+     "mostra": 6
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Para quem serve",
+   "itens": [
+    "Quem programa e quer delegar tarefas chatas",
+    "Quem já paga ChatGPT Plus ou Pro e quer ir além do chat",
+    "Quem prefere o editor: tem extensão para VS Code e Cursor",
+    "Quem foge do terminal: tem app e versão na web",
+    "Quem usa Claude Code e quer uma segunda opinião"
+   ],
+   "falas": [
+    {
+     "texto": "Para quem é? Para quem programa e quer delegar tarefas chatas, como corrigir um erro.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Já paga o ChatGPT Plus ou Pro? Ele entra no plano, então vale testar antes de assinar outra ferramenta.",
+     "falado": "Já paga o Chat G P T Plâs ou Pró? Ele entra no plano, então vale testar antes de assinar outra ferramenta.",
+     "mostra": null
+    },
+    {
+     "texto": "Não gosta de terminal? Tem extensão para editores como VS Code, Cursor e Windsurf.",
+     "falado": "Não gosta de terminal? Tem extensão para editores como Vê Ésse Côud, Kârsor e Uínd sârf.",
+     "mostra": null
+    },
+    {
+     "texto": "E tem aplicativo para computador e o Codex na web, que trabalha na nuvem.",
+     "falado": "E tem aplicativo para computador e o Códex na web, que trabalha na nuvem.",
+     "mostra": null
+    },
+    {
+     "texto": "Já usa o Claude Code? A ideia é parecida, e muita gente usa os dois para comparar.",
+     "falado": "Já usa o Cláude Côud? A ideia é parecida, e muita gente usa os dois para comparar.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha do Codex",
+   "falas": [
+    {
+     "texto": "Na ficha: é escrito em Rust, uma linguagem rápida e segura, com licença Apache 2.0, que permite usar e modificar, até em empresa.",
+     "falado": "Na ficha: é escrito em Râst, uma linguagem rápida e segura, com licença Apáche dois ponto zero, que permite usar e modificar, até em empresa.",
+     "mostra": null
+    },
+    {
+     "texto": "Foi criado em abril de 2025, atualizado no fim de dezembro, e tem mais de 22 mil forks, as cópias que outras pessoas fazem do projeto.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Maturidade: é da própria OpenAI e muda rápido. Comandos e opções podem mudar entre versões, então confira a documentação oficial.",
+     "falado": "Maturidade: é da própria Open Ei Ai e muda rápido. Comandos e opções podem mudar entre versões, então confira a documentação oficial.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O que \"roda no seu PC\" esconde",
+   "texto": "O programa roda no seu computador, mas quem pensa é o modelo da OpenAI, na nuvem. Trechos do seu código viajam até lá.",
+   "falas": [
+    {
+     "texto": "Agora, a promessa. O Codex roda no seu computador, mas o cérebro não: quem pensa é o modelo de IA, o motor que gera as respostas, nos servidores da OpenAI.",
+     "falado": "Agora, a promessa. O Códex roda no seu computador, mas o cérebro não: quem pensa é o modelo de IA, o motor que gera as respostas, nos servidores da Open Ei Ai.",
+     "mostra": null
+    },
+    {
+     "texto": "Ou seja: trechos do seu código e do terminal vão para a nuvem. Se o projeto é da empresa, confira antes se pode.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "E mais dois cuidados: use o Git para desfazer mudanças e leia o que ele alterou antes de aceitar. Agente rápido também erra.",
+     "falado": "E mais dois cuidados: use o Guit para desfazer mudanças e leia o que ele alterou antes de aceitar. Agente rápido também erra.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumindo",
+   "itens": [
+    "Agente da OpenAI que edita código pelo terminal",
+    "Instala com um comando e usa o seu plano do ChatGPT",
+    "Sandbox: pede permissão para sair da pasta",
+    "Roda no seu PC, mas o modelo pensa na nuvem"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: o Codex é o agente aberto da OpenAI que edita o seu projeto pelo terminal.",
+     "falado": "Resumindo: o Códex é o agente aberto da Open Ei Ai que edita o seu projeto pelo terminal.",
+     "mostra": 0
+    },
+    {
+     "texto": "Instala com um comando e pode usar o seu plano do ChatGPT.",
+     "falado": "Instala com um comando e pode usar o seu plano do Chat G P T.",
+     "mostra": 1
+    },
+    {
+     "texto": "Por padrão, trabalha dentro da pasta do projeto e pede licença para ir além.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E o programa roda no seu computador, mas o modelo pensa na nuvem.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E você: usaria o Codex, o Claude Code ou os dois? Me conta nos comentários.",
+     "falado": "E você: usaria o Códex, o Cláude Côud ou os dois? Me conta nos comentários.",
+     "mostra": 3
+    },
+    {
+     "texto": "Amanhã vem o taste-skill, que tenta dar bom gosto visual aos agentes de código, porque IA que programa nem sempre faz tela bonita. Até amanhã!",
+     "falado": "Amanhã vem o têist skil, que tenta dar bom gosto visual aos agentes de código, porque IA que programa nem sempre faz tela bonita. Até amanhã!",
+     "mostra": 3
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Uma IA que mexe no seu código e pede LICENÇA para ir além | Codex da OpenAI",
+  "gancho": "Uma IA que pede licença",
+  "itens": [
+   "Mexe na pasta do seu projeto",
+   "Pede permissão para sair dela",
+   "Internet? Só se você deixar"
+  ],
+  "falas": [
+   {
+    "texto": "Essa IA mexe no seu código, mas pede licença.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "É o Codex, o agente de programação da OpenAI, com cerca de 141 mil estrelas no GitHub. Ele edita arquivos e roda comandos pelo terminal.",
+    "falado": "É o Códex, o agente de programação da Open Ei Ai, com cerca de 141 mil estrelas no GitHub. Ele edita arquivos e roda comandos pelo terminal.",
+    "mostra": null
+   },
+   {
+    "texto": "Mas, por padrão, ele fica preso à pasta do projeto, num cercadinho chamado sandbox. Para sair dela, pede a sua permissão.",
+    "falado": "Mas, por padrão, ele fica preso à pasta do projeto, num cercadinho chamado sénd bóks. Para sair dela, pede a sua permissão.",
+    "mostra": null
+   },
+   {
+    "texto": "Internet também: só se você deixar. E dá para travar ainda mais, no modo que só lê os arquivos.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "O vídeo completo está no canal. Segue lá, porque todo dia sai um repositório novo do ranking.",
+    "falado": "",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 36,
+ "rank": 36,
+ "total_fila": 397,
+ "dados": {
+  "nome": "openai/codex",
+  "descricao": "Coding agent that runs in your terminal",
+  "estrelas": 140788,
+  "forks": 22303,
+  "linguagem": "Rust",
+  "licenca": "Apache-2.0",
+  "topicos": [],
+  "homepage": "",
+  "criado_em": "2025-04-13",
+  "ultimo_push": "2026-12-28",
+  "url": "https://github.com/openai/codex"
+ },
+ "proximo": "Leonxlnx/taste-skill",
+ "gerado_em": "2027-01-01",
+ "palavras": 737
+}

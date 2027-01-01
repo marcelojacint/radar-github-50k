@@ -1070,5 +1070,19 @@
   "views": 0,
   "curtidas": 0,
   "stats_em": "2026-12-31"
+ },
+ "openai/codex": {
+  "episodio": 36,
+  "repo": "openai/codex",
+  "arquivo": "videos/roteiros/036-codex.json",
+  "status": "roteiro",
+  "data": "2027-01-01",
+  "titulo": "Você pede e a IA EDITA seu código no terminal | Codex, o agente da OpenAI",
+  "abertura": "E se a IA mexesse no código por você?",
+  "capa": {
+   "linha1": "Peça e a IA programa",
+   "linha2": "O agente aberto da OpenAI"
+  },
+  "short_titulo": "Uma IA que mexe no seu código e pede LICENÇA para ir além | Codex da OpenAI"
  }
 }
