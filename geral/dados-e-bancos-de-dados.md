@@ -1,6 +1,6 @@
 # Dados e Bancos de dados — repositórios com 20 mil+ estrelas
 
-Atualizado em 31/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 01/01/2027 · 90 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
@@ -16,16 +16,16 @@ Atualizado em 31/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [apache/superset](https://github.com/apache/superset) | 76,2 mil | Python | Apache Superset: plataforma de visualização e exploração de dados. |
 | [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | 75,6 mil | PHP | Coleção de listas para testes de segurança: usuários, senhas, URLs, padrões de dados sensíveis, payloads de fuzzing e mais. |
 | [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf) | 72,3 mil | C++ | Protocol Buffers: formato de troca de dados do Google. |
-| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | 70,8 mil | JavaScript | Simulador de "satélite espião" no navegador com dados reais: inteligência espacial em um globo 3D. |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 70,2 mil | JavaScript | Skills de marketing para Claude Code e agentes de IA: CRO, copywriting, SEO, analytics e growth. |
+| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | 71 mil | JavaScript | Simulador de "satélite espião" no navegador com dados reais: inteligência espacial em um globo 3D. |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 70,4 mil | JavaScript | Skills de marketing para Claude Code e agentes de IA: CRO, copywriting, SEO, analytics e growth. |
 | [apache/echarts](https://github.com/apache/echarts) | 68,2 mil | TypeScript | Apache ECharts: biblioteca poderosa e interativa de gráficos e visualização de dados para navegador. |
-| [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | 66 mil | Python | Clonagem de voz com poucos dados: 1 minuto de áudio já treina um bom modelo de texto para fala. |
+| [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | 66,1 mil | Python | Clonagem de voz com poucos dados: 1 minuto de áudio já treina um bom modelo de texto para fala. |
 | [makeplane/plane](https://github.com/makeplane/plane) | 64,9 mil | TypeScript | Plane: alternativa open source a Jira, Linear e ClickUp para gerenciar tarefas, sprints e documentação. |
 | [etcd-io/etcd](https://github.com/etcd-io/etcd) | 52,9 mil | Go | etcd: armazenamento chave-valor distribuído e confiável para dados críticos. |
 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 52,9 mil | Java | DBeaver: ferramenta universal e gratuita de banco de dados e cliente SQL. |
-| [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51,8 mil | C++ | ClickHouse: banco de dados para analytics em tempo real. |
+| [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51,9 mil | C++ | ClickHouse: banco de dados para analytics em tempo real. |
 | [metabase/metabase](https://github.com/metabase/metabase) | 51,2 mil | Clojure | Metabase: ferramenta open source de Business Intelligence fácil de usar, com analytics embutido. |
-| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | 51 mil | Python | pandas: biblioteca Python flexível para análise e manipulação de dados. |
+| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | 51,1 mil | Python | pandas: biblioteca Python flexível para análise e manipulação de dados. |
 | [jakevdp/PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) | 50,7 mil | Jupyter Notebook | Livro Python Data Science Handbook completo em notebooks Jupyter. ⚠️ |
 | [apache/airflow](https://github.com/apache/airflow) | 48,1 mil | Python | Plataforma para criar, agendar e monitorar fluxos de trabalho de dados como código. |
 | [prisma/orm](https://github.com/prisma/orm) | 47,8 mil | TypeScript | ORM para TypeScript com consultas legíveis em vez de SQL, com opção de hospedar banco e app na Prisma. |
@@ -38,7 +38,7 @@ Atualizado em 31/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [google/leveldb](https://github.com/google/leveldb) | 39,6 mil | C++ | Biblioteca de armazenamento chave-valor rápida do Google. |
 | [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) | 36,8 mil | TypeScript | ORM leve para TypeScript com SQL tipado. |
 | [typeorm/typeorm](https://github.com/typeorm/typeorm) | 36,7 mil | TypeScript | ORM para TypeScript e JavaScript compatível com PostgreSQL, MySQL, SQLite e outros. |
-| [t8y2/dbx](https://github.com/t8y2/dbx) | 35,5 mil | Rust | Cliente de banco de dados leve (25 MB) e multiplataforma para mais de 100 bancos, como MySQL, PostgreSQL, SQLite, Redis, MongoDB e DuckDB. |
+| [t8y2/dbx](https://github.com/t8y2/dbx) | 35,6 mil | Rust | Cliente de banco de dados leve (25 MB) e multiplataforma para mais de 100 bancos, como MySQL, PostgreSQL, SQLite, Redis, MongoDB e DuckDB. |
 | [qishibo/AnotherRedisDesktopManager](https://github.com/qishibo/AnotherRedisDesktopManager) | 34,9 mil | JavaScript | Gerenciador desktop de Redis rápido e estável. |
 | [apache/kafka](https://github.com/apache/kafka) | 34,6 mil | Java | Plataforma distribuída de streaming de eventos (Apache Kafka). |
 | [numpy/numpy](https://github.com/numpy/numpy) | 33,8 mil | Python | Pacote fundamental para computação científica em Python. |
@@ -59,7 +59,7 @@ Atualizado em 31/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance) | 26,3 mil | Python | Baixa dados de mercado da API do Yahoo Finance. |
 | [tursodatabase/turso](https://github.com/tursodatabase/turso) | 25,8 mil | Rust | Banco de dados SQL em Rust compatível com SQLite, agora também falando o protocolo do Postgres (experimental). |
 | [clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB) | 25,6 mil | Rust | Banco de dados que também roda a lógica da aplicação, voltado a jogos e apps em tempo real. |
-| [dolthub/dolt](https://github.com/dolthub/dolt) | 25,2 mil | Go | Dolt: banco de dados SQL com versionamento no estilo do Git. |
+| [dolthub/dolt](https://github.com/dolthub/dolt) | 25,3 mil | Go | Dolt: banco de dados SQL com versionamento no estilo do Git. |
 | [taosdata/TDengine](https://github.com/taosdata/TDengine) | 25,2 mil | C | Banco de dados de séries temporais escalável e de alto desempenho para IoT industrial. |
 | [sqlitebrowser/sqlitebrowser](https://github.com/sqlitebrowser/sqlitebrowser) | 25 mil | C++ | DB Browser for SQLite: ferramenta visual para criar e editar bancos SQLite. |
 | [simdjson/simdjson](https://github.com/simdjson/simdjson) | 25 mil | C++ | simdjson: biblioteca C++ que faz parsing de gigabytes de JSON por segundo. |
@@ -68,7 +68,7 @@ Atualizado em 31/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [plotly/dash](https://github.com/plotly/dash) | 24,6 mil | Python | Dash: framework Python para criar apps de dados e dashboards sem JavaScript. |
 | [redisson/redisson](https://github.com/redisson/redisson) | 24,4 mil | Java | Redisson: cliente Java para Valkey e Redis com mais de 60 objetos e serviços distribuídos. |
 | [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | 24,4 mil | Python | Prefect: framework de orquestração de fluxos para pipelines de dados resilientes em Python. |
-| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 24,1 mil | Rust | Anydoc: converte Word, PowerPoint, Excel, PDF e outros formatos em Markdown limpo, com bindings para Node.js e Python. |
+| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 24,2 mil | Rust | Anydoc: converte Word, PowerPoint, Excel, PDF e outros formatos em Markdown limpo, com bindings para Node.js e Python. |
 | [marimo-team/marimo](https://github.com/marimo-team/marimo) | 24,1 mil | Python | marimo: notebook reativo para Python, salvo como código puro, com SQL, execução como script e editor com IA. |
 | [timescale/timescaledb](https://github.com/timescale/timescaledb) | 24 mil | C | TimescaleDB: banco de séries temporais para analytics em tempo real, como extensão do Postgres. |
 | [beekeeper-studio/beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio) | 24 mil | TypeScript | Beekeeper Studio: cliente SQL e interface gráfica moderna para vários bancos de dados. |

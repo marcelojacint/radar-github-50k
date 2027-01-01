@@ -1,17 +1,17 @@
 # Segurança — repositórios com 20 mil+ estrelas
 
-Atualizado em 31/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 01/01/2027 · 90 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | 129,7 mil |  | Coleção de listas para hackers, pentesters e pesquisadores de segurança. |
-| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 124,8 mil | Python | Procura contas em redes sociais a partir de um nome de usuário. |
+| [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | 129,8 mil |  | Coleção de listas para hackers, pentesters e pesquisadores de segurança. |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 124,9 mil | Python | Procura contas em redes sociais a partir de um nome de usuário. |
 | [fatedier/frp](https://github.com/fatedier/frp) | 111,4 mil | Go | Proxy reverso rápido para expor na internet um servidor local atrás de NAT ou firewall. |
 | [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | 84,1 mil | Python | Lista de payloads e técnicas de bypass para segurança de aplicações web, pentest e CTF. |
 | [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) | 83 mil | Python | Coleção "tudo em um" de ferramentas de hacking. |
-| [concord-net/FlClash](https://github.com/concord-net/FlClash) | 74,8 mil | Dart | Cliente de proxy multiplataforma baseado no ClashMeta, simples, open source e sem anúncios. |
-| [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | 68,9 mil | Kotlin | Cliente V2Ray para Android, compatível com Xray e v2fly. |
-| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 67,8 mil | Python | Remove apps desnecessários de Android TV e Google TV pelo Wi-Fi e deixa a tela inicial no estilo Apple TV. |
+| [concord-net/FlClash](https://github.com/concord-net/FlClash) | 75,1 mil | Dart | Cliente de proxy multiplataforma baseado no ClashMeta, simples, open source e sem anúncios. |
+| [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | 69 mil | Kotlin | Cliente V2Ray para Android, compatível com Xray e v2fly. |
+| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 68 mil | Python | Remove apps desnecessários de Android TV e Google TV pelo Wi-Fi e deixa a tela inicial no estilo Apple TV. |
 | [rclone/rclone](https://github.com/rclone/rclone) | 62,1 mil | Go | rclone: "rsync para armazenamento em nuvem" (Google Drive, S3, Dropbox, OneDrive, Azure e outros). |
 | [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | 59,7 mil | Kotlin | Guia para contornar a censura da internet na China. |
 | [shadowsocks/shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | 59,4 mil | C# | Versão em C# do Shadowsocks para Windows (proxy). |
@@ -20,7 +20,7 @@ Atualizado em 31/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) | 48,2 mil | Python | Proxy HTTP interativo que intercepta TLS, para testes de invasão e depuração. |
 | [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) | 48,1 mil | Shell | Cliente ACME em shell script puro para automatizar certificados SSL/TLS. |
 | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 44,5 mil | Rust | App para monitorar o tráfego de rede de forma confortável. |
-| [soxoj/maigret](https://github.com/soxoj/maigret) | 42,6 mil | Python | Ferramenta de OSINT que reúne informações sobre uma pessoa a partir do nome de usuário em milhares de sites. |
+| [soxoj/maigret](https://github.com/soxoj/maigret) | 43,2 mil | Python | Ferramenta de OSINT que reúne informações sobre uma pessoa a partir do nome de usuário em milhares de sites. |
 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 41,5 mil | Go | Encontra vulnerabilidades, configurações incorretas, segredos e gera SBOM de contêineres, Kubernetes, código e nuvem. |
 | [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | 40 mil | Ruby | Framework de testes de invasão Metasploit. |
 | [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) | 39,7 mil | Go | Servidor DNS que bloqueia anúncios e rastreadores em toda a rede. |
@@ -43,7 +43,7 @@ Atualizado em 31/12/2026 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | 30,9 mil | Jupyter Notebook | Milhares de recursos sobre hacking ético, bug bounty, forense digital e segurança de IA. |
 | [trailofbits/algo](https://github.com/trailofbits/algo) | 30,6 mil | Python | Configura uma VPN pessoal na nuvem. |
 | [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | 30,5 mil | Go | Encontra, verifica e analisa credenciais vazadas. |
-| [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists) | 30,3 mil | Text | Listas de bloqueio de DNS contra anúncios, rastreadores e malware. |
+| [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists) | 30,4 mil | Text | Listas de bloqueio de DNS contra anúncios, rastreadores e malware. |
 | [authelia/authelia](https://github.com/authelia/authelia) | 30,1 mil | Go | Portal de login único (SSO) com autenticação multifator para aplicações web, certificado OpenID. |
 | [233boy/v2ray](https://github.com/233boy/v2ray) | 30 mil | Shell | Script de instalação e gerenciamento do V2Ray com um comando. |
 | [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) | 29,9 mil |  | Conjuntos de regras do Clash Premium para clientes como ClashX Pro e Clash for Windows. |

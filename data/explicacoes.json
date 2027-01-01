@@ -7190,6 +7190,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1408489772": {
+  "categoria": "Outros",
+  "categoria_geral": "Mobile e Desktop",
+  "foco": false,
+  "gerado_em": "2027-01-01",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "WordCraft: processador de textos de código aberto, escrito do zero em Rust puro.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "1409246014": {
   "categoria": "MCP, ferramentas e integrações",
   "categoria_geral": "Mobile e Desktop",
@@ -7380,6 +7392,18 @@
   "maturidade": "Sem commits há 3 anos — verifique se ainda é mantido.",
   "por_que_importa": "",
   "resumo": "Código LaTeX para desenhar diagramas de redes neurais.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "1422597771": {
+  "categoria": "Frameworks de agentes e orquestração",
+  "categoria_geral": "Apps prontos e self-hosted",
+  "foco": false,
+  "gerado_em": "2027-01-01",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Harness de agente de IA voltado a ajudar a pessoa a aprender assuntos difíceis, como um tutor de estudo.",
   "segmentos": [],
   "traduzido": true
  },
@@ -10871,6 +10895,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "206462776": {
+  "categoria": "Outros",
+  "categoria_geral": "Aprendizado e listas de recursos",
+  "foco": false,
+  "gerado_em": "2027-01-01",
+  "gerado_por": "regras",
+  "maturidade": "Sem commits há 2 anos — verifique se ainda é mantido.",
+  "por_que_importa": "",
+  "resumo": "Ranking em chinês de projetos do GitHub, com listas separadas por linguagem para software e para materiais de estudo.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "206660580": {
   "categoria": "Outros",
   "categoria_geral": "Outros",
@@ -13281,6 +13317,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Gerenciador de versões extensível com suporte a Ruby, Node.js, Elixir, Erlang e mais.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "273499522": {
+  "categoria": "Design e interfaces com IA",
+  "categoria_geral": "Frontend e UI",
+  "foco": false,
+  "gerado_em": "2027-01-01",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Radix Primitives: biblioteca de componentes de UI para React, sem estilo e acessível, usada como base de design systems e aplicações web.",
   "segmentos": [],
   "traduzido": true
  },
@@ -26190,6 +26238,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "MyBatis: framework de mapeamento SQL para Java.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "821266090": {
+  "categoria": "Outros",
+  "categoria_geral": "Ferramentas de desenvolvimento",
+  "foco": false,
+  "gerado_em": "2027-01-01",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Modelo inicial de projeto para criar aplicações na GenLayer, blockchain cujos contratos inteligentes podem usar LLMs.",
   "segmentos": [],
   "traduzido": true
  },
