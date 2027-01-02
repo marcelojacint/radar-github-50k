@@ -1,11 +1,11 @@
 # Linguagens e runtimes — repositórios com 20 mil+ estrelas
 
-Atualizado em 01/01/2027 · 57 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 02/01/2027 · 57 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
 | [golang/go](https://github.com/golang/go) | 138,8 mil | Go | A linguagem de programação Go. |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,7 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | 122,8 mil | Rust | Rust: linguagem para construir software confiável e eficiente. |
 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | 112,3 mil | Go | TypeScript: superconjunto do JavaScript que compila para JavaScript limpo. |
 | [denoland/deno](https://github.com/denoland/deno) | 109,2 mil | Rust | Deno: runtime moderno para JavaScript e TypeScript. |
 | [python/cpython](https://github.com/python/cpython) | 77,1 mil | Python | A linguagem de programação Python (CPython). |
@@ -21,11 +21,11 @@ Atualizado em 01/01/2027 · 57 repositórios · [voltar ao catálogo](../CATALOG
 | [php/php-src](https://github.com/php/php-src) | 42,1 mil | C | O interpretador da linguagem PHP. |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | 42,1 mil | LLVM | Coleção de tecnologias modulares de compiladores e toolchain (LLVM). |
 | [vlang/v](https://github.com/vlang/v) | 38,3 mil | V | Linguagem compilada simples, rápida e segura para software de fácil manutenção. |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 36,7 mil | C | Nova linguagem de programação compilada que promete alto desempenho para construir qualquer tipo de software, com suporte a tipos de refinamento. |
 | [raysan5/raylib](https://github.com/raysan5/raylib) | 36,2 mil | C | Biblioteca simples e fácil para programar videogames em C. |
 | [nothings/stb](https://github.com/nothings/stb) | 35,3 mil | C | Bibliotecas de arquivo único e domínio público para C/C++. |
 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | 34,3 mil | Rust | Runtime para aplicações assíncronas confiáveis em Rust. |
 | [carbon-language/carbon-lang](https://github.com/carbon-language/carbon-lang) | 34 mil | C++ | Repositório principal da linguagem experimental Carbon. |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 33,4 mil | C | Nova linguagem de programação compilada que promete alto desempenho para construir qualquer tipo de software, com suporte a tipos de refinamento. |
 | [meta/folly](https://github.com/meta/folly) | 30,6 mil | C++ | Biblioteca C++ open source desenvolvida e usada pelo Facebook. |
 | [chinabugotech/hutool](https://github.com/chinabugotech/hutool) | 30,2 mil | Java | Conjunto de utilitários para Java. |
 | [gabime/spdlog](https://github.com/gabime/spdlog) | 30 mil | C++ | Biblioteca de logging rápida para C++. |
@@ -54,7 +54,7 @@ Atualizado em 01/01/2027 · 57 repositórios · [voltar ao catálogo](../CATALOG
 | [dotnet/core](https://github.com/dotnet/core) | 22,1 mil | PowerShell | Notícias, anúncios e notas de versão do .NET. |
 | [oracle/graal](https://github.com/oracle/graal) | 21,8 mil | Java | GraalVM: compila aplicações Java em executáveis nativos que iniciam na hora e usam menos recursos. |
 | [samber/lo](https://github.com/samber/lo) | 21,5 mil | Go | lo: biblioteca de utilitários no estilo Lodash para Go, baseada em generics. |
-| [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | 21,3 mil | Rust | Wasmer: sandboxes rápidas e leves baseadas em WebAssembly para apps e agentes de IA. |
+| [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | 21,4 mil | Rust | Wasmer: sandboxes rápidas e leves baseadas em WebAssembly para apps e agentes de IA. |
 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20,8 mil | C# | Roslyn: compilador .NET para C# e Visual Basic com APIs de análise de código. |
 | [python/mypy](https://github.com/python/mypy) | 20,8 mil | Python | mypy: verificador de tipos estáticos opcional para Python. |
 | [toml-lang/toml](https://github.com/toml-lang/toml) | 20,7 mil |  | TOML: linguagem de configuração mínima e óbvia. |

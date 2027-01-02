@@ -1,35 +1,35 @@
 # Segurança — repositórios com 20 mil+ estrelas
 
-Atualizado em 01/01/2027 · 90 repositórios · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 02/01/2027 · 90 repositórios · [voltar ao catálogo](../CATALOGO.md)
 
 | Repositório | ⭐ | Linguagem | O que é |
 |---|---|---|---|
-| [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | 129,8 mil |  | Coleção de listas para hackers, pentesters e pesquisadores de segurança. |
-| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 124,9 mil | Python | Procura contas em redes sociais a partir de um nome de usuário. |
+| [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | 129,9 mil |  | Coleção de listas para hackers, pentesters e pesquisadores de segurança. |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 125 mil | Python | Procura contas em redes sociais a partir de um nome de usuário. |
 | [fatedier/frp](https://github.com/fatedier/frp) | 111,4 mil | Go | Proxy reverso rápido para expor na internet um servidor local atrás de NAT ou firewall. |
 | [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | 84,1 mil | Python | Lista de payloads e técnicas de bypass para segurança de aplicações web, pentest e CTF. |
 | [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) | 83 mil | Python | Coleção "tudo em um" de ferramentas de hacking. |
-| [concord-net/FlClash](https://github.com/concord-net/FlClash) | 75,1 mil | Dart | Cliente de proxy multiplataforma baseado no ClashMeta, simples, open source e sem anúncios. |
+| [concord-net/FlClash](https://github.com/concord-net/FlClash) | 75,4 mil | Dart | Cliente de proxy multiplataforma baseado no ClashMeta, simples, open source e sem anúncios. |
 | [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | 69 mil | Kotlin | Cliente V2Ray para Android, compatível com Xray e v2fly. |
-| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 68 mil | Python | Remove apps desnecessários de Android TV e Google TV pelo Wi-Fi e deixa a tela inicial no estilo Apple TV. |
+| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 68,2 mil | Python | Remove apps desnecessários de Android TV e Google TV pelo Wi-Fi e deixa a tela inicial no estilo Apple TV. |
 | [rclone/rclone](https://github.com/rclone/rclone) | 62,1 mil | Go | rclone: "rsync para armazenamento em nuvem" (Google Drive, S3, Dropbox, OneDrive, Azure e outros). |
 | [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | 59,7 mil | Kotlin | Guia para contornar a censura da internet na China. |
 | [shadowsocks/shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | 59,4 mil | C# | Versão em C# do Shadowsocks para Windows (proxy). |
 | [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | 54,6 mil |  | Coletânea de system prompts vazados de ChatGPT, Claude, Gemini, Grok, Cursor e outros. |
 | [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | 50,8 mil | C++ | Depurador open source para Windows, voltado a engenharia reversa e análise de malware. |
-| [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) | 48,2 mil | Python | Proxy HTTP interativo que intercepta TLS, para testes de invasão e depuração. |
+| [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) | 48,4 mil | Python | Proxy HTTP interativo que intercepta TLS, para testes de invasão e depuração. |
 | [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) | 48,1 mil | Shell | Cliente ACME em shell script puro para automatizar certificados SSL/TLS. |
-| [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 44,5 mil | Rust | App para monitorar o tráfego de rede de forma confortável. |
-| [soxoj/maigret](https://github.com/soxoj/maigret) | 43,2 mil | Python | Ferramenta de OSINT que reúne informações sobre uma pessoa a partir do nome de usuário em milhares de sites. |
-| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 41,5 mil | Go | Encontra vulnerabilidades, configurações incorretas, segredos e gera SBOM de contêineres, Kubernetes, código e nuvem. |
+| [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 44,6 mil | Rust | App para monitorar o tráfego de rede de forma confortável. |
+| [soxoj/maigret](https://github.com/soxoj/maigret) | 44 mil | Python | Ferramenta de OSINT que reúne informações sobre uma pessoa a partir do nome de usuário em milhares de sites. |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 41,6 mil | Go | Encontra vulnerabilidades, configurações incorretas, segredos e gera SBOM de contêineres, Kubernetes, código e nuvem. |
 | [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | 40 mil | Ruby | Framework de testes de invasão Metasploit. |
 | [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) | 39,7 mil | Go | Servidor DNS que bloqueia anúncios e rastreadores em toda a rede. |
 | [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) | 39,4 mil | Python | Ferramenta automática de injeção de SQL e tomada de controle de bancos de dados. |
 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 38,8 mil | Java | Gestão de identidade e acesso open source para aplicações e serviços. |
-| [gchq/CyberChef](https://github.com/gchq/CyberChef) | 36,9 mil | JavaScript | Canivete suíço web para criptografia, codificação, compressão e análise de dados. |
+| [gchq/CyberChef](https://github.com/gchq/CyberChef) | 37 mil | JavaScript | Canivete suíço web para criptografia, codificação, compressão e análise de dados. |
 | [hashicorp/vault](https://github.com/hashicorp/vault) | 36,7 mil | Go | Gestão de segredos, criptografia como serviço e acesso privilegiado. |
 | [lissy93/web-check](https://github.com/lissy93/web-check) | 36 mil | TypeScript | Ferramenta de OSINT completa para analisar qualquer site. |
-| [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | 34,7 mil | JavaScript | Coleção de guias rápidos da OWASP sobre temas de segurança de aplicações. |
+| [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | 34,8 mil | JavaScript | Coleção de guias rápidos da OWASP sobre temas de segurança de aplicações. |
 | [Infisical/infisical](https://github.com/Infisical/infisical) | 34,6 mil | TypeScript | Plataforma open source para proteger segredos, certificados, acessos e agentes de IA. |
 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | 34,2 mil | Go | Scanner de vulnerabilidades rápido e personalizável, com modelos em YAML mantidos pela comunidade. |
 | [certbot/certbot](https://github.com/certbot/certbot) | 33,4 mil | Python | Ferramenta da EFF para obter certificados do Let's Encrypt e ativar HTTPS. |
@@ -39,7 +39,7 @@ Atualizado em 01/01/2027 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [imthenachoman/How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) | 32,2 mil |  | Guia em evolução para proteger um servidor Linux. |
 | [openssl/openssl](https://github.com/openssl/openssl) | 31,8 mil | C | Biblioteca de criptografia e TLS de uso geral. |
 | [StevenBlack/hosts](https://github.com/StevenBlack/hosts) | 31,7 mil | Python | Consolida arquivos hosts de várias fontes para bloquear anúncios e malware, com extensões opcionais para outras categorias. |
-| [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) | 31 mil | C++ | Gerenciador de senhas multiplataforma, port comunitário do KeePass. |
+| [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) | 31,1 mil | C++ | Gerenciador de senhas multiplataforma, port comunitário do KeePass. |
 | [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | 30,9 mil | Jupyter Notebook | Milhares de recursos sobre hacking ético, bug bounty, forense digital e segurança de IA. |
 | [trailofbits/algo](https://github.com/trailofbits/algo) | 30,6 mil | Python | Configura uma VPN pessoal na nuvem. |
 | [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | 30,5 mil | Go | Encontra, verifica e analisa credenciais vazadas. |
@@ -61,10 +61,10 @@ Atualizado em 01/01/2027 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | 27,4 mil | Solidity | Biblioteca para desenvolver contratos inteligentes seguros. |
 | [goauthentik/authentik](https://github.com/goauthentik/authentik) | 26,9 mil | Python | Provedor de identidade e autenticação open source. |
 | [robertdavidgraham/masscan](https://github.com/robertdavidgraham/masscan) | 26,2 mil | C | Scanner de portas TCP capaz de varrer a internet inteira em poucos minutos. |
-| [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) | 25,9 mil | Python | Automatiza OSINT para inteligência de ameaças e mapeamento da superfície de ataque. |
+| [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) | 26 mil | Python | Automatiza OSINT para inteligência de ameaças e mapeamento da superfície de ataque. |
 | [gfwlist/gfwlist](https://github.com/gfwlist/gfwlist) | 25,8 mil |  | A lista gfwlist de domínios bloqueados na China, usada em ferramentas de proxy. |
 | [radareorg/radare2](https://github.com/radareorg/radare2) | 25,8 mil | C | Framework de engenharia reversa e conjunto de ferramentas de linha de comando no estilo UNIX. |
-| [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) | 25,4 mil | Go | Anubis: proteção que analisa requisições HTTP para barrar crawlers de IA. |
+| [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) | 25,5 mil | Go | Anubis: proteção que analisa requisições HTTP para barrar crawlers de IA. |
 | [FiloSottile/age](https://github.com/FiloSottile/age) | 25,2 mil | Go | age: ferramenta e biblioteca Go de criptografia de arquivos simples, moderna e segura. |
 | [qeeqbox/social-analyzer](https://github.com/qeeqbox/social-analyzer) | 24,8 mil | JavaScript | Social Analyzer: API, CLI e app web para encontrar perfis de uma pessoa em mais de mil redes sociais e sites. |
 | [zama-ai/fhevm](https://github.com/zama-ai/fhevm) | 24,7 mil | Rust | FHEVM: framework completo para usar criptografia totalmente homomórfica (FHE) em aplicações blockchain. |
@@ -73,9 +73,9 @@ Atualizado em 01/01/2027 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [osquery/osquery](https://github.com/osquery/osquery) | 23,9 mil | C++ | osquery: instrumentação, monitoramento e análise do sistema operacional usando SQL. |
 | [chaitin/SafeLine](https://github.com/chaitin/SafeLine) | 23,8 mil | Go | SafeLine: firewall de aplicações web (WAF) auto-hospedado e proxy reverso para proteger apps contra ataques. |
 | [HyNetworks/hysteria](https://github.com/HyNetworks/hysteria) | 23,5 mil | Go | Hysteria: proxy rápido e resistente à censura. |
-| [shieldfy/API-Security-Checklist](https://github.com/shieldfy/API-Security-Checklist) | 23,4 mil |  | Checklist das principais medidas de segurança ao projetar, testar e publicar uma API. |
 | [frida/frida](https://github.com/frida/frida) | 23,4 mil | Meson | Frida: kit de instrumentação dinâmica para engenharia reversa e análise de apps. |
-| [mack-a/v2ray-agent](https://github.com/mack-a/v2ray-agent) | 22,7 mil | Shell | Script de instalação em um comando para vários protocolos de proxy (Xray, Tuic, Hysteria2, sing-box). |
+| [shieldfy/API-Security-Checklist](https://github.com/shieldfy/API-Security-Checklist) | 23,4 mil |  | Checklist das principais medidas de segurança ao projetar, testar e publicar uma API. |
+| [mack-a/v2ray-agent](https://github.com/mack-a/v2ray-agent) | 22,8 mil | Shell | Script de instalação em um comando para vários protocolos de proxy (Xray, Tuic, Hysteria2, sing-box). |
 | [MobSF/Mobile-Security-Framework-MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | 22,7 mil | Python | MobSF: framework automatizado de pentest, análise de malware e avaliação de segurança de apps Android, iOS e Windows. |
 | [drduh/macOS-Security-and-Privacy-Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) | 22,6 mil | Shell | Guia comunitário para aumentar a segurança e a privacidade no macOS. |
 | [gentilkiwi/mimikatz](https://github.com/gentilkiwi/mimikatz) | 22,1 mil | C | Mimikatz: ferramenta para explorar a segurança do Windows, como extração de credenciais. |
@@ -86,7 +86,7 @@ Atualizado em 01/01/2027 · 90 repositórios · [voltar ao catálogo](../CATALOG
 | [HunxByts/GhostTrack](https://github.com/HunxByts/GhostTrack) | 21,1 mil | Python | GhostTrack: ferramenta de OSINT para rastrear localização por IP ou número de celular. ⚠️ |
 | [FallibleInc/security-guide-for-developers](https://github.com/FallibleInc/security-guide-for-developers) | 21,1 mil |  | Guia de segurança para desenvolvedores. |
 | [bee-san/RustScan](https://github.com/bee-san/RustScan) | 21,1 mil | Rust | RustScan: scanner de portas moderno e rápido. |
-| [peass-ng/PEASS-ng](https://github.com/peass-ng/PEASS-ng) | 21 mil | C# | PEASS-ng: scripts para encontrar caminhos de escalada de privilégios em Linux, Windows e macOS. |
+| [peass-ng/PEASS-ng](https://github.com/peass-ng/PEASS-ng) | 21,1 mil | C# | PEASS-ng: scripts para encontrar caminhos de escalada de privilégios em Linux, Windows e macOS. |
 | [bitwarden/server](https://github.com/bitwarden/server) | 20,9 mil | C# | Backend do Bitwarden (API, banco de dados e Docker), gerenciador de senhas. |
 | [Nyr/openvpn-install](https://github.com/Nyr/openvpn-install) | 20,7 mil | Shell | Instalador de servidor OpenVPN para várias distribuições Linux. |
 | [apache/casbin](https://github.com/apache/casbin) | 20,6 mil | Go | Apache Casbin: biblioteca de autorização com modelos como ACL, RBAC e ABAC. |

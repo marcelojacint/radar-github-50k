@@ -4559,6 +4559,18 @@
   ],
   "versao": 2
  },
+ "1200050": {
+  "categoria": "Outros",
+  "categoria_geral": "Ferramentas de desenvolvimento",
+  "foco": false,
+  "gerado_em": "2027-01-02",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "PhantomJS: navegador web headless baseado em WebKit e controlado por script, usado em automação e testes de páginas.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "1200597263": {
   "categoria": "Conhecimento do código e diagramas",
   "foco": true,
@@ -5909,6 +5921,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "1278883735": {
+  "categoria": "Agentes de código",
+  "categoria_geral": "Ferramentas de desenvolvimento",
+  "foco": false,
+  "gerado_em": "2027-01-02",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Coleção de 82 skills de desenvolvimento de jogos para agentes como Claude Code, Codex e Cursor, cobrindo Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox e outras engines.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "12791642": {
   "categoria": "Treino e frameworks de ML",
   "categoria_geral": "Outros",
@@ -6614,6 +6638,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Kubernetes leve.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "1356077516": {
+  "categoria": "Agentes de código",
+  "categoria_geral": "Outros",
+  "foco": false,
+  "gerado_em": "2027-01-02",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Skill e servidor MCP que deixa agentes como Claude Code, Cursor e Codex editarem vídeos localmente com FFmpeg (legendas, formato vertical, corte de pausas e volume), sem nuvem nem chaves de API.",
   "segmentos": [],
   "traduzido": true
  },
@@ -7611,6 +7647,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Ferramenta em Rust para entender como qualquer software funciona e criar o seu.",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "1443186633": {
+  "categoria": "Outros",
+  "categoria_geral": "DevOps e Cloud",
+  "foco": false,
+  "gerado_em": "2027-01-02",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Kiri: runtime de contêineres em Rust, alternativa gratuita ao Docker, compatível com o Docker Engine e com o CRI do Kubernetes, com acesso a GPU no macOS, Windows e Linux.",
   "segmentos": [],
   "traduzido": true
  },
@@ -17322,6 +17370,18 @@
   "segmentos": [],
   "traduzido": true
  },
+ "428202741": {
+  "categoria": "Aprendizado de IA",
+  "categoria_geral": "Aprendizado e listas de recursos",
+  "foco": false,
+  "gerado_em": "2027-01-02",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "Lista curada de alternativas open source, mantidas por startups, a produtos SaaS conhecidos.",
+  "segmentos": [],
+  "traduzido": true
+ },
  "42920477": {
   "categoria": "Design e interfaces com IA",
   "categoria_geral": "Frontend e UI",
@@ -26325,6 +26385,18 @@
   "maturidade": "",
   "por_que_importa": "",
   "resumo": "Coleção de fontes de TV ao vivo (IPTV, M3U).",
+  "segmentos": [],
+  "traduzido": true
+ },
+ "823745702": {
+  "categoria": "Outros",
+  "categoria_geral": "Outros",
+  "foco": false,
+  "gerado_em": "2027-01-02",
+  "gerado_por": "regras",
+  "maturidade": "",
+  "por_que_importa": "",
+  "resumo": "LivePortrait (Kling AI): animação de retratos com IA, que faz rostos de fotos se moverem a partir de um vídeo de referência.",
   "segmentos": [],
   "traduzido": true
  },

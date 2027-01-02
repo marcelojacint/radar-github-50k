@@ -1,16 +1,16 @@
 # Arquitetura de software — IA aplicada (repositórios 20 mil+ estrelas)
 
-Atualizado em 01/01/2027 · 17 de relevância alta · 46 de relevância média · [voltar ao catálogo](../CATALOGO.md)
+Atualizado em 02/01/2027 · 17 de relevância alta · 46 de relevância média · [voltar ao catálogo](../CATALOGO.md)
 
 ## Relevância alta
 
 | Repositório | ⭐ | Categoria | Como usar nesta área |
 |---|---|---|---|
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 167,7 mil | Conhecimento do código e diagramas | Mapear dependências e responsabilidades de um sistema legado |
-| [github/spec-kit](https://github.com/github/spec-kit) | 157,8 mil | Skills e configurações para agentes | Transformar requisitos em especificação e plano técnico antes do código |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 116,4 mil | Conhecimento do código e diagramas | Gerar diagnóstico e diagramas da arquitetura atual de um sistema |
-| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 98,6 mil | Conhecimento do código e diagramas | Entender a estrutura de um projeto novo antes de mexer nele |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 85 mil | Conhecimento do código e diagramas | Gerar diagramas de arquitetura e fluxos com visual profissional |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 168,3 mil | Conhecimento do código e diagramas | Mapear dependências e responsabilidades de um sistema legado |
+| [github/spec-kit](https://github.com/github/spec-kit) | 158 mil | Skills e configurações para agentes | Transformar requisitos em especificação e plano técnico antes do código |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 117 mil | Conhecimento do código e diagramas | Gerar diagnóstico e diagramas da arquitetura atual de um sistema |
+| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 98,7 mil | Conhecimento do código e diagramas | Entender a estrutura de um projeto novo antes de mexer nele |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 85,2 mil | Conhecimento do código e diagramas | Gerar diagramas de arquitetura e fluxos com visual profissional |
 | [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 78,2 mil | Skills e configurações para agentes | Registrar e evoluir especificações do sistema junto com o código |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 66,5 mil | Modelos, inferência e gateways | Desacoplar o produto de um fornecedor de modelo específico |
 | [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | 57,6 mil | Skills e configurações para agentes | Gerar PRD e documento de arquitetura antes de o agente codar |
@@ -19,33 +19,33 @@ Atualizado em 01/01/2027 · 17 de relevância alta · 46 de relevância média �
 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 47,1 mil | Frameworks de agentes e orquestração | Modelar fluxos de agentes como grafos com estado e pontos de aprovação |
 | [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,8 mil | Conhecimento do código e diagramas | Gerar e ajustar diagramas de arquitetura no draw.io a partir de uma descrição |
 | [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | 32,6 mil | Frameworks de agentes e orquestração | Coordenar microsserviços e etapas de agentes com execução durável em vez de filas e cron improvisados |
-| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 28,8 mil | Skills e configurações para agentes | Usar o plugin para o agente propor e revisar o desenho de uma mudança antes da implementação |
+| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 28,9 mil | Skills e configurações para agentes | Usar o plugin para o agente propor e revisar o desenho de uma mudança antes da implementação |
 | [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents) | 27,9 mil | Aprendizado de IA | Usar os 12 fatores como checklist ao desenhar agentes de produção |
-| [a2aproject/A2A](https://github.com/a2aproject/A2A) | 27,1 mil | MCP, ferramentas e integrações | Definir contratos entre agentes de equipes ou fornecedores diferentes |
+| [a2aproject/A2A](https://github.com/a2aproject/A2A) | 27,2 mil | MCP, ferramentas e integrações | Definir contratos entre agentes de equipes ou fornecedores diferentes |
 | [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) | 20,9 mil | Conhecimento do código e diagramas | Gerar o diagrama de componentes de um repositório antes de uma revisão de arquitetura ou de adotar uma biblioteca. |
 
 ## Relevância média
 
 | Repositório | ⭐ | Categoria | Como usar nesta área |
 |---|---|---|---|
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 223,4 mil | Skills e configurações para agentes | Manter a arquitetura enxuta em projetos feitos com IA |
-| [anthropics/skills](https://github.com/anthropics/skills) | 214,1 mil | Skills e configurações para agentes | Documentar decisões e padrões de arquitetura como skills reutilizáveis pelo agente |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 224,1 mil | Skills e configurações para agentes | Manter a arquitetura enxuta em projetos feitos com IA |
+| [anthropics/skills](https://github.com/anthropics/skills) | 214,4 mil | Skills e configurações para agentes | Documentar decisões e padrões de arquitetura como skills reutilizáveis pelo agente |
 | [langgenius/dify](https://github.com/langgenius/dify) | 164,1 mil | Plataformas de IA e automação | Separar a camada de IA do sistema principal via APIs da plataforma |
 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 151,4 mil | Frameworks de agentes e orquestração | Padronizar integrações com vários provedores de modelo |
-| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 150,2 mil | Aprendizado de IA | Comparar arquiteturas de apps com LLM antes de escolher a sua |
+| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 150,3 mil | Aprendizado de IA | Comparar arquiteturas de apps com LLM antes de escolher a sua |
 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,5 mil | Agentes de código | Ler a base inteira para mapear módulos e dependências antes de uma refatoração |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 88,5 mil | Frameworks de agentes e orquestração | Estudar arquitetura de agentes com sandbox, memória e subagentes |
-| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 84,6 mil | Aprendizado de IA | Conhecer padrões de design de sistemas com agentes |
-| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | 82,2 mil | Aprendizado de IA | Estudar a arquitetura de um agente de código |
-| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 81,6 mil | Conhecimento do código e diagramas | Consultar dependências entre módulos durante refatorações |
-| [redis/redis](https://github.com/redis/redis) | 78,2 mil | RAG e processamento de documentos | Reduzir latência com uma camada de cache bem desenhada |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 88,7 mil | Frameworks de agentes e orquestração | Estudar arquitetura de agentes com sandbox, memória e subagentes |
+| [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 84,7 mil | Aprendizado de IA | Conhecer padrões de design de sistemas com agentes |
+| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | 82,3 mil | Aprendizado de IA | Estudar a arquitetura de um agente de código |
+| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 81,7 mil | Conhecimento do código e diagramas | Consultar dependências entre módulos durante refatorações |
+| [redis/redis](https://github.com/redis/redis) | 78,3 mil | RAG e processamento de documentos | Reduzir latência com uma camada de cache bem desenhada |
 | [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,9 mil | Frameworks de agentes e orquestração | Gerar requisitos e desenho técnico com agentes em papéis definidos |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,5 mil | Frameworks de agentes e orquestração | Desenhar a divisão de responsabilidades entre agentes |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 44,3 mil | Memória, contexto e economia de tokens | Centralizar memória e conhecimento dos agentes em uma camada única de contexto |
-| [wshobson/agents](https://github.com/wshobson/agents) | 44,3 mil | Skills e configurações para agentes | Usar os agentes de arquitetura para revisar desenhos e decisões técnicas |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 44,4 mil | Memória, contexto e economia de tokens | Centralizar memória e conhecimento dos agentes em uma camada única de contexto |
+| [wshobson/agents](https://github.com/wshobson/agents) | 44,4 mil | Skills e configurações para agentes | Usar os agentes de arquitetura para revisar desenhos e decisões técnicas |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43,7 mil | Frameworks de agentes e orquestração | Estruturar times de agentes com papéis definidos |
 | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 41,5 mil | Skills e configurações para agentes | Transformar livros de arquitetura em skills que o agente usa ao revisar decisões |
-| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | 41,4 mil | RAG e processamento de documentos | Avaliar RAG sem banco vetorial quando os documentos têm estrutura clara |
+| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | 41,5 mil | RAG e processamento de documentos | Avaliar RAG sem banco vetorial quando os documentos têm estrutura clara |
 | [pingcap/tidb](https://github.com/pingcap/tidb) | 40,9 mil | RAG e processamento de documentos | Simplificar a arquitetura eliminando bancos separados para análise e vetores |
 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | 38,2 mil | Frameworks de agentes e orquestração | Desenhar fluxos multiagente com papéis e comunicação explícitos |
 | [microsoft/graphrag](https://github.com/microsoft/graphrag) | 37,6 mil | RAG e processamento de documentos | Comparar GraphRAG com RAG vetorial ao desenhar a busca de um produto |
@@ -53,9 +53,9 @@ Atualizado em 01/01/2027 · 17 de relevância alta · 46 de relevância média �
 | [Pythagora-io/gpt-pilot](https://github.com/Pythagora-io/gpt-pilot) | 33,6 mil | Agentes de código | Estudar a divisão em agentes especializados para desenhar seu próprio fluxo de geração de código |
 | [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) | 33,4 mil | Conhecimento do código e diagramas | Consultar dependências e o impacto de mudanças no grafo do código |
 | [oraios/serena](https://github.com/oraios/serena) | 32,7 mil | MCP, ferramentas e integrações | Explorar referências e dependências entre módulos em bases de código grandes |
-| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 32,3 mil | Frameworks de agentes e orquestração | Usar o padrão de planejamento e subagentes como referência ao desenhar os agentes do produto |
-| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 31,8 mil | Skills e configurações para agentes | Usar as skills de arquitetura e revisão como ponto de partida para os padrões do time |
-| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 31,7 mil | Frameworks de agentes e orquestração | Modelar fluxos multiagente com guardrails e rastreamento |
+| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 32,4 mil | Frameworks de agentes e orquestração | Usar o padrão de planejamento e subagentes como referência ao desenhar os agentes do produto |
+| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 31,9 mil | Skills e configurações para agentes | Usar as skills de arquitetura e revisão como ponto de partida para os padrões do time |
+| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 31,8 mil | Frameworks de agentes e orquestração | Modelar fluxos multiagente com guardrails e rastreamento |
 | [huggingface/smolagents](https://github.com/huggingface/smolagents) | 31,1 mil | Frameworks de agentes e orquestração | Estudar o padrão de agente que executa código como alternativa às chamadas de ferramenta em JSON |
 | [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques) | 31 mil | Aprendizado de IA | Comparar arquiteturas de RAG para o caso de uso |
 | [yamadashy/repomix](https://github.com/yamadashy/repomix) | 30,3 mil | Conhecimento do código e diagramas | Enviar o código completo para análise de arquitetura por um modelo de contexto longo |
@@ -66,11 +66,11 @@ Atualizado em 01/01/2027 · 17 de relevância alta · 46 de relevância média �
 | [agentsmd/agents.md](https://github.com/agentsmd/agents.md) | 26,3 mil | Skills e configurações para agentes | Registrar ali as decisões de arquitetura que os agentes devem respeitar |
 | [letta-ai/letta](https://github.com/letta-ai/letta) | 25,9 mil | Memória, contexto e economia de tokens | Usar o modelo de memória em camadas como referência ao desenhar agentes de longa duração |
 | [NirDiamant/GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents) | 25,5 mil | Aprendizado de IA | Comparar padrões de agentes (roteamento, multiagente, reflexão) antes de desenhar a solução |
-| [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | 25,2 mil | Frameworks de agentes e orquestração | Avaliar uma arquitetura híbrida local + nuvem para um agente, usando os benchmarks de custo e latência do framework antes de escolher onde cada tarefa roda. |
+| [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | 25,4 mil | Frameworks de agentes e orquestração | Avaliar uma arquitetura híbrida local + nuvem para um agente, usando os benchmarks de custo e latência do framework antes de escolher onde cada tarefa roda. |
 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 24,3 mil | Gestão de agentes e produtividade | Estudar o desenho de permissões em camadas, sandbox e trilha de auditoria como referência ao projetar um agente interno. |
 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 24,2 mil | MCP, ferramentas e integrações | Definir o contrato entre backend de agentes e frontend com um padrão aberto |
 | [google/adk-python](https://github.com/google/adk-python) | 22,9 mil | Frameworks de agentes e orquestração | Modelar sistemas com vários agentes especializados e orquestração explícita |
 | [NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production) | 22,2 mil | Aprendizado de IA | Consultar padrões de memória, ferramentas e segurança ao desenhar agentes |
-| [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | 20,6 mil | Design e interfaces com IA | Separar a lógica do agente da camada de apresentação, usando um mesmo protocolo para alimentar clientes web, iOS e Android. |
+| [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | 20,7 mil | Design e interfaces com IA | Separar a lógica do agente da camada de apresentação, usando um mesmo protocolo para alimentar clientes web, iOS e Android. |
 | [camel-ai/owl](https://github.com/camel-ai/owl) | 20,2 mil | Frameworks de agentes e orquestração | Estudar o padrão de agentes colaborativos ao desenhar automações com vários agentes |
 | [elizaOS/eliza](https://github.com/elizaOS/eliza) | 20 mil | Frameworks de agentes e orquestração | Usar o modelo de runtime com plugins, provedores e memória como referência para desenhar sistemas multiagente extensíveis. |
