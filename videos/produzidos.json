@@ -1107,7 +1107,7 @@
   "episodio": 37,
   "repo": "Leonxlnx/taste-skill",
   "arquivo": "videos/roteiros/037-taste-skill.json",
-  "status": "roteiro",
+  "status": "agendado",
   "data": "2027-01-02",
   "titulo": "Site com CARA de IA? Dê bom gosto ao seu Claude Code | Taste Skill",
   "abertura": "O site da IA sempre sai com a mesma cara?",
@@ -1115,6 +1115,19 @@
    "linha1": "Dê bom gosto à sua IA",
    "linha2": "Sites sem cara de IA"
   },
-  "short_titulo": "Essa skill faz a IA CONFERIR o próprio site no celular | Taste Skill"
+  "short_titulo": "Essa skill faz a IA CONFERIR o próprio site no celular | Taste Skill #shorts",
+  "release": "https://github.com/marcelojacint/radar-github-50k/releases/tag/video-037",
+  "issue": "https://github.com/marcelojacint/radar-github-50k/issues/56",
+  "duracao": 266.5,
+  "renderizado_em": "2027-01-02",
+  "short_pronto": true,
+  "youtube_id": "w5wBZqyD3Tg",
+  "youtube": "https://youtu.be/w5wBZqyD3Tg",
+  "agendado_para": "2027-01-02T06:00:00-03:00",
+  "postado_em": "2027-01-02",
+  "capa_ok": true,
+  "short_youtube_id": "4dilzhOK7M8",
+  "short_youtube": "https://youtube.com/shorts/4dilzhOK7M8",
+  "short_agendado_para": "2027-01-02T18:00:00-03:00"
  }
 }
