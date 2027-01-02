@@ -1,6 +1,26 @@
 # 🎬 Segurança e cibersegurança
 
-25 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+27 vídeo(s) · atualizado em 02/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/seguranca-e-ciberseguranca.md)
+
+### [Teste de prompt injection: o agente que vazou o segredo e a correção com guardrails](https://youtu.be/Wmj-zWSFz0U)
+**Shield Spectrum** · 9 min · 🇺🇸 inglês · intermediário · 254 views
+
+Num teste ao vivo de prompt injection, um agente de IA vazou o segredo em 20 de 40 tentativas; depois o autor implementa uma proteção em cinco camadas.
+
+**Por que assistir:** Mostra com números o risco de prompt injection e um caminho concreto para proteger agentes.
+
+---
+
+### [ARTEX na prática: agente de pentest com IA testado contra um app próprio](https://youtu.be/YbqRB7edz6M)
+**The Cyber Expert** · 42 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+O autor roda o Artex, agente de pentest com IA usado por grupos de hackers ligados a governos, contra uma aplicação web que ele mesmo construiu.
+
+**Por que assistir:** Mostra num alvo controlado o que esse tipo de agente ofensivo consegue fazer, o que ajuda a pensar na defesa das suas aplicações.
+
+Repositório relacionado: [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+
+---
 
 ### [Skills falsas tomam o diretório de skills da Vercel (skills.sh)](https://youtu.be/d27MxVdDF9c)
 **Better Stack** · 30/12/2026 · 🇺🇸 inglês · intermediário · 31 mil views

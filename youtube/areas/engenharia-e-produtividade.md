@@ -1,6 +1,26 @@
 # 🎬 Engenharia e produtividade
 
-124 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+126 vídeo(s) · atualizado em 02/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/engenharia-e-produtividade.md)
+
+### [Orca: vários agentes de IA trabalhando em paralelo](https://youtu.be/6JwDwyRIMXE)
+**Elden Mage of AI** · 13 min · 🇧🇷 português · intermediário · 197 views
+
+Apresenta o Orca, ferramenta para colocar uma frota de agentes de IA trabalhando ao mesmo tempo.
+
+**Por que assistir:** Vídeo em português sobre um projeto do radar, útil para quem quer paralelizar o trabalho com agentes de código.
+
+Repositório relacionado: [stablyai/orca](https://github.com/stablyai/orca)
+
+---
+
+### [Engenheiro de software mostra como programa com IA](https://youtu.be/h4UT2O-2FpA)
+**Iago Freitas** · 22 min · 🇧🇷 português · intermediário · 11 mil views
+
+Um engenheiro de software apresenta as ferramentas e o processo que usa para programar com IA, passando por memória para IA, a escolha entre Claude Code e Codex e as chamadas dark factories.
+
+**Por que assistir:** Visão prática, em português, de um fluxo real de desenvolvimento com agentes de código.
+
+---
 
 ### [Everything Claude Code (ECC): testei o projeto de 300 mil estrelas](https://youtu.be/1A3k4HUjQng)
 **Independência Artificial** · 22 min · 🇧🇷 português · intermediário · 1 mil views

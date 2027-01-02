@@ -1,6 +1,6 @@
 # 🎬 Banco de dados e dados
 
-25 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
+25 vídeo(s) · atualizado em 02/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/banco-de-dados-e-dados.md)
 
 ### [Hindsight: memória persistente e open source para agentes de IA](https://youtu.be/PfzC3mQ08Lw)
 **Anas | Build Online** · 8 min · 🇺🇸 inglês · intermediário · 332 views

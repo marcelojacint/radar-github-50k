@@ -1,6 +1,6 @@
 # 🎬 Frontend
 
-17 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
+17 vídeo(s) · atualizado em 02/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/frontend.md)
 
 ### [Criador de sites com Claude Code, do zero ao deploy: analytics, testes A/B e cobrança](https://youtu.be/kfDtf3JMy7Y)
 **JS Mastery** · 2h48 · 🇺🇸 inglês · intermediário · 43 mil views

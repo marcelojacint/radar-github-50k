@@ -1,6 +1,28 @@
 # 🎬 Testes e QA
 
-41 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+43 vídeo(s) · atualizado em 02/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/testes-e-qa.md)
+
+### [Suíte de regressão para chatbot com DeepEval em Python](https://youtu.be/EiqolUVBg7Y)
+**The Testing Academy** · 18 min · 🇺🇸 inglês · intermediário · 470 views
+
+Monta em Python uma suíte de regressão para um chatbot de atendimento, com um dataset de referência (golden dataset) e métricas do DeepEval, seguindo um caso de reembolso de loja.
+
+**Por que assistir:** Mostra como transformar a avaliação das respostas de um chatbot em testes de regressão automatizados.
+
+Repositório relacionado: [confident-ai/deepeval](https://github.com/confident-ai/deepeval)
+
+---
+
+### [LLM como juiz em Python: avaliando respostas com DeepEval](https://youtu.be/GRQNccotDiY)
+**The Testing Academy** · 31 min · 🇺🇸 inglês · intermediário · 519 views
+
+Conecta um chatbot a um LLM juiz separado, em Python, para avaliar a relevância e a fidelidade (faithfulness) das respostas com o DeepEval.
+
+**Por que assistir:** Bom ponto de partida para aplicar a técnica de LLM como juiz nos testes de aplicações com IA.
+
+Repositório relacionado: [confident-ai/deepeval](https://github.com/confident-ai/deepeval)
+
+---
 
 ### [Como a revisão de código muda com o Copilot code review](https://youtu.be/EfqaikDOvl0)
 **GitHub** · 31/12/2026 · 🇺🇸 inglês · intermediário · 80 views

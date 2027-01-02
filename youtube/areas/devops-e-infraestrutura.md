@@ -1,6 +1,28 @@
 # 🎬 DevOps e infraestrutura
 
-28 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+30 vídeo(s) · atualizado em 02/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/devops-e-infraestrutura.md)
+
+### [Observabilidade de agentes de IA com Langfuse](https://youtu.be/Tykxe7SmEx0)
+**Kamal Krishna Bhatt** · 19 min · 🇺🇸 inglês · intermediário · 150 views
+
+Mostra como usar o Langfuse para enxergar cada agente, cada chamada ao LLM e cada token em um sistema multiagente.
+
+**Por que assistir:** Ajuda a depurar e acompanhar sistemas multiagente com uma ferramenta open source do radar.
+
+Repositório relacionado: [langfuse/langfuse](https://github.com/langfuse/langfuse)
+
+---
+
+### [vLLM, SGLang e llama.cpp: comparação de velocidade de inferência](https://youtu.be/xXU2Qj70Uek)
+**Tensor Garage** · 13 min · 🇺🇸 inglês · avançado · 410 views
+
+Compara a velocidade do vLLM 0.36, do SGLang 1.0 e do llama.cpp rodando modelos como o Qwen4 35B, com o chonk.cpp como azarão.
+
+**Por que assistir:** Ajuda a escolher o servidor de inferência para rodar LLMs próprios com base em medições.
+
+Repositório relacionado: [sgl-project/sglang](https://github.com/sgl-project/sglang)
+
+---
 
 ### [Gateways de MCP para agentes de IA: comparação de opções](https://youtu.be/3yiEmZfvjxo)
 **Arindam Majumder** · 10 min · 🇺🇸 inglês · intermediário · 225 views

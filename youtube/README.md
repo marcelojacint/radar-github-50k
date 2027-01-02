@@ -2,23 +2,133 @@
 
 Vídeos do YouTube escolhidos e explicados em português todos os dias, com o mesmo foco do [radar de repositórios](../CATALOGO.md): agentes de código, skills, MCP, RAG e IA aplicada a arquitetura, backend, frontend, banco de dados, segurança, testes e DevOps.
 
-**360 vídeos** no catálogo · atualizado em 01/01/2027 · 49 canais seguidos
+**370 vídeos** no catálogo · atualizado em 02/01/2027 · 50 canais seguidos
 
 Este catálogo também serve de pesquisa para os roteiros da [série de vídeos](../videos/README.md).
 
 ## Por área
 
-- [Arquitetura de software](areas/arquitetura-de-software.md) — 46 vídeo(s)
-- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 124 vídeo(s)
-- [Design e UI/UX](areas/design-e-ui-ux.md) — 19 vídeo(s)
+- [Arquitetura de software](areas/arquitetura-de-software.md) — 47 vídeo(s)
+- [Engenharia e produtividade](areas/engenharia-e-produtividade.md) — 126 vídeo(s)
+- [Design e UI/UX](areas/design-e-ui-ux.md) — 20 vídeo(s)
 - [Frontend](areas/frontend.md) — 17 vídeo(s)
 - [Backend e APIs](areas/backend-e-apis.md) — 35 vídeo(s)
 - [Banco de dados e dados](areas/banco-de-dados-e-dados.md) — 25 vídeo(s)
-- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 25 vídeo(s)
-- [Testes e QA](areas/testes-e-qa.md) — 41 vídeo(s)
-- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 28 vídeo(s)
+- [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md) — 27 vídeo(s)
+- [Testes e QA](areas/testes-e-qa.md) — 43 vídeo(s)
+- [DevOps e infraestrutura](areas/devops-e-infraestrutura.md) — 30 vídeo(s)
 
 ## Últimos que entraram
+
+### [Orca: vários agentes de IA trabalhando em paralelo](https://youtu.be/6JwDwyRIMXE)
+**Elden Mage of AI** · 13 min · 🇧🇷 português · intermediário · 197 views
+
+Apresenta o Orca, ferramenta para colocar uma frota de agentes de IA trabalhando ao mesmo tempo.
+
+**Por que assistir:** Vídeo em português sobre um projeto do radar, útil para quem quer paralelizar o trabalho com agentes de código.
+
+Repositório relacionado: [stablyai/orca](https://github.com/stablyai/orca) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [Design de sistemas para agentes de IA em produção (curso completo)](https://youtu.be/DXrZOsLkqLU)
+**The Cloud Girl** · 1h05 · 🇺🇸 inglês · avançado · 524 views
+
+Curso sobre como projetar um agente de IA que atenda 300 mil usuários, responda em menos de um segundo e caiba no orçamento.
+
+**Por que assistir:** Reúne as decisões de arquitetura que separam um protótipo de agente de um sistema pronto para produção.
+
+Área: [Arquitetura de software](areas/arquitetura-de-software.md)
+
+---
+
+### [Suíte de regressão para chatbot com DeepEval em Python](https://youtu.be/EiqolUVBg7Y)
+**The Testing Academy** · 18 min · 🇺🇸 inglês · intermediário · 470 views
+
+Monta em Python uma suíte de regressão para um chatbot de atendimento, com um dataset de referência (golden dataset) e métricas do DeepEval, seguindo um caso de reembolso de loja.
+
+**Por que assistir:** Mostra como transformar a avaliação das respostas de um chatbot em testes de regressão automatizados.
+
+Repositório relacionado: [confident-ai/deepeval](https://github.com/confident-ai/deepeval) · Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [LLM como juiz em Python: avaliando respostas com DeepEval](https://youtu.be/GRQNccotDiY)
+**The Testing Academy** · 31 min · 🇺🇸 inglês · intermediário · 519 views
+
+Conecta um chatbot a um LLM juiz separado, em Python, para avaliar a relevância e a fidelidade (faithfulness) das respostas com o DeepEval.
+
+**Por que assistir:** Bom ponto de partida para aplicar a técnica de LLM como juiz nos testes de aplicações com IA.
+
+Repositório relacionado: [confident-ai/deepeval](https://github.com/confident-ai/deepeval) · Área: [Testes e QA](areas/testes-e-qa.md)
+
+---
+
+### [Observabilidade de agentes de IA com Langfuse](https://youtu.be/Tykxe7SmEx0)
+**Kamal Krishna Bhatt** · 19 min · 🇺🇸 inglês · intermediário · 150 views
+
+Mostra como usar o Langfuse para enxergar cada agente, cada chamada ao LLM e cada token em um sistema multiagente.
+
+**Por que assistir:** Ajuda a depurar e acompanhar sistemas multiagente com uma ferramenta open source do radar.
+
+Repositório relacionado: [langfuse/langfuse](https://github.com/langfuse/langfuse) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [Teste de prompt injection: o agente que vazou o segredo e a correção com guardrails](https://youtu.be/Wmj-zWSFz0U)
+**Shield Spectrum** · 9 min · 🇺🇸 inglês · intermediário · 254 views
+
+Num teste ao vivo de prompt injection, um agente de IA vazou o segredo em 20 de 40 tentativas; depois o autor implementa uma proteção em cinco camadas.
+
+**Por que assistir:** Mostra com números o risco de prompt injection e um caminho concreto para proteger agentes.
+
+Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [ARTEX na prática: agente de pentest com IA testado contra um app próprio](https://youtu.be/YbqRB7edz6M)
+**The Cyber Expert** · 42 min · 🇺🇸 inglês · intermediário · 3 mil views
+
+O autor roda o Artex, agente de pentest com IA usado por grupos de hackers ligados a governos, contra uma aplicação web que ele mesmo construiu.
+
+**Por que assistir:** Mostra num alvo controlado o que esse tipo de agente ofensivo consegue fazer, o que ajuda a pensar na defesa das suas aplicações.
+
+Repositório relacionado: [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
+
+---
+
+### [Engenheiro de software mostra como programa com IA](https://youtu.be/h4UT2O-2FpA)
+**Iago Freitas** · 22 min · 🇧🇷 português · intermediário · 11 mil views
+
+Um engenheiro de software apresenta as ferramentas e o processo que usa para programar com IA, passando por memória para IA, a escolha entre Claude Code e Codex e as chamadas dark factories.
+
+**Por que assistir:** Visão prática, em português, de um fluxo real de desenvolvimento com agentes de código.
+
+Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
+
+---
+
+### [vLLM, SGLang e llama.cpp: comparação de velocidade de inferência](https://youtu.be/xXU2Qj70Uek)
+**Tensor Garage** · 13 min · 🇺🇸 inglês · avançado · 410 views
+
+Compara a velocidade do vLLM 0.36, do SGLang 1.0 e do llama.cpp rodando modelos como o Qwen4 35B, com o chonk.cpp como azarão.
+
+**Por que assistir:** Ajuda a escolher o servidor de inferência para rodar LLMs próprios com base em medições.
+
+Repositório relacionado: [sgl-project/sglang](https://github.com/sgl-project/sglang) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
+
+---
+
+### [Como evitar que os designs feitos pelo Claude pareçam feitos por IA](https://youtu.be/s413gBH2PoI)
+**THE AI WAY** · 01/01/2027 · 🇺🇸 inglês · iniciante · 296 views
+
+Aplica nove ajustes de prompt que tiram uma landing page gerada pelo Claude do visual padrão (fundo creme, título serifado, destaque laranja) e dão a ela um estilo próprio.
+
+**Por que assistir:** Traz um prompt pronto para copiar e evitar que todas as páginas geradas fiquem com a mesma cara.
+
+Área: [Design e UI/UX](areas/design-e-ui-ux.md)
+
+---
 
 ### [Everything Claude Code (ECC): testei o projeto de 300 mil estrelas](https://youtu.be/1A3k4HUjQng)
 **Independência Artificial** · 22 min · 🇧🇷 português · intermediário · 1 mil views
@@ -237,116 +347,6 @@ Matheus Battisti apresenta a Blood, linguagem open source dos criadores do OpenC
 **Por que assistir:** É um jeito rápido, em português, de entender a Blood e testá-la com um agente.
 
 Repositório relacionado: [anomalyco/blood](https://github.com/anomalyco/blood) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Purple team contra o Decepticon, agente autônomo de pentest](https://youtu.be/3iQWNyP5rOM)
-**The Weekly Purple Team** · 21 min · 🇺🇸 inglês · avançado · 6 mil views
-
-O episódio sobe o Decepticon, framework open source de red team autônomo com IA, e faz um exercício de purple team com ele, olhando o ataque do agente também pelo lado de quem defende.
-
-**Por que assistir:** Mostra o que um agente ofensivo autônomo faz num ambiente de teste e ajuda a pensar em como detectar esse tipo de ataque.
-
-Repositório relacionado: [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [AirLLM na prática: modelo de 123B num Mac mini com 8 GB de RAM](https://youtu.be/5nm0TWgR2YA)
-**Ray Rants Tech** · 20 min · 🇺🇸 inglês · intermediário · 1 mil views
-
-Teste de LLM local em que o Mistral Large, modelo de 123B parâmetros e 245 GB, roda num Mac mini com o AirLLM usando só 8 GB de RAM.
-
-**Por que assistir:** Ajuda a avaliar o que o AirLLM entrega em hardware comum antes de apostar nele para inferência local.
-
-Repositório relacionado: [lyogavin/airllm](https://github.com/lyogavin/airllm) · Área: [DevOps e infraestrutura](areas/devops-e-infraestrutura.md)
-
----
-
-### [As skills mais usadas no Claude Code, a partir de 32 sugestões da comunidade](https://youtu.be/7VUCPzEKrBI)
-**mano deyvin and cortes do mano** · 18 min · 🇧🇷 português · intermediário · 84 mil views
-
-Deyvin perguntou no X quais skills as pessoas mais usam no dia a dia com IA, recebeu 32 sugestões e passa por elas, incluindo uma que deu dor de cabeça.
-
-**Por que assistir:** Ajuda a escolher, em português, quais skills vale instalar a partir do que outros devs usam de verdade.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Como aprender Claude Code do zero, rápido](https://youtu.be/Vejh8l-Cm98)
-**Hashtag Programação** · 17 min · 🇧🇷 português · iniciante · 21 mil views
-
-A Hashtag Programação mostra o caminho que seguiria para aprender Claude Code rapidamente, começando do zero.
-
-**Por que assistir:** Serve de ponto de partida em português para quem ainda não usa o Claude Code.
-
-Repositório relacionado: [anthropics/claude-code](https://github.com/anthropics/claude-code) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Que dados as CLIs de IA enviam pela rede: Codex CLI, Gemini CLI e Claude](https://youtu.be/dPhFN6Uwito)
-**Local Explained** · 44 min · 🇺🇸 inglês · intermediário · 7 mil views
-
-Análise do tráfego de rede de ferramentas de IA da Anthropic, da OpenAI e do Google: mostra que o Codex CLI falou com um único domínio e o que acontece quando os servidores de telemetria são bloqueados, como no caso do Gemini CLI.
-
-**Por que assistir:** Ajuda a saber que dados os agentes de código mandam para fora e se dá para bloquear a telemetria sem quebrar o uso.
-
-Área: [Segurança e cibersegurança](areas/seguranca-e-ciberseguranca.md)
-
----
-
-### [Harness engineering: o agente diz que os testes passaram, mas o bug continua](https://youtu.be/f-HB-VIKKik)
-**LearnThatStack** · 11 min · 🇺🇸 inglês · intermediário · 5 mil views
-
-Parte de um caso em que um agente de código afirma que todos os testes passaram e o bug continua lá; o vídeo descobre o que o agente fez e faz cinco ajustes no harness para tornar o resultado confiável.
-
-**Por que assistir:** Ajuda a desconfiar do "todos os testes passaram" de um agente e a montar verificações que ele não consiga contornar.
-
-Área: [Testes e QA](areas/testes-e-qa.md)
-
----
-
-### [Código é barato, atenção não: um time pequeno e cerca de 7 mil PRs](https://youtu.be/fJNLcpE52qg)
-**Effect | TypeScript for the AI Era** · 24 min · 🇺🇸 inglês · intermediário · 1 mil views
-
-Palestra de Julius Marminge no Effect Days 2026 sobre como uma equipe pequena chegou a mergear cerca de 7 mil pull requests, num cenário em que escrever código ficou barato e a atenção do time virou o recurso escasso.
-
-**Por que assistir:** Ajuda a repensar revisão e fluxo de PRs quando agentes produzem mais código do que o time consegue ler.
-
-Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [Arquitetura de agentes de IA em cinco partes: planejamento, execução, reflexão, memória e controle](https://youtu.be/vTxnp2LThPs)
-**Soheib Kiani** · 33 min · 🇺🇸 inglês · intermediário · 17 mil views
-
-Guia de arquitetura de agentes de IA dividido em cinco partes (planejamento, execução, reflexão, memória e loops de controle), mostrando como cada uma funciona.
-
-**Por que assistir:** Dá um mapa das peças de um agente para quem vai projetar ou revisar um sistema agêntico.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
-
----
-
-### [Blood: a linguagem do time do OpenCode feita para agentes de código](https://youtu.be/PAklYf_OcEQ)
-**AI Stack Engineer** · 29/12/2026 · 🇺🇸 inglês · intermediário · 60 views
-
-Apresenta o Blood, linguagem open source da Anomaly, empresa por trás do OpenCode, criada para que agentes de código recebam respostas do compilador quase na hora. Compara com Rust: a checagem em 0,2 segundo, onde o Rust ainda ganha e a ausência de lifetimes.
-
-**Por que assistir:** Ajuda a entender por que a velocidade do ciclo de checagem pesa no trabalho dos agentes e o que muda ao trocar Rust por uma linguagem desenhada para eles.
-
-Repositório relacionado: [anomalyco/blood](https://github.com/anomalyco/blood) · Área: [Engenharia e produtividade](areas/engenharia-e-produtividade.md)
-
----
-
-### [API de IA ou modelo self-hosted: como escolher](https://youtu.be/Z3rvGt5TVTM)
-**IBM Technology** · 29/12/2026 · 🇺🇸 inglês · iniciante · 7 mil views
-
-Prachi Modi compara APIs de IA hospedadas e modelos self-hosted em custo, privacidade e residência de dados, customização, observabilidade e infraestrutura, e mostra quando faz sentido usar serviço gerenciado, hospedar o modelo ou combinar os dois.
-
-**Por que assistir:** Dá critérios objetivos para decidir onde rodar o LLM de um produto em produção.
-
-Área: [Arquitetura de software](areas/arquitetura-de-software.md)
 
 ---
 

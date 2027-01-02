@@ -1,6 +1,15 @@
 # 🎬 Arquitetura de software
 
-46 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+47 vídeo(s) · atualizado em 02/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/arquitetura-de-software.md)
+
+### [Design de sistemas para agentes de IA em produção (curso completo)](https://youtu.be/DXrZOsLkqLU)
+**The Cloud Girl** · 1h05 · 🇺🇸 inglês · avançado · 524 views
+
+Curso sobre como projetar um agente de IA que atenda 300 mil usuários, responda em menos de um segundo e caiba no orçamento.
+
+**Por que assistir:** Reúne as decisões de arquitetura que separam um protótipo de agente de um sistema pronto para produção.
+
+---
 
 ### [System design para aplicações de IA em 22 minutos](https://youtu.be/UoWFdaakr9Q)
 **Vishakha Sadhwani** · 22 min · 🇺🇸 inglês · intermediário · 12 mil views

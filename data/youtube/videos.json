@@ -889,6 +889,27 @@
   "url": "https://youtu.be/6EtIUNOgpUM",
   "views": 1150
  },
+ "6JwDwyRIMXE": {
+  "area": "Engenharia e produtividade",
+  "canal": "Elden Mage of AI",
+  "canal_id": "UCBeMUjlJnPo_pMYCeZRRW2Q",
+  "duracao_s": 805,
+  "entrada": "2027-01-02",
+  "fontes": [
+   "busca \"agentes de ia programação\""
+  ],
+  "id": "6JwDwyRIMXE",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Vídeo em português sobre um projeto do radar, útil para quem quer paralelizar o trabalho com agentes de código.",
+  "publicado": null,
+  "repo": "stablyai/orca",
+  "resumo": "Apresenta o Orca, ferramenta para colocar uma frota de agentes de IA trabalhando ao mesmo tempo.",
+  "titulo": "ORCA: Uma FROTA de Agentes de IA Trabalhando ao Mesmo Tempo!",
+  "titulo_pt": "Orca: vários agentes de IA trabalhando em paralelo",
+  "url": "https://youtu.be/6JwDwyRIMXE",
+  "views": 197
+ },
  "6RVG04Zzmss": {
   "area": "Engenharia e produtividade",
   "canal": "Nathan Sebhastian",
@@ -2073,6 +2094,28 @@
   "url": "https://youtu.be/DQwcuXgAIA0",
   "views": 1150
  },
+ "DXrZOsLkqLU": {
+  "area": "Arquitetura de software",
+  "canal": "The Cloud Girl",
+  "canal_id": "UCfmz_Hi-G7sushJ_3mhLYvg",
+  "duracao_s": 3909,
+  "entrada": "2027-01-02",
+  "fontes": [
+   "busca \"agentic coding workflow\"",
+   "busca \"ai agents in production\""
+  ],
+  "id": "DXrZOsLkqLU",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Reúne as decisões de arquitetura que separam um protótipo de agente de um sistema pronto para produção.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Curso sobre como projetar um agente de IA que atenda 300 mil usuários, responda em menos de um segundo e caiba no orçamento.",
+  "titulo": "AI Agent System Design Complete Course: Build Production-Ready AI Agents",
+  "titulo_pt": "Design de sistemas para agentes de IA em produção (curso completo)",
+  "url": "https://youtu.be/DXrZOsLkqLU",
+  "views": 524
+ },
  "DaKNvTaKo6U": {
   "area": "Testes e QA",
   "canal": "Prompt Engineering",
@@ -2158,6 +2201,27 @@
   "titulo_pt": "Como a revisão de código muda com o Copilot code review",
   "url": "https://youtu.be/EfqaikDOvl0",
   "views": 80
+ },
+ "EiqolUVBg7Y": {
+  "area": "Testes e QA",
+  "canal": "The Testing Academy",
+  "canal_id": "UC2TpiJFaC0f4_5GopyMkDdQ",
+  "duracao_s": 1054,
+  "entrada": "2027-01-02",
+  "fontes": [
+   "busca \"DeepEval LLM evaluation\" (repo confident-ai/deepeval)"
+  ],
+  "id": "EiqolUVBg7Y",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra como transformar a avaliação das respostas de um chatbot em testes de regressão automatizados.",
+  "publicado": null,
+  "repo": "confident-ai/deepeval",
+  "resumo": "Monta em Python uma suíte de regressão para um chatbot de atendimento, com um dataset de referência (golden dataset) e métricas do DeepEval, seguindo um caso de reembolso de loja.",
+  "titulo": "Chatbot Testing with DeepEval: Build a Regression Suite in Python",
+  "titulo_pt": "Suíte de regressão para chatbot com DeepEval em Python",
+  "url": "https://youtu.be/EiqolUVBg7Y",
+  "views": 470
  },
  "Epzs7kyUYW8": {
   "area": "Engenharia e produtividade",
@@ -2348,6 +2412,27 @@
   "titulo_pt": "Temporal: execução durável para código que sobrevive a falhas",
   "url": "https://youtu.be/FwcvrWEldKI",
   "views": 38289
+ },
+ "GRQNccotDiY": {
+  "area": "Testes e QA",
+  "canal": "The Testing Academy",
+  "canal_id": "UC2TpiJFaC0f4_5GopyMkDdQ",
+  "duracao_s": 1884,
+  "entrada": "2027-01-02",
+  "fontes": [
+   "busca \"DeepEval LLM evaluation\" (repo confident-ai/deepeval)"
+  ],
+  "id": "GRQNccotDiY",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Bom ponto de partida para aplicar a técnica de LLM como juiz nos testes de aplicações com IA.",
+  "publicado": null,
+  "repo": "confident-ai/deepeval",
+  "resumo": "Conecta um chatbot a um LLM juiz separado, em Python, para avaliar a relevância e a fidelidade (faithfulness) das respostas com o DeepEval.",
+  "titulo": "LLM-as-a-Judge in Python: Evaluate Model Responses with DeepEval",
+  "titulo_pt": "LLM como juiz em Python: avaliando respostas com DeepEval",
+  "url": "https://youtu.be/GRQNccotDiY",
+  "views": 519
  },
  "Ghu6Od2nCuA": {
   "area": "Engenharia e produtividade",
@@ -3663,6 +3748,27 @@
   "url": "https://youtu.be/TvsF67C2F54",
   "views": 48577
  },
+ "Tykxe7SmEx0": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Kamal Krishna Bhatt",
+  "canal_id": "UCGZUFgtdxAkUIyiS-YU9XpQ",
+  "duracao_s": 1126,
+  "entrada": "2027-01-02",
+  "fontes": [
+   "busca \"Langfuse tutorial\" (repo langfuse/langfuse)"
+  ],
+  "id": "Tykxe7SmEx0",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Ajuda a depurar e acompanhar sistemas multiagente com uma ferramenta open source do radar.",
+  "publicado": null,
+  "repo": "langfuse/langfuse",
+  "resumo": "Mostra como usar o Langfuse para enxergar cada agente, cada chamada ao LLM e cada token em um sistema multiagente.",
+  "titulo": "Langfuse AI Agent Observability: What Honey Bees Taught Me",
+  "titulo_pt": "Observabilidade de agentes de IA com Langfuse",
+  "url": "https://youtu.be/Tykxe7SmEx0",
+  "views": 150
+ },
  "U8Acw5RftHk": {
   "area": "Engenharia e produtividade",
   "canal": "Matheus Battisti - Hora de Codar",
@@ -4129,6 +4235,27 @@
   "url": "https://youtu.be/Whi51Vg85LY",
   "views": 1594
  },
+ "Wmj-zWSFz0U": {
+  "area": "Segurança e cibersegurança",
+  "canal": "Shield Spectrum",
+  "canal_id": "UCacK-RYiY-aWfA0sQqnJOGQ",
+  "duracao_s": 535,
+  "entrada": "2027-01-02",
+  "fontes": [
+   "busca \"llm security prompt injection\""
+  ],
+  "id": "Wmj-zWSFz0U",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra com números o risco de prompt injection e um caminho concreto para proteger agentes.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Num teste ao vivo de prompt injection, um agente de IA vazou o segredo em 20 de 40 tentativas; depois o autor implementa uma proteção em cinco camadas.",
+  "titulo": "My AI Agent Leaked Its Secret 20 Times — Then I Fixed It | Prompt Injection Test",
+  "titulo_pt": "Teste de prompt injection: o agente que vazou o segredo e a correção com guardrails",
+  "url": "https://youtu.be/Wmj-zWSFz0U",
+  "views": 254
+ },
  "X3mhSd_97Ys": {
   "area": "Engenharia e produtividade",
   "canal": "Matheus Battisti - Hora de Codar",
@@ -4362,6 +4489,27 @@
   "titulo_pt": "Seu CLAUDE.md pode estar piorando o Claude, segundo a Anthropic",
   "url": "https://youtu.be/YafF4wKPeJ0",
   "views": 19531
+ },
+ "YbqRB7edz6M": {
+  "area": "Segurança e cibersegurança",
+  "canal": "The Cyber Expert",
+  "canal_id": "UCWd8wa-OOyeBSqBZyiGW99g",
+  "duracao_s": 2536,
+  "entrada": "2027-01-02",
+  "fontes": [
+   "busca \"ARTEX AI pentest\" (repo BaaRai/ARTEX)"
+  ],
+  "id": "YbqRB7edz6M",
+  "idioma": "en",
+  "nivel": "intermediário",
+  "por_que_assistir": "Mostra num alvo controlado o que esse tipo de agente ofensivo consegue fazer, o que ajuda a pensar na defesa das suas aplicações.",
+  "publicado": null,
+  "repo": "BaaRai/ARTEX",
+  "resumo": "O autor roda o Artex, agente de pentest com IA usado por grupos de hackers ligados a governos, contra uma aplicação web que ele mesmo construiu.",
+  "titulo": "Is Artex Worth the Hype? I Tested the AI Hackbot on My Own App",
+  "titulo_pt": "ARTEX na prática: agente de pentest com IA testado contra um app próprio",
+  "url": "https://youtu.be/YbqRB7edz6M",
+  "views": 3001
  },
  "Yw-A3DE1V0w": {
   "area": "Segurança e cibersegurança",
@@ -5444,6 +5592,27 @@
   "titulo_pt": "Pi Roam: o agente de código pi como espaço de trabalho compartilhado com o time",
   "url": "https://youtu.be/h0be-khj9-k",
   "views": 320
+ },
+ "h4UT2O-2FpA": {
+  "area": "Engenharia e produtividade",
+  "canal": "Iago Freitas",
+  "canal_id": "UCBzMwsMHK_thdDdseuoSmrw",
+  "duracao_s": 1341,
+  "entrada": "2027-01-02",
+  "fontes": [
+   "busca \"engenharia de software com ia\""
+  ],
+  "id": "h4UT2O-2FpA",
+  "idioma": "pt",
+  "nivel": "intermediário",
+  "por_que_assistir": "Visão prática, em português, de um fluxo real de desenvolvimento com agentes de código.",
+  "publicado": null,
+  "repo": "",
+  "resumo": "Um engenheiro de software apresenta as ferramentas e o processo que usa para programar com IA, passando por memória para IA, a escolha entre Claude Code e Codex e as chamadas dark factories.",
+  "titulo": "Engenheiro de Software mostra como programa com I.A",
+  "titulo_pt": "Engenheiro de software mostra como programa com IA",
+  "url": "https://youtu.be/h4UT2O-2FpA",
+  "views": 10523
  },
  "h4tHDFCPmQE": {
   "area": "Engenharia e produtividade",
@@ -6679,6 +6848,27 @@
   "url": "https://youtu.be/rjI-Xieb9v8",
   "views": 155771
  },
+ "s413gBH2PoI": {
+  "area": "Design e UI/UX",
+  "canal": "THE AI WAY",
+  "canal_id": "UC9t8ivuQ-589Ki7vKKVcl0g",
+  "duracao_s": null,
+  "entrada": "2027-01-02",
+  "fontes": [
+   "canal THE AI WAY"
+  ],
+  "id": "s413gBH2PoI",
+  "idioma": "en",
+  "nivel": "iniciante",
+  "por_que_assistir": "Traz um prompt pronto para copiar e evitar que todas as páginas geradas fiquem com a mesma cara.",
+  "publicado": "2027-01-01",
+  "repo": "",
+  "resumo": "Aplica nove ajustes de prompt que tiram uma landing page gerada pelo Claude do visual padrão (fundo creme, título serifado, destaque laranja) e dão a ela um estilo próprio.",
+  "titulo": "Why Your Claude Designs Look Like AI (And How to Fix It)",
+  "titulo_pt": "Como evitar que os designs feitos pelo Claude pareçam feitos por IA",
+  "url": "https://youtu.be/s413gBH2PoI",
+  "views": 296
+ },
  "sMkeP2FQWbc": {
   "area": "Banco de dados e dados",
   "canal": "AI Engineer",
@@ -7401,6 +7591,27 @@
   "titulo_pt": "Blood na prática: como a IA aprende uma linguagem que nunca viu",
   "url": "https://youtu.be/xU7miB6tVz0",
   "views": 637
+ },
+ "xXU2Qj70Uek": {
+  "area": "DevOps e infraestrutura",
+  "canal": "Tensor Garage",
+  "canal_id": "UCiMMbJsHQ2BA6hikppbl41g",
+  "duracao_s": 758,
+  "entrada": "2027-01-02",
+  "fontes": [
+   "busca \"SGLang tutorial\" (repo sgl-project/sglang)"
+  ],
+  "id": "xXU2Qj70Uek",
+  "idioma": "en",
+  "nivel": "avançado",
+  "por_que_assistir": "Ajuda a escolher o servidor de inferência para rodar LLMs próprios com base em medições.",
+  "publicado": null,
+  "repo": "sgl-project/sglang",
+  "resumo": "Compara a velocidade do vLLM 0.36, do SGLang 1.0 e do llama.cpp rodando modelos como o Qwen4 35B, com o chonk.cpp como azarão.",
+  "titulo": "vLLM 0.36 vs SGLang 1.0 vs llama.cpp: Christmas Speed Upset",
+  "titulo_pt": "vLLM, SGLang e llama.cpp: comparação de velocidade de inferência",
+  "url": "https://youtu.be/xXU2Qj70Uek",
+  "views": 410
  },
  "xYiE5qLtfp0": {
   "area": "Segurança e cibersegurança",

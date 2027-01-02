@@ -1,6 +1,15 @@
 # 🎬 Design e UI/UX
 
-19 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+20 vídeo(s) · atualizado em 02/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/design-e-ui-ux.md)
+
+### [Como evitar que os designs feitos pelo Claude pareçam feitos por IA](https://youtu.be/s413gBH2PoI)
+**THE AI WAY** · 01/01/2027 · 🇺🇸 inglês · iniciante · 296 views
+
+Aplica nove ajustes de prompt que tiram uma landing page gerada pelo Claude do visual padrão (fundo creme, título serifado, destaque laranja) e dão a ela um estilo próprio.
+
+**Por que assistir:** Traz um prompt pronto para copiar e evitar que todas as páginas geradas fiquem com a mesma cara.
+
+---
 
 ### [Figma Console MCP: acesso gratuito ao Figma pelo agente de IA](https://youtu.be/P-0RfkbDBsg)
 **Faiz Intifada** · 18 min · 🇺🇸 inglês · intermediário · 15 mil views

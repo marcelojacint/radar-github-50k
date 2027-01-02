@@ -1,6 +1,6 @@
 # 🎬 Backend e APIs
 
-35 vídeo(s) · atualizado em 01/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
+35 vídeo(s) · atualizado em 02/01/2027 · [todas as áreas](../README.md) · [repositórios desta área no radar](../../areas/backend-e-apis.md)
 
 ### [Curso de LangChain para iniciantes: agentes e chatbot RAG em Python](https://youtu.be/ijaDepGBLJA)
 **Laxmi Kant | KGP Talkie** · 2h17 · 🇺🇸 inglês · iniciante · 3 mil views
