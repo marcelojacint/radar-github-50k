@@ -1,0 +1,400 @@
+{
+ "repo": "Leonxlnx/taste-skill",
+ "titulo_youtube": "Site com CARA de IA? Dê bom gosto ao seu Claude Code | Taste Skill",
+ "descricao_youtube": "Pediu um site para a IA e ele saiu com aquela cara genérica de sempre? Veja como a Taste Skill, com cerca de 136 mil estrelas no GitHub, dá direção de arte ao Claude Code e a outros agentes de IA. Você entende como ela confere a página no navegador, do computador ao celular, como instalar e os cuidados antes de usar para criar sites com IA.",
+ "tags": [
+  "Taste Skill",
+  "Claude Code",
+  "agentes de IA",
+  "criar site com IA",
+  "design com IA",
+  "skills do Claude",
+  "web design",
+  "landing page",
+  "Codex",
+  "programar com IA",
+  "inteligência artificial",
+  "frontend"
+ ],
+ "capa": {
+  "linha1": "Dê bom gosto à sua IA",
+  "linha2": "Sites sem cara de IA"
+ },
+ "cenas": [
+  {
+   "tipo": "abertura",
+   "titulo": "O site da IA sempre sai com a mesma cara?",
+   "subtitulo": "Skills que dão direção de arte ao seu agente e conferem o resultado no navegador",
+   "falas": [
+    {
+     "texto": "Você pede um site para a IA e ele sai com aquela cara de sempre: degradê roxo e três cartões iguais. Conhece?",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "A Taste Skill quer acabar com isso. Ela é o número 37 entre os repositórios de IA mais estrelados do GitHub, com cerca de 136 mil estrelas.",
+     "falado": "A Têist Skil quer acabar com isso. Ela é o número 37 entre os repositórios de IA mais estrelados do GitHub, com cerca de 136 mil estrelas.",
+     "mostra": null
+    },
+    {
+     "texto": "Você vai ver como ela trabalha e como instalar. E no final eu mostro o aviso honesto que o próprio criador faz.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "Primeiro: o que é uma skill",
+   "texto": "Uma skill é um manual de instruções que o agente lê antes de fazer um tipo de trabalho.",
+   "falas": [
+    {
+     "texto": "Um agente de código é uma IA que não só conversa: ela cria arquivos e roda comandos, como o Claude Code ou o Codex.",
+     "falado": "Um agente de código é uma IA que não só conversa: ela cria arquivos e roda comandos, como o Cláude Code ou o Códex.",
+     "mostra": null
+    },
+    {
+     "texto": "E uma skill é como o manual que você entrega para alguém novo na equipe: o passo a passo de uma tarefa.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "A Taste Skill é um manual de design. São duas: uma cria a página inteira e a outra cuida só dos textos.",
+     "falado": "A Têist Skil é um manual de design. São duas: uma cria a página inteira e a outra cuida só dos textos.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Como ela trabalha",
+   "itens": [
+    "Você entrega o pedido e o seu material: fotos, fontes, vídeos",
+    "O agente olha esse material antes de montar o layout",
+    "Escreve a primeira frase da página antes de desenhar",
+    "Escolhe uma direção de estilo que combina com o pedido"
+   ],
+   "falas": [
+    {
+     "texto": "Você dá o pedido e o material, como as fotos do negócio e a fonte da marca.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Antes do layout, o agente junta esse material numa folha de prévia, para ver formatos e tamanhos.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Depois, o texto: a primeira frase é escrita antes do layout, não no final.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Aí escolhe um estilo para o pedido: um painel de agendar salas não deve parecer o site de vendas do mesmo estúdio.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Se esse tipo de achado te ajuda, se inscreve: todo dia sai um repositório novo do ranking.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "A conferência no navegador",
+   "itens": [
+    "Abre em até 5 larguras, do computador ao celular pequeno",
+    "Texto que pode estar difícil de ler em cima de uma foto",
+    "Letras grandes que podem estar se encostando",
+    "Botão com outra camada por cima, que não dá para tocar",
+    "Fonte maior no celular: preço que quebra no meio"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, o diferencial. Depois de criar, o agente abre a página num navegador de verdade, em até cinco larguras, do computador ao celular.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "Ela aponta, por exemplo, um texto que pode estar difícil de ler sobre uma foto.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "Ou letras grandes do título que podem estar se encostando.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Ou um botão com outra camada por cima, que no celular ninguém consegue tocar.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "E testa o celular com a letra aumentada, avisando se um preço quebra no meio.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "titulo": "Como começar",
+   "linhas": [
+    "# precisa de Node 22+ e Chrome, Edge ou Chromium",
+    "# no terminal, dentro da pasta do projeto:",
+    "$ npx skills add Leonxlnx/taste-skill \\",
+    "    --skill design-taste-frontend",
+    "# ou, dentro do Claude Code:",
+    "> /plugin marketplace add Leonxlnx/taste-skill",
+    "> /plugin install taste-skill@taste-skill"
+   ],
+   "falas": [
+    {
+     "texto": "Você precisa do Node 22 ou mais novo, o motor das ferramentas dela, e de um navegador como Chrome ou Edge.",
+     "falado": "Você precisa do Nôude 22 ou mais novo, o motor das ferramentas dela, e de um navegador como Crôume ou Édj.",
+     "mostra": 0
+    },
+    {
+     "texto": "No terminal, na pasta do projeto, este comando instala a skill e pergunta qual agente você usa.",
+     "falado": "No terminal, na pasta do projeto, este comando instala a skil e pergunta qual agente você usa.",
+     "mostra": 3
+    },
+    {
+     "texto": "No Claude Code, dá para instalar como plugin, com estes dois comandos digitados dentro dele.",
+     "falado": "No Cláude Code, dá para instalar como plúguin, com estes dois comandos digitados dentro dele.",
+     "mostra": 6
+    },
+    {
+     "texto": "Depois é só pedir, como no exemplo do projeto: crie o site do pingue-pongue de sexta, fácil de reservar pelo celular, com o cartaz que anexei.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Para quem serve",
+   "esquerda": {
+    "titulo": "Serve bem para",
+    "itens": [
+     "Sites, portfólios e landing pages",
+     "Painéis de números (dashboards)",
+     "Quem já tem fotos, logo ou fontes"
+    ]
+   },
+   "direita": {
+    "titulo": "Bom saber",
+    "itens": [
+     "Tem uma skill só para textos",
+     "Funciona com React, Vue, Svelte ou HTML",
+     "Claude Code, Codex, Pi e outros agentes"
+    ]
+   },
+   "falas": [
+    {
+     "texto": "Serve para quem cria com IA sites, portfólios, landing pages, que apresentam um produto, e painéis de números.",
+     "falado": "Serve para quem cria com IA sites, portfólios, lénding peiges, que apresentam um produto, e painéis de números.",
+     "mostra": 1
+    },
+    {
+     "texto": "E faz mais sentido quando você já tem fotos reais, logo e a fonte da marca.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "Se você só quer textos melhores, a skill de escrita funciona sozinha, sem navegador.",
+     "falado": "",
+     "mostra": 3
+    },
+    {
+     "texto": "Não precisa trocar de tecnologia: vale para React, Vue, Svelte ou HTML, e para vários agentes.",
+     "falado": "Não precisa trocar de tecnologia: vale para Riékt, Viú, Svélt ou H T M L, e para vários agentes.",
+     "mostra": 5
+    }
+   ]
+  },
+  {
+   "tipo": "topicos",
+   "titulo": "Cuidados antes de usar",
+   "itens": [
+    "A conferência roda os scripts da página: só projetos confiáveis",
+    "As fotos de tela podem mostrar dados privados",
+    "Skill grátis e sem chave de API, mas o agente pode ter custo",
+    "Projeto de 2026 que muda rápido: tutorial antigo envelhece",
+    "Não existe moeda ou token oficial do projeto"
+   ],
+   "falas": [
+    {
+     "texto": "Agora, os cuidados. A conferência roda os scripts da página de verdade. Use só em projetos em que você confia.",
+     "falado": "",
+     "mostra": 0
+    },
+    {
+     "texto": "As fotos de tela podem mostrar dados privados. Cuidado ao compartilhar.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "A skill é grátis e não pede chave de API, mas o agente que você usa pode ter custo.",
+     "falado": "A skil é grátis e não pede chave de A P I, mas o agente que você usa pode ter custo.",
+     "mostra": 2
+    },
+    {
+     "texto": "O projeto é de 2026, já está na versão 2.6 e muda rápido: tutorial antigo envelhece.",
+     "falado": "O projeto é de 2026, já está na versão 2 ponto 6 e muda rápido: tutorial antigo envelhece.",
+     "mostra": 3
+    },
+    {
+     "texto": "E o criador avisa: não existe moeda nem token oficial do projeto. Se alguém oferecer, não é dele.",
+     "falado": "",
+     "mostra": 4
+    }
+   ]
+  },
+  {
+   "tipo": "destaque",
+   "titulo": "O aviso do próprio criador",
+   "texto": "Uma foto da tela não prova que o site funciona. E uma amostra de contraste não garante acessibilidade.",
+   "falas": [
+    {
+     "texto": "E o aviso honesto que eu prometi: o criador escreve que essa conferência não substitui você.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Uma foto da tela não prova que o site funciona. Uma amostra de cor não garante que todo mundo consegue ler. E um layout diferente não garante que ele é original.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Os avisos são pistas. Você ainda precisa usar a página como um visitante usaria.",
+     "falado": "",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "ficha",
+   "titulo": "A ficha da Taste Skill",
+   "falas": [
+    {
+     "texto": "Na ficha: cerca de 136 mil estrelas e mais de 9 mil forks, as cópias que outras pessoas fizeram.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "É feita em JavaScript, com licença MIT, que permite até uso comercial, e foi atualizada no fim de dezembro.",
+     "falado": "É feita em Java Script, com licença M I T, que permite até uso comercial, e foi atualizada no fim de dezembro.",
+     "mostra": null
+    }
+   ]
+  },
+  {
+   "tipo": "encerramento",
+   "titulo": "Resumo",
+   "itens": [
+    "Um manual de design para agentes de código",
+    "Parte do seu material e do texto, não do layout",
+    "Confere a página do computador ao celular"
+   ],
+   "falas": [
+    {
+     "texto": "Resumindo: a Taste Skill é um manual de design para o seu agente.",
+     "falado": "Resumindo: a Têist Skil é um manual de design para o seu agente.",
+     "mostra": 0
+    },
+    {
+     "texto": "Ela parte do seu material e do texto, não do layout.",
+     "falado": "",
+     "mostra": 1
+    },
+    {
+     "texto": "E confere o resultado no navegador, mas quem bate o martelo ainda é você.",
+     "falado": "",
+     "mostra": 2
+    },
+    {
+     "texto": "E você: qual é o sinal que mais entrega que um site foi feito por IA? Me conta nos comentários.",
+     "falado": "",
+     "mostra": null
+    },
+    {
+     "texto": "Amanhã vem o impeccable, que ataca esse mesmo problema de outro jeito: um vocabulário de design para o agente. Até amanhã!",
+     "falado": "Amanhã vem o impécabol, que ataca esse mesmo problema de outro jeito: um vocabulário de design para o agente. Até amanhã!",
+     "mostra": null
+    }
+   ]
+  }
+ ],
+ "short": {
+  "titulo_youtube": "Essa skill faz a IA CONFERIR o próprio site no celular | Taste Skill",
+  "gancho": "A IA conferindo o próprio site",
+  "itens": [
+   "Abre em até 5 tamanhos, do PC ao celular",
+   "Aponta texto difícil de ler sobre foto",
+   "Avisa quando um botão fica coberto"
+  ],
+  "falas": [
+   {
+    "texto": "Essa skill faz a IA conferir o site que ela mesma criou.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "É a Taste Skill, com cerca de 136 mil estrelas. Depois de montar a página, o agente abre ela num navegador de verdade, do computador ao celular.",
+    "falado": "É a Têist Skil, com cerca de 136 mil estrelas. Depois de montar a página, o agente abre ela num navegador de verdade, do computador ao celular.",
+    "mostra": null
+   },
+   {
+    "texto": "Aí vêm os avisos: um texto que pode estar difícil de ler em cima de uma foto.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Ou um botão com outra camada por cima, que no celular ninguém consegue tocar.",
+    "falado": "",
+    "mostra": null
+   },
+   {
+    "texto": "Funciona com o Claude Code, o Codex e outros agentes. O vídeo completo está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "falado": "Funciona com o Cláude Code, o Códex e outros agentes. O vídeo completo está no canal. Segue o canal: todo dia sai um repositório novo do ranking.",
+    "mostra": null
+   }
+  ]
+ },
+ "episodio": 37,
+ "rank": 37,
+ "total_fila": 397,
+ "dados": {
+  "nome": "Leonxlnx/taste-skill",
+  "descricao": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+  "estrelas": 136049,
+  "forks": 9262,
+  "linguagem": "JavaScript",
+  "licenca": "MIT",
+  "topicos": [
+   "agent-skills",
+   "ai-agents",
+   "anti-slop",
+   "claude-code",
+   "codex",
+   "cursor",
+   "design-system",
+   "frontend",
+   "landing-page",
+   "ui-design",
+   "web-design"
+  ],
+  "homepage": "https://tasteskill.dev",
+  "criado_em": "2026-02-19",
+  "ultimo_push": "2026-12-28",
+  "url": "https://github.com/Leonxlnx/taste-skill"
+ },
+ "proximo": "pbakaus/impeccable",
+ "gerado_em": "2027-01-02",
+ "palavras": 708
+}

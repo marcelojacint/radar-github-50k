@@ -1102,5 +1102,19 @@
   "views": 2,
   "curtidas": 0,
   "stats_em": "2027-01-01"
+ },
+ "Leonxlnx/taste-skill": {
+  "episodio": 37,
+  "repo": "Leonxlnx/taste-skill",
+  "arquivo": "videos/roteiros/037-taste-skill.json",
+  "status": "roteiro",
+  "data": "2027-01-02",
+  "titulo": "Site com CARA de IA? Dê bom gosto ao seu Claude Code | Taste Skill",
+  "abertura": "O site da IA sempre sai com a mesma cara?",
+  "capa": {
+   "linha1": "Dê bom gosto à sua IA",
+   "linha2": "Sites sem cara de IA"
+  },
+  "short_titulo": "Essa skill faz a IA CONFERIR o próprio site no celular | Taste Skill"
  }
 }
